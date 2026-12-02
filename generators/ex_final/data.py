@@ -1,0 +1,8 @@
+EN=dict(cap="i blamed my ex for 2 years. then i put our chat in an ai 💀",ph='Message',V=[
+ ('1_done','Ethan','E','i put our old chat in an ai. look','Who left first','You said "i\'m done" 9 times before he ever did.',"He didn't leave you. He believed you.",'was it really me?',"...i didn't want to be the one to say it",'23:52'),
+ ('2_sorry','Noah','N','ok so an ai just read our whole chat','Who said sorry','He said sorry 38 times. You said it 6 times. 5 of yours had a "but".','He apologised. You negotiated.','did i really do that?',"kind of. every time. so i stopped arguing",'00:17'),
+ ('3_fine','Jake','J','i let an ai read 2 years of us','What "fine." meant','You wrote "fine." 41 times. He asked "what\'s wrong?" 37 times. You answered 4.','He asked. You made him guess.',"why didn't you tell me?",'i did. 37 times. you said fine','23:28'),
+ ('4_lastmonth','Ryan','R',"don't block me. i put our chat in an ai",'The last month','In your last month he asked to see you 9 times. You said yes twice.','He was still trying. You had already left.','is that how it felt?',"yeah. i just didn't know how to say it",'01:06'),
+ ('5_fights','Connor','C','i uploaded our whole chat to an ai','Who started the fights','17 of your last 20 fights started with your message. 14 of them after 11pm.',"He didn't pick fights. You did, when you were tired.",'17 out of 20??','i never counted. but yeah. it was always late','00:41'),
+ ('6_distant','Ben','B','an ai read every message we ever sent','Who was distant','He replied in 3 minutes. You replied in 47. You said "busy" 62 times.',"He wasn't distant. You were.",'be honest. was i?','honestly... yeah. i felt it for months','23:39'),
+])

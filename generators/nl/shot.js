@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const d=process.cwd()+'/';
+for(const f of ['NL_1_sweetest','NL_3_compare']){const p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:1});await p.goto('file://'+d+f+'.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);await p.screenshot({path:d+f+'.png'});await p.close()}
+const p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:1});await p.goto('file://'+d+'NL_2_notes.html');await p.evaluate(()=>document.fonts.ready);
+let k=1,pp=1,bot;for(let i=0;i<40;i++){bot=await p.evaluate(()=>document.getElementById('end').getBoundingClientRect().bottom);if(bot<=1262)break;if(pp>0.62){pp-=0.08}else{k-=0.02}await p.evaluate(([k,pp])=>{document.documentElement.style.setProperty('--k',k);document.documentElement.style.setProperty('--p',pp)},[k,pp]);}
+await p.screenshot({path:d+'NL_2_notes.png'});console.log('notes k',k,'p',pp,'bottom',bot);await b.close()})()
