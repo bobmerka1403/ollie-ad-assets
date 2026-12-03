@@ -34,14 +34,14 @@ ns['NOTE']="Gedramatiseerd voorbeeld. Jouw rapport is gebaseerd op je eigen chat
 h=ns['page']("Wow. Ik heb mijn chat met mijn ex geüpload op een website die whatolliethinks.com heet en snapte eindelijk waarom ik hem niet kon loslaten. 14 maanden samen en dit heb ik nooit gezien.",
  ["Wie was er verliefder: ik 78%, hij 41%. Ik dacht altijd dat ik degene was die er minder om gaf. De chat zegt het tegenovergestelde.",
   "De rol die ik dacht te spelen: de rustige. De rol die ik echt speelde: degene die achter hem aan liep.",
-  "Red flag: ik zei sorry voor dingen die niet aan mij lagen (ik 41 keer, hij 3). Green flag: ik kwam altijd terug om het goed te maken.",
-  "De hints die ik miste: hij gaf er 9 voor het einde, ik zag er 2. Verwijderde berichten in onze laatste maand: hij 19, ik 2. Die van hem allemaal na middernacht.",
+  "Red flag: ik zei sorry voor dingen die niet aan mij lagen (ik 41 keer, hij 7). Green flag: ik kwam altijd terug om het goed te maken.",
+  "De hints die ik miste: hij gaf er 9 voor het einde, ik zag er 2. En wanneer hij lief was: 8 van zijn 10 liefste berichten kwamen na elf uur ’s avonds.",
   "Het liet ook zien waar ik me echt aan vasthield: de versie van hem uit de eerste 6 weken."])
 J['EX_reddit_14maanden']=h.replace('gap:28px;font-size:33px','gap:22px;font-size:31px').replace('font-size:46px','font-size:44px')
 h=ns['page']("Na 2 jaar maakte mijn vriend het uit, totaal uit het niets. Ik heb onze hele chat geüpload op een website die whatolliethinks.com heet om te zien wat er misging. Het kwam niet uit het niets.",
- ["Wat hij me probeerde te vertellen: hij begon 6 keer over samenwonen. Ik maakte er elke keer een grapje van. Na de 6e keer is hij er nooit meer over begonnen.",
-  "De zin die hij gebruikte toen hij het vragen had opgegeven: “laat maar, maakt niet uit”. 3 keer in ons eerste jaar. 41 keer in onze laatste 4 maanden.",
-  "Hij zei 212 keer “wij” in ons eerste jaar. In onze laatste 3 maanden: 9.",
+ ["De week waarin het omsloeg: Ollie vond hem, 5 maanden voordat hij het uitmaakte. Hij appte daarna nog elke dag, daarom heb ik het nooit gemerkt.",
+  "Van zijn 40 liefste berichten in ons laatste jaar veranderde ik bij 31 binnen twee berichten van onderwerp.",
+  "Hij zei 160 keer “wij” in ons eerste jaar. In onze laatste 3 maanden: 9.",
   "Ollies belangrijkste bevinding: hij dacht dat ik hem niet meer nodig had. Ik dacht dat het hem niks meer kon schelen. We wachtten allebei tot de ander het zou zeggen.",
   "Ben jij het probleem? Ollies eerlijke antwoord: 70% ik."])
 J['EX_reddit_uithetniets']=h.replace('font-size:46px','font-size:44px').replace('gap:28px;font-size:33px','gap:22px;font-size:31px').replace('margin-top:26px','margin-top:22px')
@@ -49,7 +49,7 @@ J['EX_reddit_uithetniets']=h.replace('font-size:46px','font-size:44px').replace(
 w={}; exec(open('/home/claude/de_mix/gen.py').read().split("\nADS = {")[0],w)
 cap='ik gaf mijn ex 2 jaar lang de schuld. toen zette ik onze chat in een ai 💀'
 CH={
- 'EX_chat_afstandelijk':('Tim','T','een ai heeft elk bericht gelezen dat we ooit stuurden','Wie was er afstandelijk','Hij vroeg in jullie laatste 2 maanden 58 keer hoe je dag was. Jij vroeg het hem 4 keer. Je zei 62 keer “druk”.','Hij was niet afstandelijk. Jij wel.','wees eerlijk. was ik dat?','eerlijk... ja. ik voelde het al maanden','23:39'),
+ 'EX_chat_afstandelijk':('Tim','T','een ai heeft elk bericht gelezen dat we ooit stuurden','Wie was er afstandelijk','Hij vroeg in jullie laatste 2 maanden 41 keer hoe je dag was. Jij vroeg het hem 4 keer. Je zei 23 keer “druk”.','Hij was niet afstandelijk. Jij wel.','wees eerlijk. was ik dat?','eerlijk... ja. ik voelde het al maanden','23:39'),
  'EX_chat_sorry':('Sem','S','oké een ai heeft net onze hele chat gelezen','Wie zei sorry','Hij zei 38 keer sorry. Jij 6 keer. Bij 5 van die 6 kwam er een “maar” achteraan.','Hij bood zijn excuses aan. Jij onderhandelde.','deed ik dat echt?','beetje wel. elke keer. dus ben ik gestopt met ertegenin gaan','00:17'),
  'EX_chat_laatstemaand':('Jesse','J','blokkeer me niet. ik heb onze chat in een ai gezet','De laatste maand','In jullie laatste maand vroeg hij 9 keer of jullie konden afspreken. Jij zei twee keer ja.','Hij deed nog zijn best. Jij was al weg.','voelde het zo?','ja. ik wist alleen niet hoe ik het moest zeggen','01:06'),
 }
