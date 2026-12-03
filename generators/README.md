@@ -9,3 +9,4 @@ Scripts waarmee de statics zijn gemaakt (HTML naar 1080x1350 met Playwright). De
 - notes2/: notitielijst (gen.py + shot.js; `#end` moet boven 1262 px eindigen).
 - top10/: compare-kaart (out/c8.html) en andere top 10-concepten.
 - nl/: Nederlandse versies (sweetest, notitielijst, compare).
+- ex_uk/: ex-statics voor de UK (4-12): drie WhatsApp-chats uit ex_final/data.py, compare-kaart ex en tekstkaart "it's not you, it's me". Paden wijzen naar /home/claude/ex4.
