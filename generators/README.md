@@ -11,3 +11,4 @@ Scripts waarmee de statics zijn gemaakt (HTML naar 1080x1350 met Playwright). De
 - nl/: Nederlandse versies (sweetest, notitielijst, compare).
 - ex_uk/: ex-statics voor de UK (4-12): drie WhatsApp-chats uit ex_final/data.py, compare-kaart ex en tekstkaart "it's not you, it's me". Paden wijzen naar /home/claude/ex4.
 - uitleg/: uitleg-statics (3-12). gen.py maakt reddit-post beste vriend, apology-brief beste vriend en compare-kaart situationship; genI_reddit.py is de reddit-generator (`page(title, paras)`), gen_apology_warning_lock.py de brief/warning/lockscreen-generator. Renderen met Playwright op 1080x1350.
+- sit_uk/: UK SIT statics (5-12): compare-kaart v2, notitielijst v2 en warning situationship. `python3 gen.py [map voor html]` schrijft de png's naar 2026-12-05-sit/. Gebruikt top10/out/c8.html, uitleg/gen_apology_warning_lock.py en notes2/gen.py uit deze repo.
