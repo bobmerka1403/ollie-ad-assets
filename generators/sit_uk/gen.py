@@ -26,9 +26,9 @@ J[f'SIT_compare_situationship_v2_UK_{D}'] = head + '''<div class="hd">He says �
 # 2 warning situationship (skelet van de warning-winner / EX_warning v2)
 src = open(f'{GEN}/uitleg/gen_apology_warning_lock.py').read().split('V = {}')[0]
 n2 = {}; exec(src.replace("OUT = '/home/claude/batch1109/v2'", f"OUT = '{OUT}/_unused'"), n2)
-J[f'SIT_warning_UK_{D}'] = n2['warning']("WARNING", "Side effects of letting Ollie read your situationship chat:",
+J[f'SIT_warning_b_UK_{D}'] = n2['warning']("WARNING", "Side effects of letting Ollie read your situationship chat:",
     ["Finding out what you actually are", "Seeing who’s more in love, in %", "No more rereading his texts at 3am",
-     "No more screenshots to the group chat", "Knowing exactly what to text him next"],
+     "No more group chat screenshots", "Knowing exactly what to text him next"],
     "Ollie reads every message. He does not do “let’s see where it goes”.", 1350)
 
 # 3 notitielijst v2: reactietijd-regel vervangen (ziet ze zelf)
