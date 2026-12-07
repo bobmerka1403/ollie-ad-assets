@@ -28,9 +28,9 @@ h = rd['page'](
     ["De hints die hij gaf: 11. De hints die ik zag: 2.",
      "Elke keer dat ik iemand leerde kennen, appte hij half zo veel. Zodra het uit was, kwam alles gewoon weer terug.",
      "De rol die ik dacht te spelen: zijn beste vriendin. De rol die ik echt speel: degene aan wie hij alles als eerste vertelt.",
-     "Wie is er verliefder: hij 64%, ik 36%. Dat zag ik niet aankomen.",
+     "Ollies conclusie over wat hij voelt: voor hem is dit geen vriendschap. Dat zag ik niet aankomen.",
      "Ollies belangrijkste bevinding: hij zegt het al jaren op elke manier, behalve hardop."])
-J[f'BF_reddit_bestevriend_NL_{D}'] = h.replace('font-size:46px', 'font-size:44px').replace('gap:28px;font-size:33px', 'gap:22px;font-size:31px')
+J[f'BF_reddit_bestevriend_v2_NL_{D}'] = h.replace('font-size:46px', 'font-size:44px').replace('gap:28px;font-size:33px', 'gap:22px;font-size:31px')
 
 # 2 apology-brief
 J[f'BF_apology_bestevriend_v2_NL_{D}'] = aw['apology']("We zijn je beste vriend een officieel excuus verschuldigd",
@@ -39,8 +39,8 @@ J[f'BF_apology_bestevriend_v2_NL_{D}'] = aw['apology']("We zijn je beste vriend 
     "11 hints. Jij zag er 2. De preview is gratis.", "Sorry (not sorry),", 1350)
 
 # 3 warning
-J[f'BF_warning_NL_{D}'] = aw['warning']("WAARSCHUWING", "Bijwerkingen als je Ollie de chat met je beste vriend laat lezen:",
-    ["Zien wie er verliefder is, in %", "De hints tellen die jij hebt gemist", "Niet meer elk appje ontleden met je vriendinnen",
+J[f'BF_warning_v2_NL_{D}'] = aw['warning']("WAARSCHUWING", "Bijwerkingen als je Ollie de chat met je beste vriend laat lezen:",
+    ["Zien wat hij echt voor je voelt", "De hints tellen die jij hebt gemist", "Niet meer elk appje ontleden met je vriendinnen",
      "Je niet meer afvragen wat hij bedoelde", "Precies weten wat je hem nu moet sturen"],
     "Ollie leest elk bericht. Aan “we zijn gewoon vrienden” doet hij niet.", 1350).replace('.t{font-size:110px', '.t{font-size:74px')
 
