@@ -33,10 +33,10 @@ h = rd['page'](
 J[f'BF_reddit_bestevriend_NL_{D}'] = h.replace('font-size:46px', 'font-size:44px').replace('gap:28px;font-size:33px', 'gap:22px;font-size:31px')
 
 # 2 apology-brief
-J[f'BF_apology_bestevriend_NL_{D}'] = aw['apology']("We zijn je beste vriend een officieel excuus verschuldigd",
+J[f'BF_apology_bestevriend_v2_NL_{D}'] = aw['apology']("We zijn je beste vriend een officieel excuus verschuldigd",
     ["Je uploadde de chat om te bewijzen dat jullie gewoon vrienden zijn. Zes jaar aan berichten.",
-     "Ollie las ze allemaal. Toen kwam het hoofdstuk “Wie is er verliefder?”."],
-    "Het was niet gelijk. De preview is gratis.", "Sorry (not sorry),", 1350)
+     "Ollie las ze allemaal. Toen kwam het hoofdstuk “Wat hij je probeerde te vertellen”."],
+    "11 hints. Jij zag er 2. De preview is gratis.", "Sorry (not sorry),", 1350)
 
 # 3 warning
 J[f'BF_warning_NL_{D}'] = aw['warning']("WAARSCHUWING", "Bijwerkingen als je Ollie de chat met je beste vriend laat lezen:",
