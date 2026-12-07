@@ -53,8 +53,8 @@ body{background:radial-gradient(90% 70% at 85% 80%,#FFC233 0%,#FF8A2A 38%,#FF4F4
 </style></head><body><div class="t"><p>hij zei "we zijn gewoon vrienden" dus gaf ik een AI al onze 9.000 berichten voor een second opinion.</p><p>de AI zei: meid.</p></div></body></html>'''
 
 # 5 lockscreen. 8 december 2026 is een dinsdag.
-J[f'BF_lock_NL_{D}'] = aw['lock']("23:47", "dinsdag 8 december", "Hij", "2 min geleden", "haha je bent echt mijn beste vriendin",
-    "Ik heb alle 9.000 berichten gelezen. Jullie zijn niet even verliefd. Wil je zien wie meer?", 1350).replace('>now<', '>nu<')
+J[f'BF_lock_v2_NL_{D}'] = aw['lock']("23:47", "dinsdag 8 december", "Hij", "2 min geleden", "haha je bent echt mijn beste vriendin",
+    "Ik heb alle 9.000 berichten gelezen. Voor hem is dit geen vriendschap. Wil je zien waarom?", 1350).replace('>now<', '>nu<')
 
 # 6-8 WhatsApp-chats met kaart
 CAP = "mijn beste vriend vindt me leuk 😭"
