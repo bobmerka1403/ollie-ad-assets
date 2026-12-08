@@ -54,8 +54,8 @@ body{background:radial-gradient(90% 70% at 85% 80%,#FFC233 0%,#FF8A2A 38%,#FF4F4
 .t p+p{margin-top:86px}
 </style></head><body><div class="t"><p>he said "i am trying" so i gave an AI all 11,000 of our messages for a second opinion.</p><p>the AI said: girl.</p></div></body></html>'''
 
-# 5 lockscreen (skelet van de lockscreen-winner effort). 8 december 2026 is een dinsdag.
-J[f'EFFORT_lock_UK_{D}'] = aw['lock']("9:12", "Tuesday 8 December", "Him", "9 hours ago", "haha",
+# 5 lockscreen (skelet van de lockscreen-winner effort). 9 december 2026 is een woensdag (startdag van de set).
+J[f'EFFORT_lock_UK_{D}'] = aw['lock']("9:12", "Wednesday 9 December", "Him", "9 hours ago", "haha",
     "I’ve read all 11,000 messages. I know who’s chasing whom, and it isn’t 50/50. Want to see it?", 1350)
 
 # 6-8 WhatsApp-chats met kaart (skelet van de situationship-chats / Brandon "good news")

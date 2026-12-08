@@ -50,10 +50,27 @@ add('SIT2_fotochat', photochat(f'{NLF}/selfie.png', ["we've been “seeing each 
 add('SIT2_then_now', page_tn(['Then: “i want to see you.”', 'Now: “you coming over?”', 'Since when, actually?'], '2 May 2026', 'i want to see you ❤️', 'Today', 'yeah ok ❤️', 'you coming over? 😊',
     'Ollie, after 8 months of WhatsApp', "Hannah, until 14 September he wrote “i want to see you” 31 times. After that, not once. Since then it's “you coming over?”.", "He's stopped asking for you. He's asking if you'll turn up."))
 
-# 4 chat met helderziende
-h = w['wa']('Psychic Reading ✨', 'P', [('them', "Mark has feelings for you, he's just not ready yet 🙏✨", '21:12'), ('me', "you're fired. i found something better", '21:40'),
-    ('me', "it's an AI called ollie. i gave it my whole chat with mark and it wrote a full report on the two of us", '21:40'), ('me', 'i finally get mark. it read all 8 months. you read my palm', '21:41')], caption='i paid a psychic £60 to tell me what he feels 💀')
-assert '<div>Nachricht</div>' in h; add('SIT2_psychic', h.replace('<div>Nachricht</div>', '<div>Message</div>'))
+# 4 chat met helderziende: lichte chat (8-12 avond: geen donkere WhatsApp-chat meer, die vorm draait al in de UK)
+def light_chat(title, cap, msgs):
+    rows = ''.join(f'<div class="m {s}"><span>{E(t)}</span><i>{tm}{" ✓✓" if s == "me" else ""}</i></div>' for s, t, tm in msgs)
+    return f'''<!doctype html><html><head><meta charset="utf-8"><style>{BASE}
+body{{background:#efe7dd;font-family:Inter,system-ui,sans-serif}}
+.h{{height:150px;background:#f6f6f6;border-bottom:1px solid #d9d9d9;display:flex;align-items:center;padding:0 40px;gap:26px}}
+.av{{width:92px;height:92px;border-radius:50%;background:#c9b6e4;display:flex;align-items:center;justify-content:center;font-size:44px}}
+.h b{{font-size:44px;color:#111;display:block}}.h small{{font-size:30px;color:#667}}
+.cap{{margin:44px auto 10px;width:max-content;max-width:960px;background:#111;color:#fff;font-weight:800;font-size:39px;padding:14px 26px;border-radius:14px;text-align:center;white-space:nowrap}}
+.c{{padding:24px 40px;display:flex;flex-direction:column;gap:18px}}
+.m{{max-width:800px;padding:24px 30px 18px;border-radius:26px;font-size:43px;line-height:1.26;color:#111;box-shadow:0 2px 3px rgba(0,0,0,.12)}}
+.m i{{display:block;text-align:right;font-style:normal;font-size:26px;color:#7a8a8f;margin-top:6px}}
+.th{{background:#fff;align-self:flex-start}}.me{{background:#d9fdd3;align-self:flex-end}}
+.f{{position:absolute;left:0;right:0;bottom:0;height:120px;background:#f6f6f6;border-top:1px solid #d9d9d9;display:flex;align-items:center;padding:0 40px}}
+.f div{{flex:1;height:76px;border-radius:38px;background:#fff;border:1px solid #d5d5d5;display:flex;align-items:center;padding:0 30px;font-size:34px;color:#99a}}
+</style></head><body><div class="h"><div class="av">🔮</div><div><b>{E(title)}</b><small>online</small></div></div>
+<div class="cap">{E(cap)}</div><div class="c">{rows}</div><div class="f"><div>Message</div></div></body></html>'''
+add('SIT2_psychic', light_chat('Psychic Reading ✨', 'i paid a psychic £60 to tell me what he feels 💀',
+    [('th', "Mark has feelings for you, he's just not ready yet 🙏✨", '21:12'), ('me', "you're fired. i found something better", '21:40'),
+     ('me', "it's an AI called ollie. i gave it my whole chat with mark and it wrote a full report on the two of us", '21:40'),
+     ('me', 'i finally get mark. it read all 8 months. you read my palm', '21:41')]))
 
 # 5 pastel-illustratie
 add('SIT2_busy', f'''<!doctype html><html><head><meta charset="utf-8"><style>{BASE}
@@ -86,6 +103,19 @@ body{{position:relative;background:#000}}img.bg{{position:absolute;inset:0;width
 
 # 7 gewone foto, geen tekst in beeld
 add('SIT2_train', f'''<!doctype html><html><head><meta charset="utf-8"><style>{BASE}body{{background:#000}}img{{width:1080px;height:1350px;object-fit:cover;display:block}}</style></head><body><img src="file://{FOTO}/trein.png"></body></html>''')
+
+# 7b tweede gewone foto, geen tekst in beeld
+add('SIT2_kitchen', f'''<!doctype html><html><head><meta charset="utf-8"><style>{BASE}body{{background:#000}}img{{width:1080px;height:1350px;object-fit:cover;display:block}}</style></head><body><img src="file://{FOTO}/keuken.png"></body></html>''')
+
+# 7c illustratie in twee helften (vervangt de notitielijst). Bevinding: wanneer hij "miss you" stuurt.
+add('SIT2_split', f'''<!doctype html><html><head><meta charset="utf-8"><style>{BASE}body{{background:#000;font-family:Inter,system-ui,sans-serif}}
+img{{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}}
+.t{{position:absolute;top:44px;left:50px;right:50px;text-align:center;font-weight:800;font-size:54px;line-height:1.18;color:#3b2a22}}
+.l{{position:absolute;top:238px;width:540px;text-align:center;font-weight:800;font-size:38px;color:#3b2a22}}
+.b{{position:absolute;bottom:40px;left:50px;right:50px;text-align:center;color:#3b2a22}}.b p{{font-weight:800;font-size:50px;line-height:1.22;margin:0 0 14px}}.b .s{{font-weight:600;font-size:34px}}
+</style></head><body><img src="file://{FOTO}/split.png"><div class="t">He texted “miss you” 27 times.<br>Ollie checked when.</div>
+<div class="l" style="left:0">Sunday night: 24</div><div class="l" style="left:540px">Saturday night: 0</div>
+<div class="b"><p>You only saw the 27.</p><p class="s">Upload your chat. Ollie reads all of it.<br>Free preview · ⭐ 4.7 stars</p></div></body></html>''')
 
 # 8 lockscreen
 add('SIT2_lock', aw['lock']("9:12", "Wednesday 9 December", "Him", "9h ago", "let's see",
