@@ -12,7 +12,7 @@ def page(chips, d1, b1, d2, me, th, who, text, hl):
     c = ''.join(f'<div><span>{E(x)}</span></div>' for x in chips)
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>{BASE}
 body{{background:#e6dfd4;padding:44px 56px 0;display:flex;flex-direction:column;align-items:center}}
-.chips{{text-align:center;margin-bottom:26px}}.chips span{{display:inline-block;background:#111;color:#fff;font-weight:800;font-size:50px;line-height:1.1;padding:10px 22px 12px;border-radius:12px;margin-bottom:-2px}}
+.chips{{text-align:center;margin-bottom:26px}}.chips span{{display:inline-block;background:#111;color:#fff;font-weight:800;font-size:46px;line-height:1.1;padding:10px 22px 12px;border-radius:12px;margin-bottom:-2px}}
 .fr{{width:100%;background:#efe7dc;padding:20px 34px 56px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.18))}}.fr.b2{{padding:56px 34px 26px;margin-top:-6px}}
 .in{{display:flex;flex-direction:column;gap:18px}}.day{{align-self:center;background:#fff;color:#222;font-weight:700;font-size:34px;padding:8px 26px;border-radius:14px}}
 .bb{{max-width:84%;background:#fff;border-radius:22px;padding:18px 26px;font-size:44px;line-height:1.2;color:#111;display:flex;gap:20px;align-items:flex-end;flex-wrap:wrap;box-shadow:0 2px 3px rgba(0,0,0,.08)}}
@@ -22,13 +22,13 @@ body{{background:#e6dfd4;padding:44px 56px 0;display:flex;flex-direction:column;
 .r p{{font-family:Georgia,serif;font-size:38px;line-height:1.28;color:#151515}}mark{{background:#ffd95e;padding:2px 4px}}
 </style></head><body><div class="chips">{c}</div>
 <div style="width:100%;clip-path:{T1}"><div class="fr"><div class="in"><div class="day">{E(d1)}</div><div class="bb th"><span>{E(b1)}</span><i>23:12</i></div></div></div></div>
-<div style="width:100%;clip-path:{T2}"><div class="fr b2"><div class="in"><div class="day">{E(d2)}</div><div class="bb me"><span>{E(me)}</span><i>23:40 ✓✓</i></div><div class="bb th"><span>{E(th)}</span><i>23:44</i></div></div></div></div>
+<div style="width:100%;clip-path:{T2}"><div class="fr b2"><div class="in"><div class="day">{E(d2)}</div><div class="bb th"><span>{E(th)}</span><i>23:40</i></div><div class="bb me"><span>{E(me)}</span><i>23:41 ✓✓</i></div></div></div></div>
 <div class="r" id="r"><div class="who"><div class="av"></div>{E(who)}</div><p>{E(text)} <mark>{E(hl)}</mark></p></div></body></html>'''
 J = {
- 'SIT_toen_nu_NL_2026-12-09': page(['Toen: “ik mis je nu al.”', 'Nu: “haha.”', 'Sinds wanneer eigenlijk?'], '2 mei 2026', 'ik mis je nu al ❤️', 'Vandaag', 'ik mis je', 'haha',
-    'Ollie, na 8 maanden WhatsApp', 'Sanne, zijn laatste “ik mis je” staat op 14 september. Dat is de dag dat jij voor het eerst vroeg wat jullie zijn.', 'Hij is niet minder gaan voelen. Hij is voorzichtiger gaan schrijven.'),
- 'SIT_frueher_heute_DE_2026-12-09': page(['Früher: „vermiss dich jetzt schon.“', 'Heute: „haha.“', 'Seit wann eigentlich?'], '2. Mai 2026', 'vermiss dich jetzt schon ❤️', 'Heute', 'ich vermiss dich', 'haha',
-    'Ollie, nach 8 Monaten WhatsApp', 'Hannah, sein letztes „vermiss dich“ steht am 14. September. Das ist der Tag, an dem du zum ersten Mal gefragt hast, was ihr seid.', 'Er fühlt nicht weniger. Er schreibt vorsichtiger.'),
+ 'SIT_toen_nu_NL_2026-12-09': page(['Toen: “ik wil je zien.”', 'Nu: “kom je nog langs?”', 'Sinds wanneer eigenlijk?'], '2 mei 2026', 'ik wil je zien ❤️', 'Vandaag', 'ja is goed ❤️', 'kom je nog langs? 😊',
+    'Ollie, na 8 maanden WhatsApp', 'Sanne, tot 14 september schreef hij 31 keer “ik wil je zien”. Daarna niet één keer. Sindsdien is het “kom je nog langs?”.', 'Hij vraagt niet meer naar jou. Hij vraagt of je komt.'),
+ 'SIT_frueher_heute_DE_2026-12-09': page(['Früher: „ich will dich sehen.“', 'Heute: „kommst du noch vorbei?“', 'Seit wann eigentlich?'], '2. Mai 2026', 'ich will dich sehen ❤️', 'Heute', 'ja klar ❤️', 'kommst du noch vorbei? 😊',
+    'Ollie, nach 8 Monaten WhatsApp', 'Hannah, bis zum 14. September hat er 31-mal „ich will dich sehen“ geschrieben. Danach kein einziges Mal. Seitdem heißt es „kommst du noch vorbei?“.', 'Er fragt nicht mehr nach dir. Er fragt, ob du kommst.'),
 }
 from playwright.async_api import async_playwright
 async def main():
