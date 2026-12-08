@@ -118,10 +118,11 @@ B = [("8 months. what are we?", "According to your chat: the talking stage.", "N
 for i, (q, hd, bd) in enumerate(B): add(f'SIT2_carB{i+2}_answer', qa(q, hd, bd))
 chips = ['Your situationship', 'Your ex', 'Your crush', 'Your best friend', 'Your boyfriend', 'The talking stage']
 add('SIT2_carB7_end', f'''<!doctype html><html><head><meta charset="utf-8"><style>{BASE}
-body{{background:#0d0d0d;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 80px;text-align:center}}
-h1{{font-family:'Anton',sans-serif;font-size:104px;line-height:1.08;text-transform:uppercase;letter-spacing:.5px;margin-bottom:60px}}h1 b{{color:#18b34a;font-weight:400}}
-.cs{{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-bottom:70px}}.cs span{{background:#fff;color:#111;font-weight:700;font-size:40px;padding:16px 30px;border-radius:40px}}.cs span:nth-child(even){{background:#18b34a;color:#fff}}
-.f{{font-size:36px;color:#cfcfcf;font-weight:600}}</style></head><body><h1>What would Ollie think of <b>your chat?</b></h1><div class="cs">{''.join(f'<span>{E(c)}</span>' for c in chips)}</div><div class="f">Free preview · whatolliethinks.com</div></body></html>''')
+body{{background:#0d0d0d;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 70px;text-align:center}}
+h1{{font-family:'Anton',sans-serif;font-size:104px;line-height:1.08;text-transform:uppercase;letter-spacing:.5px;margin-bottom:50px}}h1 b{{color:#18b34a;font-weight:400}}
+.cs{{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-bottom:64px}}.cs span{{background:#fff;color:#111;font-weight:700;font-size:38px;padding:14px 28px;border-radius:40px}}.cs span:nth-child(even){{background:#2a2a2a;color:#fff}}
+.btn{{background:#18b34a;color:#fff;font-weight:800;font-size:60px;padding:30px 64px;border-radius:26px;letter-spacing:-.01em;box-shadow:0 10px 40px rgba(24,179,74,.35)}}
+.s{{font-size:38px;color:#fff;font-weight:600;margin-top:28px}}.u{{font-size:30px;color:#9a9a9a;margin-top:14px}}</style></head><body><h1>What would Ollie think of <b>your chat?</b></h1><div class="cs">{''.join(f'<span>{E(c)}</span>' for c in chips)}</div><div class="btn">Get your free preview</div><div class="s">Only pay if you love it ❤️</div><div class="u">whatolliethinks.com</div></body></html>''')
 
 from playwright.async_api import async_playwright
 async def main():
