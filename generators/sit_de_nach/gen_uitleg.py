@@ -26,10 +26,10 @@ T = {
        "De preview is gratis. Je betaalt alleen als je het geweldig vindt."], fs='[naam]', fr='Oprichter, What Ollie Thinks',
    tag='ONTHULD', th='Wat zijn 10 liefste appjes met elkaar gemeen hebben', ts='Ollie las 8 maanden chat. Gratis preview · ⭐ 4,7 sterren'),
  'DE': dict(page='Anonyme Beichten', ini='AB', ago='2 Std.', num='#4127',
-   p=["Meine Situationship (29M) und ich (27W) „schauen“ seit 8 Monaten, „wo das hinführt“. Jedes Mal, wenn ich mich zurückziehe, kommen plötzlich die liebsten Nachrichten.",
-      "Bilde ich mir das ein?",
-      "Meine Freundinnen sagen ja. Meine Schwester sagt: „Er vermisst dich halt.“ Also hab ich unseren ganzen WhatsApp-Chat exportiert und Ollie lesen lassen (die Seite, die deinen Chat liest und dir ehrlich sagt, was sie sieht). Der erste Satz, den er geschrieben hat:",
-      "„Seine 10 liebsten Nachrichten kamen alle innerhalb von 24 Stunden, nachdem du…"], more='Mehr anzeigen', like='Gefällt mir', com='Kommentieren', share='Teilen',
+   p=["Meine Situationship (29M) und ich (27W) „schauen“ seit 8 Monaten, „wo das hinführt“. Manchmal antwortet er nach zwei Minuten, manchmal erst am nächsten Tag.",
+      "Bin ich ihm egal, oder bilde ich mir das ein?",
+      "Meine Freundinnen sagen: „Der hat halt viel zu tun.“ Meine Schwester sagt: „Vergiss ihn.“ Also hab ich unseren ganzen WhatsApp-Chat exportiert und Ollie lesen lassen (die Seite, die deinen Chat liest und dir ehrlich sagt, was sie sieht). Der erste Satz, den er geschrieben hat:",
+      "„Er antwortet dir im Schnitt nach 4 Stunden. Außer an den Tagen, an denen du…"], more='Mehr anzeigen', like='Gefällt mir', com='Kommentieren', share='Teilen',
    note='Dramatisiertes Beispiel. Dein Bericht basiert auf deinem eigenen Chat.',
    fh='Wegen Ollie gab es schon ziemlich viel <span class="o">Streit</span>.',
    fb=["Das klingt nach etwas, wofür man sich schämen sollte. Ich bin [Name], und ich habe Ollie gebaut.",
@@ -38,7 +38,7 @@ T = {
        "Ollie sagt niemandem, dass er gehen soll. Er ergreift keine Partei. Er liest alles und sagt, was er sieht. Was du danach machst, entscheidest du.",
        "Wer bleibt, bleibt mit offenen Augen. Wer geht, weiß warum.", "<b>Niemand muss mehr raten.</b>",
        "Die Vorschau ist kostenlos. Du zahlst nur, wenn sie dir gefällt."], fs='[Name]', fr='Gründer, What Ollie Thinks',
-   tag='ENTHÜLLT', th='Was seine 10 liebsten Nachrichten gemeinsam haben', ts='Ollie hat 8 Monate Chat gelesen. Kostenlose Vorschau · ⭐ 4,7 Sterne'),
+   tag='ENTHÜLLT', th='Er hat 4 von 31 Treffen vorgeschlagen. Was die 4 gemeinsam haben', ts='Willst du sehen, was in eurem Chat steht?<br>Kostenlose Vorschau · ⭐ 4,7 Sterne'),
 }
 
 def beichte(t):
@@ -72,8 +72,8 @@ body{{background:#000}}img{{position:absolute;inset:0;width:1080px;height:1350px
 .tag{{position:absolute;top:70px;left:50%;transform:translateX(-50%);background:#d62828;color:#fff;font-weight:900;font-size:58px;letter-spacing:.06em;padding:10px 34px}}
 .h{{position:absolute;top:186px;left:70px;right:70px;background:#fff;color:#111;font-family:'Anton','Arial Narrow',sans-serif;font-size:82px;line-height:1.1;text-transform:uppercase;text-align:center;padding:26px 30px;letter-spacing:.5px}}
 .av{{position:absolute;right:60px;bottom:120px;width:190px;height:190px;border-radius:50%;background:#111;border:8px solid #fff;display:flex;align-items:center;justify-content:center;gap:30px}}.av:before,.av:after{{content:"";width:27px;height:62px;border-radius:14px;background:#fff}}
-.s{{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.72);color:#fff;font-weight:700;font-size:28px;text-align:center;padding:22px 20px;white-space:nowrap}}
-</style></head><body><img src="file://{FOTO}/lupe.png"><div class="tag">{E(t["tag"])}</div><div class="h">{E(t["th"])}</div><div class="av"></div><div class="s">{E(t["ts"])}</div></body></html>'''
+.s{{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.72);color:#fff;font-weight:700;font-size:32px;line-height:1.3;text-align:center;padding:20px 20px;white-space:nowrap}}
+</style></head><body><img src="file://{FOTO}/lupe.png"><div class="tag">{E(t["tag"])}</div><div class="h">{E(t["th"])}</div><div class="av"></div><div class="s">{t["ts"]}</div></body></html>'''
 
 from playwright.async_api import async_playwright
 async def main():
