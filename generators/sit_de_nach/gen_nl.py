@@ -31,7 +31,7 @@ body{{background:#fff;display:flex;flex-direction:column;justify-content:center;
 h1{{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:66px;line-height:1.1;color:#151515;margin-bottom:22px}}
 p{{font-size:40px;line-height:1.34;color:#2a2a2a}}mark{{background:#ffd95e;color:#151515;padding:2px 6px;border-radius:6px}}
 .n{{font-size:22px;color:#9a9388}}</style></head><body><div class="q">{E(q)}</div><div class="r"><div class="who"><div class="av"></div>Ollie</div><h1>{E(head)}</h1><p>{body}</p></div><div class="n">{E(NOTE)}</div></body></html>'''
-add('carA1_cover', cover(f'{FOTO}/bar.png', E('Hij laat altijd van zich horen als zij het opgeeft. Ze vraagt Ollie of ze het zich verbeeldt ➡️')))
+add('carA1_cover', cover(f'{FOTO}/bar.png', E('Hij appt altijd als zij het opgeeft. Ze vraagt Ollie of ze het zich verbeeldt ➡️')))
 QA = [("verbeeld ik het me?", "Nee.", "Zijn 10 liefste appjes kwamen allemaal binnen 24 uur nadat jij afstand nam. <mark>Alle 10.</mark>"),
       ("dus hij vindt me alleen leuk als ik weg ben?", "Hij merkt het dan pas.", "Als je er bent, stuurt hij gemiddeld 9 woorden. Na drie dagen stilte: 41."),
       ("en wat zijn we nu", "Volgens de chat: de praatfase.", "Al 8 maanden. Geen van jullie heeft er ooit een woord voor gebruikt. Niet één keer in 6.412 berichten."),
