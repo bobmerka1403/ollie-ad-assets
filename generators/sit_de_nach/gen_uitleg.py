@@ -46,11 +46,11 @@ def beichte(t):
     ghost = '<div class="g"><i style="width:70%"></i><i style="width:48%"></i></div>'
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>{BASE}
 body{{background:#e9ebee;padding:0}}
-.g{{background:#fff;height:120px;padding:34px 40px;filter:blur(3px);opacity:.75}}.g i{{display:block;height:20px;border-radius:10px;background:#d8dade;margin-bottom:16px}}
-.post{{background:#fff;margin:14px 0;padding:44px 52px 0}}
+.g{{background:#fff;height:84px;padding:20px 40px;filter:blur(3px);opacity:.75}}.g i{{display:block;height:20px;border-radius:10px;background:#d8dade;margin-bottom:16px}}
+.post{{background:#fff;margin:14px 0;padding:36px 52px 0}}
 .hd{{display:flex;align-items:center;gap:24px;margin-bottom:34px}}.av{{width:96px;height:96px;border-radius:50%;background:#c9ccd1;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center}}
 .hd b{{font-size:40px;color:#050505;display:block}}.hd small{{font-size:28px;color:#65676b}}.dots{{margin-left:auto;font-size:44px;color:#65676b;letter-spacing:3px}}
-.n{{font-size:46px;color:#050505;margin-bottom:26px}}p{{font-size:43px;line-height:1.36;color:#050505;margin-bottom:30px}}.m{{color:#65676b;font-weight:600}}
+.n{{font-size:42px;color:#050505;margin-bottom:20px}}p{{font-size:38px;line-height:1.34;color:#050505;margin-bottom:24px}}.m{{color:#65676b;font-weight:600}}
 .ac{{display:flex;justify-content:space-around;border-top:2px solid #e4e6eb;padding:26px 0;margin-top:6px;font-size:32px;font-weight:600;color:#65676b}}
 .x{{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:21px;color:#8a8d91}}
 </style></head><body>{ghost}<div class="post"><div class="hd"><div class="av">{t["ini"]}</div><div><b>{E(t["page"])}</b><small>{t["ago"]} · 🌐</small></div><div class="dots">···</div></div>
@@ -62,7 +62,7 @@ def brief(t):
 body{{background:#fff;padding:64px 78px;color:#111}}
 h1{{font-size:54px;line-height:1.2;font-weight:800;letter-spacing:-.01em;margin-bottom:34px}}
 .o{{display:inline-block;padding:0 22px;border:5px solid #d62828;border-radius:50%/60%;transform:rotate(-2deg)}}
-p{{font-size:31px;line-height:1.36;margin-bottom:21px;color:#1a1a1a}}
+p{{font-size:34px;line-height:1.38;margin-bottom:26px;color:#1a1a1a}}
 .s{{margin-top:26px;font-size:33px;font-weight:800}}.r{{font-size:28px;color:#666;margin-top:6px}}
 </style></head><body><h1>{t["fh"]}</h1>{ps}<div class="s">{E(t["fs"])}</div><div class="r">{E(t["fr"])}</div></body></html>'''
 
@@ -72,7 +72,7 @@ body{{background:#000}}img{{position:absolute;inset:0;width:1080px;height:1350px
 .tag{{position:absolute;top:70px;left:50%;transform:translateX(-50%);background:#d62828;color:#fff;font-weight:900;font-size:58px;letter-spacing:.06em;padding:10px 34px}}
 .h{{position:absolute;top:186px;left:70px;right:70px;background:#fff;color:#111;font-family:'Anton','Arial Narrow',sans-serif;font-size:82px;line-height:1.1;text-transform:uppercase;text-align:center;padding:26px 30px;letter-spacing:.5px}}
 .av{{position:absolute;right:60px;bottom:120px;width:190px;height:190px;border-radius:50%;background:#111;border:8px solid #fff;display:flex;align-items:center;justify-content:center;gap:30px}}.av:before,.av:after{{content:"";width:27px;height:62px;border-radius:14px;background:#fff}}
-.s{{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.72);color:#fff;font-weight:700;font-size:32px;text-align:center;padding:22px 20px}}
+.s{{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.72);color:#fff;font-weight:700;font-size:28px;text-align:center;padding:22px 20px;white-space:nowrap}}
 </style></head><body><img src="file://{FOTO}/lupe.png"><div class="tag">{E(t["tag"])}</div><div class="h">{E(t["th"])}</div><div class="av"></div><div class="s">{E(t["ts"])}</div></body></html>'''
 
 from playwright.async_api import async_playwright
@@ -82,7 +82,7 @@ async def main():
         p = await b.new_page(viewport=dict(width=1080, height=1350), device_scale_factor=1)
         for lang, t in T.items():
             dest = os.path.join(REPO, f'2026-12-11-sit-{lang.lower()}')
-            for k, h in (('beichte', beichte(t)), ('gruenderbrief_CONCEPT', brief(t)), ('enthuellt', onthuld(t))):
+            for k, h in (('beichte', beichte(t)), ('gruenderbrief_CONCEPT', brief(t) if lang == 'NL' else brief(t).replace('p{font-size:34px;line-height:1.38;margin-bottom:26px', 'p{font-size:31px;line-height:1.36;margin-bottom:21px')), ('enthuellt', onthuld(t))):
                 name = f'SIT3_{k}_{lang}_{D}'; f = f'{OUT}/{name}.html'; open(f, 'w').write(h)
                 await p.goto('file://' + f); await p.evaluate('document.fonts.ready'); await p.wait_for_timeout(300)
                 ov = await p.evaluate("[document.documentElement.scrollHeight, document.documentElement.scrollWidth, document.body.scrollHeight]")
