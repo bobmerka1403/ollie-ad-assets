@@ -212,7 +212,7 @@ mood('REL', '06', 'mood_rel.jpg', ['We sleep a foot apart', 'and say goodnight',
 paper('REL', '07', 'papier-mot', 'MARRIAGE MOT', [('COUPLE', 'Sarah & Dave'), ('FIRST REGISTERED', '2012'), ('MILEAGE', '14 years of WhatsApp, read in full'), ('TESTER', 'Ollie')],
     'PASS', 'with advisories', 'Advisories (monitor, repair if necessary)',
     ['“Love you” now only sent as a reply. Still working. Only just.', 'Compliments: last one issued June 2025. Recommend replacing.', '“Fine” in use as a complete answer by both drivers. Nothing is fine at that mileage.',
-     'All conversation now routed via the dog. Direct route still open, slightly overgrown.'], 'Dangerous defects: <span>none.</span>',
+     'All conversation now routed via the dog. Direct route still open.'], 'Dangerous defects: <span>none.</span>',
     ('TESTER’S NOTE', 'Nothing here fails you. All of it gets worse if left. [You still make each other laugh when you forget to be tired.] Book a night out before the next test.  O.'))
 add('REL', f'REL_{SETS["REL"]}_08_cartoon', 'body{background:#f4f1ea}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}', f'<img src="{img("cartoon_rel.jpg")}">')
 add('REL', f'REL_{SETS["REL"]}_09_illustratie-zin', '''body{background:#f3ecdf}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
