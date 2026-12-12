@@ -178,7 +178,7 @@ report('REL', '01', GOLD, ('cover_rel.jpg', ['i had an AI read 14 years of', 'me
      ('II.', 'The text that stopped me', ['9 February, 10:52 pm, after a night up with Maisie:',
         ('me', 'Hannah', 'I don’t want a spa day. I want one day where I’m not the only one who knows what’s happening.'),
         ('he', 'Rob', 'Sorry love. I didn’t see it. Saturday’s mine, you stay in bed x'),
-        'Saturday, 7:10 am: a photo of the girls at the table. Pancakes. One burnt, one raw. You sent back: “who are you”.']),
+        'Saturday, 7:10 am, he texted: “pancakes. one burnt, one raw. do not come down”. You sent back: “who are you”.']),
      ('III.', 'What you two really are', ['You’re not the housekeeper, Hannah. [You’re the one he has never had to worry about, and he has mistaken that for you not needing anything.]',
         'Every time you’ve asked him plainly, he has shown up. Burnt pancakes and all. He hasn’t switched off. He’s waiting for instructions, because you’ve always been the one with the list.']),
      ('IV.', 'What I’d do if I were you', ['Stop hinting with the calendar. Hand him one evening a week that is his from start to finish: tea, bath, bed, the lot.',
@@ -224,18 +224,18 @@ twopanel('REL', '10', ('paneel_rel_a.jpg', '2013: “I CAN’T SLEEP,<br>TALK TO
 # SET 2  UK EX2 "uit het niets": hij maakte het uit en zij snapt niet waarom
 # =====================================================================================
 report('EX', '01', ROSE, ('cover_ex.jpg', ['i had an AI read 3 years of', 'messages with my ex']),
-    'Megan & Callum · three years of messages', 'He Still Likes Every Photo, and Never Says a Word',
+    'Megan & Callum · three years of messages', 'Three Years, and He Ended It in One Text',
     ['Hi Megan, it’s Ollie. I’ve read all 36,480 messages between you and Callum. Three years. From “you’re the girl who stole my seat” to 2 September, and the message you’ve reread every night since.',
-     'You asked me one thing: should you text him? He’s liked every photo you’ve posted since. You’ve got a draft saved right now. Put the phone down for a minute.'],
-    [('I.', 'What I read', ['I read a lot of love. Sunday roasts at his mum’s. Five days in Lisbon told in fifty photos. “night gorgeous x”, every night, for nearly two years.',
+     'You asked me one thing: what did you do wrong? I looked for it in all three years. Before I answer, look at what I found instead.'],
+    [('I.', 'What I read', ['I read a lot of love. Sunday roasts at his mum’s. Five days in Lisbon, planned in two hundred messages. “night gorgeous x”, every night, for nearly two years.',
         'And I read the arguments. They all end the same way. Not with him. With you. “sorry, I’m overthinking x”. “sorry, ignore me x”. Even the ones he started.']),
      ('II.', 'The text that stopped me', ['2 September, 11:46 pm:', ('he', 'Callum', 'I don’t think I can give you what you want. I’m sorry Meg'), 'You replied at 11:47:', ('me', 'Megan', 'no I’m sorry. I know I ask for a lot x'),
         'He ended it. And you said sorry. I read it twice.']),
-     ('III.', 'What you two really are', ['Callum isn’t liking your photos because he’s coming back. [He’s checking the door is still open.] It costs him one tap, and it keeps you waiting.',
+     ('III.', 'What you two really are', ['In three years Callum never once wrote what he needed. [You said it for both of you, and then said sorry for saying it.] That isn’t asking for a lot. That’s doing the talking for two.',
         'And you don’t “ask for a lot”, Megan. You spent three years apologising for wanting to be loved properly.']),
-     ('IV.', 'What I’d do if I were you', ['Delete the draft. Not because he doesn’t deserve to hear it. Because the next message you send should go to someone who won’t make you say sorry for it.',
+     ('IV.', 'What I’d do if I were you', ['Stop rereading 2 September looking for your mistake. It isn’t in there. I checked every message before it.',
         '[You didn’t ask for too much. You asked the wrong person.] Say it out loud once. Then say it again.'])],
-    ('Liv 🌸', 'av_liv.jpg', '00:52', '00:47', [('MEGAN', '00:49'), ('I’ve got actual chills. Every word', '00:50'), ('Proud of you. Delete the draft x', '00:51')]))
+    ('Liv 🌸', 'av_liv.jpg', '00:52', '00:47', [('MEGAN', '00:49'), ('I’ve got actual chills. Every word', '00:50'), ('Proud of you. Stop rereading it x', '00:51')]))
 
 # zwarte brief-carrousel (9 kaarten)
 BL = FONTS and '''body{background:#0b0b0d;color:#f2f2f2}.w{position:absolute;left:84px;right:84px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
@@ -250,16 +250,16 @@ add('EX', f'EX_{SETS["EX"]}_02_zwarte-brief_k01', '''body{background:#000}img{po
 .s{position:absolute;left:0;right:0;bottom:58px;text-align:center;font-weight:700;font-size:26px;letter-spacing:.16em;color:#fff}''',
     f'<img src="{img("cover_ex2.jpg")}"><div class="g"></div><div class="t">He ended it out of nowhere. Then Ollie read <b>3 years of their texts</b></div><div class="s">SWIPE FOR MORE</div>')
 bl(2, 'Three Years, a Shared Netflix, and the Week He Stopped Asking', ['Hi Ellie, it’s Ollie. I read all 22,914 messages between you and Jake. Three years, starting with two strangers arguing in a group chat about whether Greggs counts as a restaurant.',
-    'You two were easy. In-jokes within a week. He had a key within a year.', 'You asked me why it ended “out of nowhere”. To answer that, I have to take you back to one week in February. You won’t remember it. He will.'])
+    'You two were easy. In-jokes within a week. “Key’s under the mat” within a year.', 'You asked me why it ended “out of nowhere”. To answer that, I have to take you back to one week in February. You won’t remember it. He will.'])
 bl(3, 'The week it changed', ['10 February. You got the job in Leeds. You sent him the offer letter with fourteen exclamation marks. He replied:', ('bb', 'amazing!! proud of you'),
     'Then nothing for six hours. That had never happened before. I checked.', 'Up to that week he asked you something in nearly every message. “How was it?” “What did she say?” “What time are you home?” After it, almost nothing.', 'Remember that week. I’m coming back to it.'])
-bl(4, 'Five months of being fine', ['Nothing looked wrong. That’s why you missed it.', 'He still said goodnight. He still sent you the dog. He came to your leaving drinks and paid for the taxi.',
+bl(4, 'Five months of being fine', ['Nothing looked wrong. That’s why you missed it.', 'He still said goodnight. He still sent you the dog. He still texted “on my way” to your leaving drinks.',
     'But he stopped making plans more than a fortnight away. The Greece trip you’d half booked just stopped being mentioned. By him first, then by you.', 'You felt it. You wrote “are we ok?” four times between March and June. He said “course we are” four times.'])
 bl(5, 'The text that stopped me', ['8 July, 23:12. You’d been in Leeds five weeks. Jake sent you:', ('bb', 'i don’t think i can do this anymore'), ('bb', 'it’s not you'), 'And you wrote back:', ('bm', 'what did i do'),
     'I had to scroll all the way back to February. You didn’t do anything, Ellie. You got a job. That week he decided you were leaving him, and he spent five months waiting for you to say it first.'])
 bl(6, 'Why it felt like nowhere', ['Because he never told you where he was.', 'He’s not a liar. He grieved the relationship while he was still in it, quietly, and by July he was finished and you were only starting.',
     'That’s why your messages since then read like you’re arguing with someone who has already left the room. You are.', 'What would prove me wrong: one message from him between February and July asking you to stay. I looked. There isn’t one.'])
-bl(7, 'What was real,<br>and what I’d do', ['Jake isn’t a villain. He asked if you’d got home safe every night for three years. He once drove two hours to bring you a charger.',
+bl(7, 'What was real,<br>and what I’d do', ['Jake isn’t a villain. He asked if you’d got home safe every night for three years. He once texted at 2am: “outside. brought your charger”.',
     'But he let you spend five months thinking you were fine, and five more thinking it was your fault. That’s the part to put down.', 'You don’t need his reason any more. You have it. And it was never “what did I do”.'])
 DCH = '''body{background:#0b141a}.c{position:absolute;left:44px;right:44px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:22px}
 .m{max-width:780px;padding:20px 28px 22px;border-radius:26px;font-size:46px;line-height:1.24;color:#e9edef}.out{background:#005c4b;align-self:flex-end}.in{background:#202c33;align-self:flex-start}
@@ -280,11 +280,11 @@ notes('EX', '03', '8 December 2026 at 01:09', 'things i found out when i let an 
 gradient('EX', '04', 'radial-gradient(120% 90% at 85% 75%,#ff8a5c 0%,#e0457b 45%,#6a2bd9 100%)',
     'my ex said “it came<br>out of nowhere” so I<br>gave an AI all 3 years<br>of our messages for<br>a second opinion.', 'the AI said:<br>10 February, 16:02.')
 threads('EX', '05', '10:36', 'soph.kemp', 'av_soph.jpg', '8 months since we broke up.<br>before deleting the chat i let ollie read all 2 years.<br>this is what came back 👇',
-    'What this is', 'A WAITING ROOM', '(he’s not coming)', ['He doesn’t come back and he doesn’t let go.', 'Every few weeks he likes an old photo.', 'He has never once sent a message with it.'],
-    'That isn’t him reaching out. That’s him looking in the window.', (357, 40, 26),
-    [('soph.kemp', 'av_soph.jpg', '3h', 'muted him. framed this', 71), ('ria.j', 'av_liv.jpg', '2h', 'mine does it every time i post a night out', 17)])
+    'What this is', 'A WAITING ROOM', '(he’s not coming)', ['He ended it in one message.', 'You have sent 14 since. He has answered 3.', 'Each answer is under five words.'],
+    'That isn’t a door left open. That’s good manners.', (357, 40, 26),
+    [('soph.kemp', 'av_soph.jpg', '3h', 'muted him. framed this', 71), ('ria.j', 'av_liv.jpg', '2h', '“under five words” i feel sick', 17)])
 mood('EX', '06', 'mood_ex.jpg', ['3am. Scrolling up', 'two years to find the', 'day he changed his mind.'], top=860)
-twopanel('EX', '07', ('paneel_ex_a.jpg', 'DAY 12. TYPED “HEY”.<br>DELETED IT.'), ('paneel_ex_b.jpg', 'HIM: LIKED A PHOTO<br>FROM 2024.'))
+twopanel('EX', '07', ('paneel_ex_a.jpg', 'HIS 10 SWEETEST<br>MESSAGES IN 3 YEARS.'), ('paneel_ex_b.jpg', 'ALL SENT WITHIN A DAY<br>OF ME GOING QUIET.'))
 add('EX', f'EX_{SETS["EX"]}_08_gemarkeerde-zin', WA + OLCSS + '''.cd{align-self:flex-end;width:800px;background:#d9fdd3;border-radius:26px;padding:10px;box-shadow:0 2px 3px rgba(0,0,0,.14)}
 .cd .pg{background:#f7f2ea;border-radius:18px;padding:34px 36px 30px;color:#1d1a17}.cd small{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700;letter-spacing:.08em;color:#8c8377;margin-bottom:18px}
 .cd p{font-size:30px;line-height:1.3;margin-bottom:10px}.cd .big{font-weight:800;font-size:46px;line-height:1.14;margin-bottom:16px}.m{font-size:40px}.c{gap:16px;padding-top:24px}.cd .big mark{background:#ffe066;color:#111;padding:2px 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.cd i{font-style:normal;font-size:26px;color:#667781;display:flex;justify-content:flex-end;gap:6px;align-items:center;padding:8px 10px 2px}''',
