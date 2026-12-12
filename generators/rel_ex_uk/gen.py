@@ -127,7 +127,7 @@ def threads(s, nn, clock, user, av, post, kicker, big, small, lines, bold, count
     add(s, f'{s}_{SETS[s]}_{nn}_threads-post', f'''body{{background:#fff;color:#111}}
 .sb{{height:84px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 64px 6px;font-weight:700;font-size:38px}}.sb span{{font-size:30px;letter-spacing:6px}}
 .hd{{height:96px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:40px;position:relative}}.hd:before{{content:'‹';position:absolute;left:48px;font-size:70px;font-weight:400;top:8px}}.hd:after{{content:'···';position:absolute;right:48px;font-size:44px;letter-spacing:2px}}
-.p{{padding:14px 56px 0;zoom:.84}}.rp{{zoom:.84}}.u{{display:flex;align-items:center;gap:22px;font-weight:700;font-size:36px}}.u img{{width:84px;height:84px;border-radius:50%;object-fit:cover}}.u span{{font-weight:400;color:#999}}
+.p{{padding:14px 56px 0;zoom:.93}}.rp{{zoom:.93}}.u{{display:flex;align-items:center;gap:22px;font-weight:700;font-size:36px}}.u img{{width:84px;height:84px;border-radius:50%;object-fit:cover}}.u span{{font-weight:400;color:#999}}
 .tx{{font-size:36px;line-height:1.36;margin:16px 0 20px}}
 .cd{{border:2px solid #e6e6e6;border-radius:28px;padding:26px 32px 30px}}.cd .s{{display:flex;align-items:center;gap:14px;font-weight:700;font-size:28px;margin-bottom:22px}}.cd .k{{font-size:28px;color:#666;margin-bottom:8px}}
 .cd .big{{font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-.02em}}.cd .big mark,.cd .sm mark{{background:#ffe066;color:#111;padding:0 10px}}.cd .sm{{font-weight:800;font-size:60px;margin:10px 0 24px}}
@@ -148,12 +148,12 @@ def twopanel(s, nn, a, b):
 .p span{position:absolute;left:40px;right:40px;bottom:44px;z-index:2;text-align:center;color:#fff;font-weight:700;font-size:54px;letter-spacing:.12em;line-height:1.24;text-shadow:0 2px 10px rgba(0,0,0,.8)}''',
         f'<div class="p" style="top:0"><img src="{img(a[0])}"><span>{a[1]}</span></div><div class="p" style="top:678px"><img src="{img(b[0])}"><span>{b[1]}</span></div>')
 PAPER = '''body{background:#6b4a2f}.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pp{position:absolute;left:120px;top:74px;width:840px;height:1200px;background:#fbfaf6;transform:rotate(-1.6deg);box-shadow:0 30px 60px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3);padding:52px 56px;font-family:Type,monospace;color:#1b1b1b}
+.pp{position:absolute;left:120px;top:56px;width:840px;height:1238px;background:#fbfaf6;transform:rotate(-1.6deg);box-shadow:0 30px 60px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3);padding:52px 56px;font-family:Type,monospace;color:#1b1b1b}
 .pp h1{font-family:Inter,sans-serif;font-weight:800;font-size:68px;letter-spacing:.06em;border-bottom:5px solid #1b1b1b;padding-bottom:10px;margin-bottom:18px}
 .g{display:grid;grid-template-columns:1.3fr 1fr;border:2px solid #1b1b1b;margin-bottom:24px}.g div{padding:10px 14px 12px;border:1px solid #1b1b1b;font-size:27px;font-weight:700;line-height:1.2}.g small{display:block;font-size:16px;letter-spacing:.14em;font-weight:400;margin-bottom:4px}
 .st{background:#1b1b1b;color:#fff;text-align:center;font-family:Inter,sans-serif;font-weight:800;font-size:var(--st,92px);letter-spacing:.06em;line-height:1;padding:20px 0 6px;width:var(--sw,520px);margin:0 auto 22px}.st small{display:block;font-family:Gara,serif;font-style:italic;font-weight:400;font-size:36px;letter-spacing:0;padding:4px 0 10px}
 .hh{font-family:Inter,sans-serif;font-weight:700;font-size:30px;margin:0 0 12px}
-ol{list-style:none}li{display:flex;gap:18px;font-size:24px;line-height:1.28;margin-bottom:11px;padding-bottom:10px;border-bottom:1px solid #cfcabf}li b{font-size:28px}
+ol{list-style:none}li{display:flex;gap:18px;font-size:26px;line-height:1.26;margin-bottom:9px;padding-bottom:8px;border-bottom:1px solid #cfcabf}li b{font-size:28px}
 .dd{font-family:Inter,sans-serif;font-weight:700;font-size:30px;border-top:3px solid #1b1b1b;padding-top:14px;margin-top:6px}.dd span{font-weight:400}
 .nt{border:2px solid #1b1b1b;margin-top:22px;padding:12px 18px 16px}.nt small{font-size:16px;letter-spacing:.14em;display:block;margin-bottom:6px}
 .nt p{font-family:Hand,cursive;font-weight:500;font-size:37px;line-height:1.04;color:#1f3fa8}.nt mark{background:#ffe566;color:#1f3fa8;padding:0 4px}'''
@@ -189,8 +189,8 @@ LONG = [('d', 'Today'), ('in', 'What’s the wifi password', '15:02'), ('out', '
  ('out', 'I’m going to tell you something and you’re going to say I’m overreacting', '15:06'), ('out', 'I put our whole chat into Ollie last night', '15:06'), ('in', 'Who’s Ollie', '15:07'),
  ('out', 'It’s an AI. Jess did it with Tom. You upload the whole WhatsApp chat, it reads every message and writes a report about the two of you', '15:08'), ('in', 'Why would you do that', '15:08'), ('out', 'I wanted a second opinion', '15:09'),
  ('lk', 'Twelve Years, One Wifi Password and the Woman Who Remembers Everything', '15:09'), ('in', 'I’m at work', '15:10'),
- ('q', ['For twelve years she has not only been his wife. [She has been his memory.]', 'On 3 May he texted her from the pharmacy, pleased that he knew her date of birth. His next message: “what’s the wifi password?”'], '15:11'),
- ('in', 'That was one time', '15:13'), ('out', 'It was eleven minutes ago. Scroll up', '15:13'),
+ ('q', ['For twelve years she has not only been his wife. [She has been his memory.]', 'On 3 May he texted her from the pharmacy, pleased that he knew her date of birth. His next message: “what’s our postcode?”'], '15:11'),
+ ('in', 'That was one time', '15:13'), ('out', 'You asked me the wifi password eleven minutes ago. Scroll up', '15:13'),
  ('q', ['Every Sunday she sends the week: who’s where, who needs picking up, what’s for tea. He replies with a thumbs up.', 'On 14 September she left Thursday’s tea blank on purpose. [He sent the thumbs up anyway.] You all had toast.'], '15:15'),
  ('in', 'In fairness the toast was good', '15:16'),
  ('q', ['She booked his MOT, his dentist and his mum’s 70th. [When the restaurant got the date wrong, she apologised to him.]'], '15:18'),
@@ -201,13 +201,13 @@ LONG = [('d', 'Today'), ('in', 'What’s the wifi password', '15:02'), ('out', '
 add('REL', f'REL_{SETS["REL"]}_02_lange-chat', WA + OLCSS + 'body{overflow:visible}', wa_head('Mark', 'av_rob2.jpg') + f'<div class="c">{chat_rows(LONG)}</div>', h=None, slices=7)
 
 notes('REL', '03', '9 December 2026 at 23:17', 'things i found out when i let an ai read 12 years of texts with my husband',
-    ['we used to text all day. now it’s 11 messages a day, and 8 are about the kids', 'the last “i love you” that wasn’t a reply to mine: april', 'he still sends me a photo of every cat he meets',
-     'i’ve typed “never mind” 64 times. i minded every time', 'the ai asked me: “when did you two stop talking and start coordinating?”'], 'i know exactly when. i’ve booked a table for friday')
+    ['we used to text all day. now it’s 11 messages a day, and 8 are about the kids', 'i dropped 14 hints that i was exhausted. he caught 2', 'his 10 sweetest messages all came the day after i went quiet',
+     'who’s more in love, in percent. it’s not who i thought', 'the ai asked me: “when did you two stop talking and start coordinating?”'], 'i know exactly when. i’ve booked a table for friday')
 gradient('REL', '04', 'radial-gradient(120% 90% at 90% 70%,#ffc93c 0%,#ff7a3d 42%,#ff3d6e 100%)',
     'my husband said<br>“we’re fine” so I gave<br>an AI all 28,000 of<br>our messages for<br>a second opinion.', 'the AI said:<br>oh, hun.')
 threads('REL', '05', '9:07', 'beth.wrn', 'av_beth.jpg', 'married 9 years. our chat is school runs and “home by 6”.<br>i asked ollie to read all of it and tell me what we are now.<br>this is what came back 👇',
     'What you two are', 'HOUSEMATES', '(still in love)', ['You think the spark went out.', 'It moved into “text me when you’re home safe”.', 'He has never once forgotten to ask.'], 'It didn’t end. It got busy.', (912, 104, 61),
-    [('beth.wrn', 'av_beth.jpg', '3h', 'read it out to him over the washing up. he says it’s the steam', 166), ('jo_dav', 'av_liv.jpg', '2h', '“text me when you’re home safe” has finished me', 40)])
+    [('beth.wrn', 'av_beth.jpg', '3h', 'read it out to him over the washing up. he says it’s the steam', 166)])
 mood('REL', '06', 'mood_rel.jpg', ['We sleep a foot apart', 'and say goodnight', 'on WhatsApp.'])
 paper('REL', '07', 'papier-mot', 'MARRIAGE MOT', [('COUPLE', 'Sarah & Dave'), ('FIRST REGISTERED', '2012'), ('MILEAGE', '14 years of WhatsApp, read in full'), ('TESTER', 'Ollie')],
     'PASS', 'with advisories', 'Advisories (monitor, repair if necessary)',
@@ -216,7 +216,7 @@ paper('REL', '07', 'papier-mot', 'MARRIAGE MOT', [('COUPLE', 'Sarah & Dave'), ('
     ('TESTER’S NOTE', 'Nothing here fails you. All of it gets worse if left. [You still make each other laugh when you forget to be tired.] Book a night out before the next test.  O.'))
 add('REL', f'REL_{SETS["REL"]}_08_cartoon', 'body{background:#f4f1ea}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}', f'<img src="{img("cartoon_rel.jpg")}">')
 add('REL', f'REL_{SETS["REL"]}_09_illustratie-zin', '''body{background:#f3ecdf}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.t{position:absolute;left:70px;right:70px;top:74px;text-align:center;font-family:Gara,serif;font-weight:500;font-size:78px;line-height:1.08;color:#2a2420;letter-spacing:-.01em}''',
+.t{position:absolute;left:70px;right:70px;top:74px;text-align:center;font-family:Gara,serif;font-weight:500;font-size:88px;line-height:1.04;color:#1d1a17;letter-spacing:-.015em}''',
     f'<img src="{img("huis_rel.jpg")}"><div class="t">I’ve carried this family in my head for 12 years. Now I have it in writing.</div>')
 twopanel('REL', '10', ('paneel_rel_a.jpg', '2013: “I CAN’T SLEEP,<br>TALK TO ME.”'), ('paneel_rel_b.jpg', '2026: “DID YOU PUT<br>THE BINS OUT?”'))
 
@@ -249,7 +249,7 @@ add('EX', f'EX_{SETS["EX"]}_02_zwarte-brief_k01', '''body{background:#000}img{po
 .t{position:absolute;left:60px;right:60px;bottom:120px;text-align:center;font-family:Bebas,sans-serif;font-size:118px;line-height:.98;color:#fff;letter-spacing:.01em}.t b{color:#5aa8ff;font-weight:400}
 .s{position:absolute;left:0;right:0;bottom:58px;text-align:center;font-weight:700;font-size:26px;letter-spacing:.16em;color:#fff}''',
     f'<img src="{img("cover_ex2.jpg")}"><div class="g"></div><div class="t">He ended it out of nowhere. Then Ollie read <b>3 years of their texts</b></div><div class="s">SWIPE FOR MORE</div>')
-bl(2, 'Three Years, a Shared Netflix, and the Week He Stopped Asking', ['Hi Ellie, it’s Ollie. I read all 22,914 messages between you and Jake. Three years, starting with two strangers arguing in a group chat about whether Greggs counts as a restaurant.',
+bl(2, 'Three Years, a Shared Playlist, and the Week He Stopped Asking', ['Hi Ellie, it’s Ollie. I read all 22,914 messages between you and Jake. Three years, starting with two strangers arguing in a group chat about whether a sausage roll counts as dinner.',
     'You two were easy. In-jokes within a week. “Key’s under the mat” within a year.', 'You asked me why it ended “out of nowhere”. To answer that, I have to take you back to one week in February. You won’t remember it. He will.'])
 bl(3, 'The week it changed', ['10 February. You got the job in Leeds. You sent him the offer letter with fourteen exclamation marks. He replied:', ('bb', 'amazing!! proud of you'),
     'Then nothing for six hours. That had never happened before. I checked.', 'Up to that week he asked you something in nearly every message. “How was it?” “What did she say?” “What time are you home?” After it, almost nothing.', 'Remember that week. I’m coming back to it.'])
@@ -266,7 +266,7 @@ DCH = '''body{background:#0b141a}.c{position:absolute;left:44px;right:44px;top:0
 .lk{align-self:flex-end;width:720px;background:#005c4b;border-radius:26px;padding:10px}.lk .t{background:#0b0b0d;border-radius:18px 18px 0 0;padding:40px 36px 46px;color:#fff}.lk .t small{display:flex;align-items:center;gap:14px;font-size:26px;font-weight:600;margin-bottom:20px}.lk .t b{font-size:38px;line-height:1.2;display:block}
 .lk .u{background:#025144;border-radius:0 0 18px 18px;padding:20px 26px;color:#e9edef;font-weight:700;font-size:32px;line-height:1.2}.lk .u small{display:block;font-weight:400;font-size:27px;color:#9fc2bb;margin-top:6px}''' + OLCSS
 add('EX', f'EX_{SETS["EX"]}_02_zwarte-brief_k08', DCH, '<div class="c"><div class="m out">hey jake</div><div class="m out">i had an AI read our whole chat. all three years</div>'
-    f'<div class="lk"><div class="t"><small>{OL(44)}Ollie’s report</small><b>Three Years, a Shared Netflix, and the Week He Stopped Asking</b></div><div class="u">Three Years, a Shared Netflix, and the Week He Stopped Asking<small>whatolliethinks.com</small></div></div></div>')
+    f'<div class="lk"><div class="t"><small>{OL(44)}Ollie’s report</small><b>Three Years, a Shared Playlist, and the Week He Stopped Asking</b></div><div class="u">Three Years, a Shared Playlist, and the Week He Stopped Asking<small>whatolliethinks.com</small></div></div></div>')
 add('EX', f'EX_{SETS["EX"]}_02_zwarte-brief_k09', DCH, '<div class="c"><div class="m in">ellie</div><div class="m in">wow</div><div class="m in">i’ve read it three times</div><div class="m in">february. yeah.</div><div class="m in">can i ring you</div></div>')
 PILLS = [('Your ex', 1), ('Your situationship', 0), ('Your relationship', 1), ('Your best friend', 0), ('The talking stage', 0), ('Long-distance', 1), ('Married', 0), ('Your crush', 1)]
 add('EX', f'EX_{SETS["EX"]}_02_zwarte-brief_k10', '''body{background:#0b0b0d;color:#fff;text-align:center}.t{position:absolute;left:60px;right:60px;top:150px;font-family:Bebas,sans-serif;font-size:126px;line-height:.98}.t b{color:#5aa8ff;font-weight:400}
@@ -278,11 +278,11 @@ notes('EX', '03', '8 December 2026 at 01:09', 'things i found out when i let an 
     ['his 10 sweetest messages all came within a day of me pulling away', 'he typed “i miss you” 23 times. 19 were after midnight', 'i gave 9 hints that i wasn’t ok. he caught 1',
      'who was more in love, in percent. it’s not who i told my friends', 'the ai asked me: “do you miss him, or do you miss being chosen?”'], 'i know the answer. i’ve deleted the draft', dark=True)
 gradient('EX', '04', 'radial-gradient(120% 90% at 85% 75%,#ff8a5c 0%,#e0457b 45%,#6a2bd9 100%)',
-    'my ex said “it came<br>out of nowhere” so I<br>gave an AI all 3 years<br>of our messages for<br>a second opinion.', 'the AI said:<br>10 February, 16:02.')
-threads('EX', '05', '10:36', 'soph.kemp', 'av_soph.jpg', '8 months since we broke up.<br>before deleting the chat i let ollie read all 2 years.<br>this is what came back 👇',
-    'What this is', 'A WAITING ROOM', '(he’s not coming)', ['He ended it in one message.', 'You have sent 14 since. He has answered 3.', 'Each answer is under five words.'],
-    'That isn’t a door left open. That’s good manners.', (357, 40, 26),
-    [('soph.kemp', 'av_soph.jpg', '3h', 'muted him. framed this', 71), ('ria.j', 'av_liv.jpg', '2h', '“under five words” i feel sick', 17)])
+    'my ex said he “gave it<br>everything” so I gave<br>an AI all 3 years of<br>our messages for<br>a second opinion.', 'the AI said:<br>29%.')
+threads('EX', '05', '10:36', 'soph.kemp', 'av_soph.jpg', '8 months since we broke up. he always said i “wanted more than he could give”.<br>so i let ollie read all 2 years.<br>this is what came back 👇',
+    'Who was more in love', '71 / 29', '(you were the 71)', ['He told you it was equal.', 'Ollie read every “love you”, every plan, every sorry.', 'It was never equal.'],
+    'You weren’t too much. You were most of it.', (357, 40, 26),
+    [('soph.kemp', 'av_soph.jpg', '3h', 'muted him. framed this', 71)])
 mood('EX', '06', 'mood_ex.jpg', ['3am. Scrolling up', 'two years to find the', 'day he changed his mind.'], top=860)
 twopanel('EX', '07', ('paneel_ex_a.jpg', 'HIS 10 SWEETEST<br>MESSAGES IN 3 YEARS.'), ('paneel_ex_b.jpg', 'ALL SENT WITHIN A DAY<br>OF ME GOING QUIET.'))
 add('EX', f'EX_{SETS["EX"]}_08_gemarkeerde-zin', WA + OLCSS + '''.cd{align-self:flex-end;width:800px;background:#d9fdd3;border-radius:26px;padding:10px;box-shadow:0 2px 3px rgba(0,0,0,.14)}
@@ -291,19 +291,19 @@ add('EX', f'EX_{SETS["EX"]}_08_gemarkeerde-zin', WA + OLCSS + '''.cd{align-self:
     wa_head('Liv 🌸', 'av_liv.jpg', '9:47') + '<div class="c"><div class="m out">he says it came out of nowhere. so I had Ollie read the whole chat<i>9:41 ' + TICK + '</i></div>'
     f'<div class="cd"><div class="pg"><small>{OL(40)}OLLIE’S REPORT · PAGE 3</small><p>You keep asking what you did in July. I went back further.</p><div class="big"><mark>He didn’t leave out of nowhere. He left in February. He told you in July.</mark></div><p>You spent five months being kind to someone who had already packed.</p></div><i>9:42 {TICK}</i></div>'
     '<div class="m in">babe. you were dating a NOTICE PERIOD<i>9:44</i></div><div class="m out">three years and I was a notice period 😭<i>9:45 ' + TICK + '</i></div></div>')
-ROWS = [('21/06/26', 'are we ok', ' x'), ('11/05/26', 'are we ok', '? you seem off'), ('19/04/26', 'are we ok', '', 'random but '), ('03/03/26', 'are we ok', '?')]
+ROWS = [('02/07/26', 'never mind', ', it’s fine x'), ('14/06/26', 'never mind', '', 'honestly '), ('23/05/26', 'never mind', '. how was your day'), ('30/04/26', 'never mind', ', forget it', 'no ')]
 add('EX', f'EX_{SETS["EX"]}_09_zoek-in-je-chat', '''body{background:#fff;color:#111}.sb{height:96px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 64px 6px;font-weight:700;font-size:38px}.sb span{font-size:30px;letter-spacing:6px}
 .se{margin:26px 44px 0;display:flex;align-items:center;gap:24px}.se div{flex:1;height:92px;border-radius:46px;border:2px solid #d5d5d5;display:flex;align-items:center;padding:0 34px;font-size:40px}.se div:before{content:'⌕';font-size:54px;color:#777;margin-right:16px}.se b{font-size:52px;font-weight:400}
 .st{display:flex;flex-direction:column;align-items:center;margin:26px 0 10px}.st span{background:#000;color:#fff;font-weight:800;font-size:46px;line-height:1.15;padding:10px 22px 14px;border-radius:8px;margin-top:-4px}
 .r{margin:0 44px;padding:14px 0 16px;border-bottom:2px solid #e9e9e9}.r b{font-size:36px;display:flex;justify-content:space-between}.r b em{font-style:normal;font-weight:400;color:#888;font-size:30px}.r p{font-size:35px;color:#777;margin-top:2px}.r p strong{color:#111}
 .cd{position:absolute;left:44px;right:44px;bottom:44px;background:#f7f2ea;border-radius:26px;padding:30px 36px 32px;box-shadow:0 10px 34px rgba(0,0,0,.22)}.cd small{display:flex;align-items:center;gap:14px;font-size:28px;font-weight:700;margin-bottom:16px}.cd small div span{font-weight:400;color:#8c8377;display:block;font-size:24px}
 .cd p{font-family:Gara,serif;font-size:52px;line-height:1.16;color:#1d1a17}.cd mark{background:#ffe066;padding:0 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.cd .f{font-family:Inter,sans-serif;font-weight:700;font-size:30px;margin-top:18px}''' + OLCSS,
-    '<div class="sb">22:41<span>●●● ▮</span></div><div class="se"><div>are we ok</div><b>✕</b></div><div class="st"><span>Open your chat with your ex.</span><span>Search “are we ok”.</span></div>'
+    '<div class="sb">22:41<span>●●● ▮</span></div><div class="se"><div>never mind</div><b>✕</b></div><div class="st"><span>Open your chat with your ex.</span><span>Search “never mind”.</span></div>'
     + ''.join(f'<div class="r"><b>You<em>{r[0]}</em></b><p>{r[3] if len(r) > 3 else ""}<strong>{r[1]}</strong>{r[2]}</p></div>' for r in ROWS)
-    + f'<div class="cd"><small>{OL(52)}<div>Ollie<span>read 3 years of their WhatsApp</span></div></small><p>“Are we ok?” once is a question. <mark>Four times in four months is an answer you already had.</mark></p><div class="f">Tap Learn more. Ollie reads your whole chat.</div></div>')
+    + f'<div class="cd"><small>{OL(52)}<div>Ollie<span>read 3 years of their WhatsApp</span></div></small><p>You wrote “never mind” 9 times in his last five months. <mark>Each one was a hint. He picked up on 1.</mark></p><div class="f">Tap Learn more. Ollie reads your whole chat.</div></div>')
 paper('EX', '10', 'papier-exit-interview', 'EXIT INTERVIEW', [('RELATIONSHIP', 'Ellie & Jake'), ('LENGTH OF SERVICE', '3 years'), ('EVIDENCE', '22,914 messages, read in full'), ('CONDUCTED BY', 'Ollie')],
     'OUT OF NOWHERE', 'reason for leaving, as stated', 'Reason for leaving, per the chat',
-    ['Began 10 February, the day of the Leeds offer. Not July.', 'Questions asked per day fell from 9 to 1 in a single week.', 'Plans made more than two weeks ahead after February: none.', '“Are we ok?” asked 4 times. Answered “course we are” 4 times.'],
+    ['Began 10 February, the day of the Leeds offer. Not July.', 'His 10 sweetest messages: all sent within a day of you going quiet.', 'Hints given by you that something was wrong: 9. Picked up: 1.', '“Are we ok?” asked 4 times. Answered “course we are” 4 times.'],
     'Notice period served: <span>5 months. Partner not informed.</span>', ('INTERVIEWER’S NOTE', 'Ellie, you didn’t miss the signs. [He hid them politely.] No further action required from you.  O.'), var='.st{--st:60px;--sw:700px}')
 
 async def main():
