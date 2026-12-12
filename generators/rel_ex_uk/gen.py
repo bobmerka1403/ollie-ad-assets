@@ -287,7 +287,7 @@ mood('EX', '06', 'mood_ex.jpg', ['3am. Scrolling up', 'two years to find the', '
 twopanel('EX', '07', ('paneel_ex_a.jpg', 'HIS 10 SWEETEST<br>MESSAGES IN 3 YEARS.'), ('paneel_ex_b.jpg', 'ALL SENT WITHIN A DAY<br>OF ME GOING QUIET.'))
 add('EX', f'EX_{SETS["EX"]}_08_gemarkeerde-zin', WA + OLCSS + '''.cd{align-self:flex-end;width:800px;background:#d9fdd3;border-radius:26px;padding:10px;box-shadow:0 2px 3px rgba(0,0,0,.14)}
 .cd .pg{background:#f7f2ea;border-radius:18px;padding:34px 36px 30px;color:#1d1a17}.cd small{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700;letter-spacing:.08em;color:#8c8377;margin-bottom:18px}
-.cd p{font-size:30px;line-height:1.3;margin-bottom:10px}.cd .big{font-weight:800;font-size:46px;line-height:1.14;margin-bottom:16px}.m{font-size:40px}.c{gap:16px;padding-top:24px}.cd .big mark{background:#ffe066;color:#111;padding:2px 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.cd i{font-style:normal;font-size:26px;color:#667781;display:flex;justify-content:flex-end;gap:6px;align-items:center;padding:8px 10px 2px}''',
+.cd p{font-size:30px;line-height:1.3;margin-bottom:10px}.cd .big{font-weight:800;font-size:46px;line-height:1.14;margin-bottom:16px}.m{font-size:40px}.c{gap:16px;padding-top:24px}.cd .big mark{background:#ffe066;color:#111;padding:2px 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.cd>i{font-style:normal;font-size:26px;color:#667781;display:flex;justify-content:flex-end;gap:6px;align-items:center;padding:8px 10px 2px}''',
     wa_head('Liv 🌸', 'av_liv.jpg', '9:47') + '<div class="c"><div class="m out">he says it came out of nowhere. so I had Ollie read the whole chat<i>9:41 ' + TICK + '</i></div>'
     f'<div class="cd"><div class="pg"><small>{OL(40)}OLLIE’S REPORT · PAGE 3</small><p>You keep asking what you did in July. I went back further.</p><div class="big"><mark>He didn’t leave out of nowhere. He left in February. He told you in July.</mark></div><p>You spent five months being kind to someone who had already packed.</p></div><i>9:42 {TICK}</i></div>'
     '<div class="m in">babe. you were dating a NOTICE PERIOD<i>9:44</i></div><div class="m out">three years and I was a notice period 😭<i>9:45 ' + TICK + '</i></div></div>')
@@ -326,4 +326,4 @@ async def main():
                 if over > 1352: print('LET OP te hoog:', name, round(over))
             await p.close()
         await b.close(); print(len(JOBS), 'pagina’s')
-asyncio.run(main())
+if __name__ == "__main__": asyncio.run(main())

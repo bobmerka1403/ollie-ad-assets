@@ -6,3 +6,14 @@ Twee statics-sets in vormen die wij nog niet draaiden (bron: inventaris What Bra
 Bestandsnaam: `<PIJNPUNT>_<SET>_<NN>_<vorm>[_kNN].png`. NN is het nummer van de ad in de set; kNN de kaart van een carrousel.
 Mappen: `UK-RELATIE2_lang-samen/` (10 ads, 20 beelden), `UK-EX2_uit-het-niets/` (10 ads, 25 beelden), `foto/` (bronbeelden), `overzicht_*.jpg`.
 Generator: `generators/rel_ex_uk/gen.py`. Niets hiervan staat in Meta.
+
+### Aanvulling 13-12: UK BF2 "gewoon vrienden" en UK SIT4 "geen label"
+
+Zelfde map (`2026-12-13-rel-ex-uk/`), zelfde vormen, zelfde naamgeving: `<PIJNPUNT>_<SET>_<NN>_<vorm>[_kNN].png`.
+
+- `UK-BF2_gewoon-vrienden/` 10 ads, 20 beelden (01 rapportpagina 7 kaarten, 02 lange chat 5 kaarten, 03 t/m 10 los beeld)
+- `UK-SIT4_geen-label/` 10 ads, 16 beelden (01 rapportpagina 7 kaarten, 02 t/m 10 los beeld)
+- `overzicht_<SET>.jpg` per set: eerste kaart van elke ad. Opnieuw maken met `generators/rel_ex_uk/overzicht.py`.
+- Generator: `generators/rel_ex_uk/gen_bf_sit.py` (gebruikt de vormen uit `gen.py` en voegt er vier toe).
+
+Status: alleen bestanden. Niets hiervan staat in Meta.
