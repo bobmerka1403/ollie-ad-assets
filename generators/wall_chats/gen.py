@@ -18,6 +18,7 @@ TH = {
  'im':  dict(bg='#fff', hd='#f7f7f7', hc='#111', sub='#8e8e93', inb='#e9e9eb', outb='#0a84ff', tx='#111', tm='#8e8e93', day='transparent', dayc='#8e8e93', line='#e3e3e3'),
  'imd': dict(bg='#000', hd='#161616', hc='#fff', sub='#8e8e93', inb='#262629', outb='#0a84ff', tx='#fff', tm='#8e8e93', day='transparent', dayc='#8e8e93', line='#222'),
 }
+LINKFOTO = 'data:image/jpeg;base64,' + base64.b64encode(open(os.path.join(DEST, 'ollie_linkfoto.jpg'), 'rb').read()).decode()   # standaardfoto bij de link
 NAMEC = ['#e26a4a', '#3b8fd9', '#8a5bd6', '#2fa36b', '#d9478a', '#c2901b']
 AVC = ['#f2b8a0', '#a8c8f0', '#c9b6f2', '#a9dcc0', '#f3b3cf', '#ecd28a', '#b9d3c2', '#d6c1ae']
 
@@ -45,8 +46,8 @@ def render(theme, title, sub, av, rows, clock='21:14', group=None):
 .gn{{font-size:24px;color:{t['sub']};margin:6px 0 -8px 84px}}
 .lk{{align-self:flex-end;width:760px;background:{t['outb'] if not im else t['inb']};border-radius:{30 if im else 22}px;padding:{0 if im else 8}px;overflow:hidden}}
 .lk .p{{background:#141416;border-radius:{0 if im else 16}px;padding:34px 34px 38px;color:#fff}}.lk .p small{{display:flex;align-items:center;gap:12px;font-size:25px;font-weight:700;margin-bottom:16px}}
-.lk .p b{{font-family:Gara,serif;font-weight:500;font-size:50px;line-height:1.08;display:block}}
-.lk .f{{padding:16px 22px 16px;color:{t['tx'] if im else ('#fff' if theme == 'wad' else t['tx'])}}}.lk .f b{{font-size:30px;line-height:1.25;display:block}}.lk .f span{{font-size:26px;opacity:.6}}
+.lk .ph{{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:{0 if im else 16}px}}
+.lk .f{{padding:16px 22px 16px;color:{t['tx'] if im else ('#fff' if theme == 'wad' else t['tx'])}}}.lk .f b{{font-size:33px;line-height:1.22;display:block;margin-bottom:4px}}.lk .f span{{font-size:26px;opacity:.6}}
 .dl{{align-self:flex-end;font-size:23px;color:{t['tm']};margin:-6px 12px 0 0}}'''
     if im:
         head = f'<div class="hd c"><span class="bk">‹</span>{avatar(title, av, 104) if not group else "".join(avatar(n, None, 74, i) for i, n in enumerate(group[:3]))}<b>{E(title)} ›</b><span class="ic">▢</span></div>'
@@ -70,9 +71,9 @@ def render(theme, title, sub, av, rows, clock='21:14', group=None):
             else: out.append(f'<div class="m in">{E(txt)}{tmh}</div>')
         elif k == 'lk':
             tm = '' if im else f'<span style="float:right;font-size:24px;opacity:.7;display:inline-flex;gap:6px;align-items:center">{r[2]} {G.TICK}</span>'
-            out.append(f'<div class="lk"><div class="p"><small>{G.OL(40)}Ollie’s report</small><b>{E(r[1])}</b></div><div class="f"><b>{E(r[1])}</b><span>whatolliethinks.com</span>{tm}</div></div>')
+            out.append(f'<div class="lk"><img class="ph" src="{LINKFOTO}"><div class="f"><b>{E(r[1])}</b><span>whatolliethinks.com</span>{tm}</div></div>')
         elif k == 'lkin':
-            out.append(f'<div class="lk" style="align-self:flex-start;background:{t["inb"]}"><div class="p"><small>{G.OL(40)}Ollie’s report</small><b>{E(r[1])}</b></div><div class="f" style="color:{t["tx"]}"><b>{E(r[1])}</b><span>whatolliethinks.com</span><span style="float:right;font-size:24px">{r[2]}</span></div></div>')
+            out.append(f'<div class="lk" style="align-self:flex-start;background:{t["inb"]}"><img class="ph" src="{LINKFOTO}"><div class="f" style="color:{t["tx"]}"><b>{E(r[1])}</b><span>whatolliethinks.com</span><span style="float:right;font-size:24px">{r[2]}</span></div></div>')
         elif k == 'dl': out.append('<div class="dl">Delivered</div>')
     return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="sb">{clock}<span>●●● ▮</span></div>{head}<div class="c">{"".join(out)}</div></body></html>'
 
@@ -172,11 +173,13 @@ chat('32', 'oma_love-nan', 'wa', 'Nan 🌷', [('d', 'Today'), ('lk', 'Four Years
  ('in', 0, 'I shant. Love Nan', '14:40')], clock='14:40')
 
 async def main():
+    only = set(sys.argv[1:])
     for f in os.listdir(DEST):
-        if f.startswith('chat_') and f.endswith('.png'): os.remove(os.path.join(DEST, f))
+        if f.startswith('chat_') and f.endswith('.png') and (not only or f.split('_')[1] in only): os.remove(os.path.join(DEST, f))
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={'width': 1080, 'height': 900})
         for name, h in C:
+            if only and name.split('_')[1] not in only: continue
             await pg.set_content(h); await pg.wait_for_timeout(120)
             await pg.screenshot(path=os.path.join(DEST, name + '.png'), full_page=True)
         await b.close()
