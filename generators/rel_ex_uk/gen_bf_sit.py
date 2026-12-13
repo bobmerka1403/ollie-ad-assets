@@ -99,19 +99,19 @@ notes('BF', '03', '10 December 2026 at 00:42', 'things i found out when i let an
     ['he’s sent “home safe?” 318 times', 'he’s had something to say about every guy i’ve mentioned. all 7. none of it nice', 'he’s called me “menace” 203 times',
      'when i started seeing someone he went quiet for 11 days', 'the ai asked me: “which of you two is going to blink first?”'], 'we’re getting food on thursday. i’m not calling it a date')
 gradient('BF', '04', 'radial-gradient(120% 90% at 85% 75%,#5ce1c6 0%,#2f8bff 48%,#5b3df0 100%)',
-    'update: i showed my<br>“just a mate” what<br>the AI wrote about<br>our 7,000 messages.', 'he’s been<br>“typing…” for<br>14 minutes.')
+    'update: i showed my<br>“just a friend” what<br>the AI wrote about<br>our 7,000 messages.', 'he’s been<br>“typing…” for<br>14 minutes.')
 threads('BF', '05', '8:52', 'ella.hartley', 'av_ella.jpg', 'best friends for 6 years. everyone asks if we’re together.<br>i asked ollie to read all of it and tell me what we are.<br>this is what came back 👇',
-    'What you two are', 'JUST MATES', '(on paper)', ['You both say it to everyone.', 'Then he texts “home safe?” after every night out.', 'In six years he has not missed one.'], 'Mates don’t keep that kind of record.', (1204, 131, 88),
+    'What you two are', 'JUST FRIENDS', '(on paper)', ['You both say it to everyone.', 'Then he texts “home safe?” after every night out.', 'In six years he has not missed one.'], 'Friends don’t keep that kind of record.', (1204, 131, 88),
     [('ella.hartley', 'av_ella.jpg', '3h', 'sent it to him. he replied “on paper??”', 203)])
-photocard('BF', '06', 'mood_bf.jpg', ['he says we’re just mates.', 'this is him at 11pm because I texted “ill”.'], 640, 'read 6 years of their WhatsApp',
-    'You wrote “ill” at 22:14. He wrote “on my way” at 22:15. [That is not how fast a mate replies.]', 'I went through all six years of his reply times. When it’s you, the average is under two minutes, and it has been since the first')
-twopanel('BF', '07', ('paneel_bf_a.jpg', 'HIM TO HIS MATES:<br>“WE’RE JUST FRIENDS.”'), ('paneel_bf_b.jpg', 'HIM TO ME:<br>“HOME SAFE?” 318 TIMES.'))
-hlchat('BF', '08', 'Meg 🫶', 'av_meg.jpg', '21:14', 'he says we’re just mates. so I had Ollie read the whole chat', 'OLLIE’S REPORT · PAGE 3',
+photocard('BF', '06', 'mood_bf.jpg', ['he says we’re just friends.', 'this is him at 11pm because I texted “ill”.'], 640, 'read 6 years of their WhatsApp',
+    'You wrote “ill” at 22:14. He wrote “on my way” at 22:15. [That is not how fast a friend replies.]', 'I went through all six years of his reply times. When it’s you, the average is under two minutes, and it has been since the first')
+twopanel('BF', '07', ('paneel_bf_a.jpg', 'HIM TO EVERYONE:<br>“WE’RE JUST FRIENDS.”'), ('paneel_bf_b.jpg', 'HIM TO ME:<br>“HOME SAFE?” 318 TIMES.'))
+hlchat('BF', '08', 'Meg 🫶', 'av_meg.jpg', '21:14', 'he says we’re just friends. so I had Ollie read the whole chat', 'OLLIE’S REPORT · PAGE 3',
     'You asked if you’re imagining it. I counted instead.', 'You two have said “it’s not a date” 212 times. Nobody keeps saying that about something that isn’t one.', 'People don’t deny what nobody suspects.',
     'babe. that’s not a friendship that’s a SLOW BURN', 'six years of slow 😭', ('21:08', '21:09', '21:11', '21:12'))
 search('BF', '09', '23:26', 'home safe', ['Open your chat with your best friend.', 'Search “home safe”.'], 'Josh',
     [('06/12/26', 'home safe', '?'), ('29/11/26', 'home safe', ' menace?'), ('21/11/26', 'home safe', '? x'), ('14/11/26', 'home safe', '?', 'oi. ')], 'read 6 years of their WhatsApp',
-    '“Home safe?” once is a good mate. [318 times, awake for every answer, is something else.]')
+    '“Home safe?” once is a good friend. [318 times, awake for every answer, is something else.]')
 paper('BF', '10', 'papier-friendship-mot', 'FRIENDSHIP MOT', [('PARTIES', 'Ella & Josh'), ('FIRST REGISTERED', '2020'), ('MILEAGE', '6 years of WhatsApp, read in full'), ('TESTER', 'Ollie')],
     'FAIL', 'not a friendship', 'Reasons for failure',
     ['“It’s not a date” stated 212 times. Vehicle is clearly a date.', '“Home safe?” sent 318 times. Exceeds the limit for a friendship.', 'One party went silent for 11 days when the other started seeing someone.',
