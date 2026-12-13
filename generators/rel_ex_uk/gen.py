@@ -191,7 +191,7 @@ LONG = [('d', 'Today'), ('in', 'What’s the wifi password', '15:02'), ('out', '
  ('lk', 'Twelve Years, One Wifi Password and the Woman Who Remembers Everything', '15:09'), ('in', 'I’m at work', '15:10'),
  ('q', ['For twelve years she has not only been his wife. [She has been his memory.]', 'On 3 May he texted her from the pharmacy, pleased that he knew her date of birth. His next message: “what’s our postcode?”'], '15:11'),
  ('in', 'That was one time', '15:13'), ('out', 'You asked me the wifi password eleven minutes ago. Scroll up', '15:13'),
- ('q', ['Every Sunday she sends the week: who’s where, who needs picking up, what’s for tea. He replies with a thumbs up.', 'On 14 September she left Thursday’s tea blank on purpose. [He sent the thumbs up anyway.] You all had toast.'], '15:15'),
+ ('q', ['Every Sunday she sends the week: who’s where, who needs picking up, what’s for tea. He replies with a thumbs up.', 'On 13 September she left Thursday’s tea blank on purpose. [He sent the thumbs up anyway.] You all had toast.'], '15:15'),
  ('in', 'In fairness the toast was good', '15:16'),
  ('q', ['She booked his MOT, his dentist and his mum’s 70th. [When the restaurant got the date wrong, she apologised to him.]'], '15:18'),
  ('in', 'That was their fault not yours', '15:24'), ('in', 'ok I’ve read some of it in the van', '15:31'),
