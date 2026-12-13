@@ -8,7 +8,7 @@
 #   EX  01 rapportpagina-carrousel (EN 125)         02 zwarte brief-carrousel (V03, EN 95) 03 notitielijst donker (EN 164)
 #       04 tekstkaart kleurverloop (EN 123)         05 threads-post met oordeel (EN 213)   06 sfeerfoto met een zin (EN 204)
 #       07 getekend tweeluik (V01, EN 141)          08 gemarkeerde zin in chat (V14, EN 145) 09 zoek in je chat (V16, EN 173)
-#       10 papieren document: exit interview (V10)
+#       (10 exit interview geschrapt op 13-12: geen winnend voorbeeld)
 # Draaien: python3 gen.py   (png's naar ../../2026-12-13-rel-ex-uk/<SET>/, html naar ./out)
 import html, os, base64, asyncio
 from PIL import Image
@@ -179,7 +179,7 @@ report('REL', '01', GOLD, ('cover_rel.jpg', ['i had an AI read 14 years of', 'me
         ('me', 'Hannah', 'I don’t want a spa day. I want one day where I’m not the only one who knows what’s happening.'),
         ('he', 'Rob', 'Sorry love. I didn’t see it. Saturday’s mine, you stay in bed x'),
         'Saturday, 7:10 am, he texted: “pancakes. one burnt, one raw. do not come down”. You sent back: “who are you”.']),
-     ('III.', 'What you two really are', ['You’re not the housekeeper, Hannah. [You’re the one he has never had to worry about, and he has mistaken that for you not needing anything.]',
+     ('III.', 'What you two really are', ['You’re not the housekeeper, Hannah. [You’re the one he has never needed to worry about, and he’s taken that to mean you don’t need anything.]',
         'Every time you’ve asked him plainly, he has shown up. Burnt pancakes and all. He hasn’t switched off. He’s waiting for instructions, because you’ve always been the one with the list.']),
      ('IV.', 'What I’d do if I were you', ['Stop hinting with the calendar. Hand him one evening a week that is his from start to finish: tea, bath, bed, the lot.',
         '[He’s been saying “leave it with me” for fourteen years. Leave something with him.] I think he’ll surprise you. He already did once, with pancakes.'])],
@@ -211,9 +211,9 @@ threads('REL', '05', '9:07', 'beth.wrn', 'av_beth.jpg', 'married 9 years. our ch
 mood('REL', '06', 'mood_rel.jpg', ['In bed next to each other.', 'Both messaging', 'someone else.'])
 paper('REL', '07', 'papier-mot', 'MARRIAGE MOT', [('COUPLE', 'Sarah & Dave'), ('FIRST REGISTERED', '2012'), ('MILEAGE', '14 years of WhatsApp, read in full'), ('TESTER', 'Ollie')],
     'PASS', 'with advisories', 'Advisories (monitor, repair if necessary)',
-    ['“Love you” now only sent as a reply. Still working. Only just.', 'Compliments: last one issued June 2025. Recommend replacing.', '“Fine” in use as a complete answer by both drivers. Nothing is fine at that mileage.',
+    ['“Love you” now only sent as a reply. Still working. Only just.', 'Compliments: last one issued June 2025. Recommend replacing.', '“Fine” used as a whole reply by both drivers. At this mileage, nothing is fine.',
      'All conversation now routed via the dog. Direct route still open.'], 'Dangerous defects: <span>none.</span>',
-    ('TESTER’S NOTE', 'Nothing here fails you. All of it gets worse if left. [You still make each other laugh when you forget to be tired.] Book a night out before the next test.  O.'))
+    ('TESTER’S NOTE', 'None of this is a fail. All of it gets worse if you leave it. [You still make each other laugh when you forget to be tired.] Book a night out before the next test.  O.'))
 add('REL', f'REL_{SETS["REL"]}_08_cartoon', 'body{background:#f4f1ea}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}', f'<img src="{img("cartoon_rel2.jpg")}">')
 add('REL', f'REL_{SETS["REL"]}_09_illustratie-zin', '''body{background:#f3ecdf}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .t{position:absolute;left:70px;right:70px;top:74px;text-align:center;font-family:Gara,serif;font-weight:500;font-size:88px;line-height:1.04;color:#1d1a17;letter-spacing:-.015em}''',
@@ -253,8 +253,8 @@ bl(2, 'Three Years, a Shared Playlist, and the Week He Stopped Asking', ['Hi Ell
     'You two were easy. In-jokes within a week. “Key’s under the mat” within a year.', 'You asked me why it ended “out of nowhere”. To answer that, I have to take you back to one week in February. You won’t remember it. He will.'])
 bl(3, 'The week it changed', ['10 February. You got the job in Leeds. You sent him the offer letter with fourteen exclamation marks. He replied:', ('bb', 'amazing!! proud of you'),
     'Then nothing for six hours. That had never happened before. I checked.', 'Up to that week he asked you something in nearly every message. “How was it?” “What did she say?” “What time are you home?” After it, almost nothing.', 'Remember that week. I’m coming back to it.'])
-bl(4, 'Five months of being fine', ['Nothing looked wrong. That’s why you missed it.', 'He still said goodnight. He still sent you the dog. He still texted “on my way” to your leaving drinks.',
-    'But he stopped making plans more than a fortnight away. The Greece trip you’d half booked just stopped being mentioned. By him first, then by you.', 'You felt it. You wrote “are we ok?” four times between March and June. He said “course we are” four times.'])
+bl(4, 'Five months of being fine', ['Nothing looked wrong. That’s why you missed it.', 'He still sent you the dog. He still texted “on my way” to your leaving drinks. But from April you were always the one saying goodnight first. You did it for both of you.',
+    'And he stopped making plans more than a fortnight away. The Greece trip you’d half booked just stopped being mentioned. By him first, then by you.', 'You felt it. You wrote “are we ok?” four times between March and June. He said “course we are” four times.'])
 bl(5, 'The text that stopped me', ['8 July, 23:12. You’d been in Leeds five weeks. Jake sent you:', ('bb', 'i don’t think i can do this anymore'), ('bb', 'it’s not you'), 'And you wrote back:', ('bm', 'what did i do'),
     'I had to scroll all the way back to February. You didn’t do anything, Ellie. You got a job. That week he decided you were leaving him, and he spent five months waiting for you to say it first.'])
 bl(6, 'Why it felt like nowhere', ['Because he never told you where he was.', 'He’s not a liar. He grieved the relationship while he was still in it, quietly, and by July he was finished and you were only starting.',
@@ -289,8 +289,8 @@ add('EX', f'EX_{SETS["EX"]}_08_gemarkeerde-zin', WA + OLCSS + '''.cd{align-self:
 .cd .pg{background:#f7f2ea;border-radius:18px;padding:34px 36px 30px;color:#1d1a17}.cd small{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700;letter-spacing:.08em;color:#8c8377;margin-bottom:18px}
 .cd p{font-size:30px;line-height:1.3;margin-bottom:10px}.cd .big{font-weight:800;font-size:46px;line-height:1.14;margin-bottom:16px}.m{font-size:40px}.c{gap:16px;padding-top:24px}.cd .big mark{background:#ffe066;color:#111;padding:2px 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.cd>i{font-style:normal;font-size:26px;color:#667781;display:flex;justify-content:flex-end;gap:6px;align-items:center;padding:8px 10px 2px}''',
     wa_head('Liv 🌸', 'av_liv.jpg', '9:47') + '<div class="c"><div class="m out">he says it came out of nowhere. so I had Ollie read the whole chat<i>9:41 ' + TICK + '</i></div>'
-    f'<div class="cd"><div class="pg"><small>{OL(40)}OLLIE’S REPORT · PAGE 3</small><p>You keep asking what you did in July. I went back further.</p><div class="big"><mark>He didn’t leave out of nowhere. He left in February. He told you in July.</mark></div><p>You spent five months being kind to someone who had already packed.</p></div><i>9:42 {TICK}</i></div>'
-    '<div class="m in">babe. you were dating a NOTICE PERIOD<i>9:44</i></div><div class="m out">three years and I was a notice period 😭<i>9:45 ' + TICK + '</i></div></div>')
+    f'<div class="cd"><div class="pg"><small>{OL(40)}OLLIE’S REPORT · PAGE 3</small><p>The breakup was in July. But in February he stopped asking you questions. In April he stopped saying goodnight first.</p><div class="big"><mark>He didn’t fall out of love in July. He gave up trying in February. July is only when he said it.</mark></div><p>So stop searching for the one thing you got wrong. It isn’t there.</p></div><i>9:42 {TICK}</i></div>'
+    '<div class="m in">“july is only when he said it” 💀<i>9:44</i></div><div class="m out">I’ve read it nine times<i>9:45 ' + TICK + '</i></div></div>')
 ROWS = [('21/06/26', 'we’ll see', ''), ('02/06/26', 'we’ll see', ' how work is', 'idk '), ('11/05/26', 'we’ll see', ' after payday'), ('19/04/26', 'we’ll see', ' x', 'yeah ')]
 add('EX', f'EX_{SETS["EX"]}_09_zoek-in-je-chat', '''body{background:#fff;color:#111}.sb{height:96px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 64px 6px;font-weight:700;font-size:38px}.sb span{font-size:30px;letter-spacing:6px}
 .se{margin:26px 44px 0;display:flex;align-items:center;gap:24px}.se div{flex:1;height:92px;border-radius:46px;border:2px solid #d5d5d5;display:flex;align-items:center;padding:0 34px;font-size:40px}.se div:before{content:'⌕';font-size:54px;color:#777;margin-right:16px}.se b{font-size:52px;font-weight:400}
@@ -301,10 +301,7 @@ add('EX', f'EX_{SETS["EX"]}_09_zoek-in-je-chat', '''body{background:#fff;color:#
     '<div class="sb">22:41<span>●●● ▮</span></div><div class="se"><div>we’ll see</div><b>✕</b></div><div class="st"><span>Open your chat with your ex.</span><span>Search “we’ll see”.</span></div>'
     + ''.join(f'<div class="r"><b>Jake<em>{r[0]}</em></b><p>{r[3] if len(r) > 3 else ""}<strong>{r[1]}</strong>{r[2]}</p></div>' for r in ROWS)
     + f'<div class="cd"><small>{OL(52)}<div>Ollie<span>read 3 years of their WhatsApp</span></div></small><p>“We’ll see” about the weekend is a busy man. <mark>“We’ll see” about Greece is a man who already knows.</mark></p><div class="f">Tap Learn more. Ollie reads your whole chat.</div></div>')
-paper('EX', '10', 'papier-exit-interview', 'EXIT INTERVIEW', [('RELATIONSHIP', 'Ellie & Jake'), ('LENGTH OF SERVICE', '3 years'), ('EVIDENCE', '22,914 messages, read in full'), ('CONDUCTED BY', 'Ollie')],
-    'OUT OF NOWHERE', 'reason for leaving, as stated', 'Reason for leaving, per the chat',
-    ['Began 10 February, the day of the Leeds offer. Not July.', 'His 10 sweetest messages: all sent within a day of you going quiet.', '“We’ll see” said by him after February: 23 times. Before: twice.', '“Are we ok?” asked 4 times. Answered “course we are” 4 times.'],
-    'Notice period served: <span>5 months. Partner not informed.</span>', ('INTERVIEWER’S NOTE', 'Ellie, you didn’t miss the signs. [He hid them politely.] No further action required from you.  O.'), var='.st{--st:60px;--sw:700px}')
+# EX 10 (exit interview) is op 13-12 geschrapt: de vorm en de inhoud waren van onszelf, zonder winnend voorbeeld.
 
 async def main():
     async with async_playwright() as pw:

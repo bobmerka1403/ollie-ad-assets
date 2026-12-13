@@ -3,10 +3,13 @@
 # foto met tekststroken en rapportkaart, kop met gemarkeerde kaart.
 # Regels: alleen wat in een chat te zien of te tellen is; geen "wie is meer verliefd" in beste-vriend-ads;
 # geen logo, knop of voettekst in beeld; geen merknamen behalve WhatsApp en onze eigen site.
-#   BF  01 rapportpagina (EN 198/125)  02 lange chat (EN 74)  03 notitielijst (EN 199)  04 tekstkaart (EN 192)  05 threads-post (EN 254)
-#       06 foto met rapportkaart  07 getekend tweeluik  08 gemarkeerde zin (EN 145)  09 zoek in je chat (EN 173)  10 papier: friendship MOT (EN 166)
-#   SIT 01 rapportpagina donker (EN 223)  02 tekstkaart (EN 242)  03 gemarkeerde zin (EN 145)  04 zoek in je chat (EN 173)  05 threads-post (EN 254)
-#       06 getekend tweeluik  07 foto met rapportkaart  08 kop met gemarkeerde kaart  09 papier: situationship MOT (EN 166)  10 cartoon (EN 161)
+# Versie 13-12 middag: elke ad volgt de tekst en de bevinding van een winnende ad van Brandon (zelfde betekenis, eigen namen en cijfers)
+# of gebruikt een eigen best verkopende bevinding. Volledige teksten van Brandon: claude/brandon-skeletten-2026-12-13.md.
+#   BF  01 rapportpagina (vorm EN 198, verhaal NL 3 groene trui)  02 lange chat (EN 40 spare tyre)  03 notitielijst (EN 199)
+#       04 tekstkaart (EN 192)  05 tekstkaart (EN 2)  06 threads-post (vorm EN 226, inhoud EN 199 en EN 40)
+#       07 foto met rapportkaart (vorm EN 32, bevinding: onze hints)  08 getekend tweeluik (EN 156)  09 zoek in je chat (vorm EN 173, zin EN 199)
+#   SIT 01 rapportpagina donker (EN 223)  02 tekstkaart (EN 242)  03 gemarkeerde zin (EN 145)  04 zoek in je chat (EN 173)  05 threads-post (EN 226)
+#       06 getekend tweeluik (bevinding: onze hints)  07 foto met rapportkaart (EN 32)  08 kop met oordeelkaart (NL 33)  09 cartoon (EN 136)
 # Draaien: python3 gen_bf_sit.py
 import os, sys, asyncio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -49,117 +52,132 @@ def photocard(s, nn, photo, strips, top, sub, quote, fade):
         f'<img class="bg" src="{img(photo)}"><div class="st">' + ''.join(f'<span>{E(x)}</span>' for x in strips) + '</div>'
         f'<div class="cd"><small>{OL(52)}<div>Ollie<span>{E(sub)}</span></div></small><p>{HL(E(quote))}</p><p>{E(fade)}</p></div>')
 
-# ---------- vorm: kop met gemarkeerde kaart ----------
-def headcard(s, nn, head, sub, ps):
-    add(s, f'{s}_{SETS[s]}_{nn}_kop-met-kaart', '''body{background:#141416}.w{position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:64px}
-h1{font-family:Gara,serif;font-weight:500;font-size:104px;line-height:1.03;letter-spacing:-.015em;color:#f4f1ea;text-align:center}
-.cd{background:#f7f2ea;border-radius:30px;padding:40px 46px 34px;transform:rotate(-1.4deg);box-shadow:0 24px 60px rgba(0,0,0,.6)}
-.cd small{display:flex;align-items:center;gap:16px;font-size:30px;font-weight:700;margin-bottom:22px;color:#1d1a17}.cd small div span{font-weight:400;color:#8c8377;display:block;font-size:25px}
-.cd p{font-size:45px;line-height:1.34;color:#1d1a17;margin-bottom:22px}.cd mark{background:#ffe066;padding:2px 5px;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}''' + OLCSS,
-        f'<div class="w"><h1>{head}</h1><div class="cd"><small>{OL(58)}<div>Ollie<span>{E(sub)}</span></div></small>' + ''.join(f'<p>{HL(E(p))}</p>' for p in ps) + '</div></div>')
+# ---------- vorm: kop met oordeelkaart en telling (NL 33) ----------
+def verdict(s, nn, head, lines, figtitle, rows, close):
+    add(s, f'{s}_{SETS[s]}_{nn}_kop-met-oordeelkaart', '''body{background:#f1ebe0;color:#1d1a17}.w{position:absolute;left:84px;right:84px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:44px}
+h1{font-weight:800;font-size:50px;line-height:1.16;letter-spacing:-.01em}
+.cd{background:#fff;border-radius:30px;padding:44px 54px 46px;box-shadow:0 18px 50px rgba(60,40,10,.18)}
+.lb{text-align:center;font-family:Gara,serif;font-size:36px;color:#5d564c;margin-bottom:8px}.ru{width:120px;height:2px;background:#1d1a17;margin:0 auto 34px;position:relative}.ru:after{content:'';position:absolute;left:54px;top:-5px;width:12px;height:12px;border-radius:50%;background:#1d1a17}
+.v{font-family:Gara,serif;font-weight:500;font-size:84px;line-height:1.05;letter-spacing:-.012em;margin-bottom:26px}.v mark{background:#ffe066;padding:0 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.by{display:flex;align-items:center;gap:14px;font-size:30px;color:#5d564c;margin-bottom:34px}
+.fg{font-size:22px;letter-spacing:.16em;color:#8c8377;border-top:2px solid #e6dfd2;padding-top:22px}.ft{font-family:Gara,serif;font-size:38px;margin:6px 0 12px}
+.rw{display:flex;justify-content:space-between;font-weight:700;font-size:36px;padding:12px 0;border-bottom:2px solid #e6dfd2}.rw.b{border-bottom:8px solid #1d1a17}
+.cl{font-weight:800;font-size:38px;margin-top:28px}''' + OLCSS,
+        f'<div class="w"><h1>{E(head)}</h1><div class="cd"><div class="lb">The verdict</div><div class="ru"></div><div class="v">{HL(E(lines))}</div><div class="by">{OL(48)}Ollie</div>'
+        f'<div class="fg">FIG. 1</div><div class="ft">{E(figtitle)}</div>' + ''.join(f'<div class="rw{" b" if i == len(rows) - 1 else ""}"><span>{E(k)}</span><span>{v}</span></div>' for i, (k, v) in enumerate(rows))
+        + f'<div class="cl">{E(close)}</div></div></div>')
 
 MIST = ('#e9eff3', '#17202a', '#77848f', '#17202a', '#ffd48a', '#d9fdd3', '#fff')
 NIGHT = ('#151517', '#f2f0ec', '#a39d93', '#f2f0ec', '#ffd48a', '#d9fdd3', '#fff')
 
 # =====================================================================================
 # SET 3  UK BF2 "gewoon vrienden": zij is al jaren beste vrienden met hem en vraagt zich af of het meer is
-# Vaste cijfers: Ella & Josh, zes jaar, 52.318 berichten, "home safe?" 318 keer, "it's not a date" 212 keer, 11 dagen stil
 # =====================================================================================
-report('BF', '01', MIST, ('cover_bf.jpg', ['i had an AI read 6 years of', 'messages with my best friend']),
-    'Ella & Josh · six years of messages', 'Six Years of “Home Safe?”',
-    ['Hi Ella, it’s Ollie. I’ve read all 52,318 messages between you and Josh. Six years, from a seminar group chat to “tea, one sugar, I know”.',
-     'You asked me one thing: is it just me? I’ll be honest with you. But first, look at what I found.'],
-    [('I.', 'What I read', ['Two people who tell each other everything. Bad dates, worse bosses, your nan’s operation. He has sent you “home safe?” 318 times, and he has answered your reply every single time, whatever the hour.',
-        'And whenever you two make a plan, one of you adds: “it’s not a date”. 212 times in six years. Nobody keeps saying that about something that isn’t one.']),
-     ('II.', 'The text that stopped me', ['14 March, 00:31, after Priya’s wedding:',
-        ('he', 'Josh', 'you looked unreal tonight. don’t tell anyone I said that'),
-        ('me', 'Ella', 'who would I tell. you’re who I tell'),
-        'Nine minutes of nothing. Then he sent: “home safe?”. That one wasn’t about the taxi.']),
-     ('III.', 'What you two really are', ['It isn’t just you, Ella. [When you started seeing someone last spring, he went quiet for eleven days. His longest silence in six years.]',
-        'He came back the day you wrote “well that’s over”. Within four minutes. Friends don’t keep count like that. This chat has been keeping count for six years.']),
-     ('IV.', 'What I’d do if I were you', ['Don’t ask him “what are we”. He’ll make a joke, you’ll both laugh, and that will be another year.',
-        '[Next time he says “it’s not a date”, say: “what if it was?”] Then put your phone down and let him have his nine minutes.'])],
-    ('Josh', 'av_bf.jpg', '23:18', '23:09', [('El.', '23:13'), ('212 times??', '23:14'), ('ok. what if it was', '23:17')]))
+# 01: vorm van Brandons rapportpagina (EN 198), verhaal van zijn Nederlandse lange chat over de groene trui (NL 3)
+report('BF', '01', MIST, ('cover_bf.jpg', ['i had an AI read 5 years of', 'messages with my guy best friend']),
+    'Ella & Josh · five years of messages', 'Five Years and 184 Times “Not a Date”',
+    ['Hi Ella, it’s Ollie. I’ve read all 43,870 messages between you and Josh. Five years, from a seminar group chat to your mum asking, again, when you two are getting married.',
+     'You asked me one thing: is it just me? I’ll be straight with you. But first, look at what I found.'],
+    [('I.', 'What I read', ['You two have a house rule: it’s “not a date”. The sushi on 3 May wasn’t one. The theme park wasn’t one. [The weekend in Cornwall was “just easier in one car”.]',
+        'Between you, you’ve said it 184 times. In five years I found exactly one evening either of you called a date. It wasn’t with each other.']),
+     ('II.', 'The text that stopped me', ['6 September, 7:02 pm:',
+        ('me', 'Ella', 'housemates are away all weekend. got the place to myself'),
+        ('he', 'Josh', 'cancelling five-a-side. what are we watching'),
+        'He sent that at 7:04. A man who is “just a friend” does not drop five-a-side in two minutes.']),
+     ('III.', 'What you two really are', ['You tell him about every date. The guy from the app, the one from sales, the physio. [That isn’t you being open with him. You’re timing his reply.]',
+        'On 11 November you asked if he minded you seeing someone. He wrote: “course not, have fun”. My guess: he’d sooner be the friend on your sofa than risk not being asked round at all.']),
+     ('IV.', 'What I’d do if I were you', ['Next time he asks you round for a film, don’t ask if it’s a date. You both know what you’ll say.',
+        '[You’ve said “not a date” 184 times. Call it one. Just once.] And wear the navy jumper. He asked.'])],
+    ('Josh', 'av_bf.jpg', '23:18', '23:09', [('Ella.', '23:13'), ('I’ve read it twice. the five-a-side thing', '23:15'), ('film at mine friday? wear the navy jumper', '23:17')]))
 
-LONG = [('d', 'Today'), ('in', 'you coming to dan’s thing saturday', '19:02'), ('out', 'depends. is it a date', '19:03'), ('in', 'it’s not a date', '19:03'),
- ('out', 'that’s the 212th time one of us has said that', '19:04'), ('in', 'what', '19:04'), ('out', 'I put our whole chat into Ollie last night', '19:05'), ('in', 'who’s ollie', '19:05'),
- ('out', 'It’s an AI. You upload the whole WhatsApp chat, it reads every message and writes a report about the two of you', '19:06'), ('in', 'why would you do that to us', '19:07'),
- ('lk', 'Six Years, One Green Jumper and 212 Times “It’s Not a Date”', '19:07'), ('in', 'I’m not reading that', '19:08'),
- ('q', ['In six years these two have said “it’s not a date” 212 times. [Nobody keeps saying that about something that isn’t one.]', 'He has asked “home safe?” 318 times, and answered her reply every time, whatever the hour.'], '19:09'),
- ('in', 'that’s just manners', '19:10'),
- ('q', ['On 2 November she wore a green jumper. He wrote: “that jumper is a problem”. [He has brought up the green jumper nine times since.]', 'She has told him four times she was wearing it. Each time he replied within a minute.'], '19:11'),
- ('in', 'it’s a good jumper', '19:12'), ('out', 'nine times josh', '19:12'),
- ('q', ['When she started seeing someone last spring, he went quiet for eleven days. His longest silence in six years.', '[He came back the day she wrote “well that’s over”. Within four minutes.]'], '19:14'),
- ('in', 'I was busy', '19:15'), ('out', 'for eleven days?', '19:15'),
- ('in', 'ok I’ve read it', '19:26'), ('in', 'all of it', '19:26'), ('out', 'and', '19:27'),
- ('in', 'film at mine friday?', '19:29'), ('out', 'is that a date', '19:29'), ('in', 'no', '19:30'), ('in', 'wear the green jumper though', '19:30')]
-add('BF', f'BF_{SETS["BF"]}_02_lange-chat', WA + OLCSS + 'body{overflow:visible}', wa_head('Josh', 'av_bf.jpg') + f'<div class="c">{chat_rows(LONG)}</div>', h=None, slices=7)
+# 02: Brandons Engelse lange chat beste vriend (EN 40)
+LONG = [('d', 'Today'), ('in', 'I stood outside the cinema for an hour', '22:40'), ('in', 'it’s fine', '22:41'), ('out', 'I nodded off after work. I’m so sorry', '08:55'),
+ ('in', 'no honestly it’s fine. I’ll leave you alone', '09:44'), ('out', 'don’t do that thing you do', '09:45'), ('in', 'what thing', '09:45'),
+ ('out', 'ok. I put our whole chat into Ollie last week and it’s got a name for it', '09:46'), ('in', 'what’s Ollie', '09:47'),
+ ('out', 'an AI. my cousin used it on her and her boyfriend. you give it the whole WhatsApp chat, all seven years, and it writes a report on the pair of you', '09:48'),
+ ('in', 'we’re not a pair', '09:48'), ('out', 'I know we’re not', '09:48'),
+ ('lk', 'Seven Years, One Plan B and the Couple Everyone Sees But Them', '09:49'),
+ ('q', ['He drops his own plans before she even asks, waits an hour outside and says “it’s fine”. Then he quietly keeps count of what it cost him.', 'On 19 November he said it himself: [“when everyone else is busy, I’m your trusty plan B.”]'], '09:50'),
+ ('in', 'I said that one time. I was annoyed', '09:53'), ('out', 'four times. it’s all in there', '09:53'), ('in', 'fine I’m reading it', '10:02'),
+ ('q', ['To her, a time is a rough idea. She sends [“ringing you in 10”] and vanishes into a family crisis or falls asleep on the sofa.', 'She assumes he will wait, because he always has.'], '10:06'),
+ ('out', 'ok fair', '10:07'), ('out', 'very fair actually', '10:07'),
+ ('q', ['When he needs her he never says it. He calls once, leaves nothing, and waits to see if she works it out.', 'In June she gave him the answer in capitals: [“JUST MESSAGE ME”.]'], '10:11'),
+ ('out', 'JUST MESSAGE ME', '10:12'), ('in', 'I know', '10:12'), ('in', 'are you on page 4 yet', '10:19'), ('out', 'yes', '10:19'),
+ ('q', ['Everyone you meet thinks you’re a couple. You both insist you’re like brother and sister.', 'My guess: that line keeps you both safe. [You can’t break up if you never get together.]'], '10:20'),
+ ('out', 'do you think it’s right', '10:31'), ('in', 'do you', '10:31'), ('out', 'I asked you first', '10:32'), ('in', 'I’ve got a call at 11', '10:36'), ('out', 'that’s not an answer', '10:36'),
+ ('in', 'the café at 6', '10:38'), ('out', 'ok', '10:38'), ('in', 'you’ll actually turn up', '10:39'), ('out', 'I’ll set two alarms', '10:39')]
+add('BF', f'BF_{SETS["BF"]}_02_lange-chat', WA + OLCSS + 'body{overflow:visible}', wa_head('Sam', 'av_sam.jpg') + f'<div class="c">{chat_rows(LONG)}</div>', h=None, slices=7)
 
-notes('BF', '03', '10 December 2026 at 00:42', 'things i found out when i let an ai read 6 years of texts with my guy best friend',
-    ['he’s sent “home safe?” 318 times', 'he’s had something to say about every guy i’ve mentioned. all 7. none of it nice', 'he’s called me “menace” 203 times',
-     'when i started seeing someone he went quiet for 11 days', 'the ai asked me: “which of you two is going to blink first?”'], 'we’re getting food on thursday. i’m not calling it a date')
+# 03: Brandons notitielijst guy friend (EN 199)
+notes('BF', '03', '11 December 2026 at 00:52', 'things i found out when i let an ai read 5 years of texts with my guy friend',
+    ['he texts “home safe?” every single time i go out', 'he’s had “a bad feeling” about every boyfriend i’ve had', 'he’s called me “trouble” 203 times',
+     'when i got a boyfriend he went silent for 11 days', 'the ai asked me: “so which of you is going to say it first?”'], 'turns out it’s me. i’m seeing him friday')
+# 04: Brandons tekstkaart (EN 192)
 gradient('BF', '04', 'radial-gradient(120% 90% at 85% 75%,#5ce1c6 0%,#2f8bff 48%,#5b3df0 100%)',
-    'update: i showed my<br>“just a friend” what<br>the AI wrote about<br>our 7,000 messages.', 'he’s been<br>“typing…” for<br>14 minutes.')
-threads('BF', '05', '8:52', 'ella.hartley', 'av_ella.jpg', 'best friends for 6 years. everyone asks if we’re together.<br>i asked ollie to read all of it and tell me what we are.<br>this is what came back 👇',
-    'What you two are', 'JUST FRIENDS', '(on paper)', ['You both say it to everyone.', 'Then he texts “home safe?” after every night out.', 'In six years he has not missed one.'], 'Friends don’t keep that kind of record.', (1204, 131, 88),
-    [('ella.hartley', 'av_ella.jpg', '3h', 'sent it to him. he replied “on paper??”', 203)])
-photocard('BF', '06', 'mood_bf.jpg', ['he says we’re just friends.', 'this is him at 11pm because I texted “ill”.'], 640, 'read 6 years of their WhatsApp',
-    'You wrote “ill” at 22:14. He wrote “on my way” at 22:15. [That is not how fast a friend replies.]', 'I went through all six years of his reply times. When it’s you, the average is under two minutes, and it has been since the first')
-twopanel('BF', '07', ('paneel_bf_a.jpg', 'HIM TO EVERYONE:<br>“WE’RE JUST FRIENDS.”'), ('paneel_bf_b.jpg', 'HIM TO ME:<br>“HOME SAFE?” 318 TIMES.'))
-hlchat('BF', '08', 'Meg 🫶', 'av_meg.jpg', '21:14', 'he says we’re just friends. so I had Ollie read the whole chat', 'OLLIE’S REPORT · PAGE 3',
-    'You asked if you’re imagining it. I counted instead.', 'You two have said “it’s not a date” 212 times. Nobody keeps saying that about something that isn’t one.', 'People don’t deny what nobody suspects.',
-    'babe. that’s not a friendship that’s a SLOW BURN', 'six years of slow 😭', ('21:08', '21:09', '21:11', '21:12'))
-search('BF', '09', '23:26', 'home safe', ['Open your chat with your best friend.', 'Search “home safe”.'], 'Josh',
-    [('06/12/26', 'home safe', '?'), ('29/11/26', 'home safe', ' menace?'), ('21/11/26', 'home safe', '? x'), ('14/11/26', 'home safe', '?', 'oi. ')], 'read 6 years of their WhatsApp',
-    '“Home safe?” once is a good friend. [318 times, awake for every answer, is something else.]')
-paper('BF', '10', 'papier-friendship-mot', 'FRIENDSHIP MOT', [('PARTIES', 'Ella & Josh'), ('FIRST REGISTERED', '2020'), ('MILEAGE', '6 years of WhatsApp, read in full'), ('TESTER', 'Ollie')],
-    'FAIL', 'not a friendship', 'Reasons for failure',
-    ['“It’s not a date” stated 212 times. Vehicle is clearly a date.', '“Home safe?” sent 318 times. Exceeds the limit for a friendship.', 'One party went silent for 11 days when the other started seeing someone.',
-     'Nickname “menace” issued 203 times. Not standard on a friendship.'], 'Dangerous defects: <span>none. One honest sentence overdue.</span>',
-    ('TESTER’S NOTE', 'This does not pass as a friendship. [It would pass first time as something else.] Retest after one honest conversation.  O.'))
+    'update: i showed him<br>what the AI said<br>about our 7,000<br>“just friends” messages.', 'he’s been typing<br>for 14 minutes now.')
+# 05: Brandons tekstkaart op rang 2 (EN 2)
+gradient('BF', '05', 'radial-gradient(120% 90% at 20% 80%,#ffd166 0%,#ff7a59 45%,#ff3d77 100%)',
+    'he says we’re “just<br>friends” so I had<br>an AI read all 7,000<br>messages for a<br>second opinion.', 'the AI said:<br>girl.')
+# 06: vorm van Brandons threads-post (EN 226); regels uit zijn notitielijst (EN 199) en zijn lange chat (EN 40)
+threads('BF', '06', '8:52', 'ella.hartley', 'av_ella.jpg', 'best friends for 5 years. everyone thinks we’re together.<br>i asked ollie to read all of it and tell me what we are.<br>this is what came back 👇',
+    'What you two are', 'A COUPLE', '(everyone else can see)', ['He texts “home safe?” every time you go out.', 'He’s had “a bad feeling” about every boyfriend.', 'When you got one, he went silent for 11 days.'],
+    'You can’t break up if you never get together.', (1204, 131, 88),
+    [('ella.hartley', 'av_ella.jpg', '3h', '“if you never get together” 💀 that one got me', 203)])
+# 07: vorm van Brandons chat met stroken en vervagende kaart (EN 32); bevinding: onze best verkopende (hints gegeven en gezien)
+photocard('BF', '07', 'mood_bf.jpg', ['he says we’re “just friends”.', 'so I had an AI read all 5 years.'], 640, 'read 5 years of their WhatsApp',
+    'He dropped 11 hints in five years. You caught 2. [The first one was in week two.]', 'The other nine are in your chat, with the date, and what he wrote straight after you missed each one. The one from')
+# 08: Brandons getekende carrousel beste vriend (EN 156), omgezet naar haar kant
+twopanel('BF', '08', ('paneel_bf_b.jpg', 'HE TEXTS ME AT 1AM<br>JUST TO TALK.'), ('paneel_bf_a.jpg', 'THEN HE ASKS WHAT<br>I THINK OF HIS DATE.'))
+# 09: vorm van Brandons zoek-ad (EN 173); zoekwoord uit zijn notitielijst (EN 199)
+search('BF', '09', '23:26', 'home safe', ['Open your chat with him.', 'Search “home safe”.'], 'Josh',
+    [('06/12/26', 'home safe', '?'), ('28/11/26', 'home safe', ' trouble?'), ('21/11/26', 'home safe', '? x'), ('14/11/26', 'home safe', '?', 'oi. ')], 'read 5 years of their WhatsApp',
+    '“Home safe?” after a big night is a good friend. [“Home safe?” every single time you go out is a man who waits up.]')
 
 # =====================================================================================
 # SET 4  UK SIT4 "geen label": acht maanden, hij wil er geen naam aan geven
-# Vaste cijfers: Chloe & Ryan, acht maanden, 5.902 berichten, "play it by ear" 31 keer, nooit een plan verder dan 4 dagen, "what are we" 3 keer
 # =====================================================================================
-report('SIT', '01', NIGHT, ('cover_sit.jpg', ['i had an AI read 8 months of', 'messages with my situationship']),
-    'Chloe & Ryan · eight months of messages', 'Eight Months of “Let’s Play It by Ear”',
-    ['Hi Chloe, it’s Ollie. I’ve read all 5,902 messages between you and Ryan. Eight months, starting with “you left your scarf at mine”.',
-     'You asked me what you two are. I’ll be honest with you. But first, look at what I found.'],
-    [('I.', 'What I read', ['A lot that’s lovely. “Morning trouble” most days. He asks how your interview went. He knows your sister’s name and how you take your coffee.',
-        'And every time you ask about anything further away than Friday, the same words come back: “let’s play it by ear”. 31 times in eight months.']),
-     ('II.', 'The text that stopped me', ['6 October, 9:14 pm:',
-        ('me', 'Chloe', 'my sister’s wedding is in June. would you come with me?'),
-        ('he', 'Ryan', 'ah june’s ages away. let’s play it by ear x'),
-        'Eleven minutes later he sent: “you about tonight?”. June was too far. Tonight was fine.']),
-     ('III.', 'What you two really are', ['Ryan isn’t confused, Chloe. [He makes plans up to four days ahead and not one day further. I checked all eight months.]',
-        'That isn’t a man who can’t decide. That’s a man who has decided this is the right amount.']),
-     ('IV.', 'What I’d do if I were you', ['Don’t ask “what are we”. You’ve asked three times. Each time he answered with a plan for that same night, and you let it go.',
-        '[Ask him one question with a date in it. If the answer is “play it by ear”, you have your label.]'])],
-    ('Ryan', 'av_sit.jpg', '22:31', '22:20', [('wow ok', '22:26'), ('31 times is mad', '22:27'), ('can I ring you', '22:30')]))
-
+# 01: Brandons rapportpagina situationship (EN 223)
+report('SIT', '01', NIGHT, ('cover_sit.jpg', ['i had an AI read 8 months of', 'messages with the guy i’m seeing']),
+    'Chloe & Ryan · eight months of messages', 'Eight Months of “Let’s See How the Week Goes”',
+    ['Hi Chloe, it’s Ollie. I’ve read all 5,902 messages between you and Ryan. Eight months, from his first “is it weird I’m still thinking about that curry” to Sunday night’s “let’s see how the week goes”.',
+     'You asked me one thing: is he actually into you, or are you just convenient? I’ll tell you. But first let me show you who makes the plans.'],
+    [('I.', 'What I read', ['A man who is great company at 11 at night and gone by morning. Good morning messages, a pet name, and plenty of “haha stop”.',
+        'And then there’s you, arranging things. The brewery. The gig. His sister’s birthday present. Nearly every plan started with you. He came to all of them. The only one he arranged himself was a Saturday in August, and you spent it helping him move flat.']),
+     ('II.', 'The text that stopped me', ['19 October, 10:52 pm:',
+        ('me', 'Chloe', 'I’m not asking for a label. I just want you to plan something with me without me having to ask.'),
+        'Twelve minutes later:',
+        ('he', 'Ryan', 'you know I’m into you babe. work’s mad at the minute, let’s see how the week goes'),
+        'I stopped reading for a minute there.']),
+     ('III.', 'What you two really are', ['Ryan isn’t lying. He does like you. [He likes you best when you’re doing all the work.]',
+        'Think of a road trip where you’re the only one who drives. The moment you ease off, the car stops, and he calls that “being busy”.']),
+     ('IV.', 'What I’d do if I were you', ['Don’t suggest anything this week. Leave the diary empty and see who fills it.',
+        '[You’re not asking for a lot. You’re asking to be picked without having to arrange it yourself.] Someone who wants you will manage to find a Saturday.'])],
+    ('Ryan', 'av_sit.jpg', '23:04', '22:58', [('chloe', '23:01'), ('you’re not just convenient. you’re my favourite person ❤️', '23:03')]))
+# 02: Brandons tekstkaart (EN 242)
 gradient('SIT', '02', 'radial-gradient(120% 90% at 15% 80%,#ffb347 0%,#ff5e8a 45%,#8a3ffc 100%)',
-    'my situationship said<br>“we don’t need a label”<br>so I gave an AI all<br>8 months of our<br>messages to find one.', 'the AI said:<br>Chloe. no.')
-hlchat('SIT', '03', 'Jess 💅', 'av_jess.jpg', '20:37', 'he says he’s “not ready for a label”. so I had Ollie read the whole chat', 'OLLIE’S REPORT · PAGE 3',
-    'You asked if he’s unsure about you. He isn’t.', 'He plans up to four days ahead, never five. For eight months. That’s not unsure. That’s settled in.', 'You’re where he comes to be comfortable.',
-    'hun. you’re not his girlfriend you’re his SOFA', 'eight months of being furniture 😭', ('20:31', '20:32', '20:34', '20:35'))
-search('SIT', '04', '22:58', 'play it by ear', ['Open your chat with your situationship.', 'Search “play it by ear”.'], 'Ryan',
-    [('06/10/26', 'play it by ear', ' x', 'june’s ages away. let’s '), ('19/09/26', 'play it by ear', '', 'dunno yet, '), ('30/08/26', 'play it by ear', ' yeah?', 'let’s '), ('11/08/26', 'play it by ear', '', 'we’ll ')],
-    'read 8 months of their WhatsApp', '“Play it by ear” about Saturday is a relaxed man. [“Play it by ear” about June is a man who isn’t coming.]')
-threads('SIT', '05', '7:44', 'chloe.dav', 'av_chloe.jpg', '8 months. no label. he says “why ruin a good thing”.<br>i asked ollie to read all of it and tell me what we are.<br>this is what came back 👇',
-    'What you two are', 'A COUPLE', '(he hasn’t been told)', ['“Morning trouble” most days.', 'He asks how your interview went.', 'He has never made a plan more than four days ahead.'],
-    'You’re in a relationship. He’s on a rolling contract.', (648, 77, 43),
-    [('chloe.dav', 'av_chloe.jpg', '3h', 'sent him this. he replied “lol”. so that’s the label', 119)])
+    'he’s 41. he “doesn’t<br>really do labels”.<br>he owns a label maker.<br><br>so I had an AI read<br>all eight months.', 'the AI said:<br>Chloe. no.')
+# 03: Brandons gemarkeerde zin in chat met vriendin (EN 145)
+hlchat('SIT', '03', 'Jess 💅', 'av_jess.jpg', '20:37', 'he’s cancelled again. so I had Ollie read the lot', 'OLLIE’S REPORT · PAGE 2',
+    'You keep asking what he’s confused about. I’ve read it twice.', 'Ryan isn’t confused about you. He’s comfortable. People who are confused lie awake.', 'Ryan sleeps fine.',
+    'hun you’re a RECLINER', 'I’m 34 and I’m furniture', ('20:31', '20:32', '20:34', '20:35'))
+# 04: Brandons zoek-ad (EN 173)
+search('SIT', '04', '22:41', 'see how it goes', ['Open your chat with him.', 'Search “see how it goes”.'], 'Ryan',
+    [('12/11/26', 'see how it goes', '', 'idk, '), ('30/10/26', 'see how it goes', '. mad busy rn', 'let’s '), ('14/06/26', 'see how it goes', ' after the stag do', 'we’ll '), ('08/02/26', 'see how it goes', ' after payday', 'let’s ')],
+    'read 2 years of their WhatsApp', '“See how it goes” about dinner is a tired man. [“See how it goes” about next year is a man who already knows how it goes.]')
+# 05: Brandons threads-post (EN 226)
+threads('SIT', '05', '9:07', 'chloe.dav', 'av_chloe.jpg', 'not together. texting every day for 8 months.<br>i asked ollie to read all of it and tell me what this is.<br>this is what came back 👇',
+    'What you two are', 'BOYFRIEND', '(on work experience)', ['He texts when his plane lands.', 'He knows your boss by name.', 'He does the full job. He just hasn’t got the title.'],
+    'Nobody gets taken on without asking.', (370, 41, 26),
+    [('chloe.dav', 'av_chloe.jpg', '2h', '“work experience” 💀 that one hurt', 74)])
+# 06: vorm van Brandons getekende carrousel; bevinding: onze best verkopende (hints gegeven en gezien)
 twopanel('SIT', '06', ('paneel_sit_b.jpg', 'I DROPPED 9 HINTS<br>ABOUT WHAT WE ARE.'), ('paneel_sit_a.jpg', 'HE CAUGHT 1.<br>HE REPLIED “HAHA”.'))
-photocard('SIT', '07', 'mood_sit.jpg', ['he said “let’s not put a label on it”.', 'so I had an AI read 8 months of us.'], 84, 'read 8 months of their WhatsApp',
-    'You’ve asked him what this is three times. Each time he answered with a plan for that same night. [He isn’t avoiding the question. That is his answer.]', 'I looked at every plan in the chat. The furthest ahead he has ever')
-headcard('SIT', '08', 'Eight months of “let’s play it by ear”.', 'read 8 months of their WhatsApp',
-    ['A probation period is six months. You’re on month eight.', '[No contract, no title, full hours. That’s not a talking stage. That’s an unpaid internship.]'])
-paper('SIT', '09', 'papier-situationship-mot', 'SITUATIONSHIP MOT', [('PARTIES', 'Chloe & Ryan'), ('FIRST REGISTERED', 'never'), ('MILEAGE', '8 months of WhatsApp, read in full'), ('TESTER', 'Ollie')],
-    'FAIL', 'no registration document', 'Reasons for failure',
-    ['“Play it by ear” used 31 times. Steering not connected to anything.', 'No plan found more than 4 days ahead in 8 months.', '“What are we” raised 3 times. Answered with a plan for that night, 3 times.',
-     '“Morning trouble” sent most days. Working well. That’s the confusing part.'], 'Dangerous defects: <span>one driver thinks this is a relationship.</span>',
-    ('TESTER’S NOTE', 'He isn’t undecided. [Eight months of four-day plans is a decision.] Ask one question with a date in it. Retest after.  O.'), var='.pp h1{font-size:60px}')
-add('SIT', f'SIT_{SETS["SIT"]}_10_cartoon', 'body{background:#f4f1ea}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}', f'<img src="{img("cartoon_sit.jpg")}">')
+# 07: Brandons chat met stroken en vervagende kaart (EN 32), hier op een foto
+photocard('SIT', '07', 'mood_sit.jpg', ['Eight months of “good morning”.', 'So I asked what we are.', 'He said: “haha why suddenly”.'], 84, 'read 8 months of their WhatsApp',
+    '“haha why suddenly” isn’t a no. [It’s a man looking after an arrangement that suits him very nicely.]', 'Which way he’ll go is in what he sent you over the next three days, and I’ve marked the two messages that')
+# 08: Brandons kop met oordeelkaart (NL 33)
+verdict('SIT', '08', 'Ollie read 2 years of messages between Chloe and Ryan.', 'He never said no. He never said yes either. [That’s an answer as well.]',
+    'What Ryan said when it was about the two of you', [('“yes”', 0), ('“no”', 0), ('“we’ll see”', 31)], 'You already knew.')
+# 09: Brandons cartoon (EN 136)
+add('SIT', f'SIT_{SETS["SIT"]}_09_cartoon', 'body{background:#f4f1ea}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}', f'<img src="{img("cartoon_sit3.jpg")}">')
 
 if __name__ == "__main__": asyncio.run(gen.main())
