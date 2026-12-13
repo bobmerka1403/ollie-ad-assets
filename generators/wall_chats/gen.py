@@ -22,7 +22,12 @@ LINKFOTO = 'data:image/jpeg;base64,' + base64.b64encode(open(os.path.join(DEST, 
 NAMEC = ['#e26a4a', '#3b8fd9', '#8a5bd6', '#2fa36b', '#d9478a', '#c2901b']
 AVC = ['#f2b8a0', '#a8c8f0', '#c9b6f2', '#a9dcc0', '#f3b3cf', '#ecd28a', '#b9d3c2', '#d6c1ae']
 
+PROF = os.path.join(DEST, 'profielfotos')   # <chatnummer>_<naam>.jpg; groepsfoto = <chatnummer>_groep.jpg
+CUR = {'nn': '', 'title': '', 'group': False}
 def avatar(name, av, d, i=0):
+    key = 'groep' if (CUR['group'] and name == CUR['title']) else ''.join(c for c in name.split(' ')[0].lower() if c.isalpha())
+    pf = os.path.join(PROF, f"{CUR['nn']}_{key}.jpg")
+    if os.path.exists(pf): return f'<img src="data:image/jpeg;base64,{base64.b64encode(open(pf, "rb").read()).decode()}" style="width:{d}px;height:{d}px;border-radius:50%;object-fit:cover;flex:none">'
     if av: return f'<img src="data:image/jpeg;base64,{base64.b64encode(open(os.path.join(FOTO, av), "rb").read()).decode()}" style="width:{d}px;height:{d}px;border-radius:50%;object-fit:cover;flex:none">'
     ini = ''.join(c for c in name if c.isalpha())[:1].upper()
     return f'<span style="width:{d}px;height:{d}px;border-radius:50%;background:{AVC[i % len(AVC)]};color:#3a342c;font-weight:700;font-size:{int(d*.42)}px;display:inline-flex;align-items:center;justify-content:center;flex:none">{ini}</span>'
@@ -50,7 +55,7 @@ def render(theme, title, sub, av, rows, clock='21:14', group=None):
 .lk .f{{padding:16px 22px 16px;color:{t['tx'] if im else ('#fff' if theme == 'wad' else t['tx'])}}}.lk .f b{{font-size:33px;line-height:1.22;display:block;margin-bottom:4px}}.lk .f span{{font-size:26px;opacity:.6}}
 .dl{{align-self:flex-end;font-size:23px;color:{t['tm']};margin:-6px 12px 0 0}}'''
     if im:
-        head = f'<div class="hd c"><span class="bk">‹</span>{avatar(title, av, 104) if not group else "".join(avatar(n, None, 74, i) for i, n in enumerate(group[:3]))}<b>{E(title)} ›</b><span class="ic">▢</span></div>'
+        head = f'<div class="hd c"><span class="bk">‹</span>{avatar(title, av, 104) if not group else "<div style=\"display:flex;gap:6px\">" + "".join(avatar(n, None, 78, i) for i, n in enumerate(group[:3])) + "</div>"}<b>{E(title)} ›</b><span class="ic">▢</span></div>'
     else:
         head = f'<div class="hd"><span class="bk">‹</span>{avatar(title, av, 92)}<div><b>{E(title)}</b><small>{E(sub)}</small></div><span class="ic">▢☏</span></div>'
     out = []
@@ -80,6 +85,7 @@ def render(theme, title, sub, av, rows, clock='21:14', group=None):
 C = []   # (bestandsnaam, html)
 def chat(nn, slug, theme, title, rows, sub='online', av=None, clock='21:14', group=None):
     if group and not theme.startswith('im'): sub = ', '.join(group) + ', You'
+    CUR.update(nn=nn, title=title, group=bool(group))
     C.append((f'chat_{nn}_{theme}_{slug}', render(theme, title, sub, av, rows, clock, group)))
 
 # ---------------- de 32 gesprekken ----------------
