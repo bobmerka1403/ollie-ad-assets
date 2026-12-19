@@ -1,0 +1,162 @@
+# DE 21-12 en NL 21-12 "SIT opvolgers (5)": vijf statics per land voor één persoon (situationship, "wat zijn wij?").
+# Opvolgers van de versleten winnaars, elk op een bewezen vorm:
+#  A brief "Ben jij het probleem?"        <- sit3_winners_nlde (uitleg/gen_apology_warning_lock.py: apology)
+#  B reddit-post "we zien wel"            <- sit3_winners_nlde (uitleg/genI_reddit.py: page)
+#  C WhatsApp-chat + rapportkaart liefste <- sit_nlde (de_mix/gen.py: wa), nieuwe naam, profielplaatje, regels en haak
+#  D compare-kaart rond de liefste-vondst <- sit_nlde compare (top10/out/c8.html)
+#  E warning-lijst met de liefste-vondst  <- sit_nlde warning (uitleg/gen_apology_warning_lock.py: warning)
+# Hersteld t.o.v. 17-12: overal acht maanden, verdeling 71/29, "Vote" in de Duitse post vertaald, natuurlijker Duits/Nederlands,
+# "Vorschau gratis" / "Gratis preview" vet in elke slotregel. Geen datums of weekdagen met datum in beeld.
+# Profielplaatjes zijn zelf getekende SVG-illustraties (geen foto, geen AI-beeld).
+# Draaien: python3 gen.py [map voor html]  (schrijft jpg's naar ../../2026-12-21-de-nl-sit-opvolgers)
+import html, os, sys, asyncio, io
+E = html.escape
+HERE = os.path.dirname(os.path.abspath(__file__)); GEN = os.path.dirname(HERE); REPO = os.path.dirname(GEN)
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'out')
+DEST = os.path.join(REPO, '2026-12-21-de-nl-sit-opvolgers')
+os.makedirs(OUT, exist_ok=True); os.makedirs(DEST, exist_ok=True)
+
+s = open(f'{GEN}/uitleg/genI_reddit.py').read()
+rd = {}; exec(s.split('\nV = [')[0].replace("OUT = '/home/claude/pools1124/I'", f"OUT = '{OUT}'") + '\ndef page' + s.split('\ndef page')[1].split('\njobs = []')[0], rd)
+src = open(f'{GEN}/uitleg/gen_apology_warning_lock.py').read().split('V = {}')[0]
+aw = {}; exec(src.replace("OUT = '/home/claude/batch1109/v2'", f"OUT = '{OUT}/_unused'"), aw)
+wsrc = open(f'{GEN}/de_mix/gen.py').read().split("\nADS = {")[0]
+w = {}; exec(wsrc.replace("OUT = '/home/claude/de_mix'", f"OUT = '{OUT}/_unused2'"), w)
+C8 = open(f'{GEN}/top10/out/c8.html').read()
+
+def compare(hd, lt, rt, qs, stats, foot):   # zelfde bouw als sit_nlde/gen.py
+    head = C8.split('<div class="hd">')[0]
+    q = ''.join(f'<div class="q">{E(x)}</div>' for x in qs)
+    st = ''.join(f'<div class="s"><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in stats)
+    h = head + f'''<div class="hd">{E(hd)}</div>
+<div class="cols"><div class="col l"><div class="ct">{E(lt)}</div>{q}</div>
+<div class="col r"><div class="ct">{E(rt)}</div>{st}</div></div>
+<div class="ft"><div class="wm"><i></i><span>What <b>Ollie</b> Thinks</span></div><span>{E(foot)}</span></div>'''
+    return h.replace('.s b{font-size:64px', '.s b{font-size:58px').replace('.s span{font-size:32px;line-height:1.24', '.s span{font-size:29px;line-height:1.22')
+
+def avatar(bg, hair, shirt, skin='#F1C9A5'):
+    """Getekend profielplaatje (vlakke illustratie): man van voren, geen gezichtstrekken van een bestaand persoon."""
+    top = f'<path d="M25 48 Q21 18 52 17 Q83 18 79 48 Q76 34 64 31 Q50 36 34 31 Q28 36 25 48 Z" fill="{hair}"/>'
+    return f'''<svg viewBox="0 0 104 104" width="104" height="104"><rect width="104" height="104" fill="{bg}"/>
+<path d="M8 104 Q10 78 36 74 L68 74 Q94 78 96 104 Z" fill="{shirt}"/>
+<rect x="43" y="60" width="18" height="20" rx="8" fill="{skin}"/><path d="M43 72 Q52 80 61 72 L61 76 Q52 86 43 76 Z" fill="#000" opacity=".08"/>
+<ellipse cx="52" cy="45" rx="23" ry="26" fill="{skin}"/>{top}
+<circle cx="43" cy="48" r="2.6" fill="#2B2B2B"/><circle cx="61" cy="48" r="2.6" fill="#2B2B2B"/>
+<path d="M44 58 Q52 65 60 58" fill="none" stroke="#2B2B2B" stroke-width="2.4" stroke-linecap="round"/></svg>'''
+
+T = '21:14', '21:20', '21:21', '21:23'
+L = {
+ 'DE': dict(
+  ap=("Wir schulden deiner Situationship eine offizielle Entschuldigung",
+      ["Du hast den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt. Acht Monate Nachrichten.",
+       "Ollie hat jede einzelne gelesen. Dann kam das Kapitel „Bist du das Problem?“"],
+      "Ollies ehrliche Antwort war nicht die, mit der du gerechnet hast. Vorschau gratis.", "Sorry (not sorry),"),
+  rd=("Ich hab 8 Monate „mal schauen, wo das hinführt“ auf einer Website namens whatolliethinks.com hochgeladen. Der Chat wusste längst, was wir sind.",
+      ["Was wir laut Chat sind: eine Situationship. Keiner von uns hat es je so genannt. Er hat 4-mal „wir“ geschrieben. Jedes Mal ging es um einen Urlaub, den er nie gebucht hat.",
+       "Wer mehr verliebt ist: 71 % ich, 29 % er.",
+       "Ollies wichtigste Erkenntnis: Im Juni hab ich aufgehört zu fragen, was wir sind. Er hat das als „für sie passt das so“ verstanden.",
+       "Dann stand da Wort für Wort die Nachricht, die ich ihm schicken soll. Ich hab sie abgeschickt. Am Freitag gehen wir essen."],
+      "Ich hatte keine Ahnung, dass das alles in unserem Chat steht. Vorschau gratis. Schau sie dir an, wenn du die Wahrheit wirklich wissen willst.",
+      "Dramatisiertes Beispiel. Dein Bericht basiert auf deinem eigenen Chat.", ('Abstimmen', 'Kommentieren', 'Teilen'), 'Vorschau gratis.'),
+  chat=('Jannik', avatar('#8FC1B5', '#5A3B26', '#2F3E55'), 'Nachricht',
+        '8 monate. was sind wir eigentlich? 🙃',
+        [('them', 'na, lebst du noch? 😄', T[0]), ('me', 'ollie hat unseren chat gelesen', T[1]),
+         ('card', 'Wann er am süßesten ist', 'Seine 10 süßesten Nachrichten kamen alle innerhalb von 24 Stunden, nachdem du auf Abstand gegangen bist.', 'Nähe gibt’s bei ihm erst, wenn du gehst.'),
+         ('me', '10 von 10. zufall oder?', T[2]), ('them', 'hm. ist mir nie aufgefallen', T[3])]),
+  cmp=('Er sagt „du fehlst mir“. Acht Monate Chat zeigen, wann.', 'WAS ER SAGT', 'WAS DER CHAT ZEIGT',
+       ['„du fehlst mir“', '„mal schauen, wo das hinführt“', '„wir müssen echt mal zusammen wegfahren“', '„du weißt doch, dass ich dich mag“'],
+       [('Alle 10', 'süßesten nachrichten kamen binnen 24 stunden, nachdem du auf abstand gegangen bist'),
+        ('23×', 'hat er „mal schauen“ geschrieben. wohin, hat er nie gesagt'),
+        ('4×', 'hat er „wir“ geschrieben. jedes mal ging es um einen trip, den er nie gebucht hat'),
+        ('0×', 'hat er von sich aus gefragt, was ihr seid')], 'Vorschau gratis · ⭐ 4,7 Sterne'),
+  wr=("WARNUNG", "Nebenwirkungen, wenn Ollie den Chat mit deiner Situationship liest:",
+      ["Endlich wissen, was ihr seid",
+       "Sehen, dass seine 10 süßesten Nachrichten alle innerhalb von 24 Stunden kamen, nachdem du auf Abstand gegangen bist",
+       "Nachts um 3 nicht mehr seine Nachrichten durchlesen", "Genau wissen, was du ihm jetzt schreibst"],
+      "Ollie liest jede Nachricht. „Mal schauen“ macht er nicht. Vorschau gratis.", 'Vorschau gratis.', 110)),
+ 'NL': dict(
+  ap=("We zijn je situationship een officieel excuus verschuldigd",
+      ["Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Acht maanden aan appjes.",
+       "Ollie las ze allemaal. En toen kwam het hoofdstuk “Ben jij het probleem?”"],
+      "Ollies eerlijke antwoord was niet wat je had verwacht. Gratis preview.", "Sorry (not sorry),"),
+  rd=("Ik heb 8 maanden “we zien wel waar het heen gaat” geüpload op een site die whatolliethinks.com heet. Blijkt dat onze chat allang wist wat we zijn.",
+      ["Wat we volgens de chat zijn: een situationship. Geen van ons tweeën heeft het ooit zo genoemd. Hij typte 4 keer “wij”. Alle vier de keren ging het over een vakantie die hij nooit heeft geboekt.",
+       "Wie er verliefder is: 71% ik, 29% hij.",
+       "Ollies belangrijkste ontdekking: in juni ben ik gestopt met vragen wat we zijn. Hij dacht daardoor: “zij vindt het wel prima zo”.",
+       "Daarna stond er woord voor woord het appje dat ik hem moest sturen. Dat heb ik gedaan. Vrijdag gaan we uit eten."],
+      "Ik had geen idee dat dit allemaal in onze chat stond. Gratis preview. Kijk zelf als je echt wilt weten hoe het zit.",
+      "Gedramatiseerd voorbeeld. Jouw rapport is gebaseerd op je eigen chat.", None, 'Gratis preview.'),
+  chat=('Thijs', avatar('#F2B872', '#D9B45A', '#3C6E57'), 'Bericht',
+        '8 maanden. wat zijn wij eigenlijk? 🙃',
+        [('them', 'hee leef je nog? 😄', T[0]), ('me', 'ollie heeft onze chat gelezen', T[1]),
+         ('card', 'Wanneer hij het liefst is', 'Zijn 10 liefste appjes kwamen allemaal binnen 24 uur nadat jij afstand nam.', 'Hij wordt pas lief als jij wegloopt.'),
+         ('me', '10 van de 10. toeval zeker?', T[2]), ('them', 'hm. nooit bij stilgestaan', T[3]), ('them', 'maar ik meen ze wel', T[3])]),
+  cmp=('Hij zegt “ik mis je”. Acht maanden chat laten zien wanneer.', 'WAT HIJ ZEGT', 'WAT DE CHAT LAAT ZIEN',
+       ['“ik mis je”', '“we zien wel waar het heen gaat”', '“we moeten echt een keer samen weg”', '“je weet toch dat ik je leuk vind”'],
+       [('Alle 10', 'liefste appjes kwamen binnen 24 uur nadat jij afstand nam'),
+        ('23×', 'typte hij “we zien wel”. waarheen zei hij nooit'),
+        ('4×', 'typte hij “wij”. elke keer over een tripje dat hij nooit boekte'),
+        ('0×', 'begon hij er zelf over wat jullie zijn')], 'Gratis preview · ⭐ 4,7 sterren'),
+  wr=("WAARSCHUWING", "Bijwerkingen als je Ollie de chat met je situationship laat lezen:",
+      ["Eindelijk weten wat jullie zijn",
+       "Zien dat zijn 10 liefste appjes allemaal kwamen binnen 24 uur nadat jij afstand nam",
+       "Niet meer om 3 uur ’s nachts zijn appjes teruglezen", "Precies weten wat je hem nu moet appen"],
+      "Ollie leest elk appje. Aan “we zien wel” doet hij niet. Gratis preview.", 'Gratis preview.', 74)),
+}
+
+def bold(h, phrase):
+    a = E(phrase); assert h.count(a) == 1, (phrase, h.count(a))
+    return h.replace(a, f'<b style="font-weight:700;color:#17181C;white-space:nowrap">{a}</b>')
+
+J = {}
+for cc, x in L.items():
+    J[f'SIT_apology_problem_{cc}'] = aw['apology'](*x['ap'], 1350)
+    t, ps, end, note, btn, fp = x['rd']
+    rd['END'] = end; rd['NOTE'] = note
+    h = rd['page'](t, ps)
+    if btn:
+        for a, b in zip(('Vote', 'Comment', 'Share'), btn):
+            assert h.count(f'>{a}<') == 1; h = h.replace(f'>{a}<', f'>{b}<')
+        h = h.replace('.f{display:flex;align-items:center;gap:40px;font-size:36px', '.f{display:flex;align-items:center;gap:26px;font-size:32px').replace('.ch{margin-left:auto;', '.ch{flex:none;margin-left:auto;')
+    J[f'SIT_reddit_letssee_{cc}'] = bold(h, fp)
+    name, av, ph, cap, rows = x['chat']
+    hh = w['wa'](name, '@@', rows, caption=cap)
+    assert hh.count('<div class="av">@@</div>') == 1 and hh.count('<div>Nachricht</div>') == 1
+    hh = hh.replace('<div class="av">@@</div>', f'<div class="av" style="overflow:hidden;background:none">{av}</div>').replace('<div>Nachricht</div>', f'<div>{ph}</div>')
+    J[f'SIT_chat_sweetest_v2_{cc}'] = hh
+    J[f'SIT_compare_sweetest_{cc}'] = compare(*x['cmp']).replace('”. Acht', '”.<br>Acht')
+    top, sub, items, note, fp, fs = x['wr']
+    wr = aw['warning'](top, sub, items, note, 1350).replace('.t{font-size:110px', f'.t{{font-size:{fs}px').replace('.n{margin-top:34px;font-size:26px', '.n{margin-top:34px;font-size:28px')
+    J[f'SIT_warning_sweetest_{cc}'] = bold(wr, fp)
+
+from playwright.async_api import async_playwright
+from PIL import Image
+async def main():
+    async with async_playwright() as pw:
+        b = await pw.chromium.launch()
+        p = await b.new_page(viewport=dict(width=1080, height=1350), device_scale_factor=1)
+        for k, hh in J.items():
+            f = f'{OUT}/{k}.html'; open(f, 'w').write(hh)
+            await p.goto('file://' + f); await p.evaluate('document.fonts.ready'); await p.wait_for_timeout(300)
+            ov = await p.evaluate("[document.documentElement.scrollHeight, document.documentElement.scrollWidth]")
+            if ov != [1350, 1080]: print('LET OP', k, 'scroll', ov)
+            if 'reddit' in k:
+                gap = await p.evaluate("document.querySelector('.f').getBoundingClientRect().top - document.querySelector('.n').getBoundingClientRect().bottom")
+                fw = await p.evaluate("document.querySelector('.ch').getBoundingClientRect().left - [...document.querySelectorAll('.f span')].pop().getBoundingClientRect().right")
+                print(k, 'ruimte boven de knoppen', round(gap), '| ruimte tussen Delen en chatknop', round(fw)); assert gap >= 30 and fw >= 30
+            if 'chat' in k:
+                gap = await p.evaluate("document.querySelector('.inp').getBoundingClientRect().top - document.querySelector('.th').lastElementChild.getBoundingClientRect().bottom")
+                print(k, 'ruimte boven invoerbalk', round(gap)); assert gap >= 24
+            if 'compare' in k:
+                bad = await p.evaluate("[...document.querySelectorAll('.col')].map(c=>c.scrollHeight-c.clientHeight)")
+                ft = await p.evaluate("document.querySelector('.ft').getBoundingClientRect().top - document.querySelector('.cols').getBoundingClientRect().bottom")
+                ln = await p.evaluate("[...document.querySelectorAll('.s span')].map(e=>Math.round(e.getBoundingClientRect().height/parseFloat(getComputedStyle(e).lineHeight)))")
+                print(k, 'overloop kolommen', bad, '| ruimte boven voetregel', round(ft), '| regels per vondst', ln); assert bad == [0, 0] and ft >= 10 and max(ln) <= 3
+            if 'warning' in k or 'apology' in k:
+                r = await p.evaluate("(()=>{const a=document.querySelector('.w').getBoundingClientRect();return [a.top,1350-a.bottom]})()")
+                print(k, 'marge boven/onder', [round(v) for v in r]); assert min(r) >= 60
+            png = await p.screenshot()
+            Image.open(io.BytesIO(png)).convert('RGB').save(f'{DEST}/{k}.jpg', quality=95, subsampling=0)
+        print('klaar', len(J))
+        await b.close()
+asyncio.run(main())
