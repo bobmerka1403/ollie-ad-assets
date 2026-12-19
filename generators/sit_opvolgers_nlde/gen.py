@@ -6,7 +6,7 @@
 #  D compare-kaart rond de liefste-vondst <- sit_nlde compare (top10/out/c8.html)
 #  E warning-lijst met de liefste-vondst  <- sit_nlde warning (uitleg/gen_apology_warning_lock.py: warning)
 # Hersteld t.o.v. 17-12: overal acht maanden, verdeling 71/29, "Vote" in de Duitse post vertaald, natuurlijker Duits/Nederlands,
-# "Vorschau gratis" / "Gratis preview" vet in elke slotregel. Geen datums of weekdagen met datum in beeld.
+# "Vorschau gratis" / "Gratis preview" vet in elke slotregel. Geen regel "gedramatiseerd voorbeeld" (op verzoek van de eigenaar verwijderd). Geen datums of weekdagen met datum in beeld.
 # Profielplaatjes zijn zelf getekende SVG-illustraties (geen foto, geen AI-beeld).
 # Draaien: python3 gen.py [map voor html]  (schrijft jpg's naar ../../2026-12-21-de-nl-sit-opvolgers)
 import html, os, sys, asyncio, io
@@ -114,6 +114,8 @@ for cc, x in L.items():
     t, ps, end, note, btn, fp = x['rd']
     rd['END'] = end; rd['NOTE'] = note
     h = rd['page'](t, ps)
+    # 19-12 laat: de eigenaar wil geen regel "gedramatiseerd voorbeeld" in beeld; het lege element blijft staan als ankerpunt voor de meting
+    a = f'<div class="n">{E(note)}</div>'; assert h.count(a) == 1; h = h.replace(a, '<div class="n"></div>')
     if btn:
         for a, b in zip(('Vote', 'Comment', 'Share'), btn):
             assert h.count(f'>{a}<') == 1; h = h.replace(f'>{a}<', f'>{b}<')
