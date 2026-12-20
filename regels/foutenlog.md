@@ -48,6 +48,12 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Hersteld (20-12 laat): UK-groepschat op pauze in de draft; candid-registerregel noemt SIT2_photo_train; chatcarousel-registerregel noemt de lichte UK-single 2026-11-18_mixed_en_situationship-typing (€21, 0 orders).
 16. Ik legde een nieuwe UK-testset voor zonder het aantal lopende testsets te tellen. Met UK 14-12 VIDEO, UK 05-12 SIT statics, de verhaalfilm 2 en de nieuwe set staan er in de UK 4 tegelijk aan. Dat is fout h opnieuw.
     - Regel: bij elke nieuwe set tel ik per land de ACTIVE sets in Ads Manager, en noem ik welke uit moet om op maximaal 3 te blijven.
+17. Ik liet de DE-groupchat (donker WhatsApp) staan omdat "het sjabloon in DE wel uitgave kreeg". Die uitgave kwam van sweetest, de enige DE-winnaar, en die slijt. Een look zo dicht bij een vermoeide winnaar is juist verboden (vraag 5, fout t). UK en DE behandelde ik dus inconsequent.
+    - Regel: uitgave van een winnaar met hetzelfde sjabloon is geen argument vóór die look, maar tegen: het is overlap met een slijtende winnaar. Dezelfde vraag stel ik in elk land op dezelfde manier.
+18. In de DE-ads gebruikten we "Bericht" voor het rapport, zonder de site te controleren. De DE-site zegt "Analyse".
+    - Regel: productwoorden per taal neem ik over van de site (whatolliethinks.com/de-de/, /nl-nl/) en niet uit oude generators.
+19. Ik stelde voor om DE 27-11 POOL helemaal op pauze te zetten, zonder erbij te zeggen dat daar sweetest in zit, de enige lopende DE-winnaar (totaal €382, 35 bestellingen, ROAS 1,5).
+    - Regel: bij elk voorstel om een set te pauzeren noem ik welke winnaars erin zitten en wat die opleveren.
 
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
