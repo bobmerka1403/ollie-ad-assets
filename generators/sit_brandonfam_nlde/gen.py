@@ -196,9 +196,9 @@ def chatcarousel(cc, x):
             inner = ''
         else:
             # doorlopende chat: het laatste bericht van de vorige kaart staat afgesneden bovenaan
-            inner = ''.join(row_html(r, x).replace('class="', 'class="prev ', 1) for r in x['cards'][i - 2][-3:])
-            lines.append(f'[bovenaan doorlopend van kaart {i - 1}, afgesneden: {row_text(x["cards"][i - 2][-1], x)}]' if i < n else
-                         f'[bovenaan doorlopend van kaart {i - 1}, deels afgesneden:] ' + ' / '.join(row_text(r, x) for r in x['cards'][i - 2][-3:]))
+            # (ook op kaart 7 alleen dat ene laatste bericht, nooit meerdere berichten herhaald)
+            inner = row_html(x['cards'][i - 2][-1], x).replace('class="', 'class="prev ', 1)
+            lines.append(f'[bovenaan doorlopend van kaart {i - 1}, afgesneden: {row_text(x["cards"][i - 2][-1], x)}]')
         inner += ''.join(row_html(r, x) for r in rows)
         lines += [row_text(r, x) for r in rows]
         body += f'<div class="c">{inner}</div>'
@@ -268,9 +268,10 @@ async def main():
                 free, lasttop, lim = await p.evaluate(CHECK_CC)
                 if nm.endswith('_7'):
                     # laatste bericht moet zichtbaar beginnen en onder de strook doorlopen (afgebroken)
-                    ft = await p.evaluate("Math.round(document.querySelector('.c').firstElementChild.getBoundingClientRect().top)")
-                    print(nm, 'laatste bericht begint op', lasttop, 'strook op', lim, 'over de rand', -free, 'bovenste bericht op', ft)
-                    assert free < 0 and lim - lasttop >= 120 and ft <= 0, 'kaart 7: afbreken of bovenrand klopt niet'
+                    # bovenaan precies één doorlopend bericht (van kaart 6), afgesneden door de bovenrand of met lege chatachtergrond erboven
+                    npv, ft, fb = await p.evaluate("(()=>{const c=document.querySelector('.c');const r=c.firstElementChild.getBoundingClientRect();return [c.querySelectorAll('.prev').length,Math.round(r.top),Math.round(r.bottom)]})()")
+                    print(nm, 'laatste bericht begint op', lasttop, 'strook op', lim, 'over de rand', -free, 'doorlopend bericht', npv, 'van', ft, 'tot', fb)
+                    assert free < 0 and lim - lasttop >= 120 and npv == 1 and fb > 0, 'kaart 7: afbreken of bovenrand klopt niet'
                 else:
                     print(nm, 'ruimte onder laatste bericht', free); assert 30 <= free <= 270, (nm, free)
             elif kind == 'mc':
