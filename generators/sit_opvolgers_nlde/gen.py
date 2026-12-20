@@ -174,7 +174,8 @@ RS_CONC = '„Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.“'
 RS_P = ['Sobald ich auf Abstand gehe, kommt plötzlich „muss die ganze Zeit an dich denken“.',
         'Bin ich wieder lieb und melde mich, kriege ich nur kurze, trockene Antworten.',
         'Ollie schreibt: ' + RS_FIND,
-        'Und dann: ' + RS_CONC]
+        'Und dann: ' + RS_CONC,
+        'Dann stand da Wort für Wort die Nachricht, die ich ihm schicken soll.']   # 20-12 ronde 6: rapportonderdeel 'The exact text to send [naam] next', zonder cijfers
 rd['END'] = 'Ich hatte keine Ahnung, dass das alles in unserem Chat steht. Vorschau gratis. Schau sie dir an, wenn du die Wahrheit wirklich wissen willst.'
 rd['NOTE'] = 'x'
 h = rd['page'](RS_T, RS_P)
@@ -182,6 +183,7 @@ assert h.count('<div class="n">x</div>') == 1; h = h.replace('<div class="n">x</
 for a, b in zip(('Vote', 'Comment', 'Share'), ('Abstimmen', 'Kommentieren', 'Teilen')):
     assert h.count(f'>{a}<') == 1; h = h.replace(f'>{a}<', f'>{b}<')
 h = h.replace('.f{display:flex;align-items:center;gap:40px;font-size:36px', '.f{display:flex;align-items:center;gap:26px;font-size:32px').replace('.ch{margin-left:auto;', '.ch{flex:none;margin-left:auto;')
+h = h.replace('flex-direction:column;gap:28px;font-size:33px', 'flex-direction:column;gap:23px;font-size:33px', 1)   # ronde 6: extra regel past alleen met iets kleinere alinea-afstand
 for ph in (RS_FIND, RS_CONC):   # vet zonder nowrap (lange zinnen moeten afbreken)
     a = E(ph); assert h.count(a) == 1; h = h.replace(a, f'<b style="font-weight:700;color:#17181C">{a}</b>')
 J['SIT_reddit_sweetest_DE'] = bold(h, 'Vorschau gratis.')
