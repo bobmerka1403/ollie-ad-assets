@@ -7,7 +7,7 @@ Schrijft een rapport naar stdout. Elke regel met FOUT moet opgelost zijn vóór 
 LET OP moet in het keuringsverslag beantwoord worden. Het script vervangt de onafhankelijke
 keurder niet: het doet alleen de mechanische vragen (zie claude/kringloop-regels.md, zelfkeuring).
 """
-import argparse, json, os, re, collections
+import argparse, json, os, re, collections, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROWS = json.load(open(os.path.join(HERE, 'ads_register.json')))
@@ -83,10 +83,26 @@ def main():
         # 5 vertaalde winnaar 1-op-1
         par = [r for r in ROWS if ad.get('parent') and r['ad_name'].startswith(ad['parent']) and r is not ad]
         for p in par[:1]:
+            tw = [r for r in ROWS if spent(r) and r.get('hook') and r['hook'] == p.get('hook')]
+            if len(tw) > 1:
+                s_, o_, ro_ = roas(tw)
+                tag = 'FOUT' if s_ >= 60 and ro_ < 1.0 else 'LET OP'
+                print(f"- {tag} parent {p['ad_name']} is dezelfde ad als {', '.join(r['ad_name'] for r in tw if r is not p)}; samen €{s_:.0f}, {o_} orders, ROAS {ro_:.2f}"
+                      + (' (winnaar volgens eigen regel vraagt €60+)' if s_ < 60 else '')); fout += tag == 'FOUT'; let += tag == 'LET OP'
             n1, n2 = nums(p.get('all_text_on_image')), nums(ad.get('all_text_on_image'))
             if n1 != n2:
                 print(f"- LET OP cijfers wijken af van parent {p['ad_name']}: parent {n1} / ad {n2} (bij een vertaalde winnaar = FOUT tenzij bewust)")
                 let += 1
+        # zelfde beeld als een eerdere ad (zelfde bestand-inhoud) = die geschiedenis telt mee
+        try:
+            h = hashlib.md5(open(os.path.join(HERE, '..', ad['image_path']), 'rb').read()).hexdigest()
+            for r in ROWS:
+                if r is ad or not spent(r) or not r.get('image_path'): continue
+                fp = os.path.join(HERE, '..', r['image_path'])
+                if os.path.isfile(fp) and hashlib.md5(open(fp, 'rb').read()).hexdigest() == h:
+                    print(f"- FOUT zelfde beeld als {r['ad_name']} ({r['country']}): €{r['spend']:.0f}, {r.get('shopify_orders')} orders, ROAS {r.get('shopify_roas')}"); fout += 1
+        except Exception:
+            pass
         # 7 mechanisch
         txt = ' '.join(str(ad.get(k) or '') for k in ('all_text_on_image', 'primary_text', 'headline', 'description')).lower()
         for v in VERBODEN:
