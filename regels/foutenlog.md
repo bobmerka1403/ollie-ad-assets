@@ -69,6 +69,8 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Waarom fout: ik nam een concurrent-format over (Brandon heeft die functie wel) zonder te checken of ons product kan wat het format belooft.
     - Regel: zelfkeuring-vraag 7 (kringloop-regels): nooit Ollie live laten antwoorden in een chat. Bij elk concurrent-format eerst nagaan of het een functie toont die Ollie niet heeft.
     - Hersteld: SIT_sweetest_askollie_DE op pauze (concept), vervangen door SIT_sweetest_redacted_DE (Brandon-familie H).
+24. In de nieuwe looks die van Brandon komen (kandide foto, chatcarrousel, toen/nu, geprint rapport) schreef ik de inhoud deels zelf, bijvoorbeeld het verhaal over "Maya in de auto" en de chatregels. Volgens Ivars regel (24 nov, 13 dec) moet de inhoud uit de winnende Brandon-ad komen, zo dicht mogelijk bij de originele woorden en betekenis. Ivar moest dit zelf vragen.
+    - Regel: per ad met een concurrent-look noem ik de bron-ad (library-ID). Elke regel is ofwel tekst van onze winnaar, ofwel tekst uit die bron-ad. Zelf verzonnen tekst mag niet, en de keurder controleert het regel voor regel.
 
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
