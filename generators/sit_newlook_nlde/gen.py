@@ -58,12 +58,14 @@ L = {
    foot='6.148 Nachrichten. Ollie hat jede gelesen.',
    k2=('Du wolltest wissen, was ihr seid', ['Hallo Lena, hier ist Ollie. Ich habe alle 6.148 Nachrichten zwischen dir und Jannik gelesen. Acht Monate.',
         'Du hast mich gefragt, was ihr eigentlich seid. Ich sag es dir ehrlich. Aber vorher zeig ich dir, was ich gefunden habe.']),
-   k3=('I.', 'Wann er am süßesten ist', ['Ich hab seine 10 süßesten Nachrichten rausgesucht. „du fehlst mir.“ „muss die ganze zeit an dich denken.“',
-        '[Alle zehn kamen innerhalb von 24 Stunden, nachdem du auf Abstand gegangen bist.]',
+   # 20-12 ronde 2: bevinding in de exacte woorden van de DE-winnaar, zijn conclusie op kaart 4; 4x wir, 71/29 en "Kapitel 6" eruit
+   # (hoofdstuk 6 in het rapport is "The exact text to send"; het onderdeel "What you are, according to the chat" bestaat wel)
+   k3=('I.', 'Wann er am süßesten ist', ['Ich hab nachgesehen, wann er am süßesten schreibt. „du fehlst mir.“ „muss die ganze Zeit an dich denken.“',
+        '[Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.]',
         'Keine einzige kam an einem normalen Tag, an dem du einfach da warst.']),
-   k4=('II.', 'Zwei Dinge, die du selbst nicht sehen konntest', ['In acht Monaten hat er 4-mal „wir“ geschrieben. Alle vier Male ging es um einen Urlaub, den er nie gebucht hat.',
-        'Und wer mehr verliebt ist: [71 % du, 29 % er.]', '29 ist nicht null. Was das heißt, steht in Kapitel 6.']),
-   k5=('Kapitel 6', 'Was ihr zwei wirklich seid', 'Lena liest es gerade. Dein Kapitel schreibt Ollie aus eurem Chat.', 'Vorschau gratis', '⭐ 4,7 Sterne')),
+   k4=('II.', 'Was das über ihn sagt', ['Ich hab mir angesehen, wann er sich meldet und wann nicht. Meine ehrliche Antwort:',
+        '[Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.]', 'Und was ihr laut eurem Chat seid? Das steht auf der nächsten Seite.']),
+   k5=('In deinem Bericht', 'Was ihr seid, laut eurem Chat', 'Lena liest es gerade. Deinen Bericht schreibt Ollie aus eurem Chat.', 'Vorschau gratis', '⭐ 4,7 Sterne')),
   sc=dict(
    strips=['er ist nur süß, wenn', 'ich auf abstand gehe 🙃'],
    rows=[('in', 'hey 🙂 alles gut bei dir? musste grad an dich denken', '22:47'),
@@ -75,10 +77,11 @@ L = {
          '22:54'),
    tap='Tippe auf „Mehr dazu“, um den Rest zu lesen', bottom='Vorschau gratis · ⭐ 4,7 Sterne', ph='Nachricht'),
   bl=dict(
-   k1=('Acht Monate, zehn süße Nachrichten und das Muster, das er selbst nie bemerkt hat', 'Swipe →'),
-   k2=('Manchmal ist er plötzlich so süß.', ['„du fehlst mir.“ „muss die ganze zeit an dich denken.“', 'Ollie hat die zehn süßesten aus acht Monaten rausgesucht. Und dann nachgesehen, wann sie kamen.']),
-   k3=('Alle zehn kamen, nachdem du auf Abstand gegangen bist.', ['Jede einzelne innerhalb von 24 Stunden.', 'Keine einzige an einem Tag, an dem du einfach da warst.']),
-   k4=('Und dann ist da noch „wir“.', ['4-mal in acht Monaten. Jedes Mal ging es um einen Urlaub, den er nie gebucht hat.', 'Wer mehr verliebt ist: 71 % du, 29 % er.']),
+   # 20-12 ronde 2: kaart 1 noemt de persoon (situationship), bevinding in de exacte woorden van de DE-winnaar, kaart 4 = zijn conclusie
+   k1=('Deine Situationship ist nur süß, wenn du auf Abstand gehst.', 'Wischen →'),
+   k2=('Manchmal ist er plötzlich so süß.', ['„du fehlst mir.“ „muss die ganze Zeit an dich denken.“', 'Ollie hat seine zehn süßesten Nachrichten aus acht Monaten rausgesucht. Und dann nachgesehen, wann sie kamen.']),
+   k3=('Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.', ['Keine einzige an einem Tag, an dem du einfach da warst.']),
+   k4=('Ollies Antwort:', ['Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.']),
    k5=('Was ihr seid, steht längst in eurem Chat.', 'Ollie liest ihn komplett und sagt es dir in Minuten.', 'Vorschau gratis', 'whatolliethinks.com · ⭐ 4,7 Sterne'))),
  'NL': dict(
   her='Sanne', him='Daan', av=avatar('#F2B872', '#D9B45A', '#3C6E57'), rep='Ollies rapport',
@@ -143,7 +146,8 @@ def reportcarousel(cc, x):
     t.append(('kaart 2', [f'{x["rep"]} 2/5', h2] + ps))
     for i, key in ((3, 'k3'), (4, 'k4')):
         num, h2, ps = r[key]
-        JOBS.append((f'{nm}_{i}', doc(RC, head(i) + f'<div class="w"><div class="num">{E(num)}</div><h2>{E(h2)}</h2><div class="r"></div>' + ''.join(f'<p>{HL(p)}</p>' for p in ps) + '</div>', 1080), 1080))
+        big = lambda p: ' style="font-size:46px;font-weight:600;line-height:1.3"' if (cc == 'DE' and key == 'k4' and p.startswith('[')) else ''
+        JOBS.append((f'{nm}_{i}', doc(RC, head(i) + f'<div class="w"><div class="num">{E(num)}</div><h2>{E(h2)}</h2><div class="r"></div>' + ''.join(f'<p{big(p)}>{HL(p)}</p>' for p in ps) + '</div>', 1080), 1080))
         t.append((f'kaart {i}', [f'{x["rep"]} {i}/5', num, h2] + [PLAIN(p) for p in ps]))
     num, h2, line, cta, stars = r['k5']
     JOBS.append((f'{nm}_5', doc(RC, head(5) + f'<div class="w"><div class="num">{E(num)}</div><h2>{E(h2)}</h2><div class="r"></div>'
@@ -204,7 +208,14 @@ def blackletter(cc, x):
     t.append(('kaart 1', [f'{x["rep"]} 1/5', h1, sw]))
     for i in (2, 3, 4):
         h1, ps = b[f'k{i}']
-        JOBS.append((f'{nm}_{i}', doc(BL, top(i) + f'<div class="w"><h1>{E(h1)}</h1>' + ''.join(f'<p>{E(p)}</p>' for p in ps) + '</div>', 1080), 1080))
+        if cc == 'DE' and i == 3:   # lange bevindingszin als kop: iets kleiner
+            body = f'<div class="w"><h1 style="font-size:70px">{E(h1)}</h1>' + ''.join(f'<p>{E(p)}</p>' for p in ps) + '</div>'
+        elif cc == 'DE' and i == 4:  # conclusie van de winnaar groot, met gele markering
+            body = (f'<div class="w"><p style="font-size:40px;font-weight:700;color:#9a9aa0;margin-bottom:22px">{E(h1)}</p>'
+                    + ''.join(f'<h1 style="font-size:84px;margin-bottom:0"><span style="background:#ffd84d;color:#0b0b0d;padding:0 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone">{E(p)}</span></h1>' for p in ps) + '</div>')
+        else:
+            body = f'<div class="w"><h1>{E(h1)}</h1>' + ''.join(f'<p>{E(p)}</p>' for p in ps) + '</div>'
+        JOBS.append((f'{nm}_{i}', doc(BL, top(i) + body, 1080), 1080))
         t.append((f'kaart {i}', [f'{x["rep"]} {i}/5', h1] + ps))
     h1, p, cta, small = b['k5']
     JOBS.append((f'{nm}_5', doc(BL, top(5) + f'<div class="w"><h1>{E(h1)}</h1><p>{E(p)}</p><div class="cta"><b>{E(cta)}</b><span>{E(small)}</span></div></div>', 1080), 1080))
@@ -217,7 +228,9 @@ for cc, x in L.items():
 async def main():
     async with async_playwright() as pw:
         br = await pw.chromium.launch()
+        ONLY = [x for x in os.environ.get('ONLY', '').split(',') if x]
         for nm, hh, h in JOBS:
+            if ONLY and not any(nm.startswith(o) for o in ONLY): continue
             p = await br.new_page(viewport=dict(width=1080, height=h), device_scale_factor=1)
             f = f'{OUT}/{nm}.html'; open(f, 'w').write(hh)
             await p.goto('file://' + f); await p.evaluate('document.fonts.ready'); await p.wait_for_timeout(250)

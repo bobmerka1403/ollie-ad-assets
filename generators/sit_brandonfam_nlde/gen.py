@@ -113,13 +113,14 @@ L = {
   ],
   strip=('Vorschau gratis', '⭐ 4,7 Sterne', 'whatolliethinks.com'),
   mc=dict(
-   head='MEINE SITUATIONSHIP IST NUR SÜSS, WENN ICH MICH ZURÜCKZIEHE',
-   steps=[('ich hab zwei tage nicht geantwortet 😶', [('in', 'hey du 🙂', '22:41'), ('in', 'hast du mich vergessen? musste grad an dich denken', '22:41'), ('in', 'vermiss dich irgendwie 🥺', '22:44')]),
-          ('dann war ich wieder ganz normal', [('out', 'haha sorry, war viel los. lust, samstag was zu machen?', '19:12'), ('in', 'mal schauen, sag dir noch bescheid', '21:47')]),
-          ('ich hab mich wieder zurückgezogen', [('in', 'alles gut bei dir?', '23:05'), ('in', 'du bist so still', '23:06'), ('in', 'muss die ganze zeit an dich denken 🙈', '23:31')]),
-          ('ich hab gesagt, dass ich ihn auch vermisse.\nund dann das 🙄', [('out', 'ich vermiss dich auch irgendwie', '23:40'), ('in', 'haha', '08:12'), ('in', 'stressige woche, meld mich', '08:13')])],
-   end='also hab ich unseren chat Ollie gegeben', rep='Ollies Bericht',
-   finding='Seine 10 süßesten Nachrichten kamen alle innerhalb von 24 Stunden, nachdem du dich zurückgezogen hast.',
+   # 20-12 ronde 2 (opvolger DE-winnaar 2026-11-27_SIT_DE_1_sweetest): exacte woorden van de winnaar ("auf Abstand gegangen"), zijn conclusie op de slotkaart; bijschriften met hoofdletters
+   head='MEINE SITUATIONSHIP IST NUR SÜSS, WENN ICH AUF ABSTAND GEHE',
+   steps=[('Ich hab zwei Tage nicht geantwortet 😶', [('in', 'hey du 🙂', '22:41'), ('in', 'hast du mich vergessen? musste grad an dich denken', '22:41'), ('in', 'vermiss dich irgendwie 🥺', '22:44')]),
+          ('Dann war ich wieder ganz normal', [('out', 'haha sorry, war viel los. lust, samstag was zu machen?', '19:12'), ('in', 'mal schauen, sag dir noch bescheid', '21:47')]),
+          ('Ich bin wieder auf Abstand gegangen', [('in', 'alles gut bei dir?', '23:05'), ('in', 'du bist so still', '23:06'), ('in', 'muss die ganze zeit an dich denken 🙈', '23:31')]),
+          ('Ich hab gesagt, dass ich ihn auch vermisse.\nUnd dann das 🙄', [('out', 'ich vermiss dich auch irgendwie', '23:40'), ('in', 'haha', '08:12'), ('in', 'stressige woche, meld mich', '08:13')])],
+   end='Also hab ich unseren Chat Ollie gegeben', rep='Ollies Bericht',
+   finding='Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.', concl='Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.',
    cta='Vorschau gratis', small='⭐ 4,7 Sterne\nwhatolliethinks.com')),
 }
 
@@ -226,6 +227,8 @@ MC = OLCSS + '''body{background:#fff;color:#111}
 .rc{background:#fbf8f2;border:2px solid #e6dfd3;border-radius:26px;padding:40px 44px 40px}
 .rc .tp{display:flex;align-items:center;gap:16px;font-size:30px;font-weight:700;margin-bottom:24px}
 .rc p{font-family:Gara,serif;font-weight:500;font-size:54px;line-height:1.14}
+.rc p.cl{font-family:Inter,sans-serif;font-weight:800;font-size:44px;line-height:1.2;margin-top:22px}
+.rc.c2 p{font-size:46px}.rc.c2 p.cl{font-size:42px}
 .rc mark{background:#ffd48a;color:#111;padding:0 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .ct{display:flex;align-items:center;justify-content:space-between;margin-top:36px;gap:20px}
 .ct b{background:#111;color:#fff;font-size:40px;font-weight:800;padding:20px 40px;border-radius:60px;white-space:nowrap}.ct span{font-size:30px;font-weight:600;text-align:right}'''
@@ -241,9 +244,9 @@ def memecover(cc, x):
     for i, (ln, rows) in enumerate(m['steps'], 2):
         JOBS.append((f'{nm}_{i}', doc(MC, f'<div class="w"><div class="ln">{nbsp_emoji(E(ln)).replace(chr(10), "<br>")}</div><div class="dk">{bubbles(rows)}</div></div>'), 'mc'))
         t.append((f'kaart {i}', [ln.replace(chr(10), ' ')] + [f'{"zij" if k == "out" else "hij"}: {tx} {tm}' for k, tx, tm in rows]))
-    JOBS.append((f'{nm}_6', doc(MC, f'<div class="w"><div class="ln">{E(m["end"])}</div><div class="rc"><div class="tp">{OL(52)}{E(m["rep"])}</div>'
-                 f'<p><mark>{E(m["finding"])}</mark></p><div class="ct"><b>{E(m["cta"])}</b><span>{E(m["small"]).replace(chr(10), "<br>")}</span></div></div></div>'), 'mc'))
-    t.append(('kaart 6', [m['end'], m['rep'], m['finding'], m['cta']] + m['small'].split('\n')))
+    JOBS.append((f'{nm}_6', doc(MC, f'<div class="w"><div class="ln">{E(m["end"])}</div><div class="rc{" c2" if m.get("concl") else ""}"><div class="tp">{OL(52)}{E(m["rep"])}</div>'
+                 f'<p><mark>{E(m["finding"])}</mark></p>' + (f'<p class="cl">{E(m["concl"])}</p>' if m.get('concl') else '') + f'<div class="ct"><b>{E(m["cta"])}</b><span>{E(m["small"]).replace(chr(10), "<br>")}</span></div></div></div>'), 'mc'))
+    t.append(('kaart 6', [m['end'], m['rep'], m['finding']] + ([m['concl']] if m.get('concl') else []) + [m['cta']] + m['small'].split('\n')))
     TEXT[nm] = t
 
 for cc, x in L.items():
@@ -260,7 +263,9 @@ CHECK_CC = """(()=>{const c=document.querySelector('.c');
 async def main():
     async with async_playwright() as pw:
         br = await pw.chromium.launch()
+        ONLY = [x for x in os.environ.get('ONLY', '').split(',') if x]
         for nm, hh, kind in JOBS:
+            if ONLY and not any(nm.startswith(o) for o in ONLY): continue
             p = await br.new_page(viewport=dict(width=1080, height=1080), device_scale_factor=1)
             f = f'{OUT}/{nm}.html'; open(f, 'w').write(hh)
             await p.goto('file://' + f); await p.evaluate('document.fonts.ready'); await p.wait_for_timeout(250)

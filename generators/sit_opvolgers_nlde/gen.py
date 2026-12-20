@@ -64,12 +64,13 @@ L = {
         [('them', 'na, lebst du noch? 😄', T[0]), ('me', 'ollie hat unseren chat gelesen', T[1]),
          ('card', 'Wann er am süßesten ist', 'Seine 10 süßesten Nachrichten kamen alle innerhalb von 24 Stunden, nachdem du auf Abstand gegangen bist.', 'Nähe gibt’s bei ihm erst, wenn du gehst.'),
          ('me', '10 von 10. zufall oder?', T[2]), ('them', 'hm. ist mir nie aufgefallen', T[3])]),
+  # 20-12 ronde 2 (opvolger van 2026-11-27_SIT_DE_1_sweetest): rechterkolom alleen de bewezen bevinding in de exacte woorden
+  # van de winnaar plus zijn conclusie; onbewezen bijbevindingen (23x mal schauen, 4x wir, 0x gefragt) eruit; linkerkolom
+  # alleen zijn lieve berichten; Duitse zelfstandige naamwoorden met hoofdletter.
   cmp=('Er sagt „du fehlst mir“. Acht Monate Chat zeigen, wann.', 'WAS ER SAGT', 'WAS DER CHAT ZEIGT',
-       ['„du fehlst mir“', '„mal schauen, wo das hinführt“', '„wir müssen echt mal zusammen wegfahren“', '„du weißt doch, dass ich dich mag“'],
-       [('Alle 10', 'süßesten nachrichten kamen binnen 24 stunden, nachdem du auf abstand gegangen bist'),
-        ('23×', 'hat er „mal schauen“ geschrieben. wohin, hat er nie gesagt'),
-        ('4×', 'hat er „wir“ geschrieben. jedes mal ging es um einen trip, den er nie gebucht hat'),
-        ('0×', 'hat er von sich aus gefragt, was ihr seid')], 'Vorschau gratis · ⭐ 4,7 Sterne'),
+       ['„du fehlst mir“', '„muss die ganze Zeit an dich denken“', '„hast du mich vergessen?“', '„du weißt doch, dass ich dich mag“'],
+       [('10 von 10', 'Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.'),
+        ('Ollies Antwort', 'Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.')], 'Vorschau gratis · ⭐ 4,7 Sterne'),
   wr=("WARNUNG", "Nebenwirkungen, wenn Ollie den Chat mit deiner Situationship liest:",
       ["Endlich wissen, was ihr seid",
        "Sehen, dass seine 10 süßesten Nachrichten alle innerhalb von 24 Stunden kamen, nachdem du auf Abstand gegangen bist",
@@ -127,7 +128,14 @@ for cc, x in L.items():
     assert hh.count('<div class="av">@@</div>') == 1 and hh.count('<div>Nachricht</div>') == 1
     hh = hh.replace('<div class="av">@@</div>', f'<div class="av" style="overflow:hidden;background:none">{av}</div>').replace('<div>Nachricht</div>', f'<div>{ph}</div>')
     J[f'SIT_chat_sweetest_v2_{cc}'] = hh
-    J[f'SIT_compare_sweetest_{cc}'] = compare(*x['cmp']).replace('”. Acht', '”.<br>Acht')
+    cm = compare(*x['cmp']).replace('”. Acht', '”.<br>Acht')
+    if cc == 'DE':
+        cm = cm.replace('.s span{font-size:29px;line-height:1.22', '.s span{font-size:37px;line-height:1.3')
+        cm = cm.replace('.s b{font-size:58px', '.s b{font-size:62px')
+        a = E('Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.'); assert cm.count(a) == 1
+        cm = cm.replace(a, f'<mark style="background:#ffd84d;color:#111;padding:2px 6px;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone">{a}</mark>')
+        cm = cm.replace('<b>Ollies Antwort</b>', '<b style="font-size:40px;letter-spacing:.01em">Ollies Antwort</b>')
+    J[f'SIT_compare_sweetest_{cc}'] = cm
     top, sub, items, note, fp, fs = x['wr']
     wr = aw['warning'](top, sub, items, note, 1350).replace('.t{font-size:110px', f'.t{{font-size:{fs}px').replace('.n{margin-top:34px;font-size:26px', '.n{margin-top:34px;font-size:28px')
     J[f'SIT_warning_sweetest_{cc}'] = bold(wr, fp)
@@ -138,7 +146,9 @@ async def main():
     async with async_playwright() as pw:
         b = await pw.chromium.launch()
         p = await b.new_page(viewport=dict(width=1080, height=1350), device_scale_factor=1)
+        ONLY = [x for x in os.environ.get('ONLY', '').split(',') if x]
         for k, hh in J.items():
+            if ONLY and k not in ONLY: continue
             f = f'{OUT}/{k}.html'; open(f, 'w').write(hh)
             await p.goto('file://' + f); await p.evaluate('document.fonts.ready'); await p.wait_for_timeout(300)
             ov = await p.evaluate("[document.documentElement.scrollHeight, document.documentElement.scrollWidth]")
@@ -154,7 +164,7 @@ async def main():
                 bad = await p.evaluate("[...document.querySelectorAll('.col')].map(c=>c.scrollHeight-c.clientHeight)")
                 ft = await p.evaluate("document.querySelector('.ft').getBoundingClientRect().top - document.querySelector('.cols').getBoundingClientRect().bottom")
                 ln = await p.evaluate("[...document.querySelectorAll('.s span')].map(e=>Math.round(e.getBoundingClientRect().height/parseFloat(getComputedStyle(e).lineHeight)))")
-                print(k, 'overloop kolommen', bad, '| ruimte boven voetregel', round(ft), '| regels per vondst', ln); assert bad == [0, 0] and ft >= 10 and max(ln) <= 3
+                print(k, 'overloop kolommen', bad, '| ruimte boven voetregel', round(ft), '| regels per vondst', ln); assert bad == [0, 0] and ft >= 10 and max(ln) <= (6 if k.endswith('_DE') else 3)
             if 'warning' in k or 'apology' in k:
                 r = await p.evaluate("(()=>{const a=document.querySelector('.w').getBoundingClientRect();return [a.top,1350-a.bottom]})()")
                 print(k, 'marge boven/onder', [round(v) for v in r]); assert min(r) >= 60
