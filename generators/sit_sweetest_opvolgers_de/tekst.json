@@ -1,40 +1,49 @@
 {
  "SIT_sweetest_thennow_DE": {
-  "hook": "Meine Situationship in zwei Bildern:",
+  "hook": "Mein Schweigen ist sein „guten Morgen ❤️“.",
   "cards": [
    [
     "beeld",
     [
-     "Meine Situationship in zwei Bildern: [kop, gele markering]",
+     "Mein Schweigen ist sein „guten Morgen ❤️“. [kop, gele markering]",
      "[AI-illustratie, vlakke pastel-cartoon, twee panelen naast elkaar: links blauw, zij alleen op de bank met telefoon; rechts roze, zij lacht met vriendinnen in een café, telefoon op tafel met zwevende hartjes]",
-     "Wenn ich mich melde [label links]",
-     "24 Stunden, nachdem ich auf Abstand gehe [label rechts]",
-     "ok [bubbel links, van hem]",
-     "denk grad nur an dich ❤️ [bubbel rechts, van hem]",
-     "[witte kaart, Ollie-logo] OLLIES ANALYSE",
+     "SIE, 21:04: „Telefonieren wir später?“ [label links]",
+     "SIE: antwortet nicht. [label rechts]",
+     "Grad viel los. Morgen? [bubbel links, van hem]",
+     "07:52  guten Morgen ❤️ [bubbel rechts, van hem]",
+     "[witte kaart, Ollie-logo] so schreibt Ollie.",
      "Seine süßesten Nachrichten [schreef]",
      "Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.",
      "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren. [gele markering]",
+     "Ollie ist eine KI, die euren ganzen Chat liest. Jede Nachricht.",
      "Die Vorschau ist gratis · ⭐ 4,7 Sterne"
     ]
    ]
   ]
  },
  "SIT_sweetest_printed_DE": {
-  "hook": "er hat 30 mal gesmasht aber wir sind immer noch nur ne situationship 💀",
+  "hook": "Eine KI namens Ollie hat unseren ganzen Chat gelesen. Wir sind durch die HU gefallen.",
   "cards": [
    [
     "beeld",
     [
-     "ER HAT 30 MAL GESMASHT ABER WIR SIND IMMER NOCH NUR NE SITUATIONSHIP 💀 [zwarte kopbalk, Anton, \"situationship\" geel]",
-     "[AI-foto van bovenaf: geprinte pagina op grijsblauw linnen dekbed, gele markeerstift, telefoon]",
-     "[op de pagina, Ollie-logo] OLLIES ANALYSE · DU & DEINE SITUATIONSHIP",
-     "Seine süßesten Nachrichten [schreef]",
-     "Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.",
-     "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren. [geel gemarkeerd met stift]",
-     "[vervaagde regels, onleesbaar]",
-     "alle 10?! [blauw handschrift met pijl]",
-     "Die Vorschau ist gratis · ⭐ 4,7 Sterne [gele pil]"
+     "[AI-foto van bovenaf: geprint formulier op grijsblauw linnen dekbed, gele markeerstift, telefoon]",
+     "PRÜFBERICHT",
+     "HAUPTUNTERSUCHUNG",
+     "BEZIEHUNG Du & Leon (Situationship)",
+     "ERSTZULASSUNG 05/2026",
+     "PRÜFER Ollie",
+     "KILOMETERSTAND euer ganzer WhatsApp-Chat, vollständig gelesen",
+     "☐ ohne Mängel",
+     "☐ geringe Mängel",
+     "☒ erhebliche Mängel",
+     "☐ verkehrsunsicher",
+     "Festgestellte Mängel:",
+     "1. Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist. (EM)",
+     "Prüfplakette: nicht zugeteilt. Nachprüfung innerhalb eines Monats.",
+     "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren. O. [blauw handschrift, geel gemarkeerd]",
+     "Eine KI namens Ollie hat unseren ganzen Chat gelesen. Wir sind durch die HU gefallen. [gele post-it, blauw handschrift]",
+     "Die Vorschau ist gratis · ⭐ 4,7 Sterne [witte pil]"
     ]
    ]
   ]
@@ -45,7 +54,7 @@
    [
     "beeld",
     [
-     "[AI-foto, geen tekst: jonge vrouw op een vensterbank in een zonnige Altbau-keuken, kijkt glimlachend op haar telefoon, koffiemok, plant]"
+     "[AI-foto, geen tekst: jonge vrouw in mosterdgele jas bij het raam van een tram, ochtendzon, telefoon op haar knie, kijkt naar buiten]"
     ]
    ]
   ]
@@ -104,31 +113,6 @@
      "Die Vorschau ist gratis [blauwe knop]",
      "⭐ 4,7 Sterne",
      "whatolliethinks.com"
-    ]
-   ]
-  ]
- },
- "SIT_sweetest_redacted_DE": {
-  "hook": "ich hab gestern einfach mal nicht geantwortet / und dann kam das hier von meiner situationship 💀",
-  "cards": [
-   [
-    "beeld",
-    [
-     "[lichte chat, koel leisteenblauw behang, kop: \"L\", Leon, online]",
-     "ich hab gestern einfach mal nicht geantwortet [zwarte strook, wit]",
-     "und dann kam das hier von meiner situationship 💀 [zwarte strook, wit]",
-     "Heute",
-     "[bericht van hem, zwart weggelakt] 07:52",
-     "[bericht van hem, zwart weggelakt] 08:30",
-     "[bericht van hem, zwart weggelakt] 09:14",
-     "[bericht van hem, zwart weggelakt] 12:40",
-     "[bericht van hem, zwart weggelakt] 13:05",
-     "[witte kaart die naar onder vervaagt, Ollie-logo] OLLIES ANALYSE",
-     "Seine süßesten Nachrichten [schreef]",
-     "Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.",
-     "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren. [gele markering]",
-     "[grijze regels, vervaagd]",
-     "Ollies Analyse · Vorschau gratis · ⭐ 4,7 Sterne"
     ]
    ]
   ]

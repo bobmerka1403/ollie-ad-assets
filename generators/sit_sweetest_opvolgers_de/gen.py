@@ -64,65 +64,75 @@ def thennow():
            ".hk{position:absolute;left:60px;right:60px;top:52px;font-size:52px;font-weight:800;line-height:1.12;color:#1d1a17;letter-spacing:-.5px}"
            ".hk span{background:linear-gradient(transparent 58%,#ffd75e 58%)}"
            f".pn{{position:absolute;left:30px;top:200px;width:1020px;height:747px;border-radius:6px;background:url({img('panels_raw.png', crop=(35, 36, 1117, 828))}) center/1020px 747px no-repeat}}"
-           ".lab{position:absolute;top:224px;width:440px;text-align:center;font-size:29px;font-weight:800;color:#fff;padding:10px 14px;border-radius:16px;line-height:1.15}"
+           ".lab{position:absolute;top:224px;width:440px;text-align:center;font-size:27px;font-weight:800;color:#fff;padding:10px 14px;border-radius:16px;line-height:1.15}"
            ".l1{left:62px;background:#4f6d8f}.l2{left:578px;background:#d9566b}"
            ".bb{position:absolute;font-size:30px;font-weight:600;padding:14px 22px;border-radius:24px;box-shadow:0 4px 12px rgba(0,0,0,.18);white-space:nowrap}"
-           ".b1{left:110px;top:800px;background:#fff;color:#333}.b2{left:604px;top:800px;background:#fff;color:#c2334b}"
-           ".card{position:absolute;left:60px;right:60px;top:986px;background:#fff;border-radius:28px;box-shadow:0 10px 28px rgba(80,50,20,.14);padding:28px 36px 30px}"
+           ".b1{left:84px;top:800px;background:#fff;color:#333}.b2{left:604px;top:800px;background:#fff;color:#c2334b}"
+           ".card{position:absolute;left:60px;right:60px;top:972px;background:#fff;border-radius:28px;box-shadow:0 10px 28px rgba(80,50,20,.14);padding:28px 36px 30px}"
            ".rh{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:700;letter-spacing:1.6px;color:#7d7266}"
            ".ti{margin-top:12px;font-family:Gara;font-size:42px;line-height:1.05;color:#141210}"
            ".fi{margin-top:8px;font-size:26px;line-height:1.32;color:#2b2723}"
            ".co{margin-top:10px;font-size:26px;font-weight:700;line-height:1.32;color:#141210}.co span{background:#ffe27a;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 4px}"
-           ".ft{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:24px;font-weight:600;color:#5d554c}")
-    hook = 'Meine Situationship in zwei Bildern:'
-    l1, l2 = 'Wenn ich mich melde', '24 Stunden, nachdem ich auf Abstand gehe'
-    b1, b2 = 'ok', 'denk grad nur an dich ❤️'
+           ".ft{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:22px;font-weight:600;line-height:1.35;color:#5d554c}")
+    FT1 = 'Ollie ist eine KI, die euren ganzen Chat liest. Jede Nachricht.'
+    # Inhoud naar Brandon DE 2345160732975484 (G, sinds 15-11): hook "Mein „gute Nacht“ ist sein „guten Morgen“."; captions "SIE: „Telefonieren wir später?“",
+    # zijn antwoord "Grad viel los. Morgen?"; kaart 8 "so schreibt brandon."; kaart 9 "brandon ist eine KI, die euren ganzen chat liest. jede nachricht".
+    # Aangepast voor onze bevinding: "gute Nacht" -> "Schweigen"; rechter caption "SIE: antwortet nicht."; zijn "guten Morgen ❤️" na haar stilte.
+    hook = 'Mein Schweigen ist sein „guten Morgen ❤️“.'
+    l1, l2 = 'SIE, 21:04: „Telefonieren wir später?“', 'SIE: antwortet nicht.'
+    b1, b2 = 'Grad viel los. Morgen?', '07:52  guten Morgen ❤️'
     body = (f'<div class="hk"><span>{E(hook)}</span></div><div class="pn"></div>'
             f'<div class="lab l1">{E(l1)}</div><div class="lab l2">{E(l2)}</div>'
             f'<div class="bb b1">{E(b1)}</div><div class="bb b2">{E(b2)}</div>'
-            f'<div class="card"><div class="rh">{OL(38)}OLLIES ANALYSE</div><div class="ti">{E(TITLE)}</div>'
-            f'<div class="fi">{E(FIND)}</div><div class="co"><span>{E(CONC)}</span></div></div><div class="ft">{E(CTA)}</div>')
+            f'<div class="card"><div class="rh">{OL(38)}so schreibt Ollie.</div><div class="ti">{E(TITLE)}</div>'
+            f'<div class="fi">{E(FIND)}</div><div class="co"><span>{E(CONC)}</span></div></div><div class="ft">{E(FT1)}<br>{E(CTA)}</div>')
     nm = 'SIT_sweetest_thennow_DE'; JOBS.append((nm, doc(css, body)))
     TEXT[nm] = dict(hook=hook, cards=[('beeld', [f'{hook} [kop, gele markering]',
         '[AI-illustratie, vlakke pastel-cartoon, twee panelen naast elkaar: links blauw, zij alleen op de bank met telefoon; rechts roze, zij lacht met vriendinnen in een café, telefoon op tafel met zwevende hartjes]',
         f'{l1} [label links]', f'{l2} [label rechts]', f'{b1} [bubbel links, van hem]', f'{b2} [bubbel rechts, van hem]',
-        '[witte kaart, Ollie-logo] OLLIES ANALYSE', f'{TITLE} [schreef]', FIND, f'{CONC} [gele markering]', CTA])])
+        '[witte kaart, Ollie-logo] so schreibt Ollie.', f'{TITLE} [schreef]', FIND, f'{CONC} [gele markering]', FT1, CTA])])
 
-# 2 printed: geprinte Analyse op dekbed, gele markeerstift, zwarte kopbalk
+# 2 printed: Prüfbericht. Inhoud naar Brandon DE 1661594395375784 (Q "Prüfbericht", sinds 16-11; weinig weergaven): formulier
+# "PRÜFBERICHT / HAUPTUNTERSUCHUNG", vakjes Beziehung/Erstzulassung/Prüfer/Kilometerstand, keuzevakjes, "Festgestellte Mängel",
+# "Prüfplakette: nicht zugeteilt. Nachprüfung innerhalb eines Monats.", blauw handschrift met geel, post-it "Eine KI namens Brandon hat
+# 10 Jahre WhatsApp von uns gelesen. Wir sind durch die HU gefallen." Aangepast: Brandon -> Ollie, Sandra & Thomas -> du & Leon (Situationship),
+# één Mangel = onze bevinding (geen bijbevindingen; "Hinweis: Humor" weggelaten), handschrift = onze conclusie.
 def printed():
-    # papier in de foto (1080x1351): x 278-822, y 272-1084
     css = (OLCSS + f".bg{{position:absolute;inset:0;background:url({img('paper_raw.png', (1080, 1351))}) center/1080px 1351px no-repeat}}"
-           ".pg{position:absolute;left:278px;top:272px;width:544px;height:812px;padding:150px 40px 0 42px;mix-blend-mode:multiply;filter:blur(.3px);color:#1f1d1b}"
-           ".hd{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;letter-spacing:1.3px;color:#3a3630}"
-           ".ti{margin-top:28px;font-family:Gara;font-size:52px;line-height:1.05;color:#141210}"
-           ".fi{margin-top:18px;font-size:24px;line-height:1.4;color:#2e2a26}"
-           ".co{margin-top:16px;font-size:25px;font-weight:700;line-height:1.5;color:#141210}"
-           ".co span{background:linear-gradient(100deg,rgba(255,236,0,.0) 0,rgba(255,236,0,.85) 1.5%,rgba(255,232,0,.75) 60%,rgba(255,236,0,.88) 98%,rgba(255,236,0,0) 100%);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:2px 3px}"
-           ".ln{height:13px;border-radius:7px;background:#9d958c;margin-top:15px;filter:blur(5px);opacity:.75}"
-           ".note{position:absolute;font-family:Caveat;font-size:46px;color:#1f4fb4;line-height:1;transform:rotate(-6deg);mix-blend-mode:multiply;white-space:nowrap}"
-           ".box{position:absolute;left:56px;right:56px;top:46px;background:#111;color:#fff;font-family:Anton;font-size:50px;line-height:1.18;text-align:center;padding:20px 26px 16px;border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.35);text-transform:uppercase}"
-           ".box em{font-style:normal;color:#ffe600}"
+           ".pg{position:absolute;left:278px;top:272px;width:544px;height:812px;padding:34px 30px 0 32px;mix-blend-mode:multiply;filter:blur(.25px);color:#161514}"
+           ".h1{font-size:44px;font-weight:800;letter-spacing:.5px;line-height:1}.h2{margin-top:4px;font-size:15px;font-weight:700;letter-spacing:2.2px}"
+           ".gr{margin-top:16px;border:2px solid #222;display:grid;grid-template-columns:1fr 1fr}.gr div{border:1px solid #222;padding:5px 8px 6px}"
+           ".gr .w{grid-column:1/3}.gr b{display:block;font-size:10.5px;letter-spacing:1px}.gr span{font-family:'Courier New',monospace;font-size:15px;font-weight:700}"
+           ".ck{margin-top:12px;border:2px solid #222;display:grid;grid-template-columns:1fr 1fr}.ck div{border:1px solid #222;padding:6px 8px;font-size:14px;font-weight:600}"
+           ".mh{margin-top:14px;font-size:15px;font-weight:700;border-bottom:1.5px solid #222;padding-bottom:3px}"
+           ".ml{margin-top:8px;font-size:15px;line-height:1.35;display:flex;gap:8px}.ml b{flex:none}"
+           ".pp{margin-top:10px;font-size:14px;line-height:1.35}"
+           ".hw{margin-top:12px;font-family:Caveat;font-size:31px;line-height:1.15;color:#1f3fa8}.hw span{background:rgba(255,230,0,.8);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 3px}"
+           ".pi{position:absolute;left:742px;top:150px;width:290px;height:270px;background:#ffe45c;transform:rotate(4deg);box-shadow:0 8px 16px rgba(0,0,0,.25);padding:26px 24px;font-family:Caveat;font-size:34px;line-height:1.15;color:#1f3fa8}"
            ".pill{position:absolute;left:50%;transform:translateX(-50%);bottom:52px;background:#fff;color:#111;font-size:28px;font-weight:800;padding:14px 28px;border-radius:40px;box-shadow:0 4px 14px rgba(0,0,0,.3);white-space:nowrap}")
-    arrow = ('<svg style="position:absolute;left:806px;top:640px" width="150" height="120" viewBox="0 0 150 120"><path d="M120 10 C150 60 110 100 30 96" fill="none" stroke="#1f4fb4" stroke-width="5" stroke-linecap="round"/>'
-             '<path d="M52 82 L28 96 L50 112" fill="none" stroke="#1f4fb4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>')
-    lines = ''.join(f'<div class="ln" style="width:{w}%"></div>' for w in (94, 86, 91, 64))
-    kick = 'OLLIES ANALYSE · DU & DEINE SITUATIONSHIP'
-    note = 'alle 10?!'
-    body = (f'<div class="bg"></div><div class="pg"><div class="hd">{OL(30)}{E(kick)}</div><div class="ti">{E(TITLE)}</div>'
-            f'<div class="fi">{E(FIND)}</div><div class="co"><span>{E(CONC)}</span></div>{lines}</div>'
-            f'<div class="note" style="left:830px;top:590px">{E(note)}</div>{arrow}'
-            f'<div class="box">er hat 30 mal gesmasht aber wir sind immer noch nur ne <em>situationship</em> 💀</div><div class="pill">{E(CTA)}</div>')
+    F = dict(rel='Du & Leon (Situationship)', ez='05/2026', pr='Ollie', km='euer ganzer WhatsApp-Chat, vollständig gelesen')
+    CK = ['☐ ohne Mängel', '☐ geringe Mängel', '☒ erhebliche Mängel', '☐ verkehrsunsicher']
+    PP = 'Prüfplakette: nicht zugeteilt. Nachprüfung innerhalb eines Monats.'
+    PI = 'Eine KI namens Ollie hat unseren ganzen Chat gelesen. Wir sind durch die HU gefallen.'
+    body = (f'<div class="bg"></div><div class="pg"><div class="h1">PRÜFBERICHT</div><div class="h2">HAUPTUNTERSUCHUNG</div>'
+            f'<div class="gr"><div class="w"><b>BEZIEHUNG</b><span>{E(F["rel"])}</span></div><div><b>ERSTZULASSUNG</b><span>{E(F["ez"])}</span></div>'
+            f'<div><b>PRÜFER</b><span>{E(F["pr"])}</span></div><div class="w"><b>KILOMETERSTAND</b><span>{E(F["km"])}</span></div></div>'
+            f'<div class="ck">' + ''.join(f'<div>{E(c)}</div>' for c in CK) + '</div>'
+            f'<div class="mh">Festgestellte Mängel:</div><div class="ml"><b>1.</b><span>{E(FIND)} <b>(EM)</b></span></div>'
+            f'<div class="pp"><b>Prüfplakette:</b> nicht zugeteilt. Nachprüfung innerhalb eines Monats.</div>'
+            f'<div class="hw"><span>{E(CONC)}</span> O.</div></div>'
+            f'<div class="pi">{E(PI)}</div><div class="pill">{E(CTA)}</div>')
     nm = 'SIT_sweetest_printed_DE'; JOBS.append((nm, doc(css, body)))
-    TEXT[nm] = dict(hook=HOOK, cards=[('beeld', [f'{HOOK.upper()} [zwarte kopbalk, Anton, "situationship" geel]',
-        '[AI-foto van bovenaf: geprinte pagina op grijsblauw linnen dekbed, gele markeerstift, telefoon]',
-        f'[op de pagina, Ollie-logo] {kick}', f'{TITLE} [schreef]', FIND, f'{CONC} [geel gemarkeerd met stift]', '[vervaagde regels, onleesbaar]',
-        f'{note} [blauw handschrift met pijl]', f'{CTA} [gele pil]'])])
+    TEXT[nm] = dict(hook=PI, cards=[('beeld', ['[AI-foto van bovenaf: geprint formulier op grijsblauw linnen dekbed, gele markeerstift, telefoon]',
+        'PRÜFBERICHT', 'HAUPTUNTERSUCHUNG', f'BEZIEHUNG {F["rel"]}', f'ERSTZULASSUNG {F["ez"]}', f'PRÜFER {F["pr"]}', f'KILOMETERSTAND {F["km"]}'] + CK +
+        ['Festgestellte Mängel:', f'1. {FIND} (EM)', PP, f'{CONC} O. [blauw handschrift, geel gemarkeerd]', f'{PI} [gele post-it, blauw handschrift]', f'{CTA} [witte pil]'])])
 
 # 3 candid: foto zonder tekst (alleen bijsnijden naar 1080x1350)
 def candid():
-    im = Image.open(os.path.join(SRC, 'candid_raw.png')).convert('RGB').resize((W, H), Image.LANCZOS)
+    # 20-12 laat: nieuwe foto passend bij de Brandon-bron (Straßenbahn), Higgsfield nano_banana_3 job 91fb7ec8-497d-463c-b658-111ffbc10e00 (0,5 credit)
+    im = Image.open(os.path.join(SRC, 'tram_raw.png')).convert('RGB').resize((W, H), Image.LANCZOS)
     im.save(os.path.join(DEST, 'SIT_sweetest_candid_DE.jpg'), quality=95, subsampling=0)
-    TEXT['SIT_sweetest_candid_DE'] = dict(hook=None, cards=[('beeld', ['[AI-foto, geen tekst: jonge vrouw op een vensterbank in een zonnige Altbau-keuken, kijkt glimlachend op haar telefoon, koffiemok, plant]'])])
+    TEXT['SIT_sweetest_candid_DE'] = dict(hook=None, cards=[('beeld', ['[AI-foto, geen tekst: jonge vrouw in mosterdgele jas bij het raam van een tram, ochtendzon, telefoon op haar knie, kijkt naar buiten]'])])
 
 # 4 askollie: carrousel, foto-cover + chat met Ollie (licht, iMessage-stijl)
 CHATCSS = (OLCSS + "body{background:#fff}"
@@ -178,7 +188,7 @@ def askollie():
     for i, c in enumerate(cards, 1): JOBS.append((f'SIT_sweetest_askollie_DE_{i}', c))
     TEXT['SIT_sweetest_askollie_DE'] = dict(hook=hook, cards=texts)
 
-thennow(); printed(); candid(); askollie()
+thennow(); printed(); candid()  # askollie staat op pauze (Ollie heeft geen chatfunctie); beelden niet opnieuw gemaakt
 
 async def main():
     async with async_playwright() as pw:
@@ -193,6 +203,7 @@ async def main():
             Image.open(io.BytesIO(png)).convert('RGB').save(f'{DEST}/{nm}.jpg', quality=95, subsampling=0)
             print('ok', nm)
         await br.close()
-    json.dump(TEXT, open(os.path.join(HERE, 'tekst.json'), 'w'), ensure_ascii=False, indent=1)
+    old = json.load(open(os.path.join(HERE, 'tekst.json'))); old.update(TEXT)
+    json.dump(old, open(os.path.join(HERE, 'tekst.json'), 'w'), ensure_ascii=False, indent=1)
 
 asyncio.run(main())
