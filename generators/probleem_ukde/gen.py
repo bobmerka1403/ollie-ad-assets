@@ -24,6 +24,7 @@
 #   links WHAT YOU EXPECTED, rechts WHAT OLLIE FOUND met het hoofdstuk en een slot over het antwoord); DE + SIT_problem_chatcarousel_DE
 #   (Duitse versie van de UK-chatcarrousel, Lena/Jonas, hoofdstuk „Bist du das Problem?“). Alleen deze twee renderen: ONLY=SIT_problem_compare_UK,SIT_problem_chatcarousel_DE
 # Geen datums of weekdagen in beeld, geen "dramatised example", geen Trustpilot. Profielplaatjes zijn getekende SVG's.
+# 21-12 r5 (keurder 2): memecover UK slot in ik-vorm ("the one I expected"); chatcarousel DE "Analyse" i.p.v. "Bericht" (DE-site noemt het product Analyse).
 # Draaien: python3 gen.py              (jpg's naar ../../2026-12-21-uk-de-probleem, html naar ./out, tekst naar tekst.json)
 #          python3 gen.py --register   (ook in register/ads_register.json zetten; eenmalig)
 import html, os, sys, base64, asyncio, io, json
@@ -91,7 +92,7 @@ L = {
           ('Exhibit C: I asked what we are. He sent this 💀', [('out', 'can I ask what we actually are?', '22:10'), ('in', 'haha why so serious', '22:31'), ('in', '😂', '22:31')]),
           ('Exhibit D: my calm, totally normal reply', [('out', 'no totally, I’m not trying to put a label on it or anything, I just think it’s normal to wonder?? but honestly no pressure at all, sorry if that came out weird 😅', '22:33'), ('in', 'all good x', '23:58')])],
    end='So I let Ollie read all seven months. Case closed, right?', rep='Ollie’s report', chap='The chapter called',
-   q='“Are you the problem?”', ans='Ollie’s honest answer wasn’t the one you expected.',
+   q='“Are you the problem?”', ans='Ollie’s honest answer wasn’t the one I\u00a0expected.',
    cta='Preview free', small='⭐ 4.7 stars\nwhatolliethinks.com'),
   bs=dict(
    cover=('YOU WANTED PROOF. YOU GOT A CHAPTER CALLED ', '“ARE YOU THE PROBLEM?”'), sw='SWIPE FOR MORE',
@@ -314,14 +315,14 @@ CCX = dict(
 # ("Mädels, ich muss euch was beichten"); kaart 1 noemt de Situationship; zin van de winnaar in de ik-vorm zoals in de DE-groepschat.
 CCX_DE = dict(
   friend='Lena', av=avatar('#E8C9D6', '#6B4428', '#5B7DB1', size=92, long_hair=True), day='Heute',
-  shot=dict(top='Ollies Bericht', sub='Du & Jonas', title='Bist du das Problem?', tm='21:18'),
+  shot=dict(top='Ollies Analyse', sub='Du & Jonas', title='Bist du das Problem?', tm='21:18'),
   cards=[
    [('day',), ('out', 'lena du glaubst nicht, was mir gerade passiert ist 🙈', '21:14'), ('in', 'oh nein. was hast du gemacht', '21:15'),
     ('out', 'du weißt doch, wie sicher ich war, dass die ganze situationship mit jonas seine schuld ist', '21:15'), ('in', 'weil’s so war?? 😭', '21:15'),
     ('out', 'eben. also wollte ich beweise', '21:16')],
    [('out', 'ich hab ollie meinen ganzen chat mit ihm gegeben. eine KI, die jede einzelne nachricht liest', '21:16'),
     ('out', 'sieben monate situationship. nur um zu beweisen, dass alles an ihm liegt 🙄', '21:17'), ('in', 'nein. nicht dein ernst', '21:17'),
-    ('in', 'und? hat ollie dir recht gegeben', '21:17'), ('out', 'es gibt einen ganzen bericht. guck mal, dieses kapitel', '21:18')],
+    ('in', 'und? hat ollie dir recht gegeben', '21:17'), ('out', 'es gibt eine ganze analyse. guck mal, dieses kapitel', '21:18')],
    [('shot',), ('in', 'und??', '21:19'), ('in', 'was steht da', '21:19')],
    [('out', 'ok. ehrlich gesagt', '21:20'), ('q', '[Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.]', '21:20'),
     ('in', 'warte WAS 😭', '21:21'), ('in', 'das ist ein witz oder', '21:21'), ('in', 'also lag’s an ihm oder nicht', '21:21'),

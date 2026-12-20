@@ -9,6 +9,7 @@
 #   printed   "REVEALED"-thumbnail met geprint rapport op tafel (EN 994541163245555 sinds 26-11, 2240977866796970; DE-verwant Prüfbericht
 #             1661594395375784). Foto AI: Higgsfield nano_banana_3 job f7c28b4d (0,75 credit) -> paper.jpg; rapporttekst door ons erop gezet.
 #   annotated alleen UK: crème kaart met rode handgeschreven aantekeningen + Ollie-kaart (EN 1801231847775662 sinds 14-11). Geen AI-beeld.
+# r5 (keurder 2): printed DE "Analyse" i.p.v. "Bericht" + meer regelafstand kopbalk; printed-handschrift derde persoon (she/sie); thennow DE voetregel 28px.
 # Draaien: python3 gen_r4.py  (jpg's naar ../../2026-12-21-uk-de-probleem, tekst naar tekst_r4.json)
 import os, io, json, base64, asyncio, html
 from PIL import Image
@@ -44,7 +45,7 @@ T = {
           foot='I uploaded the chat to prove it was all his fault. Ollie’s honest answer wasn’t the one I expected.', cta='The preview is free · ⭐ 4.7 stars'),
   pr=dict(label='PLOT TWIST', head='SHE WANTED PROOF IT WAS ALL HIS FAULT. OLLIE’S REPORT HAD OTHER PLANS.',
           kicker='OLLIE’S REPORT · YOU & YOUR SITUATIONSHIP', meta='Seven months of messages. Ollie read every one.',
-          chap='A chapter called', q='Are you the problem?', ans='Ollie’s honest answer', note='wasn’t the one I expected…',
+          chap='A chapter called', q='Are you the problem?', ans='Ollie’s honest answer', note='wasn’t the one she expected…',
           pill='The preview is free · ⭐ 4.7 stars'),
   an=dict(quote=('“Dear Ollie, please confirm it was ', 'all him', '.”'),
           n1='7 months with my situationship 🙄', mid='Ollie read every one.', rep='What Ollie Thinks · your report', chap='A CHAPTER CALLED',
@@ -53,10 +54,10 @@ T = {
  'DE': dict(
   tn=dict(top=('21:04', 'Sieben Monate Beweise gegen meine Situationship.', 'Ollie wird mir recht geben.'),
           bot=('21:31', 'Ollie hat jede einzelne gelesen.', 'Dann kam ein Kapitel namens „Bist du das Problem?“'),
-          foot='Ich hab den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt. Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.', cta='Die Vorschau ist gratis · ⭐ 4,7 Sterne'),
-  pr=dict(label='PLOT-TWIST', head='SIE WOLLTE BEWEISEN, DASS ALLES AN IHM LIEGT. OLLIES BERICHT HATTE ANDERE PLÄNE.',
-          kicker='OLLIES BERICHT · DU & DEINE SITUATIONSHIP', meta='Sieben Monate Nachrichten. Ollie hat jede einzelne gelesen.',
-          chap='Ein Kapitel namens', q='Bist du das Problem?', ans='Ollies ehrliche Antwort', note='nicht die, mit der ich gerechnet hab…', ntop=910,
+          foot='Ich hab den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt. Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.', fs=28, cta='Die Vorschau ist gratis · ⭐ 4,7 Sterne'),
+  pr=dict(label='PLOT-TWIST', head='SIE WOLLTE BEWEISEN, DASS ALLES AN IHM LIEGT. OLLIES ANALYSE HATTE ANDERE PLÄNE.',
+          kicker='OLLIES ANALYSE · DU & DEINE SITUATIONSHIP', meta='Sieben Monate Nachrichten. Ollie hat jede einzelne gelesen.',
+          chap='Ein Kapitel namens', q='Bist du das Problem?', ans='Ollies ehrliche Antwort', note='nicht die, mit der sie gerechnet hat…', ntop=910,
           pill='Die Vorschau ist gratis · ⭐ 4,7 Sterne')),
 }
 
@@ -68,7 +69,8 @@ def thennow(cc, x):
            ".cap b{display:block;font-size:30px;color:#ffd84d;margin-bottom:6px}"
            f".c1{{bottom:{H - 642}px}}.bot{{position:absolute;left:54px;right:54px;bottom:44px}}.bot .cap{{position:static}}" +
            ".ft{margin-top:26px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.8)}"
-           ".ft p{font-size:30px;font-weight:600;line-height:1.3}.ft small{display:block;margin-top:12px;font-size:25px;font-weight:500;opacity:.92}")
+           f".ft p{{font-size:{x.get('fs',30)}px;font-weight:600;line-height:1.3}}"
+           ".ft small{display:block;margin-top:12px;font-size:25px;font-weight:500;opacity:.92}")
     t, b = x['top'], x['bot']
     body = (f'<div class="bg"></div><div class="g g1"></div><div class="g g2"></div>'
             f'<div class="cap c1"><b>{t[0]}</b>{E(t[1])}<br>{E(t[2])}</div>'
@@ -91,7 +93,7 @@ def printed(cc, x):
            ".circ{position:absolute;left:-26px;top:-18px;width:calc(100% + 52px);height:calc(100% + 36px);overflow:visible;mix-blend-mode:multiply}"
            ".note{position:absolute;left:292px;font-family:Caveat;font-size:40px;color:#d32424;transform:rotate(-4deg);transform-origin:left;mix-blend-mode:multiply;white-space:nowrap;line-height:1}"
            ".lab{position:absolute;left:50%;transform:translateX(-50%);top:46px;background:#e0211d;color:#fff;font-family:Anton;font-size:44px;letter-spacing:2px;padding:4px 22px 2px}"
-           ".box{position:absolute;left:70px;right:70px;top:118px;background:#fff;color:#111;font-family:Anton;font-size:47px;line-height:1.08;text-align:center;padding:16px 22px 14px;box-shadow:0 6px 18px rgba(0,0,0,.35)}"
+           ".box{position:absolute;left:70px;right:70px;top:118px;background:#fff;color:#111;font-family:Anton;font-size:47px;line-height:1.2;text-align:center;padding:18px 22px 14px;box-shadow:0 6px 18px rgba(0,0,0,.35)}"
            ".av{position:absolute;right:40px;bottom:46px;width:150px;height:150px;border-radius:50%;background:#2f5d8a;border:6px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.4)}"
            ".pill{position:absolute;left:40px;bottom:58px;background:rgba(255,255,255,.95);color:#111;font-size:27px;font-weight:700;padding:14px 24px;border-radius:40px;box-shadow:0 4px 14px rgba(0,0,0,.3)}")
     circ = ('<svg class="circ" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M6 52 C4 18 40 4 72 8 C96 12 99 44 95 66 C90 92 52 98 24 92 C6 88 1 70 8 40 C12 26 22 16 34 12" '
