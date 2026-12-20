@@ -183,7 +183,7 @@ def row_text(r, x):
     if k == 'qcut': return f'zij, zwarte citaatbubbel: {PLAIN(r[1])} [bericht loopt door onder de rand van de kaart]'
     if k == 'shot':
         s = x['shot']
-        return f'zij: [screenshot van rapportpagina] {s["top"]} / {s["sub"]} / {s["title"]} / {PLAIN(s["body"])} [twee grijze regels] {s["tm"]}'
+        return f'zij: [screenshot van rapportpagina] {s["top"]} / {s["sub"]} / {s["title"]} / {PLAIN(s["body"])} [drie grijze regels] {s["tm"]}'
 
 def chatcarousel(cc, x):
     nm = f'SIT_chatcarousel_{cc}'; t = []; n = len(x['cards'])
