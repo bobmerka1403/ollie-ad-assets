@@ -63,6 +63,8 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Regel: ik zet nooit losse ads uit in een lopende set om te optimaliseren. De beslissing is per set: laten lopen, of de hele set uit. Een winnaar redden doe je met opvolgers in een nieuwe set, niet door eromheen te snoeien.
 22. Ik adviseerde DE 27-11 POOL uit te zetten op een "7-dagen ROAS 0,22" uit een eerdere meting. Vers opgehaald, met Shopify-orders op _first_ad_id over 13–20 dec: 13 orders, €219,90 omzet op €209,86 uitgave, ROAS 1,05 (sweetest 1,03; letssee 3,19 op €15,67). Fout 5 opnieuw: een getal gebruikt zonder het vers op te halen.
     - Regel: een getal waarop een aan/uit- of budgetvoorstel rust, haal ik vers op in hetzelfde bericht als het voorstel (Meta-uitgave plus Shopify _first_ad_id per ad-ID, met de periode erbij). Een getal uit een eerder bericht telt niet.
+23. De DE-sweetest-bouwer maakte "askollie": een carrousel waarin Ollie live antwoordt in een chat. Ollie heeft geen chat- of vragenfunctie, dus dat is een onware claim. Die bevinding kwam uit de accountanalyse terwijl de bouwer al bezig was, en ik gaf hem niet meteen door.
+    - Regel: een nieuw feit over het product of de regels (een claim die niet mag, een woord dat niet klopt) stuur ik direct naar elke bouwer die op dat moment loopt, en ik zet het in regels/. Ollie laat ik nooit live antwoorden in een chat.
 
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
