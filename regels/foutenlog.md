@@ -1,0 +1,47 @@
+# Foutenlog ads (Claude)
+
+Opdracht van Ivar (20-12, 21:15): "Bij iedere fout die je maakt moet je noteren wat fout is. En moet je zorgen dat je dat nooit meer doet."
+Ivar (20-12, 21:24): deze log bijhouden en lezen vóór elke beslissing. Bouwers en keurders lezen hem ook.
+Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voortaan voorkomt. Zie ook regels/kringloop-regels.md (foutenlijst a–s, zelfkeuring-vragen). Kopie in het project: claude/foutenlog.md.
+
+## 20-12
+
+1. Ik noemde de vergelijkkaart "nooit echt gedraaid" en bouwde hem opnieuw voor de UK. Hij stond al live (SIT_compare_situationship_v2_UK) en kreeg maar €2 uitgave.
+   - Waarom fout: weinig uitgave betekent dat Meta de ad zwak vond. Dan is het een zwakke look, geen nieuwe. Ik koos het makkelijkste in plaats van te zoeken naar een concurrent-format met tractie dat wij nog niet draaiden.
+   - Regel: zelfkeuring-vraag 3. Bij elke look kijk ik eerst in het register of in Ads Manager of hij al gedraaid heeft en hoeveel uitgave hij kreeg. Kreeg hij bijna niets, dan valt hij af. Vervangers komen uit de Ad Library: 14+ dagen live, veel bereik, veel varianten of talen.
+   - Hersteld: de vergelijkkaart staat op pauze. De vervanger is Brandons best lopende UK-beeldformat (kandide foto zonder tekst plus een lang verhaal in de tekst boven de ad).
+2. Ik checkte niet vooraf of formats al live stonden, en dacht niet als Perdriau.
+   - Regel: keuring.py controleert of een look al in het land draait. De onafhankelijke keurder krijgt de vraag "is de bron echt een winnaar?" (vraag 3b).
+3. Ik zette maar 3 ads per set.
+   - Regel: minimaal 4 en het liefst 4–6 ads per concept. keuring.py telt dit.
+4. Ik controleerde mezelf niet uit eigen beweging.
+   - Regel: elke set gaat door de keuringslus (keuring.py, dan een onafhankelijke keurder, dan herstel, dan een nieuwe keurder, maximaal 5 rondes) voordat Ivar hem ziet.
+5. Ik zei dat de UK-reddits "bewezen 1.73 op €187" waren. Dat klopte niet: de "40days"-reddit was verliezer rd0.
+   - Regel: een getal noem ik pas nadat ik het vers heb opgehaald, per ad-ID. Nooit uit mijn hoofd.
+6. Opvolgers verloren de woorden, conclusie en kop van de winnaar.
+   - Regel: een opvolger neemt de woorden, conclusie en tekst boven letterlijk van de winnaar over. Alleen de look is nieuw (regels/ad-tekst-boven-en-onder.md).
+7. Twee carrousels met dezelfde opbouw telde ik als twee looks.
+   - Regel: een look is een andere visuele vorm, geen andere kleur of tekst.
+8. Hooks in één set openden hetzelfde. Twee keer kwam dat door koppen die ik zelf had voorgesteld.
+   - Regel: keuring.py controleert de eerste 3 woorden, gedeelde zinnen tussen aanhalingstekens en "lijkt".
+9. Advantage+ stond niet uit op carrousels.
+   - Regel: volledige OPT_OUT, inclusief contextual_multi_ads en creative_sourcing_spec. Bij het teruglezen check ik dit.
+10. Eén Higgsfield-beeld kostte 19 credits terwijl ik 1–2 had geschat.
+    - Regel: altijd eerst estimate_image_cost, en de kosten melden.
+11. Sets van DE en NL bevatten 10 en 11 actieve concept-ads uit oude drafts.
+    - Regel: alleen publiceren met object_ids, en de set vooraf teruglezen op het aantal ACTIVE ads.
+12. Er stond een verkeerde startdatum voor NL, en er liepen meer dan 3 testsets tegelijk.
+    - Regel: bij het teruglezen check ik de startdatum en het aantal testsets (maximaal 3).
+13. In mijn eigen tekst voor de kandide-foto-ad (UK) noemde ik de persoon niet ("situationship" ontbrak, fout p), en ik bedacht een eigen kop in plaats van die van de winnaar ("Finally Get Clarity").
+    - Waarom fout: ik schreef de tekst zelf en gaf hem als "EXACTLY" door, zonder hem eerst langs keuring.py en fout 6 te leggen. Mijn eigen voorstellen zijn net zo foutgevoelig als die van een bouwer.
+    - Regel: elke tekst die ik zelf aan een bouwer geef, leg ik eerst langs de foutenlijst. Persoon genoemd? Kop van de winnaar overgenomen? Pas daarna gaat hij naar de bouwer.
+    - Hersteld: "situationship" staat erin en de kop is nu die van de winnaar.
+14. Ik liet Ivar de DE-set zien met de vertaalde excuusbrief, maar zei er niet bij dat die look in DE in november al had gedraaid. Dat was met de ex als persoon: €413 voor de ex-versie met kopie, 16 bestellingen, ROAS 0,61, en €93 voor v2, ROAS 0,29. Ivar moest er zelf naar vragen.
+    - Waarom fout: ik keek alleen of een look nu live staat, niet naar zijn geschiedenis in dat land.
+    - Regel: bij elke ad die ik voorleg noem ik per land de geschiedenis van die look: eerder gedraaid of niet, met welke persoon, uitgave, bestellingen en ROAS. Uit het register, vers opgehaald.
+    - Besluit: de excuusbrief blijft in de DE-set als 1-op-1 vertaling van de UK-winner. Meta gaf de look in DE veel uitgave en de persoon is anders. Ivar is akkoord (20-12, 21:30). Verkoopt hij niets na ongeveer €30, dan gaat hij als eerste uit.
+
+## Werkwijze tegen luiheid
+- Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
+- Ik twijfel aan mijn eigen eerste idee. De vraag is steeds: "is dit de beste optie, of de makkelijkste?"
+- Elke nieuwe fout komt hier en in claude/foutenlog.md, met een vaste keuringsvraag.
