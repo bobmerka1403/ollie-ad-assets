@@ -492,3 +492,55 @@ if '--register' in sys.argv:
                     text_source='generator (elke regel uit de generatorbron; ook op het beeld nagekeken)', image_commit_live='bcc309a (geüpload 20-12)',
                     notes=f'{W}. Afkomst look: {m["prov"]} AI-label: {"aan" if m["ai"] == "ja" else "uit"}.' + (f' Carrousel van {len(cards)} kaarten, image_path = kaart 1.' if multi else ''))
         print('geregistreerd', nm)
+
+# ------------------------------------------------------------------ register ronde 2 (eenmalig, met --register-r2; na het renderen)
+if '--register-r2' in sys.argv:
+    sys.path.insert(0, os.path.join(REPO, 'register'))
+    from register_ad import register_ad, load, save
+    TEXT = json.load(open(os.path.join(HERE, 'tekst.json')))
+    W2 = 'winnaar SIT_apology_problem_UK_2026-12-05: UK, EUR 210, 20 orders, ROAS 1,76; slijt (freq 2,07, 7d ROAS 1,77 niet dalend) — winnaar blijft lopen'
+    PT_DE = 'Fragst du dich immer noch, was ihr seid? Ollie liest euren ganzen Chat und beantwortet es in Minuten. Vorschau gratis, du zahlst nur, wenn sie dir gefällt. ❤️'
+    def alltext(cards): return '\n'.join((f'[{lab}]\n' if len(cards) > 1 else '') + '\n'.join(lines) for lab, lines in cards)
+    rows = load(os.path.join(REPO, 'register', 'ads_register.json'))
+    by = {r['ad_name']: r for r in rows}
+    old = 'freq 30d 2,07 (set 2,78) = versleten'
+    # winnaar zelf
+    w = by['SIT_apology_problem_UK_2026-12-05']
+    w['notes'] = ((w.get('notes') or '') + ' ' if w.get('notes') else '') + 'Status 21-12: slijt (freq 2,07, 7d ROAS 1,77 niet dalend) — winnaar blijft lopen.'
+    for nm in ['SIT_problem_groupchat_UK', 'SIT_problem_memecover_UK', 'SIT_problem_blackstory_UK', 'SIT_problem_groupchat_DE', 'SIT_problem_blackstory_DE', 'SIT_problem_apology_DE']:
+        r = by[nm + '_2026-12-21']
+        r['notes'] = r['notes'].replace('winnaar SIT_apology_problem_UK_2026-12-05: UK, EUR 210, 20 orders, ROAS 1,76; ' + old, W2)
+        if nm in TEXT and nm != 'SIT_problem_blackstory_UK':
+            r['all_text_on_image'] = alltext(TEXT[nm]); r['words_on_image'] = len(r['all_text_on_image'].split())
+        if nm.endswith('_DE'):
+            r['primary_text'] = PT_DE; r['meta_copy_source'] = 'tekst boven van de UK-winnaar 1-op-1 vertaald (21-12 r2); kop/beschrijving ongewijzigd'
+    by['SIT_problem_groupchat_UK_2026-12-21']['hook'] = 'girls. I got a chapter called “Are you the problem?” 💀'
+    by['SIT_problem_groupchat_DE_2026-12-21']['hook'] = 'Mädels. Ich hab ein Kapitel namens „Bist du das Problem?“ bekommen 💀'
+    by['SIT_problem_blackstory_DE_2026-12-21']['hook'] = ''.join(L['DE']['bs']['cover'])
+    for nm in ['SIT_problem_groupchat_UK', 'SIT_problem_groupchat_DE']:
+        by[nm + '_2026-12-21']['format_detail'] = by[nm + '_2026-12-21']['format_detail'].replace('getekende landschap-wallpaper', 'zachte landschapsfoto-wallpaper (procedureel, geen AI)') + '; r2: opent met de hoofdstuktitel, vriendin reageert op de titel, slot "try your own"/"probier’s mit deinem eigenen"'
+    ap = by['SIT_problem_apology_DE_2026-12-21']; ap['theme'] = 'licht (lila)'; ap['has_star_rating'] = 'nee'
+    bu = by['SIT_problem_blackstory_UK_2026-12-21']
+    bu['status_today'] = 'pauze (concept; 21-12 r2 vervangen door SIT_problem_chatcarousel_UK, cover leek op de memecover)'
+    for nm in ['SIT_problem_groupchat_UK', 'SIT_problem_groupchat_DE', 'SIT_problem_blackstory_DE']:
+        by[nm + '_2026-12-21']['image_commit_live'] = 'c824d02 (geüpload 21-12 r2)'
+    save(rows, os.path.join(REPO, 'register', 'ads_register.json'))
+    # nieuwe ad
+    nm = 'SIT_problem_chatcarousel_UK'
+    register_ad(ad_name=f'{nm}_2026-12-21', image_path=f'{DIRN}/{nm}_1.jpg', generator_file='generators/probleem_ukde/gen.py',
+                language='EN', country='UK', person='situationship', format='lichte 1-op-1 chatcarrousel',
+                hook='jess I need to confess something 🙈 / you know how I was SO sure the whole thing with ryan was his fault',
+                all_text_on_image=alltext(TEXT[nm]), findings=['hoofdstuk "Are you the problem?" (antwoord niet getoond)'],
+                parent='SIT_apology_problem_UK_2026-12-05', test_variable='vorm',
+                what_changed='nieuwe look (Brandon B, nooit in UK; UK-chatads zijn donker, deze is licht); zij vertelt vriendin Jess dat ze de chat aan Ollie gaf om te bewijzen dat het zijn schuld was; screenshot van het hoofdstuk "Are you the problem?" met vervaagde tekst; zin van de winnaar "Ollie’s honest answer wasn’t the one I expected." in zwarte bubbel met gele markering; antwoord achtergehouden; tekst boven/kop = winnaar',
+                format_detail='6 kaarten 1080x1080, één doorlopende lichte WhatsApp-chat (zij groen, Jess wit, beige behang), kaart 1 header "Jess / online"; kaart 3 screenshot van Ollies rapport (geen klikbare linkpreview) met hoofdstuk "Are you the problem?" en vervaagde grijze regels; zwarte bubbel met gele markering; laatste kaart breekt af midden in haar bericht boven onderstrook "Preview free · ⭐ 4.7 stars · whatolliethinks.com"',
+                theme='licht', media_type='carrousel', answer_withheld='ja', has_ollie_mascot='ja', has_person_photo='nee',
+                has_closing_line_free_preview='ja', has_star_rating='ja', update=True,
+                status_today='concept', ad_id='120252963140480354', creative_id='inline (concept)', adset_name='UK 21-12 SIT probleem opvolgers (3)',
+                adset_id='120252962992980354', campaign='OLLIE UK TESTING',
+                primary_text='Still asking "what are we"? Ollie reads your whole chat and answers it in minutes. Free preview, only pay if you love it. ❤️',
+                headline='Finally Get Clarity', description="⭐ 4.7 stars. The honest answer you've been looking for", link='https://whatolliethinks.com/',
+                button='LEARN_MORE', url_tags_version='nieuw (met ad_id)', meta_copy_source='tekst boven/kop/beschrijving van de winnaar',
+                text_source='generator (elke regel uit de generatorbron; ook op het beeld nagekeken)', image_commit_live='c824d02 (geüpload 21-12 r2)',
+                notes=f'{W2}. Afkomst look: Brandon-familie B (lichte 1-op-1-chatcarrousel): NL #3 3026812350999530 (EU-bereik 40.501), NL #5 2673086309831513 (28.846); familie B samen 84.058 EU-bereik NL+DE top 40, global #1/#2. Afwijking: screenshot van het rapport in plaats van klikbare linkpreview (we weten niet dat Ollie deellinks maakt). Geen AI-beeld (getekend profielplaatje); AI-label: uit. "seven months" één keer (kaart 2). Carrousel van 6 kaarten, image_path = kaart 1.')
+    print('r2 geregistreerd')
