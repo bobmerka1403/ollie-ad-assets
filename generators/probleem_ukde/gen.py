@@ -13,11 +13,19 @@
 #   blackstory  familie E "zwarte verhaalcarrousel" (5 kaarten 1080x1080): foto-cover cover_bus.jpg (AI, Higgsfield gpt_image_2_6,
 #               job 12b18319-4a9a-4e70-911d-4c4b1bb825b4, 1 credit) met caps-kop en blauw accent, 4 zwarte kaarten met de zinnen van de winnaar.
 #   apology DE  de winnaar 1-op-1 in het Duits (uitleg/gen_apology_warning_lock.py: apology), "Sieben Monate" zoals UK "Seven months".
+# 21-12 ronde 2 (keuringslus):
+#   UK blackstory vervangen door chatcarousel (Brandon familie B, licht 1-op-1, 6 kaarten, met vriendin Jess; screenshot van Ollies
+#   rapport met hoofdstuk "Are you the problem?" en vervaagde tekst eronder; antwoord achtergehouden; laatste kaart breekt af);
+#   blackstory UK wordt niet meer gerenderd (bestanden blijven als geschiedenis, ad op pauze).
+#   groepschat UK/DE: nieuwe opening ("girls. I got a chapter called …" / "Mädels. Ich hab ein Kapitel namens …"), vriendin reageert op
+#   de hoofdstuktitel, slotregel "try your own" / "probier's mit deinem eigenen", wallpaper = procedurele zachte landschapsfoto (geen AI).
+#   blackstory DE: cover noemt de persoon ("… GEGEN DEINE SITUATIONSHIP …").
 # Geen datums of weekdagen in beeld, geen "dramatised example", geen Trustpilot. Profielplaatjes zijn getekende SVG's.
 # Draaien: python3 gen.py              (jpg's naar ../../2026-12-21-uk-de-probleem, html naar ./out, tekst naar tekst.json)
 #          python3 gen.py --register   (ook in register/ads_register.json zetten; eenmalig)
 import html, os, sys, base64, asyncio, io, json
-from PIL import Image
+import numpy as np
+from PIL import Image, ImageFilter
 from playwright.async_api import async_playwright
 E = html.escape
 HERE = os.path.dirname(os.path.abspath(__file__)); GEN = os.path.dirname(HERE); REPO = os.path.dirname(GEN)
@@ -63,14 +71,15 @@ L = {
  'UK': dict(
   gc=dict(
    group='girls 🫶', members='Chloe, Mia, Priya, You',
-   me1=('☝️ ok so I let Ollie, an AI, read seven months of messages with my situationship. Every single one. '
-        'Only did it to prove it was all his fault\u00a0🙄 And there’s a whole chapter called “Are you the problem?” 💀', '21:02'),
+   # r2: opening anders dan onze live chat-ads ("ok so I…"); hoofdstuktitel eerst
+   me1=('girls. I got a chapter called “Are you the problem?” 💀 I let Ollie, an AI, read seven months of messages with my situationship. '
+        'Only did it to prove it was all his fault\u00a0🙄', '21:02'),
    react='😭💀😂👀', rn='4',
-   friends=[('Chloe', '#f5a3c7', avatar('#3b4a6b', '#2a1d16', '#c9a38a', '#E9B996'), 'and??', '21:03'),
-            ('Priya', '#ffd279', avatar('#6b3b4a', '#14100e', '#e8d3b0', '#B9825C'), 'was it him or not 😭', '21:03'),
+   friends=[('Chloe', '#f5a3c7', avatar('#3b4a6b', '#2a1d16', '#c9a38a', '#E9B996'), '“Are you the problem?” I’m screaming 💀', '21:03'),
+            ('Priya', '#ffd279', avatar('#6b3b4a', '#14100e', '#e8d3b0', '#B9825C'), 'and?? was it him or not 😭', '21:03'),
             ('Mia', '#7fd4ff', avatar('#3b6b5a', '#c99a5b', '#2f3e55'), 'send the screenshot right now', '21:04')],
    me2=[('let’s just say Ollie’s honest answer wasn’t the one I expected', '21:06'),
-        ('not saying. the preview’s free, read it yourself 🙃', '21:06')],
+        ('not saying. the preview’s free, try your own 🙃', '21:06')],
    ph='Message'),
   mc=dict(
    head='I UPLOADED MY SITUATIONSHIP CHAT TO PROVE IT WAS ALL HIS FAULT',
@@ -91,17 +100,17 @@ L = {
  'DE': dict(
   gc=dict(
    group='Mädels 🫶', members='Sophie, Lea, Hanna, Du',
-   me1=('☝️ ok also ich hab Ollie, eine KI, sieben Monate Nachrichten mit meiner Situationship lesen lassen. Jede einzelne. '
-        'Nur um zu beweisen, dass alles an ihm liegt\u00a0🙄 Und da gibt’s ein ganzes Kapitel „Bist du das Problem?“ 💀', '21:02'),
+   me1=('Mädels. Ich hab ein Kapitel namens „Bist du das Problem?“ bekommen 💀 Ich hab Ollie, eine KI, sieben Monate Nachrichten mit meiner Situationship lesen lassen. '
+        'Nur um zu beweisen, dass alles an ihm liegt\u00a0🙄', '21:02'),
    react='😭💀😂👀', rn='4',
-   friends=[('Sophie', '#f5a3c7', avatar('#3b4a6b', '#2a1d16', '#c9a38a', '#E9B996'), 'und??', '21:03'),
-            ('Hanna', '#ffd279', avatar('#6b3b4a', '#14100e', '#e8d3b0', '#B9825C'), 'war er’s jetzt oder nicht 😭', '21:03'),
+   friends=[('Sophie', '#f5a3c7', avatar('#3b4a6b', '#2a1d16', '#c9a38a', '#E9B996'), '„Bist du das Problem?“ ich schrei 💀', '21:03'),
+            ('Hanna', '#ffd279', avatar('#6b3b4a', '#14100e', '#e8d3b0', '#B9825C'), 'und?? war er’s jetzt oder nicht 😭', '21:03'),
             ('Lea', '#7fd4ff', avatar('#3b6b5a', '#c99a5b', '#2f3e55'), 'schick sofort den screenshot', '21:04')],
    me2=[('sagen wir so: Ollies ehrliche antwort war nicht die, mit der ich gerechnet hab', '21:06'),
-        ('verrat ich nicht. die vorschau ist gratis, lies selber 🙃', '21:06')],
+        ('verrat ich nicht. die vorschau ist gratis, probier’s mit deinem eigenen 🙃', '21:06')],
    ph='Nachricht'),
   bs=dict(
-   cover=('DU WOLLTEST BEWEISE. DU HAST EIN KAPITEL BEKOMMEN: ', '„BIST DU DAS PROBLEM?“'), sw='SWIPE FÜR MEHR',
+   cover=('DU WOLLTEST BEWEISE GEGEN DEINE SITUATIONSHIP. DU HAST EIN KAPITEL BEKOMMEN: ', '„BIST DU DAS PROBLEM?“'), sw='SWIPE FÜR MEHR',
    cards=[('Du hast den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt.', ['Sieben Monate Nachrichten mit deiner Situationship. Jede späte Antwort.', ('bub', ['sorry, stressige woche', 'mal schauen x'])]),
           ('Ollie hat jede einzelne gelesen.', ['Dann kam das Kapitel „Bist du das Problem?“']),
           ('Ollies ehrliche Antwort war nicht die, mit der du gerechnet hast.', ['Wir verraten es hier nicht. Dein eigener Chat hat seine eigene Antwort.'])],
@@ -118,18 +127,49 @@ JOBS = []   # (naam, html, hoogte, soort)
 TEXT = {}   # ad -> lijst van (kaartlabel, regels)
 
 # ------------------------------------------------------------------ A groepschat (donker, 1080x1350)
-WALL = '''<svg class="wall" viewBox="0 0 1080 1350" preserveAspectRatio="xMidYMid slice"><defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8fa8"/><stop offset=".45" stop-color="#b9b3b4"/><stop offset=".62" stop-color="#d8c2a8"/><stop offset="1" stop-color="#5f6b5c"/></linearGradient>
-<filter id="bl"><feGaussianBlur stdDeviation="14"/></filter><filter id="bl2"><feGaussianBlur stdDeviation="5"/></filter></defs>
-<rect width="1080" height="1350" fill="url(#sky)"/>
-<ellipse cx="760" cy="720" rx="420" ry="70" fill="#f2e3cf" opacity=".55" filter="url(#bl)"/>
-<path d="M0 760 Q180 650 360 720 Q520 780 700 690 Q880 610 1080 700 L1080 1350 L0 1350Z" fill="#8a938a" opacity=".85" filter="url(#bl2)"/>
-<path d="M0 860 Q240 760 460 840 Q700 920 1080 800 L1080 1350 L0 1350Z" fill="#66705f" filter="url(#bl2)"/>
-<rect y="820" width="1080" height="120" fill="#dfe3e0" opacity=".25" filter="url(#bl)"/>
-<path d="M0 990 Q300 920 560 980 Q820 1040 1080 960 L1080 1350 L0 1350Z" fill="#46503f"/>
-<path d="M0 1120 Q360 1060 700 1120 Q900 1150 1080 1100 L1080 1350 L0 1350Z" fill="#323a2d"/></svg>'''
+# r2: zachte landschapsfoto (procedureel, geen AI) zoals Brandon A (mistig landschap), duidelijk zichtbaar
+def landscape(W=1080, H=1350, seed=7):
+    """Zachte, mistige landschapsfoto (procedureel, geen AI): bergruggen in luchtperspectief, mist, meer met weerspiegeling, korrel."""
+    rng = np.random.default_rng(seed)
+    y = np.linspace(0, 1, H)[:, None]; x = np.linspace(0, 1, W)[None, :]
+    top = np.array([118, 136, 160]); mid = np.array([205, 196, 190]); low = np.array([232, 210, 182])
+    t = np.clip(y / 0.55, 0, 1)
+    sky = np.where(t < .7, top + (mid - top) * (t / .7), mid + (low - mid) * ((t - .7) / .3))
+    img = np.broadcast_to(sky[:, None, :], (H, W, 3)).astype(float).copy()
+    d = np.sqrt(((x - .68) * 1.3) ** 2 + ((y - .50) * 2.2) ** 2)
+    img += (np.exp(-d * 5.5) * 45)[..., None] * np.array([1, .9, .7])
+    def ridge(base, amp, rough, s):
+        r = np.random.default_rng(s); n = np.zeros(W); f = 2
+        for o in range(7):
+            ph = r.uniform(0, 6.28, 3)
+            n += sum(np.sin(np.linspace(0, f * 6.28, W) + p) * r.uniform(.4, 1) for p in ph) / 3 * amp / (rough ** o); f *= 2.1
+        return base + n
+    shore = 0.78
+    layers = [(0.50, 0.035, 1.8, (150, 156, 168), .5), (0.56, 0.045, 1.9, (120, 130, 136), .45), (0.62, 0.05, 2.0, (92, 104, 104), .38),
+              (0.69, 0.04, 2.1, (64, 76, 70), .25), (0.75, 0.03, 2.2, (42, 52, 46), .1)]
+    for i, (b, a, r_, col, fog) in enumerate(layers):
+        h = ridge(b, a, r_, seed * 10 + i)
+        mask = (y >= h[None, :]) & (y < shore)
+        c = np.array(col, float)
+        img[mask] = c * (1 - fog) + img[mask] * fog
+        # mist net onder de rug
+        band = np.exp(-((y - (h[None, :] + .035)) / .03) ** 2) * (y < shore)
+        img += (band * 22 * (1 - i / 6))[..., None]
+    # meer: gespiegelde, vervaagde bovenkant
+    hs = int(shore * H)
+    refl = img[hs - (H - hs):hs][::-1].copy()
+    if len(refl) < H - hs: refl = np.concatenate([refl, np.repeat(refl[-1:], H - hs - len(refl), 0)])
+    refl = np.asarray(Image.fromarray(np.clip(refl, 0, 255).astype('uint8')).filter(ImageFilter.GaussianBlur(6))).astype(float)
+    wv = np.linspace(0, 1, H - hs)[:, None]
+    img[hs:] = refl * (.78 - .25 * wv)[..., None] + np.array([60, 70, 76]) * (.22 + .25 * wv)[..., None]
+    img[hs:hs + 3] += 25
+    im = Image.fromarray(np.clip(img, 0, 255).astype('uint8')).filter(ImageFilter.GaussianBlur(2.2))
+    a = np.asarray(im).astype(float) + rng.normal(0, 4.5, (H, W, 1))
+    return Image.fromarray(np.clip(a, 0, 255).astype('uint8'))
+_wb = io.BytesIO(); landscape().save(_wb, 'JPEG', quality=88)
+WALL = '<div class="wall" style="background:url(data:image/jpeg;base64,' + base64.b64encode(_wb.getvalue()).decode() + ') center/cover"></div>'
 GC = '''body{background:#0b141a}
-.wall{position:absolute;inset:0;width:1080px;height:1350px}.dim{position:absolute;inset:0;background:rgba(11,20,26,.42)}
+.wall{position:absolute;inset:0;width:1080px;height:1350px}.dim{position:absolute;inset:0;background:rgba(11,20,26,.2)}
 .h{position:absolute;left:0;right:0;top:0;height:132px;background:#1f2c34;display:flex;align-items:center;padding:0 30px;gap:18px;z-index:3}
 .bk{width:24px;height:24px;border-left:5px solid #e9edef;border-bottom:5px solid #e9edef;transform:rotate(45deg);margin:0 6px 0 12px}
 .ga{width:86px;height:86px;border-radius:50%;background:#53636e;display:grid;place-items:center;font-size:46px;flex:none}
@@ -242,6 +282,102 @@ def blackstory(cc, x):
     t.append((f'kaart {n}', [h1, s['rep'] + ' [met Ollie]', p, cta, small]))
     TEXT[nm] = t
 
+
+# ------------------------------------------------------------------ B lichte 1-op-1-chatcarrousel (UK, r2; zelfde look als sit_brandonfam_nlde)
+# rijen: ('in'|'out', tekst, tijd)  ('q', zin met [markering], tijd)  ('shot',)  ('day',)  ('cut', bericht dat afbreekt)
+CCX = dict(
+  friend='Jess', av=avatar('#E8C9D6', '#6B4428', '#5B7DB1', size=92, long_hair=True), day='Today',
+  shot=dict(top='Ollie’s report', sub='You & Ryan', title='Are you the problem?', tm='21:18'),
+  cards=[
+   [('day',), ('out', 'jess I need to confess something 🙈', '21:14'), ('in', 'oh no. what did you do', '21:15'),
+    ('out', 'you know how I was SO sure the whole thing with ryan was his fault', '21:15'), ('in', 'because it was?? 😭', '21:15'),
+    ('out', 'right. so I wanted proof', '21:16')],
+   [('out', 'I gave Ollie my whole chat with him. it’s an AI that reads every single message', '21:16'),
+    ('out', 'seven months of situationship. just to prove it was all on him 🙄', '21:17'), ('in', 'omg you didn’t', '21:17'),
+    ('in', 'and? did it agree with you', '21:17'), ('out', 'there’s a whole report. look at this chapter', '21:18')],
+   [('shot',), ('in', 'and??', '21:19'), ('in', 'what does it say', '21:19')],
+   [('out', 'ok. honestly', '21:20'), ('q', '[Ollie’s honest answer wasn’t the one I expected.]', '21:20'),
+    ('in', 'wait WHAT 😭', '21:21'), ('in', 'you’re joking right', '21:21'), ('in', 'so was it him or not', '21:21'),
+    ('out', 'not saying yet 🙃', '21:22'), ('in', 'you can’t do this to me', '21:22')],
+   [('in', 'send me the whole chapter', '21:22'), ('out', 'no way. it’s literally about me 💀', '21:23'),
+    ('in', 'I’ll buy you a coffee', '21:23'), ('out', 'the preview’s free. do your own 🙃', '21:23'), ('in', 'ugh. fine', '21:23'), ('in', 'I’m doing my own tonight', '21:24'),
+    ('in', 'but tell me one thing first', '21:24')],
+   [('in', 'was he right?? 👀', '21:25'), ('in', 'like even a little', '21:25'), ('out', 'hmm', '21:25'), ('in', 'I’M WAITING 😭', '21:26'), ('out', 'ok so', '21:26'),
+    ('cut', 'the first thing Ollie wrote under that question made me put my phone down for a full minute, because I had honestly never once thought that')],
+  ],
+  strip=('Preview free', '⭐ 4.7 stars', 'whatolliethinks.com'))
+HL = lambda t: E(t).replace('[', '<mark>').replace(']', '</mark>')
+PLAIN = lambda t: t.replace('[', '').replace(']', '')
+CC = OLCSS + """body{background:#efe7dd}
+.h{height:124px;background:#f6f6f6;border-bottom:1px solid #d9d9d9;display:flex;align-items:center;padding:0 34px;gap:22px;position:relative;z-index:3}
+.bk{width:26px;height:26px;border-left:5px solid #1b8bf5;border-bottom:5px solid #1b8bf5;transform:rotate(45deg);margin:0 4px 0 10px}
+.av{width:92px;height:92px;border-radius:50%;overflow:hidden;flex:none}
+.h b{font-size:42px;color:#111;display:block;font-weight:600}.h small{font-size:28px;color:#667}
+.ics{margin-left:auto;display:flex;gap:44px;align-items:center;margin-right:10px}
+.c{position:absolute;left:0;right:0;top:0;padding:0 36px;display:flex;flex-direction:column;gap:14px}
+.h ~ .c{top:124px;padding-top:24px}
+.day{align-self:center;background:#fff;color:#54656f;font-size:30px;padding:9px 24px;border-radius:14px;margin-bottom:6px;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.m{max-width:850px;padding:18px 28px 15px;border-radius:24px;font-size:49px;line-height:1.25;color:#111;box-shadow:0 1px 2px rgba(0,0,0,.16)}
+.m i{font-style:normal;font-size:28px;color:#667781;float:right;margin:22px 0 0 22px;display:flex;gap:6px;align-items:center}
+.out{background:#d9fdd3;align-self:flex-end}.in{background:#fff;align-self:flex-start}
+.q{background:#111;color:#fff;align-self:flex-end;max-width:900px;font-weight:500}.q i{color:#a9a9a9}
+.q mark{background:#ffd84d;color:#111;padding:1px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sh{align-self:flex-end;background:#d9fdd3;border-radius:22px;padding:8px;box-shadow:0 1px 2px rgba(0,0,0,.16);position:relative}
+.pg{width:780px;background:#fbf8f2;border-radius:15px;padding:36px 40px 44px;color:#1d1a17}
+.pg .tp{display:flex;align-items:center;gap:16px;font-size:31px;font-weight:700;color:#1d1a17}
+.pg .sb{font-family:Gara,serif;font-style:italic;font-size:33px;color:#8c8377;margin:20px 0 6px}
+.pg h3{font-family:Gara,serif;font-weight:500;font-size:68px;line-height:1.04}
+.pg .ol{border-color:#b9ae9e}.pg .r{width:80px;height:3px;background:#1d1a17;margin:20px 0 24px}
+.pg .bl{filter:blur(5px);opacity:.85}.pg .ln{height:22px;border-radius:11px;background:#cfc6b8;margin-top:18px}.pg .ln:first-child{margin-top:0}
+.sh > i{position:absolute;right:22px;bottom:18px;font-style:normal;font-size:25px;color:#8c8377;display:flex;gap:6px;align-items:center}
+.strip{position:absolute;left:0;right:0;bottom:0;height:112px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;gap:22px;font-size:35px;font-weight:600;z-index:4}
+.strip b{font-weight:800;background:#fff;color:#111;padding:8px 22px;border-radius:40px}.strip span{opacity:.92}
+.fade{position:absolute;left:0;right:0;bottom:112px;height:56px;background:linear-gradient(180deg,rgba(239,231,221,0),#efe7dd);z-index:3}"""
+ICS = ('<div class="ics"><svg width="52" height="36" viewBox="0 0 52 36"><rect x="2" y="4" width="32" height="28" rx="7" fill="none" stroke="#1b8bf5" stroke-width="4"/><path d="M36 14l13-8v24l-13-8z" fill="none" stroke="#1b8bf5" stroke-width="4" stroke-linejoin="round"/></svg>'
+       '<svg width="38" height="38" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="none" stroke="#1b8bf5" stroke-width="1.8"/></svg></div>')
+
+def cc_row(r, x):
+    k = r[0]
+    if k == 'day': return f'<div class="day">{E(x["day"])}</div>'
+    if k in ('in', 'out'): return f'<div class="m {k}">{nbsp_emoji(E(r[1]))}<i>{r[2]}{" " + TICK if k == "out" else ""}</i></div>'
+    if k == 'q': return f'<div class="m q">{HL(r[1])}<i>{r[2]} {TICK}</i></div>'
+    if k == 'cut': return f'<div class="m out qc">{E(r[1])}</div>'
+    if k == 'shot':
+        s = x['shot']; w = [96, 91, 97, 84, 93, 62]
+        return (f'<div class="sh"><div class="pg"><div class="tp">{OL(54)}{E(s["top"])}</div><div class="sb">{E(s["sub"])}</div>'
+                f'<h3>{E(s["title"])}</h3><div class="r"></div><div class="bl">' + ''.join(f'<div class="ln" style="width:{v}%"></div>' for v in w) +
+                f'</div></div><i>{s["tm"]} {TICK}</i></div>')
+
+def cc_txt(r, x):
+    k = r[0]
+    if k == 'day': return x['day']
+    if k in ('in', 'out'): return f'{"zij" if k == "out" else x["friend"]}: {r[1]} {r[2]}'
+    if k == 'q': return f'zij, zwarte bubbel met gele markering: {PLAIN(r[1])} {r[2]}'
+    if k == 'cut': return f'zij: {r[1]} [bericht loopt door onder de rand van de kaart, afgebroken]'
+    if k == 'shot':
+        s = x['shot']; return f'zij: [screenshot van Ollies rapport] {s["top"]} / {s["sub"]} / {s["title"]} / [tekst eronder vervaagd, onleesbaar] {s["tm"]}'
+
+def chatcarousel(cc, x):
+    nm = f'SIT_problem_chatcarousel_{cc}'; t = []; n = len(x['cards'])
+    for i, rows in enumerate(x['cards'], 1):
+        body = ''; lines = []
+        if i == 1:
+            body += f'<div class="h"><span class="bk"></span><div class="av">{x["av"]}</div><div><b>{E(x["friend"])}</b><small>online</small></div>{ICS}</div>'
+            lines += [x['friend'], 'online']; inner = ''
+        else:
+            prev = x['cards'][i - 2][-1]
+            inner = cc_row(prev, x).replace('class="', 'class="prev ', 1)
+            lines.append(f'[bovenaan doorlopend van kaart {i - 1}, afgesneden: {cc_txt(prev, x)}]')
+        inner += ''.join(cc_row(r, x) for r in rows); lines += [cc_txt(r, x) for r in rows]
+        body += f'<div class="c">{inner}</div>'
+        if i == n:
+            a, b2, c2 = x['strip']
+            body += f'<div class="fade"></div><div class="strip"><b>{E(a)}</b><span>{E(b2)}</span><span>·</span><span>{E(c2)}</span></div>'
+            lines.append(f'onderstrook: {a} · {b2} · {c2}')
+        JOBS.append((f'{nm}_{i}', doc(CC, body), 1080, 'cc' + ('last' if i == n else '')))
+        t.append((f'kaart {i}', lines))
+    TEXT[nm] = t
+
 # ------------------------------------------------------------------ winnaar 1-op-1 in het Duits (zelfde generator als het UK-origineel)
 src = open(f'{GEN}/uitleg/gen_apology_warning_lock.py').read().split('V = {}')[0]
 aw = {}; exec(src.replace("OUT = '/home/claude/batch1109/v2'", f"OUT = '{OUT}/_unused'"), aw)
@@ -249,10 +385,19 @@ aw = {}; exec(src.replace("OUT = '/home/claude/batch1109/v2'", f"OUT = '{OUT}/_u
 for cc, x in L.items():
     groupchat(cc, x); blackstory(cc, x)
     if 'mc' in x: memecover(cc, x)
+    if cc == 'UK': chatcarousel(cc, CCX)
     if 'ap' in x:
         h, ps, bold, sign = x['ap']
         JOBS.append((f'SIT_problem_apology_{cc}', aw['apology'](h, ps, bold, sign, 1350), 1350, 'ap'))
         TEXT[f'SIT_problem_apology_{cc}'] = [('beeld', ['😔', h] + ps + [bold, sign, 'What Ollie Thinks'])]
+
+CHECK_CC = """(()=>{const c=document.querySelector('.c');
+ const ps=c.querySelectorAll('.prev');const p=ps.length?ps[ps.length-1]:null;
+ if(p){c.style.top=(-(p.offsetTop+p.offsetHeight-58))+'px';}
+ const k=[...c.children].filter(e=>!e.classList.contains('prev'));const last=k[k.length-1];
+ const strip=document.querySelector('.strip');const lim=strip?strip.getBoundingClientRect().top:1080;
+ if(strip){const d=(lim+90)-last.getBoundingClientRect().bottom;c.style.top=(parseFloat(c.style.top||0)+d)+'px';}
+ return [Math.round(lim-last.getBoundingClientRect().bottom), Math.round(last.getBoundingClientRect().top), Math.round(lim)]})()"""
 
 async def main():
     async with async_playwright() as pw:
@@ -274,6 +419,12 @@ async def main():
             elif kind in ('mc1', 'bs1'):
                 r = await p.evaluate("Math.round(document.querySelector('.hd').getBoundingClientRect().top)")
                 print(nm, 'kop begint op', r); assert r >= 420, r
+            elif kind in ('cc', 'cclast'):
+                r = await p.evaluate(CHECK_CC)
+                if kind == 'cclast':
+                    print(nm, 'laatste bericht begint op', r[1], 'strook op', r[2], 'over de rand', -r[0]); assert r[0] < 0 and r[2] - r[1] >= 120, r
+                else:
+                    print(nm, 'ruimte onder laatste bericht', r[0]); assert 30 <= r[0] <= 270, (nm, r)
             elif kind == 'ap':
                 r = await p.evaluate("(()=>{const a=document.querySelector('.w').getBoundingClientRect();return [a.top,1350-a.bottom]})()")
                 print(nm, 'marge boven/onder', [round(v) for v in r]); assert min(r) >= 60
