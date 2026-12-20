@@ -1,0 +1,136 @@
+{
+ "BF_opv_chatcarousel_NL": {
+  "hook": "mijn moeder vroeg net weer wanneer wij nou eens gaan trouwen",
+  "cards": [
+   [
+    "kaart 1",
+    [
+     "[kop] Ruben / online",
+     "Vandaag",
+     "Lot (groen): mijn moeder vroeg net weer wanneer wij nou eens gaan trouwen 22:14",
+     "Ruben (wit): haha 22:15",
+     "Ruben (wit): wat zei je 22:15",
+     "Lot (groen): dat we gewoon vrienden zijn 22:16",
+     "Ruben (wit): en geloofde ze dat 22:16",
+     "Lot (groen): nee 22:16"
+    ]
+   ],
+   [
+    "kaart 2",
+    [
+     "[bovenaan, afgesneden doorlopend van kaart 1: Lot (groen): nee 22:16]",
+     "Lot (groen): ik moet je iets laten zien. ik heb onze chat in Ollie gegooid 22:21",
+     "Ruben (wit): in wat 22:21",
+     "Lot (groen): een AI. je exporteert je hele WhatsApp-chat, hij leest elk bericht, zes jaar, en schrijft een rapport over jullie twee 22:22",
+     "Ruben (wit): wij zijn geen jullie twee 22:23",
+     "Lot (groen): weet ik 22:23"
+    ]
+   ],
+   [
+    "kaart 3",
+    [
+     "[bovenaan, afgesneden doorlopend van kaart 2: Lot (groen): weet ik 22:23]",
+     "Lot: [screenshot, zwarte kaart, Ollie-logo] HET RAPPORT VAN OLLIE / Hij zegt “gewoon vrienden”. Zes jaar chat zegt iets anders. / [vervaagde regels, onleesbaar] 22:23",
+     "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): 3 min: zo snel reageert hij meestal. al zes jaar [gemarkeerd: zo snel reageert hij meestal. al zes jaar] 22:25",
+     "Ruben (wit): zo app ik met iedereen 22:26"
+    ]
+   ],
+   [
+    "kaart 4",
+    [
+     "[bovenaan, afgesneden doorlopend van kaart 3: Ruben (wit): zo app ik met iedereen 22:26]",
+     "Ruben (wit): oké ik lees het 22:26",
+     "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Zij vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio. ½: zijn berichten halveerden elke keer dat jij iemand datete. [gemarkeerd: ½: zijn berichten halveerden elke keer dat jij iemand datete.] 22:44",
+     "Ruben (wit): dat is toeval 22:45"
+    ]
+   ],
+   [
+    "kaart 5",
+    [
+     "[bovenaan, afgesneden doorlopend van kaart 4: Ruben (wit): dat is toeval 22:45]",
+     "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Jullie hebben een vast woord: “my person”. 41× noemde hij je “my person”. [gemarkeerd: 41× noemde hij je “my person”.] 22:49",
+     "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Op 11 november vertelt ze dat ze met iemand anders uitgaat. Hij: “ik ben blij voor jullie”. 9 van 10 hints van hem die jij nooit zag. [gemarkeerd: 9 van 10 hints van hem die jij nooit zag.] 22:58"
+    ]
+   ],
+   [
+    "kaart 6",
+    [
+     "[bovenaan, afgesneden doorlopend van kaart 5: Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Op 11 november vertelt ze dat ze met iemand anders uitgaat. Hij: “ik ben blij voor jullie”. 9 van 10 hints van hem die jij nooit zag. [gemarkeerd: 9 van 10 hints van hem die jij nooit zag.] 22:58]",
+     "Ruben (wit): ja 23:06",
+     "Lot (groen): ja wat 23:06",
+     "Ruben (wit): gewoon ja 23:07",
+     "Lot (groen): Ruben 23:07"
+    ]
+   ],
+   [
+    "kaart 7",
+    [
+     "[bovenaan, afgesneden doorlopend van kaart 6: Lot (groen): Ruben 23:07]",
+     "Ruben (wit): vrijdag film bij mij? 23:11",
+     "Lot (groen): is dat een date 23:11",
+     "Ruben (wit): nee 23:12",
+     "Lot (groen): oké 23:12",
+     "Ruben (wit): trek wel die groene trui aan 23:13",
+     "[onderstrook, Ollie-logo] Gratis preview · ⭐ 4,7 sterren · whatolliethinks.com"
+    ]
+   ]
+  ],
+  "source": "Brandon NL 2673086309831513"
+ },
+ "BF_opv_candid_NL": {
+  "hook": null,
+  "cards": [
+   [
+    "beeld",
+    [
+     "[AI-foto, geen tekst: vrouw eind twintig op een klein balkon in een Amsterdamse straat bij schemer, grijze plaid over haar jas, thee in de ene hand, telefoon in de andere, fiets en kerstlampjes op de achtergrond]"
+    ]
+   ]
+  ],
+  "source": "Brandon NL 1005127458784710"
+ },
+ "BF_opv_thennow_NL": {
+  "hook": "HIJ ZEI: “ZO APP IK MET IEDEREEN.”",
+  "cards": [
+   [
+    "beeld",
+    [
+     "[AI-illustratie, inkt en aquarel, twee panelen boven elkaar: boven warm geel, jonge man ligt grijnzend op de bank snel te typen, kat en mok; onder koel grijsblauw, dezelfde man rechtop alleen in het donker, kijkt gekwetst naar zijn telefoon]",
+     "HIJ ZEI: “ZO APP IK MET IEDEREEN.” [caption boven paneel 1]",
+     "3 MIN. ZO SNEL REAGEERT HIJ MEESTAL. AL ZES JAAR. [caption onder paneel 1]",
+     "HIJ ZEI: “IK BEN BLIJ VOOR JULLIE.” [caption boven paneel 2]",
+     "ZIJN BERICHTEN HALVEERDEN ELKE KEER DAT JIJ IEMAND DATETE. [caption onder paneel 2]",
+     "Hij zegt “gewoon vrienden”. Zes jaar chat zegt iets anders. [slotregel, \"Zes jaar chat zegt iets anders.\" geel gemarkeerd]",
+     "What Ollie Thinks [met Ollie]",
+     "Gratis preview · ⭐ 4,7 sterren"
+    ]
+   ]
+  ],
+  "source": "Brandon NL 1778073263456367"
+ },
+ "BF_opv_printed_NL": {
+  "hook": "Hij zegt “gewoon vrienden”. Zes jaar chat zegt iets anders.",
+  "cards": [
+   [
+    "beeld",
+    [
+     "ONTHULD [oranje label]",
+     "HIJ ZEGT “GEWOON VRIENDEN”. ZES JAAR CHAT ZEGT IETS ANDERS. [witte kopbalk, Anton]",
+     "[AI-foto recht van boven: geprinte pagina op een terrazzo cafétafel met cappuccino, stroopwafel, telefoon, oranje fineliner, bril]",
+     "[op de pagina, Ollie-logo] OLLIES RAPPORT · JIJ & JE BESTE VRIEND",
+     "Wat de chat zegt [schreef]",
+     "3 min zo snel reageert hij meestal. al zes jaar",
+     "41× noemde hij je “my person”",
+     "½ zijn berichten halveerden elke keer dat jij iemand datete",
+     "9 van 10 hints van hem die jij nooit zag",
+     "[vervaagde regels, onleesbaar]",
+     "[oranje cirkel om \"41×\"]",
+     "my person?! [oranje handschrift]",
+     "[Ollie in oranje cirkel rechtsonder]",
+     "Gratis preview · ⭐ 4,7 sterren [witte pil]"
+    ]
+   ]
+  ],
+  "source": "Brandon EN 994541163245555"
+ }
+}
