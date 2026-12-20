@@ -1,0 +1,111 @@
+{
+ "SIT_sweetest_thennow_DE": {
+  "hook": "Meine Situationship in zwei Bildern:",
+  "cards": [
+   [
+    "beeld",
+    [
+     "Meine Situationship in zwei Bildern: [kop, gele markering]",
+     "[AI-illustratie, vlakke pastel-cartoon, twee panelen naast elkaar: links blauw, zij alleen op de bank met telefoon; rechts roze, zij lacht met vriendinnen in een café, telefoon op tafel met zwevende hartjes]",
+     "Wenn ich mich melde [label links]",
+     "24 Stunden, nachdem ich auf Abstand gehe [label rechts]",
+     "ok [bubbel links, van hem]",
+     "denk grad nur an dich ❤️ [bubbel rechts, van hem]",
+     "[witte kaart, Ollie-logo] OLLIES ANALYSE",
+     "Seine süßesten Nachrichten [schreef]",
+     "Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.",
+     "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren. [gele markering]",
+     "Die Vorschau ist gratis · ⭐ 4,7 Sterne"
+    ]
+   ]
+  ]
+ },
+ "SIT_sweetest_printed_DE": {
+  "hook": "er hat 30 mal gesmasht aber wir sind immer noch nur ne situationship 💀",
+  "cards": [
+   [
+    "beeld",
+    [
+     "ER HAT 30 MAL GESMASHT ABER WIR SIND IMMER NOCH NUR NE SITUATIONSHIP 💀 [zwarte kopbalk, Anton, \"situationship\" geel]",
+     "[AI-foto van bovenaf: geprinte pagina op grijsblauw linnen dekbed, gele markeerstift, telefoon]",
+     "[op de pagina, Ollie-logo] OLLIES ANALYSE · DU & DEINE SITUATIONSHIP",
+     "Seine süßesten Nachrichten [schreef]",
+     "Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.",
+     "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren. [geel gemarkeerd met stift]",
+     "[vervaagde regels, onleesbaar]",
+     "alle 10?! [blauw handschrift met pijl]",
+     "Die Vorschau ist gratis · ⭐ 4,7 Sterne [gele pil]"
+    ]
+   ]
+  ]
+ },
+ "SIT_sweetest_candid_DE": {
+  "hook": null,
+  "cards": [
+   [
+    "beeld",
+    [
+     "[AI-foto, geen tekst: jonge vrouw op een vensterbank in een zonnige Altbau-keuken, kijkt glimlachend op haar telefoon, koffiemok, plant]"
+    ]
+   ]
+  ]
+ },
+ "SIT_sweetest_askollie_DE": {
+  "hook": "Sie fragt Ollie, warum ihre Situationship nur lieb ist, wenn sie sich zurückzieht",
+  "cards": [
+   [
+    "kaart 1",
+    [
+     "[AI-foto: jonge vrouw met donkere krullen op bed, violet ledlicht, kijkt sceptisch op haar telefoon]",
+     "SIE FRAGT OLLIE, WARUM IHRE SITUATIONSHIP NUR LIEB IST, WENN SIE SICH ZURÜCKZIEHT [Anton, wit, \"Situationship\" geel]",
+     "WISCHEN ➜"
+    ]
+   ],
+   [
+    "kaart 2",
+    [
+     "[lichte chat met Ollie (iMessage-stijl), kop: Ollie-logo, \"Ollie\", \"liest euren ganzen Chat\"]",
+     "Heute 23:41",
+     "ok ich hab dir unseren ganzen chat gegeben [zij, blauw]",
+     "er hat 30 mal gesmasht aber wir sind immer noch nur ne situationship 💀 [zij, blauw]",
+     "warum ist er nur lieb, wenn ich mich zurückziehe?? [zij, blauw]",
+     "Ich hab jede einzelne Nachricht gelesen. Willst du die ehrliche Antwort? [Ollie, grijs]",
+     "ja. bitte [zij, blauw]",
+     "iMessage [invoerveld]"
+    ]
+   ],
+   [
+    "kaart 3",
+    [
+     "Das hier hab ich in eurem Chat gefunden: [Ollie, grijs]",
+     "[witte kaart, Ollie-logo] OLLIES ANALYSE",
+     "Seine süßesten Nachrichten [schreef]",
+     "Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.",
+     "alle 10?? erklär [zij, blauw]",
+     "iMessage [invoerveld]"
+    ]
+   ],
+   [
+    "kaart 4",
+    [
+     "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren. [Ollie, grijs, gele markering]",
+     "ok… hab grad hochgescrollt 😶 [zij, blauw]",
+     "das hat noch nie jemand so gesagt [zij, blauw]",
+     "Willst du sehen, was du ihm als Nächstes schreiben solltest? [Ollie, grijs]",
+     "iMessage [invoerveld]"
+    ]
+   ],
+   [
+    "kaart 5",
+    [
+     "[Ollie-mascotte]",
+     "Was steht in eurem Chat? [groot]",
+     "Lade euren WhatsApp-Chat hoch. Ollie liest jede Nachricht und schreibt deine Analyse.",
+     "Die Vorschau ist gratis [blauwe knop]",
+     "⭐ 4,7 Sterne",
+     "whatolliethinks.com"
+    ]
+   ]
+  ]
+ }
+}
