@@ -16,7 +16,10 @@ LINKPAD = {'NL': '/nl-nl', 'DE': '/de-de', 'AT': '/de-de', 'CH': '/de-de'}
 VERBODEN = ['trustpilot', 'gedramatiseerd', 'dramatised', 'dramatisiert', 'nu gratis', 'now free', 'jetzt gratis']
 STOP = set('de het een en van in op dat die is zijn was hij zij ze je jij jullie ik we wij er niet met voor aan als bij om te tot '
            'the a an and of in on that is was he she they you i we to for with at as by der die das ein eine und von im auf '
-           'dass ist er sie du ich wir zu mit für an als bei alle allemaal kwamen nadat binnen uur'.split())
+           'dass ist er sie du ich wir zu mit für an als bei alle allemaal kwamen nadat binnen uur '
+           # 20-12 ronde 4: Duitse/Engelse functiewoorden, anders matchte "Er ist nicht liebevoll. Er hat Angst …" op "Er ist nicht unsicher. Er hat's bequem."
+           'nicht hat ist sind kein keine nur noch auch wenn dich dir mich mir dein deine sein seine ihr ihm ihn uns euch '
+           'not has have his her him your our niet heeft nog ook maar'.split())
 
 
 def spent(r):
@@ -39,7 +42,8 @@ def nums(t):
 
 def lijkt(f1, f2):
     a, b = toks(f1), toks(f2)
-    return len(a & b) / max(1, min(len(a), len(b))) >= 0.5 if a and b else False
+    # minstens 2 gedeelde inhoudswoorden én de helft van de kortste bevinding (één gedeeld woord is toeval)
+    return len(a & b) >= 2 and len(a & b) / max(1, min(len(a), len(b))) >= 0.5 if a and b else False
 
 
 def main():
