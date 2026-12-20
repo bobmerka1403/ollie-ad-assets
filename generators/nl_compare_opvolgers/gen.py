@@ -82,13 +82,16 @@ CHAT = [
    ('q', [F_MIN[0] + ': ', ('hl', F_MIN[1])], '22:25'),                                          # W (citaat), plaats van Brandons zaalvoetbal-citaat
    ('in', 'zo app ik met iedereen', '22:26')],                                                   # W ("wat hij zegt"), plaats van "ik had last van mijn knie"
   [('in', 'oké ik lees het', '22:26'),                                                           # B
-   ('q', ['Zij vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio. ', ('hl', F_HALF[0] + ': ' + F_HALF[1] + '.')], '22:44'),  # B eerste zin, W gemarkeerd
+   ('q', ['Zij vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio.'], '22:44'),  # B
+   ('q', [('hl', F_HALF[0] + ': ' + F_HALF[1] + '.')], '22:44'),  # W (eigen bubbel, keurder r1)
    ('in', 'dat is toeval', '22:45')],                                                            # B (bij Brandon van haar; hier van hem)
-  [('q', ['Jullie hebben een vast woord: “my person”. ', ('hl', F_41[0] + ' ' + F_41[1] + '.')], '22:49'),  # B opbouw ("Jullie hebben een vast woord: ‘geen date’"), W
-   ('q', ['Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “ik ben blij voor jullie”. ', ('hl', F_HINT[0] + ' ' + F_HINT[1] + '.')], '22:58')],  # B letterlijk t/m "uitgaat. Hij:", daarna W ("ik ben blij voor jullie" i.p.v. Brandons "nee joh, veel plezier") en W gemarkeerd
-  [('in', 'ja', '23:06'), ('out', 'ja wat', '23:06'), ('in', 'gewoon ja', '23:07'), ('out', 'Ruben', '23:07')],  # B
+  [('q', ['Jullie hebben een vast woord: “my person”.'], '22:49'),  # B opbouw ("Jullie hebben een vast woord: ‘geen date’")
+   ('q', [('hl', F_41[0] + ' ' + F_41[1] + '.')], '22:49'),  # W (eigen bubbel)
+   ('q', ['Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “ik ben blij voor jullie”.'], '22:58')],  # B letterlijk t/m "uitgaat. Hij:", daarna W ("ik ben blij voor jullie" i.p.v. Brandons "nee joh, veel plezier") en W gemarkeerd
+  [('q', [('hl', F_HINT[0] + ' ' + F_HINT[1] + '.')], '22:58'),  # W (eigen bubbel)
+   ('in', 'ja', '23:06'), ('out', 'ja wat', '23:06'), ('in', 'gewoon ja', '23:07'), ('out', 'Ruben', '23:07')],  # B
   [('in', 'vrijdag film bij mij?', '23:11'), ('out', 'is dat een date', '23:11'),                # B
-   ('in', 'nee', '23:12'), ('out', 'oké', '23:12'), ('in', 'trek wel die groene trui aan', '23:13')],  # B (slot)
+   ('in', 'nee', '23:12'), ('out', 'oké', '23:12')],  # B (slot; "trek wel die groene trui aan" geschrapt: verwijst naar Brandons rapporttitel, keurder r1)
 ]
 TICK = '<svg width="34" height="20" viewBox="0 0 17 10"><path d="M1 5.5l2.6 2.6L9 2.5M6.5 8.1l.6.6L13.6 2.2" fill="none" stroke="#53bdeb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 CCSS = (OLCSS + "body{background:#efe7dd}"
@@ -175,7 +178,7 @@ def thennow():
     a = img('panels_raw.png', (1080, 527), (0, 0, 1024, 500)); b = img('panels_raw.png', (1080, 543), (0, 516, 1024, 1024))
     css = (OLCSS + "body{background:#fbf8f1}"
            f".p{{position:absolute;left:0;width:1080px;background-size:1080px 100%}}.p1{{top:0;height:527px;background-image:url({a})}}.p2{{top:537px;height:543px;background-image:url({b})}}"
-           ".cap{position:absolute;left:40px;right:40px;text-align:center;font-family:Courier;font-weight:700;font-size:37px;line-height:1.22;color:#fff;letter-spacing:.5px;"
+           ".cap{position:absolute;left:14px;right:14px;text-wrap:balance;text-align:center;font-family:Courier;font-weight:700;font-size:31px;line-height:1.22;color:#fff;letter-spacing:.5px;"
            "text-shadow:0 0 6px rgba(0,0,0,.9),0 2px 3px rgba(0,0,0,.9)}"
            ".cap span{background:rgba(20,20,22,.78);padding:4px 12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;line-height:1.5;text-shadow:none}"
            ".ft{position:absolute;left:0;right:0;top:1080px;bottom:0;background:#fbf8f1;padding:34px 56px 0}"
@@ -211,21 +214,21 @@ def printed():
            ".circ{position:absolute;border:4px solid #ff7a1a;border-radius:50%;mix-blend-mode:multiply;transform:rotate(-4deg)}"
            ".note{position:absolute;font-family:Caveat;font-size:46px;color:#ff6a00;line-height:1;transform:rotate(-7deg);mix-blend-mode:multiply;white-space:nowrap}"
            ".lab{position:absolute;left:50%;transform:translateX(-50%);top:44px;background:#ff6a13;color:#fff;font-family:Anton;font-size:40px;letter-spacing:2px;padding:6px 26px 4px}"
-           ".box{position:absolute;left:64px;right:64px;top:104px;background:#fff;color:#111;font-family:Anton;font-size:54px;line-height:1.14;text-align:center;padding:18px 26px 14px;box-shadow:0 8px 22px rgba(0,0,0,.28);text-transform:uppercase}"
+           ".box{position:absolute;left:64px;right:64px;top:104px;text-wrap:balance;background:#fff;color:#111;font-family:Anton;font-size:54px;line-height:1.14;text-align:center;padding:18px 26px 14px;box-shadow:0 8px 22px rgba(0,0,0,.28);text-transform:uppercase}"
            ".av{position:absolute;right:46px;bottom:46px;width:132px;height:132px;border-radius:50%;background:#ff6a13;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.3)}"
            ".pill{position:absolute;left:50%;transform:translateX(-50%);bottom:60px;background:#fff;color:#111;font-size:28px;font-weight:800;padding:14px 28px;border-radius:40px;box-shadow:0 4px 14px rgba(0,0,0,.3);white-space:nowrap}")
-    kick = 'OLLIES RAPPORT · JIJ & JE BESTE VRIEND'; ttl = 'Wat de chat zegt'
+    kick = 'HET RAPPORT VAN OLLIE'; ttl = 'Wat de chat zegt'
     fs = ''.join(f'<div class="f"><b>{E(n)}</b><span>{E(t)}</span></div>' for n, t in (F_MIN, F_41, F_HALF, F_HINT))
     lines = ''.join(f'<div class="ln" style="width:{w}%"></div>' for w in (93, 80))
-    note = 'my person?!'
+    BOX = 'HIJ ZEGT: “JE BENT ALS EEN ZUSJE VOOR ME.”'
     body = (f'<div class="bg"></div><div class="pg" id="pg"><div class="hd">{OL(28)}{E(kick)}</div><div class="ti">{E(ttl)}</div>{fs}{lines}</div>'
-            f'<div class="lab">ONTHULD</div><div class="box">{E(HOOK.upper())}</div>'
-            f'<div class="note" id="note">{E(note)}</div><div class="av">{OL(104)}</div><div class="pill">{E(CTA)}</div>')
+            f'<div class="lab">ONTHULD</div><div class="box">{E(BOX)}</div>'
+            f'<div class="av">{OL(104)}</div><div class="pill">{E(CTA)}</div>')
     nm = 'BF_opv_printed_NL'; JOBS.append((nm, doc(css, body), 'pr'))
-    TEXT[nm] = dict(hook=HOOK, cards=[('beeld', ['ONTHULD [oranje label]', f'{HOOK.upper()} [witte kopbalk, Anton]',
+    TEXT[nm] = dict(hook=BOX, cards=[('beeld', ['ONTHULD [oranje label]', f'{BOX} [witte kopbalk, Anton; zin uit "wat hij zegt" van de winnaar]',
         '[AI-foto recht van boven: geprinte pagina op een terrazzo cafétafel met cappuccino, stroopwafel, telefoon, oranje fineliner, bril]',
         f'[op de pagina, Ollie-logo] {kick}', f'{ttl} [schreef]'] + [f'{n} {t}' for n, t in (F_MIN, F_41, F_HALF, F_HINT)] +
-        ['[vervaagde regels, onleesbaar]', '[oranje cirkel om "41×"]', f'{note} [oranje handschrift]', '[Ollie in oranje cirkel rechtsonder]', f'{CTA} [witte pil]'])],
+        ['[vervaagde regels, onleesbaar]', '[oranje cirkel om "41×"]', '[Ollie in oranje cirkel rechtsonder]', f'{CTA} [witte pil]'])],
         source='Brandon EN 994541163245555')
 
 chatcarousel(); candid(); thennow(); printed()
@@ -237,8 +240,7 @@ FIX_CC = """(()=>{const c=document.querySelector('.c');const k=[...c.children];c
  return [Math.round(ft), Math.round(hd?hd.getBoundingClientRect().bottom:0)]})()"""
 FIX_PR = """(()=>{const pg=document.getElementById('pg');const f=pg.querySelectorAll('.f b')[1];const r=f.getBoundingClientRect();
  const c=document.createElement('div');c.className='circ';c.style.left=(r.left-14)+'px';c.style.top=(r.top-10)+'px';c.style.width=(r.width+10)+'px';c.style.height=(r.height+20)+'px';document.body.appendChild(c);
- const n=document.getElementById('note');n.style.left=(pg.getBoundingClientRect().right-40)+'px';n.style.top=(r.top-92)+'px';
- return [Math.round(pg.scrollHeight-pg.clientHeight), Math.round(n.getBoundingClientRect().right)]})()"""
+ return [Math.round(pg.scrollHeight-pg.clientHeight)]})()"""
 
 async def main():
     async with async_playwright() as pw:
