@@ -10,6 +10,10 @@
 #             1661594395375784). Foto AI: Higgsfield nano_banana_3 job f7c28b4d (0,75 credit) -> paper.jpg; rapporttekst door ons erop gezet.
 #   annotated alleen UK: crème kaart met rode handgeschreven aantekeningen + Ollie-kaart (EN 1801231847775662 sinds 14-11). Geen AI-beeld.
 # r5 (keurder 2): printed DE "Analyse" i.p.v. "Bericht" + meer regelafstand kopbalk; printed-handschrift derde persoon (she/sie); thennow DE voetregel 28px.
+# r7 (bron-audit 20-12 nacht): thennow-captions in Brandons G-vorm (995666406951043: ER SAGT: „…“ / wat de chat laat zien), geen kloktijden;
+#   'MY SITUATIONSHIP IS THE PROBLEM' i.p.v. audit 'IT'S ALL HIS FAULT' (persoon genoemd + hook mag niet lijken op memecover-hook, keuring.py);
+#   printed: label REVEALED/ENTHÜLLT + kop in Brandons zinsbouw (994541163245555 'THE THREE WORDS WOMEN TEXT JUST BEFORE …'); UK 'AS PROOF' (keuring: niet lijken op memecover-hook).
+#   ONLY=naam1,naam2 rendert alleen die (annotated niet meer renderen).
 # Draaien: python3 gen_r4.py  (jpg's naar ../../2026-12-21-uk-de-probleem, tekst naar tekst_r4.json)
 import os, io, json, base64, asyncio, html
 from PIL import Image
@@ -40,10 +44,10 @@ JOBS, TEXT = [], {}
 
 T = {
  'UK': dict(
-  tn=dict(top=('21:04', 'Seven months of my situationship’s receipts.', 'Ollie will back me up.'),
-          bot=('21:31', 'Ollie read every one.', 'Then came a chapter called “Are you the problem?”'),
+  tn=dict(top=('', 'SHE SAYS: “MY SITUATIONSHIP IS THE PROBLEM.”', ''),
+          bot=('', 'OLLIE READ SEVEN MONTHS OF CHAT. THEN CAME THE CHAPTER “ARE YOU THE PROBLEM?”', ''),
           foot='I uploaded the chat to prove it was all his fault. Ollie’s honest answer wasn’t the one I expected.', cta='The preview is free · ⭐ 4.7 stars'),
-  pr=dict(label='PLOT TWIST', head='SHE WANTED PROOF IT WAS ALL HIS FAULT. OLLIE’S REPORT HAD OTHER PLANS.',
+  pr=dict(label='REVEALED', head='THE CHAPTER SHE GOT AFTER UPLOADING THE MESSAGES AS PROOF IT WAS ALL HIS FAULT',
           kicker='OLLIE’S REPORT · YOU & YOUR SITUATIONSHIP', meta='Seven months of messages. Ollie read every one.',
           chap='A chapter called', q='Are you the problem?', ans='Ollie’s honest answer', note='wasn’t the one she expected…',
           pill='The preview is free · ⭐ 4.7 stars'),
@@ -52,10 +56,10 @@ T = {
           q='Are you the problem?', lock='Ollie’s honest answer', n2='wait…', n3='Ollie’s honest answer wasn’t the one I expected.',
           foot='Your WhatsApp chat, read by Ollie. The preview is free · ⭐ 4.7 stars')),
  'DE': dict(
-  tn=dict(top=('21:04', 'Sieben Monate Beweise gegen meine Situationship.', 'Ollie wird mir recht geben.'),
-          bot=('21:31', 'Ollie hat jede einzelne Nachricht gelesen.', 'Dann kam ein Kapitel namens „Bist du das Problem?“'),
+  tn=dict(top=('', 'SIE SAGT: „MEINE SITUATIONSHIP IST DAS PROBLEM.“', ''),
+          bot=('', 'OLLIE HAT SIEBEN MONATE CHAT GELESEN. DANN KAM DAS KAPITEL „BIST DU DAS PROBLEM?“', ''),
           foot='Ich hab den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt. Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.', fs=28, cta='Die Vorschau ist gratis · ⭐ 4,7 Sterne'),
-  pr=dict(label='PLOT-TWIST', head='SIE WOLLTE BEWEISEN, DASS ALLES AN IHM LIEGT. OLLIES ANALYSE HATTE ANDERE PLÄNE.',
+  pr=dict(label='ENTHÜLLT', head='DAS KAPITEL, DAS SIE BEKAM, NACHDEM SIE DEN CHAT HOCHGELADEN HATTE, UM ZU BEWEISEN, DASS ALLES AN IHM LIEGT',
           kicker='OLLIES ANALYSE · DU & DEINE SITUATIONSHIP', meta='Sieben Monate Nachrichten. Ollie hat jede einzelne gelesen.',
           chap='Ein Kapitel namens', q='Bist du das Problem?', ans='Ollies ehrliche Antwort', note='nicht die, mit der sie gerechnet hat…', ntop=910,
           pill='Die Vorschau ist gratis · ⭐ 4,7 Sterne')),
@@ -73,12 +77,12 @@ def thennow(cc, x):
            ".ft small{display:block;margin-top:12px;font-size:25px;font-weight:500;opacity:.92}")
     t, b = x['top'], x['bot']
     body = (f'<div class="bg"></div><div class="g g1"></div><div class="g g2"></div>'
-            f'<div class="cap c1"><b>{t[0]}</b>{E(t[1])}<br>{E(t[2])}</div>'
-            f'<div class="bot"><div class="cap c2"><b>{b[0]}</b>{E(b[1])}<br>{E(b[2])}</div>'
+            f'<div class="cap c1">{E(t[1])}</div>'
+            f'<div class="bot"><div class="cap c2">{E(b[1])}</div>'
             f'<div class="ft"><p>{E(x["foot"])}</p><small>{E(x["cta"])}</small></div></div>')
     nm = f'SIT_problem_thennow_{cc}'; JOBS.append((nm, doc(css, body), 'tn'))
     TEXT[nm] = [('beeld', ['[AI-illustratie, twee panelen: boven zij zelfverzekerd met laptop op de bank, onder zelfde plek geschrokken, hand voor de mond]',
-                           f'{t[0]} {t[1]} {t[2]} [boven, typemachineletter, wit]', f'{b[0]} {b[1]} {b[2]} [onder, typemachineletter, wit]', x['foot'], x['cta']])]
+                           f'{t[1]} [boven, typemachine-caps, wit]', f'{b[1]} [onder, typemachine-caps, wit]', x['foot'], x['cta']])]
 
 def printed(cc, x):
     # papier in de foto: x 239-852, y 244-1108 (1080x1351); pen rechtsonder vanaf ~y 800
@@ -160,7 +164,9 @@ CHK = {
 async def main():
     async with async_playwright() as pw:
         br = await pw.chromium.launch()
+        ONLY = [x for x in os.environ.get('ONLY', '').split(',') if x]
         for nm, hh, kind in JOBS:
+            if ONLY and not any(nm.startswith(o) for o in ONLY): continue
             p = await br.new_page(viewport=dict(width=1080, height=H), device_scale_factor=1)
             f = f'{OUT}/{nm}.html'; open(f, 'w').write(hh)
             await p.goto('file://' + f); await p.evaluate('document.fonts.ready'); await p.wait_for_timeout(400)
@@ -170,6 +176,7 @@ async def main():
             png = await p.screenshot(); await p.close()
             Image.open(io.BytesIO(png)).convert('RGB').save(f'{DEST}/{nm}.jpg', quality=95, subsampling=0)
         await br.close()
-    json.dump(TEXT, open(os.path.join(HERE, 'tekst_r4.json'), 'w'), ensure_ascii=False, indent=1)
+    old = json.load(open(os.path.join(HERE, 'tekst_r4.json'))); old.update(TEXT)
+    json.dump(old, open(os.path.join(HERE, 'tekst_r4.json'), 'w'), ensure_ascii=False, indent=1)
 
 asyncio.run(main())

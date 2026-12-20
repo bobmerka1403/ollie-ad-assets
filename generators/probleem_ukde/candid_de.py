@@ -6,29 +6,38 @@ import os
 from PIL import Image, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 D = os.path.join(REPO, '2026-12-21-uk-de-probleem')
-PT_DE = '''Maya hatte die Screenshots schon parat, bevor sie die Seite überhaupt geöffnet hatte.
-Sieben Monate Nachrichten mit ihrer Situationship. „Mal schauen“, „heute kann ich nicht“, „du denkst zu viel nach“. Alles seine Schuld.
+# r7 (bron-audit 20-12 nacht): tekst boven = Brandon K DE 1127425740162328 ("Mal sehen 🙂") met onze bevinding; vraagfunctie-regel geschrapt.
+PT_DE = '''Es ist 2 Uhr nachts, und sie hat seine Nachricht fünfmal gelesen: „Mal sehen 🙂“
+Sieben Monate „mal sehen“. Ihre Freundinnen sind sich nicht einig, wessen Schuld das ist.
 
-Also gab sie an einem Sonntagabend, im Auto vor ihrer Wohnung, ihren ganzen Chat an Ollie, eine KI, die jede einzelne Nachricht liest und dir sagt, was sie ehrlich sieht.
+Also hat sie ihren ganzen Chat bei Ollie hochgeladen, um zu beweisen, dass alles an ihm liegt …
 
-Sie wollte Beweise.
+Eine Situationship ist seltsam.
+Niemand sagt dir die Regeln.
+Und eine kleine Nachricht kann einen die ganze Nacht wach halten.
 
-Ihre Analyse hatte ein Kapitel namens „Bist du das Problem?“
+Ihre Schwester sagte: „Der ist interessiert.“
+Ihre beste Freundin: „Der ist nur höflich.“
+Keine wusste es wirklich, denn keine hatte den ganzen Chat gelesen.
 
-Sie las es zweimal. Dann saß sie noch zwanzig Minuten im Auto.
+Ollie schon.
+Ollie hat jede Nachricht gelesen, bis zur allerersten.
+Dann hat Ollie ihr eine ausführliche Analyse über die beiden geschrieben.
+Wie er mit ihr redet. Wie sich das verändert hat. Und ein Kapitel namens „Bist du das Problem?“
 
-Ollies ehrliche Antwort war nicht die, mit der sie gerechnet hatte. Sie war nicht gemein. Sie war einfach wahr.
+Sie hat sie zweimal gelesen.
+Dann hat sie das Handy weggelegt.
+Ollies ehrliche Antwort war nicht die, mit der sie gerechnet hatte.
 
-An diesem Abend schickte sie die Screenshots nicht an ihre Freundinnen.
+Leute geben Ollie:
+💬 die Situationship, die immer noch „mal sehen“ ist
+💬 den Ehemann, der immer stiller wird
+💬 den Ex, der sich zu Geburtstagen noch meldet
 
-So funktioniert’s:
-1. Geh auf whatolliethinks.com/de-de/
-2. Lade deinen WhatsApp-Chat hoch (die Seite zeigt dir, wie)
-3. Ollie liest jede Nachricht und schreibt deine Analyse
+Eine Nachricht allein sagt nichts.
+Der ganze Chat sagt alles.
 
-Die Vorschau ist gratis. Du zahlst nur, wenn sie dir gefällt. ❤️
-
-Also… lag es wirklich nur an ihm?'''
+Die Vorschau ist gratis. Du zahlst nur, wenn sie dir gefällt. ❤️'''
 if __name__ == '__main__':
     im = Image.open(os.path.join(D, 'SIT_problem_candid_UK.jpg')).convert('RGB')
     ImageOps.mirror(im).save(os.path.join(D, 'SIT_problem_candid_DE.jpg'), quality=95, subsampling=0)

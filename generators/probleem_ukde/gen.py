@@ -87,12 +87,15 @@ L = {
    ph='Message'),
   mc=dict(
    head='I UPLOADED MY SITUATIONSHIP CHAT TO PROVE IT WAS ALL HIS FAULT',
-   steps=[('Exhibit A: the man is allergic to plans 🙃', [('out', 'are we still on for saturday?', '19:40'), ('in', 'maybe, I’ll let you know', '23:12'), ('out', 'ok no worries!! just let me know 😊', '23:13')]),
-          ('Exhibit B: hot at midnight, gone by dinner 👻', [('in', 'can’t stop thinking about you tbh', '00:41'), ('out', 'same 🥹', '00:42'), ('out', 'hey, you around tonight?', '18:05')]),
-          ('Exhibit C: I asked what we are. He sent this 💀', [('out', 'can I ask what we actually are?', '22:10'), ('in', 'haha why so serious', '22:31'), ('in', '😂', '22:31')]),
-          ('Exhibit D: my calm, totally normal reply', [('out', 'no totally, I’m not trying to put a label on it or anything, I just think it’s normal to wonder?? but honestly no pressure at all, sorry if that came out weird 😅', '22:33'), ('in', 'all good x', '23:58')])],
-   end='So I let Ollie read all seven months. Case closed, right?', rep='Ollie’s report', chap='The chapter called',
-   q='“Are you the problem?”', ans='Ollie’s honest answer wasn’t the one I\u00a0expected.',
+   # 21-12 r7 (bron-audit): kaart 2-6 = de vijf chats van Brandon C 1529916242297846 (NL) 1-op-1 vertaald, met daglabel, namen en tijden
+   # zoals de bron; Tikkie -> merkloos betaalverzoek (geen echte betaallink van een bestaand persoon/merk). Kaart 7 = Brandons slotkaart met ons hoofdstuk.
+   steps=[('my situationship sent another banger 😭', 'Tuesday', [('out', 'what are we actually', '23:14'), ('in', 'just us, right', '23:17'), ('out', 'jesse be normal', '23:20'), ('in', 'I am being normal, that’s just what we are', '23:23')]),
+          ('after our date he sent me this 💀', 'Saturday', [('in', 'had fun tonight 😊', '23:41'), ('in', 'Can you pay me £23.50 for ‘pizza 🍕’? Sending you a payment request', '23:44'), ('out', 'you’re sending me a PAYMENT REQUEST?', '23:47'), ('in', 'we’re not a couple though 🤷', '23:50')]),
+          ('I asked him to my mum’s birthday and he came back with this', 'Wednesday', [('out', 'it’s my mum’s birthday on saturday, are you coming?', '19:06'), ('in', 'in a circle with your whole family?', '19:07'), ('in', 'then they’ll think I’m your boyfriend', '19:09'), ('out', 'and what are you then', '19:10')]),
+          ('6 days of nothing and then this at 1am', 'Friday', [('in', 'you still up', '01:12'), ('in', 'kinda miss you actually', '01:13'), ('out', 'you didn’t text for 6 days', '01:15'), ('in', 'yeah but I am now', '01:16')]),
+          ('and then came his biggest banger', '4 weeks later', [('out', 'what do you actually want from me', '19:12'), ('in', 'just this', '19:13'), ('out', 'and what is this', '19:15'), ('in', 'fun', '19:16'), ('in', 'right? 😊', '19:18')])],
+   end='so I ran the whole chat through Ollie and THIS is the chapter I got 💀', rep='What Ollie Thinks · your report', chap='A chapter called',
+   q='Are you the problem?', ans='Ollie’s honest answer wasn’t the one I\u00a0expected.',
    cta='Preview free', small='⭐ 4.7 stars\nwhatolliethinks.com'),
   bs=dict(
    cover=('YOU WANTED PROOF. YOU GOT A CHAPTER CALLED ', '“ARE YOU THE PROBLEM?”'), sw='SWIPE FOR MORE',
@@ -115,10 +118,12 @@ L = {
         ('verrat ich nicht. die vorschau ist gratis, probier’s mit deinem eigenen chat 🙃', '21:06')],
    ph='Nachricht'),
   bs=dict(
-   cover=('DU WOLLTEST BEWEISE GEGEN DEINE SITUATIONSHIP. DU HAST EIN KAPITEL BEKOMMEN: ', '„BIST DU DAS PROBLEM?“'), sw='SWIPE FÜR MEHR',
-   cards=[('Du hast den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt.', ['Sieben Monate Nachrichten mit deiner Situationship. Jede späte Antwort.', ('bub', ['sorry, stressige woche', 'mal schauen x'])]),
+   # 21-12 r7 (bron-audit): cover in Brandons formule (E 1686355423156079: "… DANN LAS BRANDON 6 JAHRE CHAT"); kaart 2 en 4 met zinnen
+   # letterlijk uit Brandons tekst boven ("Das liest niemand noch mal …", "So ist das mit dem eigenen Chat …"); chatbubbels vervallen.
+   cover=('SIE WOLLTE BEWEISEN, DASS IHRE SITUATIONSHIP SCHULD IST. DANN LAS OLLIE ', '7 MONATE CHAT'), sw='SWIPE FÜR MEHR',
+   cards=[('Du hast den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt.', ['Sieben Monate Nachrichten mit deiner Situationship. Das liest niemand noch mal. Du nicht, er nicht, deine Freundinnen nicht. Ollie schon.']),
           ('Ollie hat jede einzelne gelesen.', ['Dann kam das Kapitel „Bist du das Problem?“']),
-          ('Ollies ehrliche Antwort war nicht die, mit der du gerechnet hast.', ['Wir verraten es hier nicht. Dein eigener Chat hat seine eigene Antwort.'])],
+          ('Ollies ehrliche Antwort war nicht die, mit der du gerechnet hast.', ['So ist das mit dem eigenen Chat. Du hast ihn erlebt, also glaubst du, du kennst ihn.'])],
    end=('Sorry (not sorry),', 'Ollie liest euren ganzen Chat und sagt dir in Minuten, woran du bist.', 'Vorschau gratis', '⭐ 4,7 Sterne · whatolliethinks.com'),
    rep='What Ollie Thinks'),
   # winnaar 1-op-1 (UK: "Seven months of messages." / "The preview is free.")
@@ -129,6 +134,7 @@ L = {
 }
 
 JOBS = []   # (naam, html, hoogte, soort)
+PREVTXT = {}  # r7: chatcarrousel-kaart -> teksten van eerdere berichten (zichtbaarheid wordt na het renderen bepaald)
 TEXT = {}   # ad -> lijst van (kaartlabel, regels)
 
 # ------------------------------------------------------------------ A groepschat (donker, 1080x1350)
@@ -232,6 +238,9 @@ MC = OLCSS + '''body{background:#fff;color:#111}
 .rc .k{font-size:30px;font-weight:600;color:#8c8377;letter-spacing:.02em;margin-bottom:6px}
 .rc p{font-family:Gara,serif;font-weight:500;font-size:62px;line-height:1.08}
 .rc p.cl{font-family:Inter,sans-serif;font-weight:800;font-size:42px;line-height:1.22;margin-top:22px}
+.rc p.cl mark{background:#ffe36b;color:#111;padding:0 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.rc .bl{filter:blur(5px);opacity:.85;margin-top:22px}.rc .bl div{height:20px;border-radius:10px;background:#cfc6b8;margin-top:14px}
+.dy{align-self:center;background:#182229;color:#8696a0;font-size:27px;padding:7px 20px;border-radius:12px;margin-bottom:6px}
 .ct{display:flex;align-items:center;justify-content:space-between;margin-top:36px;gap:20px}
 .ct b{background:#111;color:#fff;font-size:40px;font-weight:800;padding:20px 40px;border-radius:60px;white-space:nowrap}.ct span{font-size:30px;font-weight:600;text-align:right}'''
 
@@ -242,13 +251,16 @@ def memecover(cc, x):
     m = x['mc']; nm = f'SIT_problem_memecover_{cc}'; t = []
     JOBS.append((f'{nm}_1', doc(MC.replace('var(--fs)', '100px'), f'<div class="ph"></div><div class="sh"></div><div class="hd">{E(m["head"])}<span>⬅️</span></div>'), 1080, 'mc1'))
     t.append(('kaart 1', ['[AI-foto: jonge vrouw op de bank met telefoon, licht geamuseerd, avondlicht]', m['head'], '⬅️']))
-    for i, (ln, rows) in enumerate(m['steps'], 2):
-        JOBS.append((f'{nm}_{i}', doc(MC, f'<div class="w"><div class="ln">{nbsp_emoji(E(ln))}</div><div class="dk">{bubbles(rows)}</div></div>'), 1080, 'mc'))
-        t.append((f'kaart {i}', [ln] + [f'{"zij" if k == "out" else "hij"}: {tx} {tm}' for k, tx, tm in rows]))
-    JOBS.append((f'{nm}_6', doc(MC, f'<div class="w"><div class="ln">{E(m["end"])}</div><div class="rc"><div class="tp">{OL(52)}{E(m["rep"])}</div>'
-                 f'<div class="k">{E(m["chap"])}</div><p>{E(m["q"])}</p><p class="cl">{E(m["ans"])}</p>'
+    for i, (ln, day, rows) in enumerate(m['steps'], 2):
+        JOBS.append((f'{nm}_{i}', doc(MC, f'<div class="w"><div class="ln">{nbsp_emoji(E(ln))}</div><div class="dk"><div class="dy">{E(day)}</div>{bubbles(rows)}</div></div>'), 1080, 'mc'))
+        t.append((f'kaart {i}', [ln, f'[daglabel donkere chat] {day}'] + [f'{"zij" if k == "out" else "hij"}: {tx} {tm}' for k, tx, tm in rows]))
+    n = len(m['steps']) + 2
+    blur = '<div class="bl">' + ''.join(f'<div style="width:{w}%"></div>' for w in (96, 88, 92)) + '</div>'
+    JOBS.append((f'{nm}_{n}', doc(MC, f'<div class="w"><div class="ln">{nbsp_emoji(E(m["end"]))}</div><div class="rc"><div class="tp">{OL(52)}{E(m["rep"])}</div>'
+                 f'<div class="k">{E(m["chap"])}</div><p>{E(m["q"])}</p>{blur}<p class="cl"><mark>{E(m["ans"])}</mark></p>'
                  f'<div class="ct"><b>{E(m["cta"])}</b><span>{E(m["small"]).replace(chr(10), "<br>")}</span></div></div></div>'), 1080, 'mc'))
-    t.append(('kaart 6', [m['end'], m['rep'], m['chap'], m['q'], m['ans'], m['cta']] + m['small'].split('\n')))
+    t.append((f'kaart {n}', [m['end'], f'[crème rapportkaart, Ollie-logo] {m["rep"]}', m['chap'], f'{m["q"]} [groot, schreef]', '[vervaagde regels: het antwoord, onleesbaar]',
+                             f'{m["ans"]} [gele markering]', m['cta']] + m['small'].split('\n')))
     TEXT[nm] = t
 
 # ------------------------------------------------------------------ E zwarte verhaalcarrousel met foto-cover (1080x1080)
@@ -290,48 +302,40 @@ def blackstory(cc, x):
 
 # ------------------------------------------------------------------ B lichte 1-op-1-chatcarrousel (UK, r2; zelfde look als sit_brandonfam_nlde)
 # rijen: ('in'|'out', tekst, tijd)  ('q', zin met [markering], tijd)  ('shot',)  ('day',)  ('cut', bericht dat afbreekt)
+# 21-12 r7 (bron-audit): gesprek met de situationship zelf, letterlijk Brandon B 2673086309831513 (NL, "gewoon vrienden") vertaald;
+# Brandon -> Ollie, "zes jaar" -> "seven months of situationship" (persoon genoemd), TikTok -> Instagram, winnaarzinnen erbij;
+# Brandons citaatbubbels met rapportinhoud vervallen (zouden het antwoord tonen); screenshot i.p.v. linkpreview. Ollie praat nergens.
 CCX = dict(
-  friend='Jess', av=avatar('#E8C9D6', '#6B4428', '#5B7DB1', size=92, long_hair=True), day='Today',
-  shot=dict(top='Ollie’s report', sub='You & Ryan', title='Are you the problem?', tm='21:18'),
+  friend='Ryan', av=avatar('#C9D8E8', '#3B2A1E', '#4F6B54', '#E2B48F', size=92, long_hair=False), day='Today',
+  shot=dict(top='Ollie’s report', sub='You & Ryan', title='Are you the problem?', tm='22:24'),
   cards=[
-   [('day',), ('out', 'jess I need to confess something 🙈', '21:14'), ('in', 'oh no. what did you do', '21:15'),
-    ('out', 'you know how I was SO sure the whole situationship with ryan was his fault', '21:15'), ('in', 'because it was?? 😭', '21:15'),
-    ('out', 'right. so I wanted proof', '21:16')],
-   [('out', 'I gave Ollie my whole chat with him. it’s an AI that reads every single message', '21:16'),
-    ('out', 'seven months of situationship. just to prove it was all on him 🙄', '21:17'), ('in', 'omg you didn’t', '21:17'),
-    ('in', 'and? did it agree with you', '21:17'), ('out', 'there’s a whole report. look at this chapter', '21:18')],
-   [('shot',), ('in', 'and??', '21:19'), ('in', 'what does it say', '21:19')],
-   [('out', 'ok. honestly', '21:20'), ('q', '[Ollie’s honest answer wasn’t the one I expected.]', '21:20'),
-    ('in', 'wait WHAT 😭', '21:21'), ('in', 'you’re joking right', '21:21'), ('in', 'so was it him or not', '21:21'),
-    ('out', 'not saying yet 🙃', '21:22'), ('in', 'you can’t do this to me', '21:22')],
-   [('in', 'send me the whole chapter', '21:22'), ('out', 'no way. it’s literally about me 💀', '21:23'),
-    ('in', 'I’ll buy you a coffee', '21:23'), ('out', 'the preview’s free. do your own 🙃', '21:23'), ('in', 'ugh. fine', '21:23'), ('in', 'I’m doing my own tonight', '21:24'),
-    ('in', 'but tell me one thing first', '21:24')],
-   [('in', 'omg just tell me 😭', '21:25'), ('out', 'hmm', '21:25'), ('in', 'I’M WAITING 😭', '21:26'), ('out', 'ok so', '21:26'),
-    ('cut', 'the first thing Ollie wrote under that question made me put my phone down for a full minute, because I had honestly never once thought that')],
+   [('day',), ('out', 'my mum just asked again when we’re finally getting married', '22:14'), ('in', 'haha', '22:15'), ('in', 'what did you say', '22:15'),
+    ('out', 'that we’re just friends', '22:16'), ('in', 'and did she believe you', '22:16'), ('out', 'no', '22:16'),
+    ('out', 'I have to show you something. I uploaded our chat to Ollie', '22:21')],
+   [('in', 'to what', '22:21'),
+    ('out', 'an AI, came up on my Instagram. you export your whole WhatsApp chat, it reads every message, seven months of situationship, and writes a report about you two', '22:22'),
+    ('in', 'we’re not a “you two”', '22:23'), ('out', 'I know', '22:23'), ('out', 'only did it to prove it was all your fault 🙄', '22:24')],
+   [('shot',), ('in', 'ok I’m reading it', '22:39')],
+   [('q', '[Ollie’s honest answer wasn’t the one I expected.]', '22:58'), ('in', 'yes', '23:06'), ('out', 'yes what', '23:06')],
+   [('in', 'just yes', '23:07'), ('out', 'Ryan', '23:07'), ('in', 'film at mine friday?', '23:11')],
+   [('out', 'is that a date', '23:11'), ('in', 'no', '23:12'), ('out', 'ok', '23:12')],
   ],
   strip=('Preview free', '⭐ 4.7 stars', 'whatolliethinks.com'))
-# 21-12 ronde 3 (4e ad DE-set): Duitse versie van de UK-chatcarrousel; vriendin Lena, hij Jonas; opent niet als de DE-groepschat
-# ("Mädels, ich muss euch was beichten"); kaart 1 noemt de Situationship; zin van de winnaar in de ik-vorm zoals in de DE-groepschat.
+# 21-12 r7: Duitse 1-op-1 vertaling van de nieuwe UK-chat (Jonas); "nur freunde" = Brandons "gewoon vrienden"; productwoord Analyse.
 CCX_DE = dict(
-  friend='Lena', av=avatar('#E8C9D6', '#6B4428', '#5B7DB1', size=92, long_hair=True), day='Heute',
-  shot=dict(top='Ollies Analyse', sub='Du & Jonas', title='Bist du das Problem?', tm='21:18'),
+  fs=39, friend='Jonas', av=avatar('#C9D8E8', '#3B2A1E', '#4F6B54', '#E2B48F', size=92, long_hair=False), day='Heute',
+  shot=dict(top='Ollies Analyse', sub='Du & Jonas', title='Bist du das Problem?', tm='22:24'),
   cards=[
-   [('day',), ('out', 'lena du glaubst nicht, was mir gerade passiert ist 🙈', '21:14'), ('in', 'oh nein. was hast du gemacht', '21:15'),
-    ('out', 'du weißt doch, wie sicher ich war, dass die ganze situationship mit jonas seine schuld ist', '21:15'), ('in', 'weil’s so war?? 😭', '21:15'),
-    ('out', 'eben. also wollte ich beweise', '21:16')],
-   [('out', 'ich hab ollie meinen ganzen chat mit ihm gegeben. eine KI, die jede einzelne nachricht liest', '21:16'),
-    ('out', 'sieben monate situationship. nur um zu beweisen, dass alles an ihm liegt 🙄', '21:17'), ('in', 'nein. nicht dein ernst', '21:17'),
-    ('in', 'und? hat ollie dir recht gegeben', '21:17'), ('out', 'es gibt eine ganze analyse. guck mal, dieses kapitel', '21:18')],
-   [('shot',), ('in', 'und??', '21:19'), ('in', 'was steht da', '21:19')],
-   [('out', 'ok. ehrlich gesagt', '21:20'), ('q', '[Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.]', '21:20'),
-    ('in', 'warte WAS 😭', '21:21'), ('in', 'das ist ein witz oder', '21:21'), ('in', 'also lag’s an ihm oder nicht', '21:21'),
-    ('out', 'verrat ich noch nicht 🙃', '21:22'), ('in', 'das kannst du mir nicht antun', '21:22')],
-   [('in', 'schick mir das ganze kapitel', '21:22'), ('out', 'auf keinen fall. da geht’s um mich 💀', '21:23'),
-    ('in', 'ich geb dir einen kaffee aus', '21:23'), ('out', 'die vorschau ist gratis. mach deinen eigenen 🙃', '21:23'), ('in', 'boah. na gut', '21:23'),
-    ('in', 'ich mach meinen heute abend', '21:24'), ('in', 'aber sag mir vorher eine sache', '21:24')],
-   [('in', 'bitte sag’s mir einfach 😭', '21:25'), ('out', 'hmm', '21:25'), ('in', 'ICH WARTE 😭', '21:26'), ('out', 'ok also', '21:26'),
-    ('cut', 'nach dem ersten satz, den ollie unter diese frage geschrieben hat, musste ich das handy eine ganze minute weglegen, weil ich daran ehrlich gesagt noch nie auch nur einmal gedacht hatte')],
+   [('day',), ('out', 'meine mama hat gerade schon wieder gefragt, wann wir endlich heiraten', '22:14'), ('in', 'haha', '22:15'), ('in', 'was hast du gesagt', '22:15'),
+    ('out', 'dass wir nur freunde sind', '22:16'), ('in', 'und hat sie dir das geglaubt', '22:16'), ('out', 'nein', '22:16'),
+    ('out', 'ich muss dir was zeigen. ich hab unseren chat bei ollie hochgeladen', '22:21')],
+   [('in', 'bei was', '22:21'),
+    ('out', 'eine KI, kam bei mir auf Instagram. du exportierst euren ganzen WhatsApp-Chat, sie liest jede nachricht, sieben monate situationship, und schreibt eine analyse über euch zwei', '22:22'),
+    ('in', 'wir sind kein „euch zwei“', '22:23'), ('out', 'weiß ich', '22:23'), ('out', 'hab’s nur gemacht, um zu beweisen, dass alles an dir liegt 🙄', '22:24')],
+   [('shot',), ('in', 'ok ich les es', '22:39')],
+   [('q', '[Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.]', '22:58'), ('in', 'ja', '23:06'), ('out', 'ja was', '23:06')],
+   [('in', 'einfach ja', '23:07'), ('out', 'Jonas', '23:07'), ('in', 'freitag film bei mir?', '23:11')],
+   [('out', 'ist das ein date', '23:11'), ('in', 'nein', '23:12'), ('out', 'okay', '23:12')],
   ],
   strip=('Vorschau gratis', '⭐ 4,7 Sterne', 'whatolliethinks.com'))
 HL = lambda t: E(t).replace('[', '<mark>').replace(']', '</mark>')
@@ -342,10 +346,10 @@ CC = OLCSS + """body{background:#efe7dd}
 .av{width:92px;height:92px;border-radius:50%;overflow:hidden;flex:none}
 .h b{font-size:42px;color:#111;display:block;font-weight:600}.h small{font-size:28px;color:#667}
 .ics{margin-left:auto;display:flex;gap:44px;align-items:center;margin-right:10px}
-.c{position:absolute;left:0;right:0;top:0;padding:0 36px;display:flex;flex-direction:column;gap:14px}
+.c{position:absolute;left:0;right:0;top:0;padding:0 36px;display:flex;flex-direction:column;gap:12px}
 .h ~ .c{top:124px;padding-top:24px}
 .day{align-self:center;background:#fff;color:#54656f;font-size:30px;padding:9px 24px;border-radius:14px;margin-bottom:6px;box-shadow:0 1px 2px rgba(0,0,0,.1)}
-.m{max-width:850px;padding:18px 28px 15px;border-radius:24px;font-size:49px;line-height:1.25;color:#111;box-shadow:0 1px 2px rgba(0,0,0,.16)}
+.m{max-width:850px;padding:18px 28px 15px;border-radius:24px;font-size:45px;line-height:1.24;color:#111;box-shadow:0 1px 2px rgba(0,0,0,.16)}
 .m i{font-style:normal;font-size:28px;color:#667781;float:right;margin:22px 0 0 22px;display:flex;gap:6px;align-items:center}
 .out{background:#d9fdd3;align-self:flex-end}.in{background:#fff;align-self:flex-start}
 .q{background:#111;color:#fff;align-self:flex-end;max-width:900px;font-weight:500}.q i{color:#a9a9a9}
@@ -393,16 +397,19 @@ def chatcarousel(cc, x):
             body += f'<div class="h"><span class="bk"></span><div class="av">{x["av"]}</div><div><b>{E(x["friend"])}</b><small>online</small></div>{ICS}</div>'
             lines += [x['friend'], 'online']; inner = ''
         else:
-            prev = x['cards'][i - 2][-1]
-            inner = cc_row(prev, x).replace('class="', 'class="prev ', 1)
-            lines.append(f'[bovenaan doorlopend van kaart {i - 1}, afgesneden: {cc_txt(prev, x)}]')
+            # r7: doorlopende chat; eerdere berichten staan boven de nieuwe (onderaan verankerd), zodat elke kaart vol is
+            prevs = [r for cd in x['cards'][:i - 1] for r in cd]
+            inner = ''.join(cc_row(r, x).replace('class="', 'class="prev ', 1) for r in prevs)
+            PREVTXT[f'{nm}_{i}'] = [cc_txt(r, x) for r in prevs]
+            lines.append('@@PREV@@')
         inner += ''.join(cc_row(r, x) for r in rows); lines += [cc_txt(r, x) for r in rows]
         body += f'<div class="c">{inner}</div>'
         if i == n:
             a, b2, c2 = x['strip']
             body += f'<div class="fade"></div><div class="strip"><b>{E(a)}</b><span>{E(b2)}</span><span>·</span><span>{E(c2)}</span></div>'
             lines.append(f'onderstrook: {a} · {b2} · {c2}')
-        JOBS.append((f'{nm}_{i}', doc(CC, body), 1080, 'cc' + ('last' if i == n else '')))
+        css = CC if 'fs' not in x else CC.replace('font-size:45px;line-height:1.24', f"font-size:{x['fs']}px;line-height:1.22")
+        JOBS.append((f'{nm}_{i}', doc(css, body), 1080, 'cc' + ('last' if i == n else '')))
         t.append((f'kaart {i}', lines))
     TEXT[nm] = t
 
@@ -456,12 +463,13 @@ for cc, x in L.items():
         TEXT[f'SIT_problem_apology_{cc}'] = [('beeld', ['😔', h] + ps + [bold, sign, 'What Ollie Thinks'])]
 
 CHECK_CC = """(()=>{const c=document.querySelector('.c');
- const ps=c.querySelectorAll('.prev');const p=ps.length?ps[ps.length-1]:null;
- if(p){c.style.top=(-(p.offsetTop+p.offsetHeight-58))+'px';}
+ const ps=[...c.querySelectorAll('.prev')];
  const k=[...c.children].filter(e=>!e.classList.contains('prev'));const last=k[k.length-1];
  const strip=document.querySelector('.strip');const lim=strip?strip.getBoundingClientRect().top:1080;
- if(strip){const d=(lim+90)-last.getBoundingClientRect().bottom;c.style.top=(parseFloat(c.style.top||0)+d)+'px';}
- return [Math.round(lim-last.getBoundingClientRect().bottom), Math.round(last.getBoundingClientRect().top), Math.round(lim)]})()"""
+ if(ps.length){const d=(strip?lim-50:1080-56)-last.getBoundingClientRect().bottom;c.style.top=(c.getBoundingClientRect().top+d)+'px';}
+ else if(strip){const d=(lim-40)-last.getBoundingClientRect().bottom;if(d<0)c.style.top=(parseFloat(c.style.top||0)+d)+'px';}
+ const vis=ps.map(e=>{const r=e.getBoundingClientRect();return r.bottom<=0?0:(r.top<0?1:2)});
+ return [Math.round(lim-last.getBoundingClientRect().bottom), Math.round(k[0].getBoundingClientRect().top), Math.round(lim), vis]})()"""
 
 async def main():
     async with async_playwright() as pw:
@@ -472,6 +480,7 @@ async def main():
             p = await br.new_page(viewport=dict(width=1080, height=h), device_scale_factor=1)
             f = f'{OUT}/{nm}.html'; open(f, 'w').write(hh)
             await p.goto('file://' + f); await p.evaluate('document.fonts.ready'); await p.wait_for_timeout(300)
+            if kind in ('cc', 'cclast'): r = await p.evaluate(CHECK_CC)
             ov = await p.evaluate("[document.documentElement.scrollHeight, document.documentElement.scrollWidth]")
             assert ov == [h, 1080], (nm, 'scroll', ov)
             if kind == 'gc':
@@ -484,11 +493,14 @@ async def main():
                 r = await p.evaluate("Math.round(document.querySelector('.hd').getBoundingClientRect().top)")
                 print(nm, 'kop begint op', r); assert r >= 420, r
             elif kind in ('cc', 'cclast'):
-                r = await p.evaluate(CHECK_CC)
+                if nm in PREVTXT:
+                    vis = [(t2 if v == 2 else t2 + ' [bovenrand, deels afgesneden]') for t2, v in zip(PREVTXT[nm], r[3]) if v]
+                    base, kn = nm.rsplit('_', 1); lines = TEXT[base][int(kn) - 1][1]
+                    j = lines.index('@@PREV@@'); lines[j:j + 1] = ['[eerdere berichten, doorlopende chat:]'] + vis + ['[nieuw op deze kaart:]']
                 if kind == 'cclast':
-                    print(nm, 'laatste bericht begint op', r[1], 'strook op', r[2], 'over de rand', -r[0]); assert r[0] < 0 and r[2] - r[1] >= 120, r
+                    print(nm, 'ruimte boven strook', r[0], 'zichtbaar eerder', sum(1 for v in r[3] if v)); assert r[0] >= 30, r
                 else:
-                    print(nm, 'ruimte onder laatste bericht', r[0]); assert 30 <= r[0] <= 270, (nm, r)
+                    print(nm, 'ruimte onder laatste bericht', r[0], 'zichtbaar eerder', sum(1 for v in r[3] if v)); assert ((30 <= r[0] <= 120) if r[3] else r[0] >= 30), (nm, r)
             elif kind == 'cmp':
                 bad = await p.evaluate("[...document.querySelectorAll('.col')].map(c=>c.scrollHeight-c.clientHeight)")
                 ft = await p.evaluate("document.querySelector('.ft').getBoundingClientRect().top - document.querySelector('.cols').getBoundingClientRect().bottom")
