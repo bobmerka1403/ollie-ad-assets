@@ -59,6 +59,8 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Waarom fout: ik zocht alleen op vormnaam en niet in de beeldbibliotheek van het account (namen zoals "WBT-R2" = What Brandon Thinks nagemaakt).
     - Regel: keuring.py vergelijkt nu ook op sjabloon (format_detail, theme, ad-naam; ook "onbekend"/"overig beeld"). Bij elke concurrent-look zoek ik ook in de Meta-beeldbibliotheek naar een eerdere namaak.
     - Hersteld (20-12 laat): annotated UK op pauze (UK-set 5 actief); "Bericht" vervangen door "Analyse" in printed_DE en chatcarousel_DE.
+21. Ik stelde voor om in DE 27-11 POOL losse verliezer-ads uit te zetten en sweetest te laten lopen. Dat is beheer per ad. Perdriau beslist per concept of set: uitgave is het hoofdsignaal, Meta verdeelt het budget zelf, de verliezers kregen al bijna niets (€5–10), en sleutelen aan losse ads in een lopende set kan de levering verstoren. Ivar moest dit zelf aanwijzen.
+    - Regel: ik zet nooit losse ads uit in een lopende set om te optimaliseren. De beslissing is per set: laten lopen, of de hele set uit. Een winnaar redden doe je met opvolgers in een nieuwe set, niet door eromheen te snoeien.
 
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
