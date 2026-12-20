@@ -20,6 +20,9 @@
 #   groepschat UK/DE: nieuwe opening ("girls. I got a chapter called …" / "Mädels. Ich hab ein Kapitel namens …"), vriendin reageert op
 #   de hoofdstuktitel, slotregel "try your own" / "probier's mit deinem eigenen", wallpaper = procedurele zachte landschapsfoto (geen AI).
 #   blackstory DE: cover noemt de persoon ("… GEGEN DEINE SITUATIONSHIP …").
+# 21-12 ronde 3 (sets naar 4 ads): UK + SIT_problem_compare_UK (vergelijkkaart zoals NL-winnaar 2026-12-02_NL_compare_bestevriend, 1,54 op EUR 139;
+#   links WHAT YOU EXPECTED, rechts WHAT OLLIE FOUND met het hoofdstuk en een slot over het antwoord); DE + SIT_problem_chatcarousel_DE
+#   (Duitse versie van de UK-chatcarrousel, Lena/Jonas, hoofdstuk „Bist du das Problem?“). Alleen deze twee renderen: ONLY=SIT_problem_compare_UK,SIT_problem_chatcarousel_DE
 # Geen datums of weekdagen in beeld, geen "dramatised example", geen Trustpilot. Profielplaatjes zijn getekende SVG's.
 # Draaien: python3 gen.py              (jpg's naar ../../2026-12-21-uk-de-probleem, html naar ./out, tekst naar tekst.json)
 #          python3 gen.py --register   (ook in register/ads_register.json zetten; eenmalig)
@@ -307,6 +310,29 @@ CCX = dict(
     ('cut', 'the first thing Ollie wrote under that question made me put my phone down for a full minute, because I had honestly never once thought that')],
   ],
   strip=('Preview free', '⭐ 4.7 stars', 'whatolliethinks.com'))
+# 21-12 ronde 3 (4e ad DE-set): Duitse versie van de UK-chatcarrousel; vriendin Lena, hij Jonas; opent niet als de DE-groepschat
+# ("Mädels, ich muss euch was beichten"); kaart 1 noemt de Situationship; zin van de winnaar in de ik-vorm zoals in de DE-groepschat.
+CCX_DE = dict(
+  friend='Lena', av=avatar('#E8C9D6', '#6B4428', '#5B7DB1', size=92, long_hair=True), day='Heute',
+  shot=dict(top='Ollies Bericht', sub='Du & Jonas', title='Bist du das Problem?', tm='21:18'),
+  cards=[
+   [('day',), ('out', 'lena du glaubst nicht, was mir gerade passiert ist 🙈', '21:14'), ('in', 'oh nein. was hast du gemacht', '21:15'),
+    ('out', 'du weißt doch, wie sicher ich war, dass die ganze situationship mit jonas seine schuld ist', '21:15'), ('in', 'weil’s so war?? 😭', '21:15'),
+    ('out', 'eben. also wollte ich beweise', '21:16')],
+   [('out', 'ich hab ollie meinen ganzen chat mit ihm gegeben. eine KI, die jede einzelne nachricht liest', '21:16'),
+    ('out', 'sieben monate situationship. nur um zu beweisen, dass alles an ihm liegt 🙄', '21:17'), ('in', 'nein. hast du nicht', '21:17'),
+    ('in', 'und? hat ollie dir recht gegeben', '21:17'), ('out', 'es gibt einen ganzen bericht. guck mal, dieses kapitel', '21:18')],
+   [('shot',), ('in', 'und??', '21:19'), ('in', 'was steht da', '21:19')],
+   [('out', 'ok. ehrlich gesagt', '21:20'), ('q', '[Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.]', '21:20'),
+    ('in', 'warte WAS 😭', '21:21'), ('in', 'das ist ein witz oder', '21:21'), ('in', 'also lag’s an ihm oder nicht', '21:21'),
+    ('out', 'verrat ich noch nicht 🙃', '21:22'), ('in', 'das kannst du mir nicht antun', '21:22')],
+   [('in', 'schick mir das ganze kapitel', '21:22'), ('out', 'auf keinen fall. da geht’s um mich 💀', '21:23'),
+    ('in', 'ich geb dir einen kaffee aus', '21:23'), ('out', 'die vorschau ist gratis. mach deinen eigenen 🙃', '21:23'), ('in', 'boah. na gut', '21:23'),
+    ('in', 'ich mach meinen heute abend', '21:24'), ('in', 'aber sag mir vorher eine sache', '21:24')],
+   [('in', 'bitte sag’s mir einfach 😭', '21:25'), ('out', 'hmm', '21:25'), ('in', 'ICH WARTE 😭', '21:26'), ('out', 'ok also', '21:26'),
+    ('cut', 'nach dem ersten satz, den ollie unter diese frage geschrieben hat, musste ich das handy eine ganze minute weglegen, weil ich daran ehrlich gesagt noch nie auch nur einmal gedacht hatte')],
+  ],
+  strip=('Vorschau gratis', '⭐ 4,7 Sterne', 'whatolliethinks.com'))
 HL = lambda t: E(t).replace('[', '<mark>').replace(']', '</mark>')
 PLAIN = lambda t: t.replace('[', '').replace(']', '')
 CC = OLCSS + """body{background:#efe7dd}
@@ -379,6 +405,40 @@ def chatcarousel(cc, x):
         t.append((f'kaart {i}', lines))
     TEXT[nm] = t
 
+# ------------------------------------------------------------------ D vergelijkkaart (UK, 21-12 ronde 3; zelfde bouw als de NL-winnaar
+# 2026-12-02_NL_compare_bestevriend (ROAS 1,54 op EUR 139) via top10/out/c8.html, zoals sit_opvolgers_nlde compare; Ollie-mascotte in het watermerk)
+C8 = open(f'{GEN}/top10/out/c8.html').read()
+CMP = dict(
+  hd='You wanted proof it was all his fault. Ollie found a chapter about you.',
+  lt='WHAT YOU EXPECTED', rt='WHAT OLLIE FOUND',
+  qs=['proof it was all him', 'seven months of situationship evidence', 'case closed'],
+  chap='A chapter called', q='“Are you the problem?”', ans='Ollie’s honest answer wasn’t the one you expected.',
+  foot='Preview free · ⭐ 4.7 stars')
+LOCK = ('<svg width="40" height="48" viewBox="0 0 20 24"><rect x="2" y="10" width="16" height="13" rx="3" fill="#ffd84d"/>'
+        '<path d="M5.5 10V7a4.5 4.5 0 0 1 9 0v3" fill="none" stroke="#ffd84d" stroke-width="2.4"/><circle cx="10" cy="16" r="1.8" fill="#111"/></svg>')
+CMPCSS = OLCSS + """.col{flex:1 1 0;min-width:0}.l .q{font-size:52px}
+.r{padding:32px 30px 36px}.r .cp{margin-top:auto;font-size:36px;color:#d8d8d8}
+.r .cq{margin-top:10px;font-size:60px;white-space:nowrap;font-weight:800;color:#ffd84d;line-height:1.04;letter-spacing:-.015em}
+.r .sp{margin:48px 0 40px;border-bottom:2px solid #2c2c2c}
+.r .an{font-size:43px;font-weight:700;line-height:1.3}
+.r .an mark{background:#ffd84d;color:#111;padding:2px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.r .lk{margin-top:44px;margin-bottom:auto;display:flex;align-items:center;gap:22px;background:#1f1f1f;border:2px solid #2c2c2c;border-radius:20px;padding:24px 24px}
+.r .lk .bl{flex:1;filter:blur(6px)}.r .lk .bl div{height:20px;border-radius:10px;background:#8d8d8d;margin:12px 0}"""
+
+def comparecard(x):
+    nm = 'SIT_problem_compare_UK'
+    head = C8.split('<div class="hd">')[0]
+    q = ''.join(f'<div class="q">{E(v)}</div>' for v in x['qs'])
+    h = head + f'''<div class="hd">{E(x["hd"])}</div>
+<div class="cols"><div class="col l"><div class="ct">{E(x["lt"])}</div>{q}</div>
+<div class="col r"><div class="ct">{E(x["rt"])}</div><div class="cp">{E(x["chap"])}</div><div class="cq">{E(x["q"]).replace(" the ", "<br>the ")}</div><div class="sp"></div>
+<div class="an"><mark>{E(x["ans"])}</mark></div><div class="lk">{LOCK}<div class="bl"><div style="width:94%"></div><div style="width:78%"></div></div></div></div></div>
+<div class="ft"><div class="wm"><span class="ol" style="width:44px;height:44px"><i></i><i></i></span><span>What <b>Ollie</b> Thinks</span></div><span>{E(x["foot"])}</span></div>'''
+    h = h.replace('.hd{padding:60px 56px 36px;font-size:80px', '.hd{padding:58px 56px 34px;font-size:78px').replace('</style>', CMPCSS + '</style>', 1)
+    JOBS.append((nm, h, 1350, 'cmp'))
+    TEXT[nm] = [('beeld', [x['hd'], x['lt'] + ' [linkerkolom, wit]'] + x['qs'] + [x['rt'] + ' [rechterkolom, zwart]', x['chap'], x['q'] + ' [groot, geel]',
+                           x['ans'] + ' [gele markering]', '[slotje + vervaagde regels: het antwoord, onleesbaar]', 'What Ollie Thinks [met Ollie]', x['foot']])]
+
 # ------------------------------------------------------------------ winnaar 1-op-1 in het Duits (zelfde generator als het UK-origineel)
 src = open(f'{GEN}/uitleg/gen_apology_warning_lock.py').read().split('V = {}')[0]
 aw = {}; exec(src.replace("OUT = '/home/claude/batch1109/v2'", f"OUT = '{OUT}/_unused'"), aw)
@@ -386,7 +446,8 @@ aw = {}; exec(src.replace("OUT = '/home/claude/batch1109/v2'", f"OUT = '{OUT}/_u
 for cc, x in L.items():
     groupchat(cc, x); blackstory(cc, x)
     if 'mc' in x: memecover(cc, x)
-    if cc == 'UK': chatcarousel(cc, CCX)
+    if cc == 'UK': chatcarousel(cc, CCX); comparecard(CMP)
+    if cc == 'DE': chatcarousel(cc, CCX_DE)
     if 'ap' in x:
         h, ps, bold, sign = x['ap']
         JOBS.append((f'SIT_problem_apology_{cc}', aw['apology'](h, ps, bold, sign, 1350), 1350, 'ap'))
@@ -426,6 +487,12 @@ async def main():
                     print(nm, 'laatste bericht begint op', r[1], 'strook op', r[2], 'over de rand', -r[0]); assert r[0] < 0 and r[2] - r[1] >= 120, r
                 else:
                     print(nm, 'ruimte onder laatste bericht', r[0]); assert 30 <= r[0] <= 270, (nm, r)
+            elif kind == 'cmp':
+                bad = await p.evaluate("[...document.querySelectorAll('.col')].map(c=>c.scrollHeight-c.clientHeight)")
+                ft = await p.evaluate("document.querySelector('.ft').getBoundingClientRect().top - document.querySelector('.cols').getBoundingClientRect().bottom")
+                gap = await p.evaluate("document.querySelector('.lk').getBoundingClientRect().top - document.querySelector('.an').getBoundingClientRect().bottom")
+                cw = await p.evaluate("(()=>{const r=document.querySelector('.col.r');const q=document.querySelector('.cq');const g=document.createRange();g.selectNodeContents(q);return Math.round(r.getBoundingClientRect().right-30-g.getBoundingClientRect().right)})()")
+                print(nm, 'overloop kolommen', bad, '| ruimte boven voetregel', round(ft), '| ruimte boven slot', round(gap), '| ruimte naast hoofdstuktitel', cw); assert bad == [0, 0] and ft >= 10 and gap >= 24 and cw >= 0
             elif kind == 'ap':
                 r = await p.evaluate("(()=>{const a=document.querySelector('.w').getBoundingClientRect();return [a.top,1350-a.bottom]})()")
                 print(nm, 'marge boven/onder', [round(v) for v in r]); assert min(r) >= 60
