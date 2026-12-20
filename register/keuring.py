@@ -147,6 +147,26 @@ def main():
     for f, k in fm.items():
         if k > 1: print(f'- LET OP {k} ads met dezelfde vorm "{f}" in één set'); let += 1
     if len(ads) < 3: print(f'- FOUT minder dan 3 ads in de set ({len(ads)})'); fout += 1
+    # hooks binnen de set: zelfde opening of zelfde geciteerde zin
+    def opening(h):
+        return ' '.join(re.findall(r"[a-zà-ÿß]+", (h or '').lower())[:3])
+    def citaten(h):
+        return {c.strip().lower() for c in re.findall(r'[„“"«»]([^„“"«»]{4,60})[“”"«»]', h or '')}
+    for i, a1 in enumerate(ads):
+        for a2 in ads[i + 1:]:
+            h1, h2 = a1.get('hook') or '', a2.get('hook') or ''
+            zelfde = (opening(h1) and opening(h1) == opening(h2)) or (citaten(h1) & citaten(h2)) or lijkt(h1, h2)
+            if zelfde:
+                print(f"- FOUT hooks openen te gelijk: {a1['ad_name']} / {a2['ad_name']}: \"{h1[:60]}\" / \"{h2[:60]}\""); fout += 1
+    # persoon genoemd in beeld of tekst boven
+    PERS = {'situationship': ['situationship'], 'ex': [' ex', 'ex-', 'exfreund', 'mijn ex', 'my ex'],
+            'beste vriend': ['beste vriend', 'bester freund', 'best friend', 'vrienden', 'freunde', 'friend'],
+            'talking stage': ['kennenlern', 'talking', 'praatfase', 'date']}
+    for ad in ads:
+        woorden = PERS.get((ad.get('person') or '').split(' (')[0])
+        txt = ' ' + ' '.join(str(ad.get(k) or '') for k in ('all_text_on_image', 'primary_text', 'headline')).lower()
+        if woorden and not any(w in txt for w in woorden):
+            print(f"- FOUT {ad['ad_name']} noemt de persoon ({ad.get('person')}) niet in beeld, tekst boven of kop"); fout += 1
     print(f'\nTotaal: {fout} FOUT, {let} LET OP. Daarnaast altijd: onafhankelijke keurder, Meta-preview/instellingen, max 3 testsets.')
 
 
