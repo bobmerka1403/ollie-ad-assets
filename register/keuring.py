@@ -189,7 +189,7 @@ def main():
                 print(f"- FOUT hooks openen te gelijk: {a1['ad_name']} / {a2['ad_name']}: \"{h1[:60]}\" / \"{h2[:60]}\""); fout += 1
     # persoon genoemd in beeld of tekst boven
     PERS = {'situationship': ['situationship'], 'ex': [' ex', 'ex-', 'exfreund', 'mijn ex', 'my ex'],
-            'beste vriend': ['beste vriend', 'bester freund', 'best friend', 'vrienden', 'freunde', 'friend'],
+            'beste vriend': ['beste vriend', 'bester freund', 'best friend', 'vrienden', ' vriend', 'freunde', 'friend'],  # ' vriend': tekst boven van de NL-winnaar "Is hij echt alleen een vriend?" (20-12 laat)
             'talking stage': ['kennenlern', 'talking', 'praatfase', 'date']}
     for ad in ads:
         woorden = PERS.get((ad.get('person') or '').split(' (')[0])
