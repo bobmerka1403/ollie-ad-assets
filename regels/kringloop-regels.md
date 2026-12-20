@@ -1,6 +1,6 @@
 # Kringloop-regels voor statics (goedgekeurd door Ivar op 19-12-2026 18:33: "Ja, doe dat. Zorg dat we een perfect werkend systeem hebben."; ad-register toegevoegd 19-12 laat op zijn verzoek; zelfkeuring en keuringslus toegevoegd 20-12 op zijn verzoek)
 
-Kopie in de repo (regels/kringloop-regels.md) zodat agents zonder projecttoegang hem kunnen lezen; bron is het projectdocument claude/kringloop-regels.md. Andere regels in deze map: regels/report-selling-points.md (wat het rapport echt bevat), regels/ad-tekst-boven-en-onder.md (tekst rond de ad), regels/perdriau-onderzoek.md.
+Kopie in de repo (regels/kringloop-regels.md) zodat agents zonder projecttoegang hem kunnen lezen; bron is het projectdocument claude/kringloop-regels.md. Andere regels in deze map: regels/ivar-voorkeuren.md (Ivars vaste afspraken), regels/report-selling-points.md (wat het rapport echt bevat), regels/ad-tekst-boven-en-onder.md (tekst rond de ad), regels/perdriau-onderzoek.md.
 
 Dit document gaat vóór op oudere werkwijzen in claude/dagelijkse-run.md waar die elkaar tegenspreken. Achtergrond en cijfers: claude/statics-systeem-2026-12-19.md, claude/analyse-account-winnaars-2026-12-19.md, claude/ad-register-analyse-2026-12-19.md, claude/perdriau-onderzoek-2026-12-19.md, claude/agents-audit-2026-12-19.md.
 
