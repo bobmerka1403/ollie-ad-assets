@@ -303,7 +303,7 @@ CCX = dict(
    [('in', 'send me the whole chapter', '21:22'), ('out', 'no way. it’s literally about me 💀', '21:23'),
     ('in', 'I’ll buy you a coffee', '21:23'), ('out', 'the preview’s free. do your own 🙃', '21:23'), ('in', 'ugh. fine', '21:23'), ('in', 'I’m doing my own tonight', '21:24'),
     ('in', 'but tell me one thing first', '21:24')],
-   [('in', 'so was it him or not??', '21:25'), ('in', 'like even a little', '21:25'), ('out', 'hmm', '21:25'), ('in', 'I’M WAITING 😭', '21:26'), ('out', 'ok so', '21:26'),
+   [('in', 'omg just tell me 😭', '21:25'), ('out', 'hmm', '21:25'), ('in', 'I’M WAITING 😭', '21:26'), ('out', 'ok so', '21:26'),
     ('cut', 'the first thing Ollie wrote under that question made me put my phone down for a full minute, because I had honestly never once thought that')],
   ],
   strip=('Preview free', '⭐ 4.7 stars', 'whatolliethinks.com'))
