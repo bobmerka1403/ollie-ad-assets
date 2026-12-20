@@ -100,8 +100,9 @@ L = {
  'DE': dict(
   gc=dict(
    group='Mädels 🫶', members='Sophie, Lea, Hanna, Du',
-   me1=('Mädels. Ich hab ein Kapitel namens „Bist du das Problem?“ bekommen 💀 Ich hab Ollie, eine KI, sieben Monate Nachrichten mit meiner Situationship lesen lassen. '
-        'Nur um zu beweisen, dass alles an ihm liegt\u00a0🙄', '21:02'),
+   # r3: opening wijkt af van de blackstory-cover (die opent met de hoofdstuktitel); titel komt nu als pointe aan het eind
+   me1=('Mädels, ich muss euch was beichten\u00a0🙈 Ich hab Ollie, eine KI, sieben Monate Nachrichten mit meiner Situationship lesen lassen. '
+        'Nur um zu beweisen, dass alles an ihm liegt\u00a0🙄 Und dann kam ein Kapitel namens „Bist du das Problem?“\u00a0💀', '21:02'),
    react='😭💀😂👀', rn='4',
    friends=[('Sophie', '#f5a3c7', avatar('#3b4a6b', '#2a1d16', '#c9a38a', '#E9B996'), '„Bist du das Problem?“ ich schrei 💀', '21:03'),
             ('Hanna', '#ffd279', avatar('#6b3b4a', '#14100e', '#e8d3b0', '#B9825C'), 'und?? war er’s jetzt oder nicht 😭', '21:03'),
