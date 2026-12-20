@@ -108,14 +108,14 @@ L = {
             ('Hanna', '#ffd279', avatar('#6b3b4a', '#14100e', '#e8d3b0', '#B9825C'), 'und?? war er’s jetzt oder nicht 😭', '21:03'),
             ('Lea', '#7fd4ff', avatar('#3b6b5a', '#c99a5b', '#2f3e55'), 'schick sofort den screenshot', '21:04')],
    me2=[('sagen wir so: Ollies ehrliche antwort war nicht die, mit der ich gerechnet hab', '21:06'),
-        ('verrat ich nicht. die vorschau ist gratis, probier’s mit deinem eigenen 🙃', '21:06')],
+        ('verrat ich nicht. die vorschau ist gratis, probier’s mit deinem eigenen chat 🙃', '21:06')],
    ph='Nachricht'),
   bs=dict(
    cover=('DU WOLLTEST BEWEISE GEGEN DEINE SITUATIONSHIP. DU HAST EIN KAPITEL BEKOMMEN: ', '„BIST DU DAS PROBLEM?“'), sw='SWIPE FÜR MEHR',
    cards=[('Du hast den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt.', ['Sieben Monate Nachrichten mit deiner Situationship. Jede späte Antwort.', ('bub', ['sorry, stressige woche', 'mal schauen x'])]),
           ('Ollie hat jede einzelne gelesen.', ['Dann kam das Kapitel „Bist du das Problem?“']),
           ('Ollies ehrliche Antwort war nicht die, mit der du gerechnet hast.', ['Wir verraten es hier nicht. Dein eigener Chat hat seine eigene Antwort.'])],
-   end=('Sorry (not sorry),', 'Ollie liest euren ganzen Chat und sagt es dir in Minuten.', 'Vorschau gratis', '⭐ 4,7 Sterne · whatolliethinks.com'),
+   end=('Sorry (not sorry),', 'Ollie liest euren ganzen Chat und sagt dir in Minuten, woran du bist.', 'Vorschau gratis', '⭐ 4,7 Sterne · whatolliethinks.com'),
    rep='What Ollie Thinks'),
   # winnaar 1-op-1 (UK: "Seven months of messages." / "The preview is free.")
   ap=("Wir schulden deiner Situationship eine offizielle Entschuldigung",
