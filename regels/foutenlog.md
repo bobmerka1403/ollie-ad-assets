@@ -40,6 +40,12 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Waarom fout: ik keek alleen of een look nu live staat, niet naar zijn geschiedenis in dat land.
     - Regel: bij elke ad die ik voorleg noem ik per land de geschiedenis van die look: eerder gedraaid of niet, met welke persoon, uitgave, bestellingen en ROAS. Uit het register, vers opgehaald.
     - Besluit: de excuusbrief blijft in de DE-set als 1-op-1 vertaling van de UK-winner. Meta gaf de look in DE veel uitgave en de persoon is anders. Ivar is akkoord (20-12, 21:30). Verkoopt hij niets na ongeveer €30, dan gaat hij als eerste uit.
+15. Ik zei tegen Ivar dat de kandide foto een format is dat we "nog nooit gedraaid" hebben. Dat klopte niet: SIT2_photo_train_UK_2026-12-09 was dezelfde vorm (foto zonder tekst, verhaal in de tekst boven) en kreeg €25, 772 vertoningen en 0 bestellingen. Ook de UK-groupchat meldde ik als nieuwe look, terwijl het donkere WhatsApp-sjabloon in de UK live staat en bijna niets krijgt.
+    - Waarom fout: ik vergeleek looks alleen op de vormnaam in het register, niet op sjabloon of fotovorm.
+    - Regel: ik vergelijk een look per land op vormnaam, UI-sjabloon (donker of licht WhatsApp, iMessage, notities) en fotovorm (foto zonder tekst, foto met overlay). De keurder krijgt dit als vaste vraag (kringloop-regels, fout t).
+    - Hersteld: ik heb het aan Ivar gecorrigeerd. De UK-groupchat gaat eruit en wordt vervangen door een derde nieuwe concurrent-look.
+16. Ik legde een nieuwe UK-testset voor zonder het aantal lopende testsets te tellen. Met UK 14-12 VIDEO, UK 05-12 SIT statics, de verhaalfilm 2 en de nieuwe set staan er in de UK 4 tegelijk aan. Dat is fout h opnieuw.
+    - Regel: bij elke nieuwe set tel ik per land de ACTIVE sets in Ads Manager, en noem ik welke uit moet om op maximaal 3 te blijven.
 
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
