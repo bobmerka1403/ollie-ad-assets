@@ -411,7 +411,7 @@ C8 = open(f'{GEN}/top10/out/c8.html').read()
 CMP = dict(
   hd='Ollie read seven months with your situationship. One chapter was about you.',
   lt='WHAT YOU EXPECTED', rt='WHAT OLLIE FOUND',
-  qs=['proof it was all him', 'seven months of situationship evidence', 'case closed'],
+  qs=['proof it was all him', 'every message as evidence', 'case closed'],
   chap='A chapter called', q='“Are you the problem?”', ans='Ollie’s honest answer wasn’t the one you expected.',
   foot='Preview free · ⭐ 4.7 stars')
 LOCK = ('<svg width="40" height="48" viewBox="0 0 20 24"><rect x="2" y="10" width="16" height="13" rx="3" fill="#ffd84d"/>'
