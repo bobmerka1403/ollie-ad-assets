@@ -65,6 +65,10 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Regel: een getal waarop een aan/uit- of budgetvoorstel rust, haal ik vers op in hetzelfde bericht als het voorstel (Meta-uitgave plus Shopify _first_ad_id per ad-ID, met de periode erbij). Een getal uit een eerder bericht telt niet.
 23. De DE-sweetest-bouwer maakte "askollie": een carrousel waarin Ollie live antwoordt in een chat. Ollie heeft geen chat- of vragenfunctie, dus dat is een onware claim. Die bevinding kwam uit de accountanalyse terwijl de bouwer al bezig was, en ik gaf hem niet meteen door.
     - Regel: een nieuw feit over het product of de regels (een claim die niet mag, een woord dat niet klopt) stuur ik direct naar elke bouwer die op dat moment loopt, en ik zet het in regels/. Ollie laat ik nooit live antwoorden in een chat.
+23. Ik bouwde voor DE 22-12 sweetest opvolgers een carrousel (Brandon-familie D) waarin Ollie in een chat live antwoordt. Ollie heeft geen chat- of vragenfunctie (whatolliethinks.com); dat is een onware claim.
+    - Waarom fout: ik nam een concurrent-format over (Brandon heeft die functie wel) zonder te checken of ons product kan wat het format belooft.
+    - Regel: zelfkeuring-vraag 7 (kringloop-regels): nooit Ollie live laten antwoorden in een chat. Bij elk concurrent-format eerst nagaan of het een functie toont die Ollie niet heeft.
+    - Hersteld: SIT_sweetest_askollie_DE op pauze (concept), vervangen door SIT_sweetest_redacted_DE (Brandon-familie H).
 
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
