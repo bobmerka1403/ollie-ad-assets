@@ -284,3 +284,60 @@ async def main():
     print('klaar', len(JOBS))
 
 asyncio.run(main())
+
+# ------------------------------------------------------------------ register (eenmalig, met --register; draait na het renderen)
+if '--register' in sys.argv:
+    sys.path.insert(0, os.path.join(REPO, 'register'))
+    from register_ad import register_ad
+    TEXT = json.load(open(os.path.join(HERE, 'tekst.json')))
+    PAR = 'SIT_apology_problem_UK_2026-12-05'
+    W = 'winnaar SIT_apology_problem_UK_2026-12-05: UK, EUR 210, 20 orders, ROAS 1,76; freq 30d 2,07 (set 2,78) = versleten'
+    COPY = {'UK': ('Still asking "what are we"? Ollie reads your whole chat and answers it in minutes. Free preview, only pay if you love it. ❤️', 'Finally Get Clarity',
+                   "⭐ 4.7 stars. The honest answer you've been looking for", 'https://whatolliethinks.com/', 'UK 21-12 SIT probleem opvolgers (3)', '120252962992980354', 'OLLIE UK TESTING'),
+            'DE': ('Was sind wir? Ollie liest euren Chat und sagt es dir in Minuten. Vorschau gratis, du zahlst nur, wenn sie dir gefällt. ❤️', 'Endlich Klarheit',
+                   '⭐ 4,7 Sterne. Die ehrliche Antwort, nach der du gesucht hast', 'https://whatolliethinks.com/de-de/', 'DE 21-12 SIT probleem UK-winner (3)', '120252962993230354', 'OLLIE DE TESTING')}
+    IDS = {'SIT_problem_groupchat_UK': '120252962995920354', 'SIT_problem_memecover_UK': '120252962998530354', 'SIT_problem_blackstory_UK': '120252962998770354',
+           'SIT_problem_apology_DE': '120252963005860354', 'SIT_problem_groupchat_DE': '120252963006020354', 'SIT_problem_blackstory_DE': '120252963006150354'}
+    # alleen Ollie-bevindingen: 'zeven maanden berichten' is de lengte van haar chat (context uit de winnaar), geen bevinding van Ollie
+    FIND = {'UK': ['hoofdstuk "Are you the problem?" (antwoord niet getoond)'],
+            'DE': ['hoofdstuk „Bist du das Problem?“ (antwoord niet getoond)']}
+    HOOK = {'SIT_problem_groupchat_UK': 'ok so I let Ollie, an AI, read seven months of messages with my situationship.',
+            'SIT_problem_groupchat_DE': 'ok also ich hab Ollie, eine KI, sieben Monate Nachrichten mit meiner Situationship lesen lassen.',
+            'SIT_problem_memecover_UK': L['UK']['mc']['head'],
+            'SIT_problem_blackstory_UK': ''.join(L['UK']['bs']['cover']), 'SIT_problem_blackstory_DE': ''.join(L['DE']['bs']['cover']),
+            'SIT_problem_apology_DE': L['DE']['ap'][0]}
+    META = {
+     'groupchat': dict(format='WhatsApp-groepschat (donker)', theme='donker', photo='nee', media='beeld', ai='nee', fp='ja', ol='nee',   # slotregel = haar laatste bericht met 'the preview’s free' / 'die vorschau ist gratis'
+        fd='donkere WhatsApp-groepschat op getekende landschap-wallpaper; haar groene bericht (Ollie las haar 1-op-1-chat met hem) met reactiebalk, 3 vriendinnen met gekleurde namen, haar antwoord houdt Ollies antwoord achter; geen productkaart, geen captionstroken',
+        prov='Brandon-familie A (groepsapp-reactie): NL #1 2089801101738863 (EU-bereik 145.232), NL #2 1185611427154192 (130.473), DE #5 1171096435373725 (18.302); familie A samen 306.762 EU-bereik in NL+DE top 40, #1 op bewijs; ook 3x in de globale top 16. Alleen bereik-bewijs (geen spend/ROAS in de Ad Library).'),
+     'memecover': dict(format='meme-cover met donkere chatscreenshots', theme='foto', photo='ja', media='carrousel', ai='ja', fp='ja', ol='ja',
+        fd='6 kaarten: AI-foto (cover_de.jpg, vrouw op de bank, nooit in UK gebruikt) met ironische Anton-caps-kop en ⬅️; 4 witte kaarten met knipoogzin ("Exhibit A-D") en donkere WhatsApp-uitsnede; slotkaart Ollie-rapportkaart met het hoofdstuk en de achtergehouden uitkomst, gratis preview, 4,7',
+        prov='Brandon-familie C (meme-cover + donkere chats): NL #4 1529916242297846 (EU-bereik 25.249, 35 dagen), DE #3 1799863874569741 (29.954, 35 dagen); familie C 62.915 bereik NL+DE top 40, in elke taal. Let op: emotiefoto\'s verloren in ons account (EUR 195, 0,28); meme-cover is bewuste uitzondering met alleen bereik-bewijs. Coverfoto AI (Higgsfield job 17dcc44f); AI-label aan.'),
+     'blackstory': dict(format='zwarte verhaalcarrousel met foto-cover', theme='donker', photo='ja', media='carrousel', ai='ja', fp='ja', ol='ja',
+        fd='5 kaarten: AI-foto (cover_bus.jpg, blonde vrouw in de bus bij schemer) met caps-kop en blauw accent op het hoofdstuk; 3 zwarte kaarten met grote witte kop = de zinnen van de winnaar (kaart 2 met twee witte chatbubbels van hem); slotkaart Sorry (not sorry), Ollie, gratis preview, 4,7, domein',
+        prov='Brandon-familie E (zwarte verhaalcarrousel, altijd met foto-cover): DE #6 1686355423156079 (EU-bereik 16.445, waarvan 13.628 in DE), DE #22 (710), DE #29 (525); NL #35 (144). Familie E rang 8 van 17; sterk alleen in DE. Coverfoto AI (Higgsfield gpt_image_2_6 job 12b18319-4a9a-4e70-911d-4c4b1bb825b4, 1 credit); AI-label aan. Verschil met SIT_blackletter_DE (nooit gedraaid): foto-cover, geen kopbalk.'),
+     'apology': dict(format='excuusbrief', theme='kleur', photo='nee', media='beeld', ai='nee', fp='ja', ol='ja',
+        fd='korte excuusbrief (zelfde generator en look als de UK-winner) met achtergehouden hoofdstukvraag',
+        prov='de UK-winnaar zelf, 1-op-1 vertaald (zelfde generator uitleg/gen_apology_warning_lock.py). Look "excuusbrief" verloor in DE alleen met de oude lange brief/andere inhoud (ex/allen); vraag-1-uitzondering zoals in UK.'),
+    }
+    WC = {('groupchat', 'UK'): ('vorm', 'nieuwe look (Brandon A, nooit in UK); kernzinnen van de winnaar in haar groepsbericht; antwoord achtergehouden; tekst boven/kop/beschrijving = winnaar'),
+          ('memecover', 'UK'): ('vorm', 'nieuwe look (Brandon C, nooit in UK); ironische meme-toon; slotkaart = hoofdstuk + "Ollie’s honest answer wasn’t the one you expected."; tekst boven/kop = winnaar'),
+          ('blackstory', 'UK'): ('vorm', 'nieuwe look (Brandon E met foto-cover, nooit in UK); de zinnen van de winnaar letterlijk als koppen; tekst boven/kop = winnaar'),
+          ('apology', 'DE'): ('land', 'land: Duits, 1-op-1; "Sieben Monate" (was "Acht Monate" in het oude DE-concept) en "Die Vorschau ist gratis." zoals UK "The preview is free."; tekst boven/kop = bestaand DE-situationship-patroon'),
+          ('groupchat', 'DE'): ('vorm+land', 'Duitse versie van de UK-groepschat (Brandon A, nooit in DE): vorm en land tegelijk = opvolger, geen zuivere test'),
+          ('blackstory', 'DE'): ('vorm+land', 'Duitse versie van de UK-zwarte verhaalcarrousel (Brandon E, nooit in DE met deze inhoud): vorm en land tegelijk = opvolger, geen zuivere test')}
+    for nm, cards in TEXT.items():
+        kind, cc = nm.split('_')[2], nm.split('_')[3]; m = META[kind]; tv, wc = WC[(kind, cc)]
+        multi = len(cards) > 1
+        alltext = '\n'.join((f'[{lab}]\n' if multi else '') + '\n'.join(lines) for lab, lines in cards)
+        pt, hl, ds, link, setn, setid, camp = COPY[cc]
+        register_ad(ad_name=f'{nm}_2026-12-21', image_path=f'{DIRN}/{nm}_1.jpg' if multi else f'{DIRN}/{nm}.jpg', generator_file='generators/probleem_ukde/gen.py',
+                    language='EN' if cc == 'UK' else 'DE', country=cc, person='situationship', format=m['format'], hook=HOOK[nm], all_text_on_image=alltext,
+                    findings=FIND[cc], parent=PAR, what_changed=wc, test_variable=tv, format_detail=m['fd'], theme=m['theme'], media_type=m['media'],
+                    answer_withheld='ja', has_ollie_mascot=m['ol'], has_person_photo=m['photo'], has_closing_line_free_preview=m['fp'], has_star_rating='nee' if kind == 'groupchat' else 'ja', update=True,
+                    status_today='concept', ad_id=IDS[nm], creative_id='inline (concept)', adset_name=setn, adset_id=setid, campaign=camp,
+                    primary_text=pt, headline=hl, description=ds, link=link, button='LEARN_MORE', url_tags_version='nieuw (met ad_id)',
+                    meta_copy_source='tekst boven/kop/beschrijving van de winnaar' if cc == 'UK' else 'bestaand DE-situationship-patroon (concept SIT_apology_problem_DE)',
+                    text_source='generator (elke regel uit de generatorbron; ook op het beeld nagekeken)', image_commit_live='bcc309a (geüpload 20-12)',
+                    notes=f'{W}. Afkomst look: {m["prov"]} AI-label: {"aan" if m["ai"] == "ja" else "uit"}.' + (f' Carrousel van {len(cards)} kaarten, image_path = kaart 1.' if multi else ''))
+        print('geregistreerd', nm)
