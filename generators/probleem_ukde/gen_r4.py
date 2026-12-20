@@ -53,7 +53,7 @@ T = {
           foot='Your WhatsApp chat, read by Ollie. The preview is free · ⭐ 4.7 stars')),
  'DE': dict(
   tn=dict(top=('21:04', 'Sieben Monate Beweise gegen meine Situationship.', 'Ollie wird mir recht geben.'),
-          bot=('21:31', 'Ollie hat jede einzelne gelesen.', 'Dann kam ein Kapitel namens „Bist du das Problem?“'),
+          bot=('21:31', 'Ollie hat jede einzelne Nachricht gelesen.', 'Dann kam ein Kapitel namens „Bist du das Problem?“'),
           foot='Ich hab den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt. Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.', fs=28, cta='Die Vorschau ist gratis · ⭐ 4,7 Sterne'),
   pr=dict(label='PLOT-TWIST', head='SIE WOLLTE BEWEISEN, DASS ALLES AN IHM LIEGT. OLLIES ANALYSE HATTE ANDERE PLÄNE.',
           kicker='OLLIES ANALYSE · DU & DEINE SITUATIONSHIP', meta='Sieben Monate Nachrichten. Ollie hat jede einzelne gelesen.',
