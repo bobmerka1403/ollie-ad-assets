@@ -25,6 +25,18 @@ wsrc = open(f'{GEN}/de_mix/gen.py').read().split("\nADS = {")[0]
 w = {}; exec(wsrc.replace("OUT = '/home/claude/de_mix'", f"OUT = '{OUT}/_unused2'"), w)
 C8 = open(f'{GEN}/top10/out/c8.html').read()
 
+# Ollie zoals op de site (zelfde tekening als sit_brandonfam_nlde/gen.py): witte bal, twee donkere ovale ogen, roze wangen, geen mond
+OLCSS = (".ol{display:inline-flex;flex:none;border-radius:50%;background:#fff;border:2px solid #d9d2c6;align-items:center;justify-content:center;gap:16%;position:relative;vertical-align:middle}"
+         ".ol i{width:13%;height:30%;border-radius:50%;background:#1d1a17;display:block;margin-top:-6%}"
+         ".ol:before,.ol:after{content:'';position:absolute;bottom:26%;width:16%;height:10%;border-radius:50%;background:#f6a9b4}.ol:before{left:14%}.ol:after{right:14%}")
+# DE compare ronde 3: rechterkolom herverdeeld (grote "10 von 10", grote conclusie), geen nieuwe inhoud
+DECSS = (".r{padding:34px 30px 34px}.r .s{flex:none;justify-content:flex-start;border:none}"
+         ".r .ct+.s{margin-top:40px;padding-bottom:40px;border-bottom:2px solid #2c2c2c}"
+         ".r .ct+.s b{font-size:92px;letter-spacing:-.02em;white-space:nowrap}"
+         ".r .ct+.s span{font-size:36px;line-height:1.28;margin-top:20px}"
+         ".r .s:last-child{margin-top:auto;margin-bottom:auto}"
+         ".r .s:last-child b{font-size:44px;letter-spacing:.01em}.r .s:last-child span{margin-top:16px;font-size:45px;line-height:1.24}")
+
 def compare(hd, lt, rt, qs, stats, foot):   # zelfde bouw als sit_nlde/gen.py
     head = C8.split('<div class="hd">')[0]
     q = ''.join(f'<div class="q">{E(x)}</div>' for x in qs)
@@ -67,7 +79,7 @@ L = {
   # 20-12 ronde 2 (opvolger van 2026-11-27_SIT_DE_1_sweetest): rechterkolom alleen de bewezen bevinding in de exacte woorden
   # van de winnaar plus zijn conclusie; onbewezen bijbevindingen (23x mal schauen, 4x wir, 0x gefragt) eruit; linkerkolom
   # alleen zijn lieve berichten; Duitse zelfstandige naamwoorden met hoofdletter.
-  cmp=('Er sagt „du fehlst mir“. Acht Monate Chat zeigen, wann.', 'WAS ER SAGT', 'WAS DER CHAT ZEIGT',
+  cmp=('Er sagt „du fehlst mir“. Acht Monate Chat zeigen, wann er das schreibt.', 'WAS ER SAGT', 'WAS DER CHAT ZEIGT',
        ['„du fehlst mir“', '„muss die ganze Zeit an dich denken“', '„hast du mich vergessen?“', '„du weißt doch, dass ich dich mag“'],
        [('10 von 10', 'Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.'),
         ('Ollies Antwort', 'Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.')], 'Vorschau gratis · ⭐ 4,7 Sterne'),
@@ -130,11 +142,17 @@ for cc, x in L.items():
     J[f'SIT_chat_sweetest_v2_{cc}'] = hh
     cm = compare(*x['cmp']).replace('”. Acht', '”.<br>Acht')
     if cc == 'DE':
-        cm = cm.replace('.s span{font-size:29px;line-height:1.22', '.s span{font-size:37px;line-height:1.3')
-        cm = cm.replace('.s b{font-size:58px', '.s b{font-size:62px')
+        # 20-12 ronde 3: kop "… wann er das schreibt." (regelafbreking na "mir“." en "zeigen,"), echte Ollie-mascotte in het
+        # watermerk (witte bal, twee donkere ovale ogen, roze wangen, geen mond; zelfde tekening als sit_brandonfam_nlde),
+        # rechterkolom herverdeeld: "10 von 10" en de conclusie groter, geen nieuwe claims.
+        a = E('Er sagt „du fehlst mir“. Acht Monate Chat zeigen, wann er das schreibt.'); assert cm.count(a) == 1
+        cm = cm.replace(a, E('Er sagt „du fehlst mir“.') + '<br>' + E('Acht Monate Chat zeigen,') + '<br>' + E('wann er das schreibt.'))
+        cm = cm.replace('.hd{padding:60px 56px 36px;font-size:80px', '.hd{padding:58px 56px 34px;font-size:76px')
+        a = '<div class="wm"><i></i>'; assert cm.count(a) == 1
+        cm = cm.replace(a, '<div class="wm"><span class="ol" style="width:44px;height:44px"><i></i><i></i></span>')
+        cm = cm.replace('</style>', OLCSS + DECSS + '</style>', 1)
         a = E('Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.'); assert cm.count(a) == 1
-        cm = cm.replace(a, f'<mark style="background:#ffd84d;color:#111;padding:2px 6px;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone">{a}</mark>')
-        cm = cm.replace('<b>Ollies Antwort</b>', '<b style="font-size:40px;letter-spacing:.01em">Ollies Antwort</b>')
+        cm = cm.replace(a, f'<mark style="background:#ffd84d;color:#111;padding:2px 8px;font-weight:800;box-decoration-break:clone;-webkit-box-decoration-break:clone">{a}</mark>')
     J[f'SIT_compare_sweetest_{cc}'] = cm
     top, sub, items, note, fp, fs = x['wr']
     wr = aw['warning'](top, sub, items, note, 1350).replace('.t{font-size:110px', f'.t{{font-size:{fs}px').replace('.n{margin-top:34px;font-size:26px', '.n{margin-top:34px;font-size:28px')

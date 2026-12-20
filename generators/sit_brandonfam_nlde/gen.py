@@ -113,10 +113,11 @@ L = {
   ],
   strip=('Vorschau gratis', '⭐ 4,7 Sterne', 'whatolliethinks.com'),
   mc=dict(
+   # 20-12 ronde 3: kaart 2 'einen Tag' (was 'zwei Tage'), kaart 3 droog antwoord zonder 'mal schauen' (was te dicht bij de reddit-verliezer)
    # 20-12 ronde 2 (opvolger DE-winnaar 2026-11-27_SIT_DE_1_sweetest): exacte woorden van de winnaar ("auf Abstand gegangen"), zijn conclusie op de slotkaart; bijschriften met hoofdletters
    head='MEINE SITUATIONSHIP IST NUR SÜSS, WENN ICH AUF ABSTAND GEHE',
-   steps=[('Ich hab zwei Tage nicht geantwortet 😶', [('in', 'hey du 🙂', '22:41'), ('in', 'hast du mich vergessen? musste grad an dich denken', '22:41'), ('in', 'vermiss dich irgendwie 🥺', '22:44')]),
-          ('Dann war ich wieder ganz normal', [('out', 'haha sorry, war viel los. lust, samstag was zu machen?', '19:12'), ('in', 'mal schauen, sag dir noch bescheid', '21:47')]),
+   steps=[('Ich hab einen Tag nicht geantwortet 😶', [('in', 'hey du 🙂', '22:41'), ('in', 'hast du mich vergessen? musste grad an dich denken', '22:41'), ('in', 'vermiss dich irgendwie 🥺', '22:44')]),
+          ('Dann war ich wieder ganz normal', [('out', 'haha sorry, war viel los. lust, samstag was zu machen?', '19:12'), ('in', 'samstag passt bei mir nicht', '21:47')]),
           ('Ich bin wieder auf Abstand gegangen', [('in', 'alles gut bei dir?', '23:05'), ('in', 'du bist so still', '23:06'), ('in', 'muss die ganze zeit an dich denken 🙈', '23:31')]),
           ('Ich hab gesagt, dass ich ihn auch vermisse.\nUnd dann das 🙄', [('out', 'ich vermiss dich auch irgendwie', '23:40'), ('in', 'haha', '08:12'), ('in', 'stressige woche, meld mich', '08:13')])],
    end='Also hab ich unseren Chat Ollie gegeben', rep='Ollies Bericht',
