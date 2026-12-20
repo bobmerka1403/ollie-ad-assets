@@ -29,5 +29,5 @@ Voor keurders en agents zonder toegang tot het project of het geheugen. Bron: wa
 - Voor je een set bouwt: nagaan of dat pijnpunt of die vorm al gedraaid heeft, in dat land.
 - Claude moet zichzelf na elk stuk werk controleren en verbeteren tot het klopt, vóór het aan Ivar wordt voorgelegd (20-12). Daarvoor is de keuringslus in regels/kringloop-regels.md.
 - Website en e-mail zijn van een andere agent.
-- Higgsfield: geen videoclip zonder Ivars ja voor die clip; eerst kosten en slaagkans noemen.
+- Higgsfield: geen videoclip zonder Ivars ja voor die clip; eerst kosten en slaagkans noemen. Ook bij een beeld eerst de prijs opvragen (estimate_image_cost): op 20-12 kostte één gpt_image_2_6-beeld 19 credits in plaats van de geschatte 1-2.
 - Korte Nederlandse tekst, geen keuzemenu's.
