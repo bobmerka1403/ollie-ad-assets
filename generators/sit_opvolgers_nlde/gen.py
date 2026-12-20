@@ -5,6 +5,7 @@
 #  C WhatsApp-chat + rapportkaart liefste <- sit_nlde (de_mix/gen.py: wa), nieuwe naam, profielplaatje, regels en haak
 #  D compare-kaart rond de liefste-vondst <- sit_nlde compare (top10/out/c8.html)
 #  E warning-lijst met de liefste-vondst  <- sit_nlde warning (uitleg/gen_apology_warning_lock.py: warning)
+# 20-12: NL-excuusbrief "Zeven maanden aan appjes" zoals de UK-winnaar "Seven months of messages".
 # Hersteld t.o.v. 17-12: overal acht maanden, verdeling 71/29 (NL-reddit 20-12: terug naar 61/39 zoals de UK-winnaar, tekst regel voor regel gelijk getrokken met de UK-winnaar), "Vote" in de Duitse post vertaald, natuurlijker Duits/Nederlands,
 # "Vorschau gratis" / "Gratis preview" vet in elke slotregel. Geen regel "gedramatiseerd voorbeeld" (op verzoek van de eigenaar verwijderd). Geen datums of weekdagen met datum in beeld.
 # Profielplaatjes zijn zelf getekende SVG-illustraties (geen foto, geen AI-beeld).
@@ -76,7 +77,7 @@ L = {
       "Ollie liest jede Nachricht. „Mal schauen“ macht er nicht. Vorschau gratis.", 'Vorschau gratis.', 110)),
  'NL': dict(
   ap=("We zijn je situationship een officieel excuus verschuldigd",
-      ["Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Acht maanden aan appjes.",
+      ["Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes.",
        "Ollie las ze allemaal. En toen kwam het hoofdstuk “Ben jij het probleem?”"],
       "Ollies eerlijke antwoord was niet wat je had verwacht. Gratis preview.", "Sorry (not sorry),"),
   rd=("Ik heb 8 maanden “we zien wel waar het heen gaat” geüpload op een site die whatolliethinks.com heet. Blijkt dat de chat allang wist wat we zijn.",
