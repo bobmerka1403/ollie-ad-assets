@@ -516,7 +516,7 @@ if '--register-r2' in sys.argv:
         if nm.endswith('_DE'):
             r['primary_text'] = PT_DE; r['meta_copy_source'] = 'tekst boven van de UK-winnaar 1-op-1 vertaald (21-12 r2); kop/beschrijving ongewijzigd'
     by['SIT_problem_groupchat_UK_2026-12-21']['hook'] = 'girls. I got a chapter called “Are you the problem?” 💀'
-    by['SIT_problem_groupchat_DE_2026-12-21']['hook'] = 'Mädels. Ich hab ein Kapitel namens „Bist du das Problem?“ bekommen 💀'
+    by['SIT_problem_groupchat_DE_2026-12-21']['hook'] = 'Mädels, ich muss euch was beichten 🙈'  # r3
     by['SIT_problem_blackstory_DE_2026-12-21']['hook'] = ''.join(L['DE']['bs']['cover'])
     for nm in ['SIT_problem_groupchat_UK', 'SIT_problem_groupchat_DE']:
         by[nm + '_2026-12-21']['format_detail'] = by[nm + '_2026-12-21']['format_detail'].replace('getekende landschap-wallpaper', 'zachte landschapsfoto-wallpaper (procedureel, geen AI)') + '; r2: opent met de hoofdstuktitel, vriendin reageert op de titel, slot "try your own"/"probier’s mit deinem eigenen"'
