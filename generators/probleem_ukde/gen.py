@@ -320,7 +320,7 @@ CCX_DE = dict(
     ('out', 'du weißt doch, wie sicher ich war, dass die ganze situationship mit jonas seine schuld ist', '21:15'), ('in', 'weil’s so war?? 😭', '21:15'),
     ('out', 'eben. also wollte ich beweise', '21:16')],
    [('out', 'ich hab ollie meinen ganzen chat mit ihm gegeben. eine KI, die jede einzelne nachricht liest', '21:16'),
-    ('out', 'sieben monate situationship. nur um zu beweisen, dass alles an ihm liegt 🙄', '21:17'), ('in', 'nein. hast du nicht', '21:17'),
+    ('out', 'sieben monate situationship. nur um zu beweisen, dass alles an ihm liegt 🙄', '21:17'), ('in', 'nein. nicht dein ernst', '21:17'),
     ('in', 'und? hat ollie dir recht gegeben', '21:17'), ('out', 'es gibt einen ganzen bericht. guck mal, dieses kapitel', '21:18')],
    [('shot',), ('in', 'und??', '21:19'), ('in', 'was steht da', '21:19')],
    [('out', 'ok. ehrlich gesagt', '21:20'), ('q', '[Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.]', '21:20'),
@@ -409,7 +409,7 @@ def chatcarousel(cc, x):
 # 2026-12-02_NL_compare_bestevriend (ROAS 1,54 op EUR 139) via top10/out/c8.html, zoals sit_opvolgers_nlde compare; Ollie-mascotte in het watermerk)
 C8 = open(f'{GEN}/top10/out/c8.html').read()
 CMP = dict(
-  hd='You wanted proof it was all his fault. Ollie found a chapter about you.',
+  hd='Your situationship was all his fault, right? Ollie found a chapter about you.',
   lt='WHAT YOU EXPECTED', rt='WHAT OLLIE FOUND',
   qs=['proof it was all him', 'seven months of situationship evidence', 'case closed'],
   chap='A chapter called', q='“Are you the problem?”', ans='Ollie’s honest answer wasn’t the one you expected.',
@@ -434,7 +434,8 @@ def comparecard(x):
 <div class="col r"><div class="ct">{E(x["rt"])}</div><div class="cp">{E(x["chap"])}</div><div class="cq">{E(x["q"]).replace(" the ", "<br>the ")}</div><div class="sp"></div>
 <div class="an"><mark>{E(x["ans"])}</mark></div><div class="lk">{LOCK}<div class="bl"><div style="width:94%"></div><div style="width:78%"></div></div></div></div></div>
 <div class="ft"><div class="wm"><span class="ol" style="width:44px;height:44px"><i></i><i></i></span><span>What <b>Ollie</b> Thinks</span></div><span>{E(x["foot"])}</span></div>'''
-    h = h.replace('.hd{padding:60px 56px 36px;font-size:80px', '.hd{padding:58px 56px 34px;font-size:78px').replace('</style>', CMPCSS + '</style>', 1)
+    # 21-12 r4: langere kop → 76px = 3 regels (78px gaf 4 met wees-woord 'you.')
+    h = h.replace('.hd{padding:60px 56px 36px;font-size:80px', '.hd{padding:58px 56px 34px;font-size:76px').replace('</style>', CMPCSS + '</style>', 1)
     JOBS.append((nm, h, 1350, 'cmp'))
     TEXT[nm] = [('beeld', [x['hd'], x['lt'] + ' [linkerkolom, wit]'] + x['qs'] + [x['rt'] + ' [rechterkolom, zwart]', x['chap'], x['q'] + ' [groot, geel]',
                            x['ans'] + ' [gele markering]', '[slotje + vervaagde regels: het antwoord, onleesbaar]', 'What Ollie Thinks [met Ollie]', x['foot']])]
