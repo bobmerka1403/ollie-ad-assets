@@ -39,21 +39,21 @@ JOBS, TEXT = [], {}
 
 T = {
  'UK': dict(
-  tn=dict(top=('21:04', 'Seven months with my situationship.', 'Now I can prove it was all his fault.'),
+  tn=dict(top=('21:04', 'Seven months of my situationship’s receipts.', 'Ollie will back me up.'),
           bot=('21:31', 'Ollie read every one.', 'Then came a chapter called “Are you the problem?”'),
-          foot='Ollie’s honest answer wasn’t the one I expected.', cta='The preview is free · ⭐ 4.7 stars'),
+          foot='I uploaded the chat to prove it was all his fault. Ollie’s honest answer wasn’t the one I expected.', cta='The preview is free · ⭐ 4.7 stars'),
   pr=dict(label='PLOT TWIST', head='SHE WANTED PROOF IT WAS ALL HIS FAULT. OLLIE’S REPORT HAD OTHER PLANS.',
           kicker='OLLIE’S REPORT · YOU & YOUR SITUATIONSHIP', meta='Seven months of messages. Ollie read every one.',
           chap='A chapter called', q='Are you the problem?', ans='Ollie’s honest answer', note='wasn’t the one I expected…',
           pill='The preview is free · ⭐ 4.7 stars'),
-  an=dict(quote=('“I’m uploading seven months of chat with my situationship to prove it was ', 'all his fault', '.”'),
-          n1='exhibit A to Z 🙄', mid='Ollie read every one.', rep='What Ollie Thinks · your report', chap='A CHAPTER CALLED',
+  an=dict(quote=('“Dear Ollie, please confirm it was ', 'all him', '.”'),
+          n1='7 months with my situationship 🙄', mid='Ollie read every one.', rep='What Ollie Thinks · your report', chap='A CHAPTER CALLED',
           q='Are you the problem?', lock='Ollie’s honest answer', n2='wait…', n3='Ollie’s honest answer wasn’t the one I expected.',
           foot='Your WhatsApp chat, read by Ollie. The preview is free · ⭐ 4.7 stars')),
  'DE': dict(
-  tn=dict(top=('21:04', 'Sieben Monate mit meiner Situationship.', 'Jetzt kann ich beweisen, dass alles an ihm liegt.'),
+  tn=dict(top=('21:04', 'Sieben Monate Beweise gegen meine Situationship.', 'Ollie wird mir recht geben.'),
           bot=('21:31', 'Ollie hat jede einzelne gelesen.', 'Dann kam ein Kapitel namens „Bist du das Problem?“'),
-          foot='Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.', cta='Die Vorschau ist gratis · ⭐ 4,7 Sterne'),
+          foot='Ich hab den Chat hochgeladen, um zu beweisen, dass alles an ihm liegt. Ollies ehrliche Antwort war nicht die, mit der ich gerechnet hab.', cta='Die Vorschau ist gratis · ⭐ 4,7 Sterne'),
   pr=dict(label='PLOT-TWIST', head='SIE WOLLTE BEWEISEN, DASS ALLES AN IHM LIEGT. OLLIES BERICHT HATTE ANDERE PLÄNE.',
           kicker='OLLIES BERICHT · DU & DEINE SITUATIONSHIP', meta='Sieben Monate Nachrichten. Ollie hat jede einzelne gelesen.',
           chap='Ein Kapitel namens', q='Bist du das Problem?', ans='Ollies ehrliche Antwort', note='nicht die, mit der ich gerechnet hab…', ntop=910,
@@ -66,14 +66,14 @@ def thennow(cc, x):
            ".g2{top:925px;height:425px;background:linear-gradient(transparent,rgba(10,8,12,.55) 30%,rgba(10,8,12,.86))}"
            ".cap{position:absolute;left:54px;right:54px;color:#fff;font-family:Courier;font-weight:700;text-transform:uppercase;font-size:37px;line-height:1.22;letter-spacing:.3px;text-shadow:0 2px 6px rgba(0,0,0,.85)}"
            ".cap b{display:block;font-size:30px;color:#ffd84d;margin-bottom:6px}"
-           f".c1{{bottom:{H - 642}px}}.c2{{bottom:196px}}" +
-           ".ft{position:absolute;left:54px;right:54px;bottom:44px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.8)}"
+           f".c1{{bottom:{H - 642}px}}.bot{{position:absolute;left:54px;right:54px;bottom:44px}}.bot .cap{{position:static}}" +
+           ".ft{margin-top:26px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.8)}"
            ".ft p{font-size:30px;font-weight:600;line-height:1.3}.ft small{display:block;margin-top:12px;font-size:25px;font-weight:500;opacity:.92}")
     t, b = x['top'], x['bot']
     body = (f'<div class="bg"></div><div class="g g1"></div><div class="g g2"></div>'
             f'<div class="cap c1"><b>{t[0]}</b>{E(t[1])}<br>{E(t[2])}</div>'
-            f'<div class="cap c2"><b>{b[0]}</b>{E(b[1])}<br>{E(b[2])}</div>'
-            f'<div class="ft"><p>{E(x["foot"])}</p><small>{E(x["cta"])}</small></div>')
+            f'<div class="bot"><div class="cap c2"><b>{b[0]}</b>{E(b[1])}<br>{E(b[2])}</div>'
+            f'<div class="ft"><p>{E(x["foot"])}</p><small>{E(x["cta"])}</small></div></div>')
     nm = f'SIT_problem_thennow_{cc}'; JOBS.append((nm, doc(css, body), 'tn'))
     TEXT[nm] = [('beeld', ['[AI-illustratie, twee panelen: boven zij zelfverzekerd met laptop op de bank, onder zelfde plek geschrokken, hand voor de mond]',
                            f'{t[0]} {t[1]} {t[2]} [boven, typemachineletter, wit]', f'{b[0]} {b[1]} {b[2]} [onder, typemachineletter, wit]', x['foot'], x['cta']])]
@@ -116,7 +116,7 @@ def annotated(cc, x):
            ".q{position:absolute;left:84px;right:84px;top:118px;font-family:Gara;font-size:58px;line-height:1.16;color:#1c1916}"
            ".hl{position:relative;white-space:nowrap}.hl svg{position:absolute;left:-22px;top:-14px;width:calc(100% + 44px);height:calc(100% + 26px);overflow:visible}"
            ".hw{position:absolute;font-family:Caveat;color:#d1261f;line-height:1}"
-           ".n1{left:400px;top:378px;font-size:52px;transform:rotate(-5deg)}"
+           ".n1{left:400px;top:312px;font-size:52px;transform:rotate(-5deg)}"
            ".mid{position:absolute;left:84px;top:530px;font-size:40px;font-weight:700;color:#1c1916}.mid span{background:linear-gradient(transparent 55%,#ffe36b 55%)}"
            ".card{position:absolute;left:84px;right:84px;top:720px;background:#fff;border-radius:26px;box-shadow:0 10px 30px rgba(60,40,20,.16);padding:34px 40px 40px}"
            ".card .rh{display:flex;align-items:center;gap:14px;font-size:24px;font-weight:600;color:#4b4540}"
@@ -129,7 +129,7 @@ def annotated(cc, x):
            ".ft{position:absolute;left:0;right:0;bottom:40px;text-align:center;font-size:24px;font-weight:600;color:#5d554c}")
     circ = ('<svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M5 55 C3 20 40 6 74 9 C97 13 99 46 94 68 C88 93 50 97 22 91 C5 86 2 66 9 38 C13 25 24 15 37 11" '
             'fill="none" stroke="#d1261f" vector-effect="non-scaling-stroke" style="stroke-width:5px" stroke-linecap="round"/></svg>')
-    arrow1 = ('<svg style="position:absolute;left:150px;top:330px" width="260" height="110" viewBox="0 0 300 110"><path d="M20 10 C60 80 170 96 270 70" fill="none" stroke="#d1261f" stroke-width="5" stroke-linecap="round"/>'
+    arrow1 = ('<svg style="position:absolute;left:150px;top:262px" width="260" height="110" viewBox="0 0 300 110"><path d="M20 10 C60 80 170 96 270 70" fill="none" stroke="#d1261f" stroke-width="5" stroke-linecap="round"/>'
               '<path d="M248 58 L272 70 L250 88" fill="none" stroke="#d1261f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>')
     arrow2 = ('<svg style="position:absolute;left:150px;top:596px" width="120" height="110" viewBox="0 0 120 110"><path d="M30 8 C10 40 20 70 60 98" fill="none" stroke="#d1261f" stroke-width="5" stroke-linecap="round"/>'
               '<path d="M38 92 L62 100 L64 76" fill="none" stroke="#d1261f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>')
