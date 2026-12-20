@@ -79,7 +79,7 @@ L = {
   # 20-12 ronde 2 (opvolger van 2026-11-27_SIT_DE_1_sweetest): rechterkolom alleen de bewezen bevinding in de exacte woorden
   # van de winnaar plus zijn conclusie; onbewezen bijbevindingen (23x mal schauen, 4x wir, 0x gefragt) eruit; linkerkolom
   # alleen zijn lieve berichten; Duitse zelfstandige naamwoorden met hoofdletter.
-  cmp=('Er sagt „du fehlst mir“. Acht Monate Chat zeigen, wann er das schreibt.', 'WAS ER SAGT', 'WAS DER CHAT ZEIGT',
+  cmp=('Er sagt „du fehlst mir“. Euer Chat zeigt, wann er das schreibt.', 'WAS ER SAGT', 'WAS DER CHAT ZEIGT',
        ['„du fehlst mir“', '„muss die ganze Zeit an dich denken“', '„hast du mich vergessen?“', '„du weißt doch, dass ich dich mag“'],
        [('10 von 10', 'Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.'),
         ('Ollies Antwort', 'Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.')], 'Vorschau gratis · ⭐ 4,7 Sterne'),
@@ -145,8 +145,9 @@ for cc, x in L.items():
         # 20-12 ronde 3: kop "… wann er das schreibt." (regelafbreking na "mir“." en "zeigen,"), echte Ollie-mascotte in het
         # watermerk (witte bal, twee donkere ovale ogen, roze wangen, geen mond; zelfde tekening als sit_brandonfam_nlde),
         # rechterkolom herverdeeld: "10 von 10" en de conclusie groter, geen nieuwe claims.
-        a = E('Er sagt „du fehlst mir“. Acht Monate Chat zeigen, wann er das schreibt.'); assert cm.count(a) == 1
-        cm = cm.replace(a, E('Er sagt „du fehlst mir“.') + '<br>' + E('Acht Monate Chat zeigen,') + '<br>' + E('wann er das schreibt.'))
+        # 20-12 ronde 5: 'Acht Monate Chat zeigen' -> 'Euer Chat zeigt' (geen duur in beeld die de winnaar niet had)
+        a = E('Er sagt „du fehlst mir“. Euer Chat zeigt, wann er das schreibt.'); assert cm.count(a) == 1
+        cm = cm.replace(a, E('Er sagt „du fehlst mir“.') + '<br>' + E('Euer Chat zeigt,') + '<br>' + E('wann er das schreibt.'))
         cm = cm.replace('.hd{padding:60px 56px 36px;font-size:80px', '.hd{padding:58px 56px 34px;font-size:76px')
         a = '<div class="wm"><i></i>'; assert cm.count(a) == 1
         cm = cm.replace(a, '<div class="wm"><span class="ol" style="width:44px;height:44px"><i></i><i></i></span>')
@@ -165,14 +166,16 @@ for cc, x in L.items():
 
 # 20-12 ronde 4 (hook 20-12 aangepast: eigen invalshoek 'du fehlst mir alleen als ik stil ben', geen tweeling van memecover): DE reddit-post met alleen de bewezen bevinding en conclusie van 2026-11-27_SIT_DE_1_sweetest (woordelijk),
 # zelfde look en bouw als SIT_reddit_letssee_DE. Geen duur, geen andere cijfers, geen andere rapportonderdelen.
-RS_T = 'Er schreibt mir nur „du fehlst mir“, wenn ich mich nicht melde. Ich hab unseren Chat bei einer Website namens whatolliethinks.com hochgeladen, um zu sehen, ob ich mir das einbilde.'
+# 20-12 ronde 5: kop gebouwd als de UK-reddit letssee ('I uploaded … to this website called whatolliethinks.com. Turns out …'), noemt de persoon,
+# opent niet met het 'du fehlst mir'-citaat (dat doet de compare al); slotregel = die van SIT_reddit_letssee_DE (vertaling UK-winnaar), herhaalt de kop niet.
+RS_T = 'Ich hab den Chat mit meiner Situationship bei einer Website namens whatolliethinks.com hochgeladen, weil ich dachte, ich bilde mir das alles nur ein. Hab ich nicht.'
 RS_FIND = '„Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.“'
 RS_CONC = '„Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.“'
-RS_P = ['Sobald ich mich zurückziehe, kommt plötzlich „muss die ganze Zeit an dich denken“.',
+RS_P = ['Sobald ich auf Abstand gehe, kommt plötzlich „muss die ganze Zeit an dich denken“.',
         'Bin ich wieder lieb und melde mich, kriege ich nur kurze, trockene Antworten.',
         'Ollie schreibt: ' + RS_FIND,
         'Und dann: ' + RS_CONC]
-rd['END'] = 'Ich hab es mir also nicht eingebildet. Vorschau gratis. Schau sie dir an, wenn du wissen willst, was wirklich in eurem Chat steht.'
+rd['END'] = 'Ich hatte keine Ahnung, dass das alles in unserem Chat steht. Vorschau gratis. Schau sie dir an, wenn du die Wahrheit wirklich wissen willst.'
 rd['NOTE'] = 'x'
 h = rd['page'](RS_T, RS_P)
 assert h.count('<div class="n">x</div>') == 1; h = h.replace('<div class="n">x</div>', '<div class="n"></div>')

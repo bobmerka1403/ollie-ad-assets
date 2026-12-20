@@ -115,11 +115,14 @@ L = {
   mc=dict(
    # 20-12 ronde 3: kaart 2 'einen Tag' (was 'zwei Tage'), kaart 3 droog antwoord zonder 'mal schauen' (was te dicht bij de reddit-verliezer)
    # 20-12 ronde 2 (opvolger DE-winnaar 2026-11-27_SIT_DE_1_sweetest): exacte woorden van de winnaar ("auf Abstand gegangen"), zijn conclusie op de slotkaart; bijschriften met hoofdletters
-   head='MEINE SITUATIONSHIP IST NUR SÜSS, WENN ICH AUF ABSTAND GEHE',
-   steps=[('Ich hab einen Tag nicht geantwortet 😶', [('in', 'hey du 🙂', '22:41'), ('in', 'hast du mich vergessen? musste grad an dich denken', '22:41'), ('in', 'vermiss dich irgendwie 🥺', '22:44')]),
-          ('Dann war ich wieder ganz normal', [('out', 'haha sorry, war viel los. lust, samstag was zu machen?', '19:12'), ('in', 'samstag passt bei mir nicht', '21:47')]),
-          ('Ich bin wieder auf Abstand gegangen', [('in', 'alles gut bei dir?', '23:05'), ('in', 'du bist so still', '23:06'), ('in', 'muss die ganze zeit an dich denken 🙈', '23:31')]),
-          ('Ich hab gesagt, dass ich ihn auch vermisse.\nUnd dann das 🙄', [('out', 'ich vermiss dich auch irgendwie', '23:40'), ('in', 'haha', '08:12'), ('in', 'stressige woche, meld mich', '08:13')])],
+   # 20-12 ronde 5: Brandon-toon (ironie en herkenning zoals DE #3 'MÄNNER IN DER KENNENLERNPHASE HAUEN NUR BANGER RAUS'):
+   # ironische kop, bijschriften met knipoog, neutrale/geamuseerde coverfoto (cover_de.jpg, Higgsfield gpt_image_2_6, job 17dcc44f);
+   # chatbubbels ongewijzigd; slotkaart bevinding + conclusie woordelijk van de winnaar.
+   head='MEINE SITUATIONSHIP WIRD ERST ROMANTISCH, WENN ICH NICHT ANTWORTE',
+   steps=[('Einen Tag nicht geantwortet und plötzlich ist er Poet 😂', [('in', 'hey du 🙂', '22:41'), ('in', 'hast du mich vergessen? musste grad an dich denken', '22:41'), ('in', 'vermiss dich irgendwie 🥺', '22:44')]),
+          ('Ich bin wieder nett zu ihm. Der Poet hat Feierabend 🙃', [('out', 'haha sorry, war viel los. lust, samstag was zu machen?', '19:12'), ('in', 'samstag passt bei mir nicht', '21:47')]),
+          ('Wieder auf Abstand gegangen. Ratet mal, wer wieder Poet ist 👀', [('in', 'alles gut bei dir?', '23:05'), ('in', 'du bist so still', '23:06'), ('in', 'muss die ganze zeit an dich denken 🙈', '23:31')]),
+          ('Ich sag, dass ich ihn auch vermisse.\nUnd dann dieser Banger 💀', [('out', 'ich vermiss dich auch irgendwie', '23:40'), ('in', 'haha', '08:12'), ('in', 'stressige woche, meld mich', '08:13')])],
    end='Also hab ich unseren Chat Ollie gegeben', rep='Ollies Bericht',
    finding='Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.', concl='Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.',
    cta='Vorschau gratis', small='⭐ 4,7 Sterne\nwhatolliethinks.com')),
@@ -214,6 +217,7 @@ def chatcarousel(cc, x):
 
 # ------------------------------------------------------------------ F2 meme-cover + donkere chatscreenshots
 COVER = b64(os.path.join(HERE, 'cover.jpg'))
+COVER_DE = b64(os.path.join(HERE, 'cover_de.jpg'))   # 20-12 ronde 5: DE eigen coverfoto (neutraal/geamuseerd); NL houdt cover.jpg
 MC = OLCSS + '''body{background:#fff;color:#111}
 .ph{position:absolute;inset:0;background:url(data:image/jpeg;base64,''' + COVER + ''') center/cover}
 .sh{position:absolute;left:0;right:0;bottom:0;height:640px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55) 55%,rgba(0,0,0,.7))}
@@ -239,9 +243,11 @@ def bubbles(rows):
 
 def memecover(cc, x):
     m = x['mc']; nm = f'SIT_memecover_{cc}'; t = []
-    fs = 118 if cc == 'NL' else 108
-    JOBS.append((f'{nm}_1', doc(MC.replace('var(--fs)', f'{fs}px'), f'<div class="ph"></div><div class="sh"></div><div class="hd">{E(m["head"])}<span>⬅️</span></div>'), 'mc1'))
-    t.append(('kaart 1', ['[AI-foto: jonge vrouw op bed met telefoon, lamplicht]', m['head'], '⬅️']))
+    fs = 118 if cc == 'NL' else 104   # DE 20-12 ronde 5: 104 (langere ironische kop)
+    css1 = MC.replace('var(--fs)', f'{fs}px')
+    if cc == 'DE': css1 = css1.replace(COVER, COVER_DE)
+    JOBS.append((f'{nm}_1', doc(css1, f'<div class="ph"></div><div class="sh"></div><div class="hd">{E(m["head"])}<span>⬅️</span></div>'), 'mc1'))
+    t.append(('kaart 1', ['[AI-foto: jonge vrouw op de bank met telefoon, licht geamuseerd, avondlicht]' if cc == 'DE' else '[AI-foto: jonge vrouw op bed met telefoon, lamplicht]', m['head'], '⬅️']))
     for i, (ln, rows) in enumerate(m['steps'], 2):
         JOBS.append((f'{nm}_{i}', doc(MC, f'<div class="w"><div class="ln">{nbsp_emoji(E(ln)).replace(chr(10), "<br>")}</div><div class="dk">{bubbles(rows)}</div></div>'), 'mc'))
         t.append((f'kaart {i}', [ln.replace(chr(10), ' ')] + [f'{"zij" if k == "out" else "hij"}: {tx} {tm}' for k, tx, tm in rows]))
