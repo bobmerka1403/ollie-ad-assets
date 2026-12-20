@@ -291,7 +291,7 @@ CCX = dict(
   shot=dict(top='Ollie’s report', sub='You & Ryan', title='Are you the problem?', tm='21:18'),
   cards=[
    [('day',), ('out', 'jess I need to confess something 🙈', '21:14'), ('in', 'oh no. what did you do', '21:15'),
-    ('out', 'you know how I was SO sure the whole thing with ryan was his fault', '21:15'), ('in', 'because it was?? 😭', '21:15'),
+    ('out', 'you know how I was SO sure the whole situationship with ryan was his fault', '21:15'), ('in', 'because it was?? 😭', '21:15'),
     ('out', 'right. so I wanted proof', '21:16')],
    [('out', 'I gave Ollie my whole chat with him. it’s an AI that reads every single message', '21:16'),
     ('out', 'seven months of situationship. just to prove it was all on him 🙄', '21:17'), ('in', 'omg you didn’t', '21:17'),
@@ -303,7 +303,7 @@ CCX = dict(
    [('in', 'send me the whole chapter', '21:22'), ('out', 'no way. it’s literally about me 💀', '21:23'),
     ('in', 'I’ll buy you a coffee', '21:23'), ('out', 'the preview’s free. do your own 🙃', '21:23'), ('in', 'ugh. fine', '21:23'), ('in', 'I’m doing my own tonight', '21:24'),
     ('in', 'but tell me one thing first', '21:24')],
-   [('in', 'was he right?? 👀', '21:25'), ('in', 'like even a little', '21:25'), ('out', 'hmm', '21:25'), ('in', 'I’M WAITING 😭', '21:26'), ('out', 'ok so', '21:26'),
+   [('in', 'so was it him or not??', '21:25'), ('in', 'like even a little', '21:25'), ('out', 'hmm', '21:25'), ('in', 'I’M WAITING 😭', '21:26'), ('out', 'ok so', '21:26'),
     ('cut', 'the first thing Ollie wrote under that question made me put my phone down for a full minute, because I had honestly never once thought that')],
   ],
   strip=('Preview free', '⭐ 4.7 stars', 'whatolliethinks.com'))
@@ -530,7 +530,7 @@ if '--register-r2' in sys.argv:
     nm = 'SIT_problem_chatcarousel_UK'
     register_ad(ad_name=f'{nm}_2026-12-21', image_path=f'{DIRN}/{nm}_1.jpg', generator_file='generators/probleem_ukde/gen.py',
                 language='EN', country='UK', person='situationship', format='lichte 1-op-1 chatcarrousel',
-                hook='jess I need to confess something 🙈 / you know how I was SO sure the whole thing with ryan was his fault',
+                hook='jess I need to confess something 🙈 / you know how I was SO sure the whole situationship with ryan was his fault',
                 all_text_on_image=alltext(TEXT[nm]), findings=['hoofdstuk "Are you the problem?" (antwoord niet getoond)'],
                 parent='SIT_apology_problem_UK_2026-12-05', test_variable='vorm',
                 what_changed='nieuwe look (Brandon B, nooit in UK; UK-chatads zijn donker, deze is licht); zij vertelt vriendin Jess dat ze de chat aan Ollie gaf om te bewijzen dat het zijn schuld was; screenshot van het hoofdstuk "Are you the problem?" met vervaagde tekst; zin van de winnaar "Ollie’s honest answer wasn’t the one I expected." in zwarte bubbel met gele markering; antwoord achtergehouden; tekst boven/kop = winnaar',
