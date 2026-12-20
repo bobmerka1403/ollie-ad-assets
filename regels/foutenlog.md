@@ -55,6 +55,11 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
 19. Ik stelde voor om DE 27-11 POOL helemaal op pauze te zetten, zonder erbij te zeggen dat daar sweetest in zit, de enige lopende DE-winnaar (totaal €382, 35 bestellingen, ROAS 1,5).
     - Regel: bij elk voorstel om een set te pauzeren noem ik welke winnaars erin zitten en wat die opleveren.
 
+17. Ik koos de crème aantekeningenkaart als "nooit gedraaid", terwijl precies die Brandon-ad (1801231847775662, "What wasn't said") in november al door ons was nagemaakt en in UK draaide: 2026-11-10_C7_annotated-chat_en_im-fine_v2, €20, 0 orders (vormnaam "onbekend"). En ik schreef in DE "Bericht" voor het rapport, terwijl de DE-site "Analyse" zegt.
+    - Waarom fout: ik zocht alleen op vormnaam en niet in de beeldbibliotheek van het account (namen zoals "WBT-R2" = What Brandon Thinks nagemaakt), en ik controleerde productwoorden niet op de site.
+    - Regel: keuring.py vergelijkt nu ook op sjabloon (format_detail, theme, ad-naam; ook "onbekend"/"overig beeld"). Bij elke concurrent-look zoek ik ook in de Meta-beeldbibliotheek naar een eerdere namaak. Productwoorden per taal nemen we van de site (DE: "Analyse").
+    - Hersteld (20-12 laat): annotated UK op pauze (UK-set 5 actief); "Bericht" vervangen door "Analyse" in printed_DE en chatcarousel_DE.
+
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
 - Ik twijfel aan mijn eigen eerste idee. De vraag is steeds: "is dit de beste optie, of de makkelijkste?"

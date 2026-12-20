@@ -46,6 +46,22 @@ def lijkt(f1, f2):
     return len(a & b) >= 2 and len(a & b) / max(1, min(len(a), len(b))) >= 0.5 if a and b else False
 
 
+# 20-12 laat (keurder ronde 2): looks ook vergelijken op sjabloon (UI en fotovorm), niet alleen op vormnaam.
+# Leest format, format_detail, theme en ad_name, zodat "overig beeld" en "onbekend" ook meetellen.
+def sjablonen(r):
+    t = ' '.join(str(r.get(k) or '') for k in ('format', 'format_detail', 'theme', 'ad_name')).lower()
+    tags = set()
+    wa = 'whatsapp' in t or '_chat_' in t or 'chat met ollie-kaart' in t
+    if wa and ('donker' in t or 'dark' in t): tags.add('WhatsApp donker')
+    if wa and ('licht' in t or 'light' in t): tags.add('WhatsApp licht')
+    if 'imessage' in t or 'imsg' in t: tags.add('iMessage')
+    if 'notitielijst' in t or 'notes-app' in t or '_notes_' in t: tags.add('notities')
+    if 'zonder tekst' in t or 'geen tekst' in t or 'kandide foto' in t or '_photo_' in t: tags.add('foto zonder tekst')
+    if 'aantekening' in t or 'annotated' in t or 'annotat' in t: tags.add('handschrift-annotatie')
+    if ('twee helften' in t or 'tweepaneel' in t or '_split_' in t) and ('getekend' in t or 'illustratie' in t or 'split' in t): tags.add('getekend tweepaneel')
+    return tags
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--set'); ap.add_argument('--ads', nargs='*')
     a = ap.parse_args()
@@ -71,6 +87,19 @@ def main():
             fout += tag == 'FOUT'; let += tag == 'LET OP'
         else:
             print(f'- ok look nooit gedraaid in {cc}')
+        # 1b sjabloon (UI/fotovorm) in dit land, ook bij een andere vormnaam
+        for tag in sorted(sjablonen(ad)):
+            same = [r for r in ROWS if r['country'] == cc and r is not ad and r['ad_name'] != ad['ad_name']
+                    and tag in sjablonen(r) and (spent(r) or r.get('status_today') == 'actief')]
+            if not same:
+                print(f'- ok sjabloon "{tag}" nooit gedraaid in {cc}'); continue
+            s, o, ro = roas(same)
+            live = [r for r in same if r.get('status_today') == 'actief']
+            fr = max([r.get('frequency_30d') or 0 for r in live] or [0])
+            tag2 = 'FOUT' if (s >= 60 and ro < 1.0) or fr >= 1.8 else 'LET OP'
+            voorb = ', '.join(f"{r['ad_name']} (€{(r.get('spend') or 0):.0f}, {r.get('shopify_orders') or 0} orders{', ACTIEF' if r.get('status_today') == 'actief' else ''})" for r in sorted(same, key=lambda r: -(r.get('spend') or 0))[:4])
+            print(f'- {tag2} sjabloon "{tag}" al in {cc}: {len(same)} ads, €{s:.0f}, {o} orders, ROAS {ro:.2f}; nu actief {len(live)}. Bv. {voorb}')
+            fout += tag2 == 'FOUT'; let += tag2 == 'LET OP'
         # 2 bevinding in dit land
         for f in ad.get('findings') or []:
             hits = [r for r in ROWS if r['country'] == cc and spent(r) and r is not ad and any(lijkt(f, g) for g in r.get('findings') or [])]
