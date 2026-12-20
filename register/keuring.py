@@ -83,7 +83,21 @@ def main():
         # 5 vertaalde winnaar 1-op-1
         par = [r for r in ROWS if ad.get('parent') and r['ad_name'].startswith(ad['parent']) and r is not ad]
         for p in par[:1]:
-            tw = [r for r in ROWS if spent(r) and r.get('hook') and r['hook'] == p.get('hook')]
+            # 20-12 ronde 4: alleen "dezelfde ad" bij gelijke hook EN (zelfde beeldbestand (md5) of zelfde bevinding);
+            # een gelijke hook alleen (bijv. vertaling of andere vorm met dezelfde kop) is geen tweeling.
+            def md5(r):
+                fp = os.path.join(HERE, '..', r.get('image_path') or '')
+                return hashlib.md5(open(fp, 'rb').read()).hexdigest() if r.get('image_path') and os.path.isfile(fp) else None
+            def tweeling(r):
+                if r is p: return True
+                if not (r.get('hook') and r['hook'] == p.get('hook')): return False
+                m1, m2 = md5(p), md5(r)
+                if m1 and m1 == m2: return True
+                return any(lijkt(f, g) for f in p.get('findings') or [] for g in r.get('findings') or [])
+            tw = [r for r in ROWS if spent(r) and tweeling(r)]
+            alleen_hook = [r for r in ROWS if spent(r) and r is not p and r.get('hook') and r['hook'] == p.get('hook') and r not in tw]
+            if alleen_hook:
+                print(f"- ok zelfde hook als {', '.join(r['ad_name'] for r in alleen_hook)}, maar ander beeld en andere bevinding: geen tweeling")
             if len(tw) > 1:
                 s_, o_, ro_ = roas(tw)
                 tag = 'FOUT' if s_ >= 60 and ro_ < 1.0 else 'LET OP'

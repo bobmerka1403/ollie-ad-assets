@@ -153,10 +153,35 @@ for cc, x in L.items():
         cm = cm.replace('</style>', OLCSS + DECSS + '</style>', 1)
         a = E('Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.'); assert cm.count(a) == 1
         cm = cm.replace(a, f'<mark style="background:#ffd84d;color:#111;padding:2px 8px;font-weight:800;box-decoration-break:clone;-webkit-box-decoration-break:clone">{a}</mark>')
+        # 20-12 ronde 4: persoon benoemd in het label links ("WAS DEINE SITUATIONSHIP SAGT", twee regels); het label rechts
+        # krijgt dezelfde hoogte zodat beide kolommen gelijk beginnen. Kop, bevinding en conclusie ongewijzigd.
+        a = '<div class="ct">WAS ER SAGT</div>'; assert cm.count(a) == 1
+        cm = cm.replace(a, '<div class="ct">WAS DEINE<br>SITUATIONSHIP SAGT</div>')
+        cm = cm.replace('</style>', '.ct{line-height:1.3;min-height:2.6em}</style>', 1)
     J[f'SIT_compare_sweetest_{cc}'] = cm
     top, sub, items, note, fp, fs = x['wr']
     wr = aw['warning'](top, sub, items, note, 1350).replace('.t{font-size:110px', f'.t{{font-size:{fs}px').replace('.n{margin-top:34px;font-size:26px', '.n{margin-top:34px;font-size:28px')
     J[f'SIT_warning_sweetest_{cc}'] = bold(wr, fp)
+
+# 20-12 ronde 4: DE reddit-post met alleen de bewezen bevinding en conclusie van 2026-11-27_SIT_DE_1_sweetest (woordelijk),
+# zelfde look en bouw als SIT_reddit_letssee_DE. Geen duur, geen andere cijfers, geen andere rapportonderdelen.
+RS_T = 'Ich hab unseren Chat auf einer Website namens whatolliethinks.com hochgeladen, weil er nur süß ist, wenn ich auf Abstand gehe. Ollie hat es schwarz auf weiß gezeigt.'
+RS_FIND = '„Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.“'
+RS_CONC = '„Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.“'
+RS_P = ['Wenn ich still werde, kommt sofort „du fehlst mir“ und „muss die ganze Zeit an dich denken“.',
+        'Bin ich wieder lieb und melde mich, kriege ich nur kurze, trockene Antworten.',
+        'Ollie schreibt: ' + RS_FIND,
+        'Und dann: ' + RS_CONC]
+rd['END'] = 'Ich dachte die ganze Zeit, ich bilde mir das nur ein. Vorschau gratis. Schau sie dir an, wenn du wissen willst, was wirklich in eurem Chat steht.'
+rd['NOTE'] = 'x'
+h = rd['page'](RS_T, RS_P)
+assert h.count('<div class="n">x</div>') == 1; h = h.replace('<div class="n">x</div>', '<div class="n"></div>')
+for a, b in zip(('Vote', 'Comment', 'Share'), ('Abstimmen', 'Kommentieren', 'Teilen')):
+    assert h.count(f'>{a}<') == 1; h = h.replace(f'>{a}<', f'>{b}<')
+h = h.replace('.f{display:flex;align-items:center;gap:40px;font-size:36px', '.f{display:flex;align-items:center;gap:26px;font-size:32px').replace('.ch{margin-left:auto;', '.ch{flex:none;margin-left:auto;')
+for ph in (RS_FIND, RS_CONC):   # vet zonder nowrap (lange zinnen moeten afbreken)
+    a = E(ph); assert h.count(a) == 1; h = h.replace(a, f'<b style="font-weight:700;color:#17181C">{a}</b>')
+J['SIT_reddit_sweetest_DE'] = bold(h, 'Vorschau gratis.')
 
 from playwright.async_api import async_playwright
 from PIL import Image
