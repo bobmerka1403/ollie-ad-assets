@@ -85,7 +85,7 @@ CHAT = [
    ('q', ['Zij vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio. ', ('hl', F_HALF[0] + ': ' + F_HALF[1] + '.')], '22:44'),  # B eerste zin, W gemarkeerd
    ('in', 'dat is toeval', '22:45')],                                                            # B (bij Brandon van haar; hier van hem)
   [('q', ['Jullie hebben een vast woord: “my person”. ', ('hl', F_41[0] + ' ' + F_41[1] + '.')], '22:49'),  # B opbouw ("Jullie hebben een vast woord: ‘geen date’"), W
-   ('q', ['Op 11 november vertelt ze dat ze met iemand anders uitgaat. Hij: “ik ben blij voor jullie”. ', ('hl', F_HINT[0] + ' ' + F_HINT[1] + '.')], '22:58')],  # B opbouw ("Op 11 november vraagt ze…"), W
+   ('q', ['Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “ik ben blij voor jullie”. ', ('hl', F_HINT[0] + ' ' + F_HINT[1] + '.')], '22:58')],  # B letterlijk t/m "uitgaat. Hij:", daarna W ("ik ben blij voor jullie" i.p.v. Brandons "nee joh, veel plezier") en W gemarkeerd
   [('in', 'ja', '23:06'), ('out', 'ja wat', '23:06'), ('in', 'gewoon ja', '23:07'), ('out', 'Ruben', '23:07')],  # B
   [('in', 'vrijdag film bij mij?', '23:11'), ('out', 'is dat een date', '23:11'),                # B
    ('in', 'nee', '23:12'), ('out', 'oké', '23:12'), ('in', 'trek wel die groene trui aan', '23:13')],  # B (slot)
