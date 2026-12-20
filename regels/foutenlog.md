@@ -44,6 +44,8 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Waarom fout: ik vergeleek looks alleen op de vormnaam in het register, niet op sjabloon of fotovorm.
     - Regel: ik vergelijk een look per land op vormnaam, UI-sjabloon (donker of licht WhatsApp, iMessage, notities) en fotovorm (foto zonder tekst, foto met overlay). De keurder krijgt dit als vaste vraag (kringloop-regels, fout t).
     - Hersteld: ik heb het aan Ivar gecorrigeerd. De UK-groupchat gaat eruit en wordt vervangen door een derde nieuwe concurrent-look.
+    - Aanvulling (bouwer 20-12 laat): ook de nieuwe toen/nu-tekening heeft een UK-voorganger: SIT2_split_missyou_UK_2026-12-09 (getekend tweepaneel, vormnaam "overig beeld", €42, 1.247 vertoningen, 3 orders, ROAS 1,71). Staat in de registerregel van SIT_problem_thennow_UK. Zelfkeuring-vraag 3a en kringloop-fout t zijn toegevoegd; open bij twijfel de beelden van ads met vormnaam "overig beeld".
+    - Hersteld (20-12 laat): UK-groepschat op pauze in de draft; candid-registerregel noemt SIT2_photo_train; chatcarousel-registerregel noemt de lichte UK-single 2026-11-18_mixed_en_situationship-typing (€21, 0 orders).
 16. Ik legde een nieuwe UK-testset voor zonder het aantal lopende testsets te tellen. Met UK 14-12 VIDEO, UK 05-12 SIT statics, de verhaalfilm 2 en de nieuwe set staan er in de UK 4 tegelijk aan. Dat is fout h opnieuw.
     - Regel: bij elke nieuwe set tel ik per land de ACTIVE sets in Ads Manager, en noem ik welke uit moet om op maximaal 3 te blijven.
 
