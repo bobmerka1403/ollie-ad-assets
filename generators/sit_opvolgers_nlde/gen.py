@@ -5,7 +5,7 @@
 #  C WhatsApp-chat + rapportkaart liefste <- sit_nlde (de_mix/gen.py: wa), nieuwe naam, profielplaatje, regels en haak
 #  D compare-kaart rond de liefste-vondst <- sit_nlde compare (top10/out/c8.html)
 #  E warning-lijst met de liefste-vondst  <- sit_nlde warning (uitleg/gen_apology_warning_lock.py: warning)
-# Hersteld t.o.v. 17-12: overal acht maanden, verdeling 71/29, "Vote" in de Duitse post vertaald, natuurlijker Duits/Nederlands,
+# Hersteld t.o.v. 17-12: overal acht maanden, verdeling 71/29 (NL-reddit 20-12: terug naar 61/39 zoals de UK-winnaar, tekst regel voor regel gelijk getrokken met de UK-winnaar), "Vote" in de Duitse post vertaald, natuurlijker Duits/Nederlands,
 # "Vorschau gratis" / "Gratis preview" vet in elke slotregel. Geen regel "gedramatiseerd voorbeeld" (op verzoek van de eigenaar verwijderd). Geen datums of weekdagen met datum in beeld.
 # Profielplaatjes zijn zelf getekende SVG-illustraties (geen foto, geen AI-beeld).
 # Draaien: python3 gen.py [map voor html]  (schrijft jpg's naar ../../2026-12-21-de-nl-sit-opvolgers)
@@ -79,12 +79,12 @@ L = {
       ["Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Acht maanden aan appjes.",
        "Ollie las ze allemaal. En toen kwam het hoofdstuk “Ben jij het probleem?”"],
       "Ollies eerlijke antwoord was niet wat je had verwacht. Gratis preview.", "Sorry (not sorry),"),
-  rd=("Ik heb 8 maanden “we zien wel waar het heen gaat” geüpload op een site die whatolliethinks.com heet. Blijkt dat onze chat allang wist wat we zijn.",
-      ["Wat we volgens de chat zijn: een situationship. Geen van ons tweeën heeft het ooit zo genoemd. Hij typte 4 keer “wij”. Alle vier de keren ging het over een vakantie die hij nooit heeft geboekt.",
-       "Wie er verliefder is: 71% ik, 29% hij.",
-       "Ollies belangrijkste ontdekking: in juni ben ik gestopt met vragen wat we zijn. Hij dacht daardoor: “zij vindt het wel prima zo”.",
-       "Daarna stond er woord voor woord het appje dat ik hem moest sturen. Dat heb ik gedaan. Vrijdag gaan we uit eten."],
-      "Ik had geen idee dat dit allemaal in onze chat stond. Gratis preview. Kijk zelf als je echt wilt weten hoe het zit.",
+  rd=("Ik heb 8 maanden “we zien wel waar het heen gaat” geüpload op een site die whatolliethinks.com heet. Blijkt dat de chat allang wist wat we zijn.",
+      ["Wat we volgens de chat zijn: een situationship. Niemand heeft er ooit een naam aan gegeven. Hij gebruikte 4 keer “wij”. Alle vier over vakanties die hij nooit heeft geboekt.",
+       "Wie er verliefder is: 61% ik, 39% hij.",
+       "Ollies belangrijkste ontdekking: in juni ben ik gestopt met vragen wat we zijn, en hij vatte dat op als “ze vindt het wel prima zo”.",
+       "Daarna precies het appje dat ik hem moest sturen. Ik heb het gestuurd. Vrijdag gaan we uit eten."],
+      "Ik had geen idee dat dit allemaal in onze chat stond. Gratis preview. Check het echt even als je de waarheid wilt weten.",
       "Gedramatiseerd voorbeeld. Jouw rapport is gebaseerd op je eigen chat.", None, 'Gratis preview.'),
   chat=('Thijs', avatar('#F2B872', '#D9B45A', '#3C6E57'), 'Bericht',
         '8 maanden. wat zijn wij eigenlijk? 🙃',
