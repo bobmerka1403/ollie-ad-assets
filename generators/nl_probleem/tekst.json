@@ -1,0 +1,146 @@
+{
+ "SIT_probleem_exact_NL": {
+  "hook": "We zijn je situationship een officieel excuus verschuldigd",
+  "hook_uk": "We owe your situationship a formal apology",
+  "hook_bron": "kop van de winnaar, 1-op-1",
+  "lines": [
+   "😔",
+   "We zijn je situationship een officieel excuus verschuldigd",
+   "Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes.",
+   "Ollie las ze allemaal. Toen kwam het hoofdstuk “Ben jij het probleem?”",
+   "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis. [vet]",
+   "Sorry (not sorry),",
+   "What Ollie Thinks [met Ollie]"
+  ],
+  "pairs": [
+   [
+    "We owe your situationship a formal apology",
+    "We zijn je situationship een officieel excuus verschuldigd"
+   ],
+   [
+    "You uploaded the chat to prove it was all his fault. Seven months of messages.",
+    "Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes."
+   ],
+   [
+    "Ollie read every one. Then came the chapter called “Are you the problem?”",
+    "Ollie las ze allemaal. Toen kwam het hoofdstuk “Ben jij het probleem?”"
+   ],
+   [
+    "Ollie’s honest answer wasn’t the one you expected. The preview is free.",
+    "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis."
+   ],
+   [
+    "Sorry (not sorry),",
+    "Sorry (not sorry),"
+   ]
+  ]
+ },
+ "SIT_probleem_hkvraag_NL": {
+  "hook": "Ben jij het probleem in je situationship?",
+  "hook_uk": "Are you the problem? (chapter) + your situationship (hook)",
+  "hook_bron": "hoofdstukvraag van de winnaar (\"Are you the problem?\") + persoonswoord uit de kop van de winnaar",
+  "lines": [
+   "😔",
+   "Ben jij het probleem in je situationship?",
+   "Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes.",
+   "Ollie las ze allemaal. Toen kwam het hoofdstuk “Ben jij het probleem?”",
+   "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis. [vet]",
+   "Sorry (not sorry),",
+   "What Ollie Thinks [met Ollie]"
+  ],
+  "pairs": [
+   [
+    "Are you the problem? (chapter) + your situationship (hook)",
+    "Ben jij het probleem in je situationship?"
+   ],
+   [
+    "You uploaded the chat to prove it was all his fault. Seven months of messages.",
+    "Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes."
+   ],
+   [
+    "Ollie read every one. Then came the chapter called “Are you the problem?”",
+    "Ollie las ze allemaal. Toen kwam het hoofdstuk “Ben jij het probleem?”"
+   ],
+   [
+    "Ollie’s honest answer wasn’t the one you expected. The preview is free.",
+    "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis."
+   ],
+   [
+    "Sorry (not sorry),",
+    "Sorry (not sorry),"
+   ]
+  ]
+ },
+ "SIT_probleem_hkschuld_NL": {
+  "hook": "Je wilde bewijzen dat het allemaal aan je situationship lag",
+  "hook_uk": "...to prove it was all his fault (zin 1; \"his\" = your situationship)",
+  "hook_bron": "zin 1 van de winnaar (\"to prove it was all his fault\"), \"hem\" ingevuld met het persoonswoord van de winnaar",
+  "lines": [
+   "😔",
+   "Je wilde bewijzen dat het allemaal aan je situationship lag",
+   "Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes.",
+   "Ollie las ze allemaal. Toen kwam het hoofdstuk “Ben jij het probleem?”",
+   "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis. [vet]",
+   "Sorry (not sorry),",
+   "What Ollie Thinks [met Ollie]"
+  ],
+  "pairs": [
+   [
+    "...to prove it was all his fault (zin 1; \"his\" = your situationship)",
+    "Je wilde bewijzen dat het allemaal aan je situationship lag"
+   ],
+   [
+    "You uploaded the chat to prove it was all his fault. Seven months of messages.",
+    "Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes."
+   ],
+   [
+    "Ollie read every one. Then came the chapter called “Are you the problem?”",
+    "Ollie las ze allemaal. Toen kwam het hoofdstuk “Ben jij het probleem?”"
+   ],
+   [
+    "Ollie’s honest answer wasn’t the one you expected. The preview is free.",
+    "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis."
+   ],
+   [
+    "Sorry (not sorry),",
+    "Sorry (not sorry),"
+   ]
+  ]
+ },
+ "SIT_probleem_hkmaanden_NL": {
+  "hook": "Zeven maanden appjes met je situationship",
+  "hook_uk": "Seven months of messages (zin 1) + your situationship (hook)",
+  "hook_bron": "\"Seven months of messages\" uit zin 1 van de winnaar + persoonswoord uit de kop van de winnaar",
+  "lines": [
+   "😔",
+   "Zeven maanden appjes met je situationship",
+   "Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes.",
+   "Ollie las ze allemaal. Toen kwam het hoofdstuk “Ben jij het probleem?”",
+   "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis. [vet]",
+   "Sorry (not sorry),",
+   "What Ollie Thinks [met Ollie]"
+  ],
+  "pairs": [
+   [
+    "Seven months of messages (zin 1) + your situationship (hook)",
+    "Zeven maanden appjes met je situationship"
+   ],
+   [
+    "You uploaded the chat to prove it was all his fault. Seven months of messages.",
+    "Je uploadde de chat om te bewijzen dat het allemaal aan hem lag. Zeven maanden aan appjes."
+   ],
+   [
+    "Ollie read every one. Then came the chapter called “Are you the problem?”",
+    "Ollie las ze allemaal. Toen kwam het hoofdstuk “Ben jij het probleem?”"
+   ],
+   [
+    "Ollie’s honest answer wasn’t the one you expected. The preview is free.",
+    "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis."
+   ],
+   [
+    "Sorry (not sorry),",
+    "Sorry (not sorry),"
+   ]
+  ]
+ }
+}
