@@ -75,6 +75,10 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Regel: voor een actie op een vast tijdstip controleer ik dezelfde avond dat de geplande taak echt klaarstaat en geen goedkeuring meer nodig heeft. Kan de actie vooraf (bijvoorbeeld een starttijd in de set), dan regel ik het zo, en niet met een herinnering.
 
 Let op (21-12): Ivar heeft het maximum aan testsets geschrapt. De regels bij 12 en 16 over "maximaal 3" vervallen. Wat blijft: elke set moet een potentiële winnaar zijn, en bij elke nieuwe set noem ik wat er per land aan staat.
+26. In "DE 21-12 SIT probleem UK-winner (6)" mengde ik de 1-op-1 vertaalde winnaar (excuusbrief) met vijf nieuwe looks (opvolgers). Dat is kringloop-fout d: een landtest en een opvolgertest horen niet in één set. Daardoor is na afloop niet te zeggen of de boodschap in DE werkt of dat een look het verschil maakte. Bovendien is de brief-look in DE al eens verloren.
+    - Regel: per set eerst vaststellen wat hij test, landtest of opvolgertest. Bij een landtest gaat alleen de exacte vertaling plus hooguit 2 kopvarianten erin. Opvolgerlooks komen pas daarna in een aparte set.
+27. Voor de inhoud van de opvolgers koos ik Brandon-bronnen met een ander verhaal (zoals "just friends" of "We'll see") en plakte onze bevinding erin. Brandon heeft zelf een langlopende ad met precies onze invalshoek: NL #1 1201271555561546, "ik dacht dat hij het probleem was", 37 dagen live. Die had de bron moeten zijn.
+    - Regel: bij een opvolger zoek ik eerst de concurrent-ad met dezelfde invalshoek als onze winnaar, en pas daarna een look. De bron moet passen bij de bevinding, niet alleen bij het formaat.
 
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
