@@ -196,7 +196,7 @@ def main():
         txt = ' ' + ' '.join(str(ad.get(k) or '') for k in ('all_text_on_image', 'primary_text', 'headline')).lower()
         if woorden and not any(w in txt for w in woorden):
             print(f"- FOUT {ad['ad_name']} noemt de persoon ({ad.get('person')}) niet in beeld, tekst boven of kop"); fout += 1
-    print(f'\nTotaal: {fout} FOUT, {let} LET OP. Daarnaast altijd: onafhankelijke keurder, Meta-preview/instellingen, max 3 testsets.')
+    print(f'\nTotaal: {fout} FOUT, {let} LET OP. Daarnaast altijd: onafhankelijke keurder, Meta-preview/instellingen, elke set een potentiele winnaar.')
 
 
 if __name__ == '__main__':

@@ -11,7 +11,7 @@ Elke beslissing of elk voorstel over ads (aan, uit, budget, nieuwe ad of look, s
    - Beslis ik per concept of set, of ben ik per ad aan het sleutelen?
    - Is uitgave het signaal waarop ik beslis, of één ROAS-getal?
    - Is dit een echt andere look (sjabloon en fotovorm), of een variatie?
-   - Blijf ik op maximaal 3 testsets per land?
+   - Is deze set een potentiële winnaar: een bewezen concept of een concept dat de productfit-toets haalt, met tractie-bewijs? (Een maximum aan sets is er niet meer, Ivar 21-12.)
    - Zit er een winnaar in wat ik uitzet, en wat levert die op?
    - Is dit de beste optie, of de makkelijkste?
 4. **Verse cijfers** uit Ads Manager of Shopify, per ID. Nooit uit mijn geheugen of uit een eerder bericht.

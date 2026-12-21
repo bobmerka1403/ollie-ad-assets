@@ -74,6 +74,8 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
 25. UK 14-12 VIDEO moest om 07:00 uit, met Ivars akkoord. Hij ging pas om 08:00 uit, omdat mijn herinnering voor 06:55 niet op tijd doorkwam. Het bijwerken van die herinnering wachtte nog op goedkeuring.
     - Regel: voor een actie op een vast tijdstip controleer ik dezelfde avond dat de geplande taak echt klaarstaat en geen goedkeuring meer nodig heeft. Kan de actie vooraf (bijvoorbeeld een starttijd in de set), dan regel ik het zo, en niet met een herinnering.
 
+Let op (21-12): Ivar heeft het maximum aan testsets geschrapt. De regels bij 12 en 16 over "maximaal 3" vervallen. Wat blijft: elke set moet een potentiële winnaar zijn, en bij elke nieuwe set noem ik wat er per land aan staat.
+
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
 - Ik twijfel aan mijn eigen eerste idee. De vraag is steeds: "is dit de beste optie, of de makkelijkste?"
