@@ -76,7 +76,7 @@ def sheet(title, lines, ads, out):
         rows.append((t, ims, hist)); H += 70 + 46 + max(i.height for i in ims) + 30
     W=max(M*2+sum(i.width+G for i in r[1])-G for r in rows); W=max(W,3740)
     S=Image.new('RGB',(W,H),'white'); d=ImageDraw.Draw(S)
-    y=M; d.text((M,y),title,font=fb(44),fill='black'); y+=66
+    y=M; d.text((M,y),title,font=fb(38),fill='black'); y+=66
     for l in lines: d.text((M,y),l,font=fr(30),fill='#444'); y+=40
     y+=20
     for t, ims, hist in rows:
@@ -90,13 +90,14 @@ def sheet(title, lines, ads, out):
 W1='/home/claude/ollie-ad-assets/2026-12-02-nl/NL_3_compare_bestevriend.jpg'
 H=('compare-kaart: SIT_gut_compare_DE €1,28/0 orders (situationship, volle set van 10, <7 dagen). Beste vriend: DE 26-11 BF-chat (WA+Ollie-kaart) €59/6 orders/1,35. '
    'Deze bevindingen nooit in DE. Vraag-1-uitzondering.')
-sheet('DE 23-12 beste Freund NL-winner (4) · woensdag 23-12 07:00 · €30/dag ABO · 4 actief (concept, niets gepubliceerd) · set 120252968793690354',
+sheet('DE 23-12 beste Freund NL-winner (4) · woensdag 23-12 07:00 · €30/dag ABO · 3 actief + 1 op pauze (hhalb) · concept, niets gepubliceerd · set 120252968793690354',
  ['WINNAAR (bovenste rij): 2026-12-02_NL_compare_bestevriend, NL ad 120252679460430354. Meta looptijd €157,81 (21-12) · Shopify _first_ad_id: 16 orders, €253,87, ROAS 1,61 · freq 2,24.',
-  'Land-test van één winnaar (kringloop): 4 varianten, één variabele per variant. Ad 1 = exact 1-op-1; ad 2-4 = alleen de kopregel anders (een bevinding van de winnaar, in zijn woorden). Geen opvolger-looks.',
+  'Land-test van één winnaar: exacte vertaling + 2 kopvarianten ACTIVE. Op pauze (niet getoond): BF_compare_nurfreunde_hhalb_DE_2026-12-23 (120252968800270354).',
+  'Beeldtekst 21-12 13:02: "so schnell antwortet er meistens – seit sechs Jahren" (gedachtestreepje); nieuwe uploads commit 6e5ee05, hashes 88299288…, 6822a7a3…, adfc9fb9….',
   'Per paneel: Duitse zin, eronder het Nederlandse origineel (NL:) en de Engelse bron (EN: 2026-11-29_T10_US_8_compare_bestfriend). Enige vormverschil: watermerk = echte Ollie i.p.v. zwarte bal.',
   'url_tags nieuw (campaign_id + ad_id) · Advantage+ volledig OPT_OUT (83 + contextual_multi_ads + creative_sourcing_spec) · pixel Purchase · 7d klik/1d weergave · targeting = DE 21-12 SIT probleem.'],
  [('Winnaar: 2026-12-02_NL_compare_bestevriend (compare-kaart, live in NL)',[W1],False,'NL: winnaar. In DE nooit live met deze inhoud.'),
   ('Ad 1: BF_compare_nurfreunde_DE_2026-12-23 · exact (variabele: land) · parent: NL-winnaar',['BF_compare_nurfreunde_DE_2026-12-23.jpg'],'BF_compare_nurfreunde_DE_2026-12-23',H),
   ('Ad 2: BF_compare_nurfreunde_h41_DE_2026-12-23 · kop = bevinding 41× · parent: NL-winnaar',['BF_compare_nurfreunde_h41_DE_2026-12-23.jpg'],'BF_compare_nurfreunde_h41_DE_2026-12-23',H),
-  ('Ad 3: BF_compare_nurfreunde_h9von10_DE_2026-12-23 · kop = bevinding 9 von 10 · parent: NL-winnaar',['BF_compare_nurfreunde_h9von10_DE_2026-12-23.jpg'],'BF_compare_nurfreunde_h9von10_DE_2026-12-23',H),
-  ('Ad 4: BF_compare_nurfreunde_hhalb_DE_2026-12-23 · kop = bevinding ½ · parent: NL-winnaar',['BF_compare_nurfreunde_hhalb_DE_2026-12-23.jpg'],'BF_compare_nurfreunde_hhalb_DE_2026-12-23',H)], 'SET_DE_bestefreund.jpg')
+  ('Ad 3: BF_compare_nurfreunde_h9von10_DE_2026-12-23 · kop = bevinding 9 von 10 · parent: NL-winnaar',['BF_compare_nurfreunde_h9von10_DE_2026-12-23.jpg'],'BF_compare_nurfreunde_h9von10_DE_2026-12-23',H)
+  ], 'SET_DE_bestefreund.jpg')
