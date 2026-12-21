@@ -79,15 +79,14 @@ CHAT = [
    ('out', 'een AI. je exporteert je hele WhatsApp-chat, hij leest elk bericht, zes jaar, en schrijft een rapport over jullie twee', '22:22'),  # A: "kwam voorbij op TikTok" weg (niet te staven)
    ('in', 'wij zijn geen jullie twee', '22:23'), ('out', 'weet ik', '22:23')],                   # B
   [('shot', '22:23'),                                                                            # A: Brandon-linkpreview -> screenshot; titel = hook winnaar (W)
-   ('q', [F_MIN[0] + ': ', ('hl', F_MIN[1])], '22:25'),                                          # W (citaat), plaats van Brandons zaalvoetbal-citaat
-   ('in', 'zo app ik met iedereen', '22:26')],                                                   # W ("wat hij zegt"), plaats van "ik had last van mijn knie"
+   ('q', [F_MIN[0] + ': ', ('hl', F_MIN[1])], '22:25')],                                         # W (citaat), plaats van Brandons zaalvoetbal-citaat; r3 (keurder BELANGRIJK 2): "zo app ik met iedereen" weg, Brandons knie-regel niet terug (verwijst naar zaalvoetbal)
   [('in', 'oké ik lees het', '22:26'),                                                           # B
    ('q', ['Zij vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio.'], '22:44'),  # B
    ('q', [('hl', F_HALF[0] + ': ' + F_HALF[1] + '.')], '22:44'),  # W (eigen bubbel, keurder r1)
    ('in', 'dat is toeval', '22:45')],                                                            # B (bij Brandon van haar; hier van hem)
   [('q', ['Jullie hebben een vast woord: “my person”.'], '22:49'),  # B opbouw ("Jullie hebben een vast woord: ‘geen date’")
    ('q', [('hl', F_41[0] + ' ' + F_41[1] + '.')], '22:49'),  # W (eigen bubbel)
-   ('q', ['Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “ik ben blij voor jullie”.'], '22:58')],  # B letterlijk t/m "uitgaat. Hij:", daarna W ("ik ben blij voor jullie" i.p.v. Brandons "nee joh, veel plezier") en W gemarkeerd
+   ('q', ['Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “nee joh, veel plezier”.'], '22:58')],  # B letterlijk (r3, keurder BELANGRIJK 2: terug naar Brandons "nee joh, veel plezier")
   [('q', [('hl', F_HINT[0] + ' ' + F_HINT[1] + '.')], '22:58'),  # W (eigen bubbel)
    ('in', 'ja', '23:06'), ('out', 'ja wat', '23:06'), ('in', 'gewoon ja', '23:07'), ('out', 'Ruben', '23:07')],  # B
   [('in', 'vrijdag film bij mij?', '23:11'), ('out', 'is dat een date', '23:11'),                # B
