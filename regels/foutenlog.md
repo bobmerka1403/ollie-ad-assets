@@ -71,6 +71,8 @@ Per fout: wat er misging, waarom, en de vaste regel of keuringsvraag die het voo
     - Hersteld: SIT_sweetest_askollie_DE op pauze (concept), vervangen door SIT_sweetest_redacted_DE (Brandon-familie H).
 24. In de nieuwe looks die van Brandon komen (kandide foto, chatcarrousel, toen/nu, geprint rapport) schreef ik de inhoud deels zelf, bijvoorbeeld het verhaal over "Maya in de auto" en de chatregels. Volgens Ivars regel (24 nov, 13 dec) moet de inhoud uit de winnende Brandon-ad komen, zo dicht mogelijk bij de originele woorden en betekenis. Ivar moest dit zelf vragen.
     - Regel: per ad met een concurrent-look noem ik de bron-ad (library-ID). Elke regel is ofwel tekst van onze winnaar, ofwel tekst uit die bron-ad. Zelf verzonnen tekst mag niet, en de keurder controleert het regel voor regel.
+25. UK 14-12 VIDEO moest om 07:00 uit, met Ivars akkoord. Hij ging pas om 08:00 uit, omdat mijn herinnering voor 06:55 niet op tijd doorkwam. Het bijwerken van die herinnering wachtte nog op goedkeuring.
+    - Regel: voor een actie op een vast tijdstip controleer ik dezelfde avond dat de geplande taak echt klaarstaat en geen goedkeuring meer nodig heeft. Kan de actie vooraf (bijvoorbeeld een starttijd in de set), dan regel ik het zo, en niet met een herinnering.
 
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
