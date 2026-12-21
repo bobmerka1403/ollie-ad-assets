@@ -26,7 +26,7 @@ QUOTES = [("“we're just friends”", '“we zijn gewoon vrienden”', '„wir 
           ('“i text everyone like this”', '“zo app ik met iedereen”', '„ich schreib mit allen so“'),
           ("“you're like a sister to me”", '“je bent als een zusje voor me”', '„du bist wie eine Schwester für mich“'),
           ("“i'm happy for you two”", '“ik ben blij voor jullie”', '„ich freu mich für euch“')]
-STATS = [(('3 min', 'his median reply time. for six years'), ('3 min', 'zo snel reageert hij meestal. al zes jaar'), ('3 Min.', 'so schnell antwortet er meistens. seit sechs Jahren')),
+STATS = [(('3 min', 'his median reply time. for six years'), ('3 min', 'zo snel reageert hij meestal. al zes jaar'), ('3 Min.', 'so schnell antwortet er meistens – seit sechs Jahren')),
          (('41×', 'he called you “my person”'), ('41×', 'noemde hij je “my person”'), ('41×', 'nannte er dich „my person“')),
          (('½', 'his messages dropped by half every time you dated someone'), ('½', 'zijn berichten halveerden elke keer dat jij iemand datete'), ('½', 'seine Nachrichten halbierten sich jedes Mal, wenn du jemanden gedatet hast')),
          (('9 of 10', 'hints he dropped that you never noticed'), ('9 van 10', 'hints van hem die jij nooit zag'), ('9 von 10', 'Hinweise von ihm, die du nie gesehen hast'))]
