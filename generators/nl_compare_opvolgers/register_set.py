@@ -7,14 +7,14 @@ REG = os.path.join(REPO, 'register', 'ads_register.json')
 T = json.load(open(os.path.join(HERE, 'tekst.json')))
 SET, SETID, CAMP = 'NL 24-12 compare bestevriend opvolgers (4)', '120252963716580354', 'OLLIE_NL_TEST_ABO_v1'
 DIRN = '2026-12-22-nl-compare-opvolgers'; GENF = 'generators/nl_compare_opvolgers/gen.py'
-PARENT = '2026-12-02_NL_compare_bestevriend'; COMMIT = '088fe08'; COMMIT_R3 = 'a06bb5e'; COMMIT_R4 = '5476f34'
+PARENT = '2026-12-02_NL_compare_bestevriend'; COMMIT = '088fe08'; COMMIT_R3 = 'a06bb5e'; COMMIT_R4 = '5476f34'; COMMIT_R5 = 'ad4a3d7'
 # letterlijk de bevindingen van de winnaar zoals ze in het register staan
 F = ['3 min: zo snel reageert hij meestal, al zes jaar', '41× noemde hij je "my person"',
      '½: zijn berichten halveerden elke keer dat jij iemand datete', '9 van 10 hints van hem die jij nooit zag']
 PT = 'Is hij echt alleen een vriend? Ollie leest je hele chat en vertelt het je binnen een paar minuten. Gratis preview, je betaalt alleen als je het geweldig vindt. ❤️'
 HL = 'Weet eindelijk wat hij voelt'; DS = '⭐ 4,7 sterren. Het eerlijke antwoord waar je naar zocht'
 CANDID = json.load(open(os.path.join(HERE, 'adtekst_candid.json')))['CANDID']
-WIN = ('winnaar 2026-12-02_NL_compare_bestevriend (ad 120252679460430354): 13-20 dec €94,43, 10 orders, €133,93, ROAS 1,42; looptijd €154,87, 16 orders, €253,87, ROAS 1,64; '
+WIN = ('winnaar 2026-12-02_NL_compare_bestevriend (ad 120252679460430354): stand register 22-12 ochtend: looptijd €171,78, 21 orders, ROAS 2,00, freq 30d 2,37; 7d €90,83, 10 orders, 1,65 (alleen _first_ad_id: 7 orders, 1,10). Bij de bouw op 20-12: 13-20 dec €94,43, 10 orders, €133,93, ROAS 1,42; looptijd €154,87, 16 orders, €253,87, ROAS 1,64; '
        'freq looptijd 2,24 (7d 2,06) = slijt (vers 20-12 ~23:30: Meta + Shopify _first_ad_id). ')
 NLLOW = ('NL-sjablonen met (bijna) geen uitgave, gecontroleerd in Meta 20-12 (looptijd): compare-kopieën SIT_compare_v2_NL €1,08 en BF_compare_bestevriend_NL €2,09; '
          'lichte WA-chat met zwarte stroken + Ollie-kaart SIT_toen_nu_NL_2026-12-09 €2,85 (set 09-12, 3-5 dagen live; daarom Brandon-familie H hier NIET gebruikt).')
@@ -22,9 +22,9 @@ def alltext(cards): return '\n'.join((f'[{lab}]\n' if len(cards) > 1 else '') + 
 def words(t): return len([w for w in t.replace('\n', ' ').split() if not w.startswith('[')]) if t else 0
 ADS = [
  dict(key='BF_opv_chatcarousel_NL', ad_id='120252963721210354', media='carrousel', fmt='lichte 1-op-1 chatcarrousel', find=F,
-      detail=('7 kaarten 1080x1350, één doorlopende lichte WhatsApp-chat (beige behang, Lot groen, Ruben wit, invoerbalk "Bericht"), kaart 1 kop "Ruben / online" en "Vandaag"; '
+      detail=('6 kaarten 1080x1350 (r5; Brandon had er 7), één doorlopende lichte WhatsApp-chat (beige behang, Lot groen, Ruben wit, invoerbalk "Bericht"), kaart 1 kop "Ruben / online" en "Vandaag"; '
               'kaart 3 screenshot (zwarte kaart, Ollie-logo, "HET RAPPORT VAN OLLIE", hook van de winnaar, vervaagde regels; geen klikbare linkpreview); doorgestuurde rapportcitaten in zwarte bubbels met gele markering '
-              '(3 min / ½ / 41× / 9 van 10, woorden van de winnaar); Brandon-zin en winnaarszin als aparte zwarte bubbels; r4 22-12: "vrijdag" uit "film bij mij?" (Kerst), "vast woord"-zin weg, elke kaart herhaalt bovenaan de vorige kaart (loopt uit beeld); chat eindigt op "oké 23:12" (Brandons "trek wel die groene trui aan" geschrapt: verwijst naar zijn rapporttitel); witte onderstrook Ollie-logo + gratis preview + 4,7 + domein. '
+              '(3 min / ½ / 41× / 9 van 10, woorden van de winnaar); Brandon-zin en winnaarszin als aparte zwarte bubbels; r5 22-12: 6 kaarten; "vrijdag" uit "film bij mij?" (Kerst), "vast woord"-zin weg, rapportcitaten in je-vorm, AI-label uit; chat eindigt op "oké 23:12" (Brandons "trek wel die groene trui aan" geschrapt: verwijst naar zijn rapporttitel); witte onderstrook Ollie-logo + gratis preview + 4,7 + domein. '
               'Inhoud = Brandon NL #5 2673086309831513 (sinds 29-11, EU-bereik 28.846, 7 kaarten): chatregels letterlijk (Brandon -> Ollie; "kwam voorbij op TikTok" weggelaten; "dat is toeval" van haar naar hem; '
               'zaalvoetbal-/knie-, Efteling- en Droomvlucht-regels vervangen door de citaten van de winnaar; r3 21-12: "zo app ik met iedereen" weg (kaart 3) en kaart 5 weer Brandons letterlijke "Hij: “nee joh, veel plezier”" (keurder BELANGRIJK 2). Geen AI-beeld (avatar = letter R); AI-label uit.'),
       theme='licht', mascot='ja', photo='nee', close='ja', star='ja', withheld='nee', body=PT,
@@ -56,8 +56,8 @@ ADS = [
       hist=('NL: geprint rapport (foto) nooit gedraaid. UK/DE alleen als concept (SIT_problem_printed_UK/DE, SIT_sweetest_printed_DE). Concurrent: Brandon EN 994541163245555 (rang 36 van ~520 EN-ads op 20-12), '
             'zapptales DE geprint chatboek 225 dagen live.')),
 ]
-# r4 (statics-agent 22-12 ~19:15, commit 5476f34): kaart 2-7, thennow en printed opnieuw geüpload; candid-beeld ongewijzigd (alleen tekst boven zonder '3 min')
-UP = {'BF_opv_chatcarousel_NL': 'kaarten 1-7: 7c307d4a1a5e0b4b1e6ea551e449611a (kaart 1, 20-12), d7a4864e0229747766410b6179124dff, ea8a2e32e7e89ec66a19ffcf95184b99, 1a12246673b43ea851374d2582782413, b08f3ad68b486d06e38dd47f51a019e1, 039d602826f28ce28ecec9f0c83b8e4d, a1077e8334e303ba4ae7a03dfc9996e2 (kaart 2-7 r4, 22-12)',
+# r5 (statics-agent 22-12 ~19:35, commit ad4a3d7): carrousel 6 kaarten (kaart 6 en 7 samen), kaart 3-5 opnieuw; AI-label op de carrousel uit (geen AI-beeld)
+UP = {'BF_opv_chatcarousel_NL': 'kaarten 1-6: 7c307d4a1a5e0b4b1e6ea551e449611a, 7d57c7b914cc95fae366ed52b549a9ac (kaart 1-2, gelijk aan 20-12), e0c6967eca488e98ee1fd53b77b4da30, 639f2c9c2cb73923c1006b3f859a9056, 85481721157ae3097c97c56bdd776056 (kaart 3-5 r5, 22-12), a1077e8334e303ba4ae7a03dfc9996e2 (kaart 6, 22-12)',
       'BF_opv_candid_NL': '130ab79e255502e6001e93409a026663 (20-12 23:11:40; r4: alleen tekst boven gewijzigd)',
       'BF_opv_thennow_NL': '07ac0043ac2c77312075258b11e028d5 (r4, 22-12)',
       'BF_opv_printed_NL': 'c703bcd82a5c4269479d83b2de058b4d (r4, 22-12)'}
@@ -78,7 +78,7 @@ for a in ADS:
                 answer_withheld=a['withheld'], primary_text=a['body'], headline=HL, description=DS,
                 link='https://whatolliethinks.com/nl-nl/', button='LEARN_MORE', url_tags_version='nieuw (met ad_id en campaign_id)',
                 meta_copy_source='tekst boven, kop en beschrijving 1-op-1 van de winnaar (creative 1439838394886560, ads_get_creatives 20-12)',
-                image_commit_live=f'{COMMIT_R3 if k == "BF_opv_candid_NL" else COMMIT_R4} (geüpload naar Meta, hash {UP[k]})', image_match_basis='ad-naam + hash',
+                image_commit_live=f'{COMMIT_R3 if k == "BF_opv_candid_NL" else COMMIT_R5 if "carousel" in k else COMMIT_R4} (geüpload naar Meta, hash {UP[k]})', image_match_basis='ad-naam + hash',
                 text_source='generator (elke regel uit gen.py; op het beeld nagekeken)',
                 spend=0, shopify_orders=0, shopify_revenue=0, verdict='te weinig data', verdict_basis='ad',
                 notes=WIN + 'Geschiedenis in dit land: ' + a['hist'] + ' ' + NLLOW, registered_on='2026-12-20')
