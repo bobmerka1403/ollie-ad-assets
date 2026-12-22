@@ -24,7 +24,7 @@
 #   printed       "REVEALED"-thumbnail EN 994541163245555 (sinds 26-11): rood label REVEALED + witte kopbalk op een foto van
 #                 een tafel, avatar in cirkel. Kop = hook van de winnaar; label vertaald (ONTHULD). Foto: job
 #                 da3cce55-b154-42da-ac13-6de1b3ca33ad (0,5), blanco A4 op terrazzo cafétafel; pagina door ons erop gezet.
-# Datums/weekdagen in beeld: "Vandaag", kloktijden, "vrijdag" (komende vrijdag) en "op 11 november" (verleden): passen bij di 22-12.
+# Datums/weekdagen in beeld: "Vandaag", kloktijden en "op 11 november" (geen weekdag meer, r4) (verleden): passen bij di 22-12.
 # Draaien: python3 gen.py -> ../../2026-12-22-nl-compare-opvolgers/*.jpg en tekst.json
 import os, io, json, base64, asyncio, html
 from PIL import Image
@@ -84,12 +84,12 @@ CHAT = [
    ('q', ['Zij vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio.'], '22:44'),  # B
    ('q', [('hl', F_HALF[0] + ': ' + F_HALF[1] + '.')], '22:44'),  # W (eigen bubbel, keurder r1)
    ('in', 'dat is toeval', '22:45')],                                                            # B (bij Brandon van haar; hier van hem)
-  [('q', ['Jullie hebben een vast woord: “my person”.'], '22:49'),  # B opbouw ("Jullie hebben een vast woord: ‘geen date’")
-   ('q', [('hl', F_41[0] + ' ' + F_41[1] + '.')], '22:49'),  # W (eigen bubbel)
+  [('q', [('hl', F_41[0] + ' ' + F_41[1] + '.')], '22:49'),  # W (eigen bubbel); r4 22-12: de zin "Jullie hebben een vast woord: my person" geschrapt (niet van de winnaar, keurder 21-12)
    ('q', ['Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “nee joh, veel plezier”.'], '22:58')],  # B letterlijk (r3, keurder BELANGRIJK 2: terug naar Brandons "nee joh, veel plezier")
   [('q', [('hl', F_HINT[0] + ' ' + F_HINT[1] + '.')], '22:58'),  # W (eigen bubbel)
    ('in', 'ja', '23:06'), ('out', 'ja wat', '23:06'), ('in', 'gewoon ja', '23:07'), ('out', 'Ruben', '23:07')],  # B
-  [('in', 'vrijdag film bij mij?', '23:11'), ('out', 'is dat een date', '23:11'),                # B
+  [('in', 'film bij mij?', '23:11'),  # r4 22-12: "vrijdag" weg (eerste vrijdag na start is Eerste Kerstdag, foutenlog 28: woord zonder vaste dag)
+   ('out', 'is dat een date', '23:11'),                # B
    ('in', 'nee', '23:12'), ('out', 'oké', '23:12')],  # B (slot; "trek wel die groene trui aan" geschrapt: verwijst naar Brandons rapporttitel, keurder r1)
 ]
 TICK = '<svg width="34" height="20" viewBox="0 0 17 10"><path d="M1 5.5l2.6 2.6L9 2.5M6.5 8.1l.6.6L13.6 2.2" fill="none" stroke="#53bdeb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -147,8 +147,9 @@ def chatcarousel():
             body += f'<div class="h"><span class="bk">‹</span><div class="av">R</div><div><b>Ruben</b><small>online</small></div><div class="ic">📹 📞</div></div>'
             lines += ['[kop] Ruben / online']; top = 190; inner = ''
         else:
-            prev = CHAT[i - 2][-1]; inner = row_html(prev, True); top = 0
-            lines.append(f'[bovenaan, afgesneden doorlopend van kaart {i - 1}: {row_txt(prev)}]')
+            # r4 22-12: de hele vorige kaart staat erboven (loopt bovenaan uit beeld), zodat geen kaart bovenaan leeg is
+            prevs = CHAT[i - 2]; inner = ''.join(row_html(r, True) for r in prevs); top = 0
+            lines.append(f'[bovenaan, doorlopend van kaart {i - 1}, herhaling die bovenaan uit beeld loopt; laatste bericht: {row_txt(prevs[-1])}]')
         inner += ''.join(row_html(r) for r in rows); lines += [row_txt(r) for r in rows]
         body += f'<div class="c" style="top:{top}px">{inner}</div>'
         if i < n:
@@ -180,8 +181,8 @@ def thennow():
            ".cap{position:absolute;left:14px;right:14px;text-wrap:balance;text-align:center;font-family:Courier;font-weight:700;font-size:31px;line-height:1.22;color:#fff;letter-spacing:.5px;"
            "text-shadow:0 0 6px rgba(0,0,0,.9),0 2px 3px rgba(0,0,0,.9)}"
            ".cap span{background:rgba(20,20,22,.78);padding:4px 12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;line-height:1.5;text-shadow:none}"
-           ".ft{position:absolute;left:0;right:0;top:1080px;bottom:0;background:#fbf8f1;padding:34px 56px 0}"
-           ".ft .co{font-size:50px;font-weight:800;line-height:1.12;color:#141210}.ft .co mark{background:#ffd84d;padding:0 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}"
+           ".ft{position:absolute;left:0;right:0;top:1080px;bottom:0;background:#fbf8f1;padding:22px 56px 0}"
+           ".ft .co{font-size:48px;font-weight:800;line-height:1.42;color:#141210}.ft .co mark{background:#ffd84d;padding:0 6px;line-height:1;box-decoration-break:clone;-webkit-box-decoration-break:clone}"
            ".ft .rw{position:absolute;left:56px;right:56px;bottom:40px;display:flex;align-items:center;justify-content:space-between;font-size:30px;font-weight:600;color:#3b352f}"
            ".ft .wm{display:flex;align-items:center;gap:14px;font-weight:700;color:#141210}.ft .wm b{color:#1fae4b}")
     body = (f'<div class="p p1"></div><div class="p p2"></div>'
@@ -219,12 +220,13 @@ def printed():
     kick = 'HET RAPPORT VAN OLLIE'; ttl = 'Wat de chat zegt'
     fs = ''.join(f'<div class="f"><b>{E(n)}</b><span>{E(t)}</span></div>' for n, t in (F_MIN, F_41, F_HALF, F_HINT))
     lines = ''.join(f'<div class="ln" style="width:{w}%"></div>' for w in (93, 80))
-    BOX = 'HIJ ZEGT: “JE BENT ALS EEN ZUSJE VOOR ME.”'
+    BOX = HOOK  # r4 22-12: kop + conclusie van de winnaar letterlijk in beeld (foutenlog 29); was "HIJ ZEGT: JE BENT ALS EEN ZUSJE VOOR ME."
+    BOX = BOX.upper()
     body = (f'<div class="bg"></div><div class="pg" id="pg"><div class="hd">{OL(28)}{E(kick)}</div><div class="ti">{E(ttl)}</div>{fs}{lines}</div>'
             f'<div class="lab">ONTHULD</div><div class="box">{E(BOX)}</div>'
             f'<div class="av">{OL(104)}</div><div class="pill">{E(CTA)}</div>')
     nm = 'BF_opv_printed_NL'; JOBS.append((nm, doc(css, body), 'pr'))
-    TEXT[nm] = dict(hook=BOX, cards=[('beeld', ['ONTHULD [oranje label]', f'{BOX} [witte kopbalk, Anton; zin uit "wat hij zegt" van de winnaar]',
+    TEXT[nm] = dict(hook=BOX, cards=[('beeld', ['ONTHULD [oranje label]', f'{BOX} [witte kopbalk, Anton; kop en conclusie van de winnaar letterlijk]',
         '[AI-foto recht van boven: geprinte pagina op een terrazzo cafétafel met cappuccino, stroopwafel, telefoon, oranje fineliner, bril]',
         f'[op de pagina, Ollie-logo] {kick}', f'{ttl} [schreef]'] + [f'{n} {t}' for n, t in (F_MIN, F_41, F_HALF, F_HINT)] +
         ['[vervaagde regels, onleesbaar]', '[oranje cirkel om "41×"]', '[Ollie in oranje cirkel rechtsonder]', f'{CTA} [witte pil]'])],

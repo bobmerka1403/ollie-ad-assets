@@ -18,7 +18,7 @@
    [
     "kaart 2",
     [
-     "[bovenaan, afgesneden doorlopend van kaart 1: Lot (groen): nee 22:16]",
+     "[bovenaan, doorlopend van kaart 1, herhaling die bovenaan uit beeld loopt; laatste bericht: Lot (groen): nee 22:16]",
      "Lot (groen): ik moet je iets laten zien. ik heb onze chat in Ollie gegooid 22:21",
      "Ruben (wit): in wat 22:21",
      "Lot (groen): een AI. je exporteert je hele WhatsApp-chat, hij leest elk bericht, zes jaar, en schrijft een rapport over jullie twee 22:22",
@@ -29,7 +29,7 @@
    [
     "kaart 3",
     [
-     "[bovenaan, afgesneden doorlopend van kaart 2: Lot (groen): weet ik 22:23]",
+     "[bovenaan, doorlopend van kaart 2, herhaling die bovenaan uit beeld loopt; laatste bericht: Lot (groen): weet ik 22:23]",
      "Lot: [screenshot, zwarte kaart, Ollie-logo] HET RAPPORT VAN OLLIE / Hij zegt “gewoon vrienden”. Zes jaar chat zegt iets anders. / [vervaagde regels, onleesbaar] 22:23",
      "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): 3 min: zo snel reageert hij meestal. al zes jaar [gemarkeerd: zo snel reageert hij meestal. al zes jaar] 22:25"
     ]
@@ -37,7 +37,7 @@
    [
     "kaart 4",
     [
-     "[bovenaan, afgesneden doorlopend van kaart 3: Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): 3 min: zo snel reageert hij meestal. al zes jaar [gemarkeerd: zo snel reageert hij meestal. al zes jaar] 22:25]",
+     "[bovenaan, doorlopend van kaart 3, herhaling die bovenaan uit beeld loopt; laatste bericht: Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): 3 min: zo snel reageert hij meestal. al zes jaar [gemarkeerd: zo snel reageert hij meestal. al zes jaar] 22:25]",
      "Ruben (wit): oké ik lees het 22:26",
      "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Zij vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio. [gemarkeerd: ] 22:44",
      "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): ½: zijn berichten halveerden elke keer dat jij iemand datete. [gemarkeerd: ½: zijn berichten halveerden elke keer dat jij iemand datete.] 22:44",
@@ -47,8 +47,7 @@
    [
     "kaart 5",
     [
-     "[bovenaan, afgesneden doorlopend van kaart 4: Ruben (wit): dat is toeval 22:45]",
-     "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Jullie hebben een vast woord: “my person”. [gemarkeerd: ] 22:49",
+     "[bovenaan, doorlopend van kaart 4, herhaling die bovenaan uit beeld loopt; laatste bericht: Ruben (wit): dat is toeval 22:45]",
      "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): 41× noemde hij je “my person”. [gemarkeerd: 41× noemde hij je “my person”.] 22:49",
      "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “nee joh, veel plezier”. [gemarkeerd: ] 22:58"
     ]
@@ -56,7 +55,7 @@
    [
     "kaart 6",
     [
-     "[bovenaan, afgesneden doorlopend van kaart 5: Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “nee joh, veel plezier”. [gemarkeerd: ] 22:58]",
+     "[bovenaan, doorlopend van kaart 5, herhaling die bovenaan uit beeld loopt; laatste bericht: Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “nee joh, veel plezier”. [gemarkeerd: ] 22:58]",
      "Lot, doorgestuurd citaat in zwarte bubbel (\"↪ Doorgestuurd\"): 9 van 10 hints van hem die jij nooit zag. [gemarkeerd: 9 van 10 hints van hem die jij nooit zag.] 22:58",
      "Ruben (wit): ja 23:06",
      "Lot (groen): ja wat 23:06",
@@ -67,8 +66,8 @@
    [
     "kaart 7",
     [
-     "[bovenaan, afgesneden doorlopend van kaart 6: Lot (groen): Ruben 23:07]",
-     "Ruben (wit): vrijdag film bij mij? 23:11",
+     "[bovenaan, doorlopend van kaart 6, herhaling die bovenaan uit beeld loopt; laatste bericht: Lot (groen): Ruben 23:07]",
+     "Ruben (wit): film bij mij? 23:11",
      "Lot (groen): is dat een date 23:11",
      "Ruben (wit): nee 23:12",
      "Lot (groen): oké 23:12",
@@ -110,13 +109,13 @@
   "source": "Brandon NL 1778073263456367"
  },
  "BF_opv_printed_NL": {
-  "hook": "HIJ ZEGT: “JE BENT ALS EEN ZUSJE VOOR ME.”",
+  "hook": "HIJ ZEGT “GEWOON VRIENDEN”. ZES JAAR CHAT ZEGT IETS ANDERS.",
   "cards": [
    [
     "beeld",
     [
      "ONTHULD [oranje label]",
-     "HIJ ZEGT: “JE BENT ALS EEN ZUSJE VOOR ME.” [witte kopbalk, Anton; zin uit \"wat hij zegt\" van de winnaar]",
+     "HIJ ZEGT “GEWOON VRIENDEN”. ZES JAAR CHAT ZEGT IETS ANDERS. [witte kopbalk, Anton; kop en conclusie van de winnaar letterlijk]",
      "[AI-foto recht van boven: geprinte pagina op een terrazzo cafétafel met cappuccino, stroopwafel, telefoon, oranje fineliner, bril]",
      "[op de pagina, Ollie-logo] HET RAPPORT VAN OLLIE",
      "Wat de chat zegt [schreef]",
