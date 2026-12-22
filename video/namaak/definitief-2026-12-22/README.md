@@ -19,3 +19,4 @@ Van elke nagemaakte video alleen de nieuwste versie. Oudere versies en de vergel
 - Ollie 18 toxic one v1.mp4 — Brandon rang 81 (PT, 1016239014869804)
 - Ollie 19 i stayed v1.mp4 — Brandon rang 82 (FR, 1118899037721322)
 - Ollie 20 going back v1.mp4 — Brandon rang 85 (EN, 4565808940351805)
+- Ollie 21 paranoia v1.mp4 — Brandon rang 89 (IT, 1411950410743326)
