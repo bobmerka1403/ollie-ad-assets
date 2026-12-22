@@ -1,0 +1,165 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:#efe9df;font-family:'Inter','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#111}
+.a{position:absolute}
+#chatwrap{position:absolute;inset:0;overflow:hidden}
+#chat{position:absolute;left:0;right:0;top:0}
+.b{position:absolute;border-radius:14px;font-size:14.6px;line-height:20.3px;padding:5px 10px 6px;white-space:nowrap;box-shadow:0 1px .5px rgba(0,0,0,.08)}
+.b.i{left:15px;background:#fff}.b.o{right:15px;background:#d9fdd3}
+.b small{font-size:9.6px;color:#8a8f8d;margin-left:9px;position:relative;top:3px;white-space:nowrap}
+.b small svg{vertical-align:-1px;margin-left:2px}
+.chip{position:absolute;left:50%;transform:translateX(-50%);background:#fff;border-radius:9px;font-size:10px;font-weight:600;padding:3px 9px;box-shadow:0 1px .5px rgba(0,0,0,.08)}
+#top{position:absolute;left:0;right:0;top:0;height:92px;z-index:5}
+#top:before{content:'';position:absolute;left:0;right:0;top:0;height:100px;background:linear-gradient(rgba(239,233,223,.97) 62%,rgba(239,233,223,0));backdrop-filter:blur(5px);-webkit-mask-image:linear-gradient(#000 70%,transparent)}
+.gl{position:absolute;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+#hook{position:absolute;left:87px;top:103px;width:186px;height:27px;border-radius:7px;background:#0b0b0b;color:#fff;font-weight:700;font-size:14.6px;line-height:27px;text-align:center;z-index:6;letter-spacing:-.2px}
+#bar{position:absolute;left:0;right:0;z-index:7}
+#field{position:absolute;left:60px;width:210px;border-radius:19px;background:#fff;box-shadow:0 0 5px rgba(0,0,0,.08);overflow:hidden}
+#ftx{position:absolute;left:12px;bottom:8px;width:188px;font-size:14.6px;line-height:18.6px;white-space:pre-wrap;word-break:break-word}
+#kb{position:absolute;left:0;right:0;height:300px;background:#d3d5db;border-radius:16px 16px 0 0;z-index:8}
+.k{position:absolute;background:#fff;border-radius:6px;text-align:center;color:#111;font-size:22.5px;font-weight:300;height:42px;line-height:39px;box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.k.g{background:#abb0bb;font-size:15px;font-weight:400;line-height:42px}
+.sg{position:absolute;top:5px;font-size:15.5px;color:#222;text-align:center;width:120px;line-height:20px;white-space:nowrap}
+.pop{position:absolute;width:46px;height:58px;border-radius:9px;background:#fff;z-index:9;box-shadow:0 2px 8px rgba(0,0,0,.25);text-align:center;font-size:34px;font-weight:300;line-height:52px}
+.ov{position:absolute;inset:0;display:none;z-index:20}
+.card{position:absolute;background:#fff;border-radius:30px;box-shadow:0 8px 40px rgba(60,160,80,.25)}
+#rd{position:absolute;left:12px;top:92px;width:336px;height:131px;border-radius:20px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.1);z-index:9}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.cp{position:absolute;top:83px;height:24px;border-radius:7px;background:#f0f0f0;font-size:11.8px;font-weight:700;line-height:24px;padding-left:9px}
+.cp span{font-weight:400;font-size:9px;color:#666}
+#sheet{position:absolute;left:0;right:0;height:640px;background:#f7f2ea;border-radius:26px 26px 0 0;z-index:30}
+#rt{position:absolute;left:28px;top:146px;font-family:Gara;font-weight:500;font-size:19.6px;line-height:24px;white-space:nowrap;color:#1d1a17}
+.bl{position:absolute;left:28px;width:270px;font-family:Gara;font-size:19.6px;line-height:24px;color:#555;filter:blur(4.5px);white-space:nowrap;overflow:hidden}
+</style></head><body>
+<div id="chatwrap"><div id="chat"></div></div>
+<div class="a" id="stk2" style="left:0;right:0;top:225px;height:330px;display:none;filter:blur(3px);background:repeating-linear-gradient(90deg,rgba(255,255,255,.75) 0 9px,transparent 9px 23px,rgba(217,253,211,.9) 23px 29px,transparent 29px 47px,rgba(255,255,255,.6) 47px 51px,transparent 51px 64px),linear-gradient(90deg,transparent 55%,rgba(200,245,195,.8) 60%,rgba(200,245,195,.8) 95%,transparent)"></div>
+<div id="top">
+ <div class="a" style="left:27px;top:14px;font-size:14px;font-weight:600" id="clock">22:30</div>
+ <svg class="a" style="left:276px;top:17px" width="66" height="13" viewBox="0 0 68 13"><rect x="0" y="8" width="3" height="4.500" rx=".8"/><rect x="4.700" y="6" width="3" height="6.500" rx=".8"/><rect x="9.400" y="3.500" width="3" height="9" rx=".8"/><rect x="14.100" y="1" width="3" height="11.500" rx=".8" fill="#bbb"/><path d="M24.500 5.200a8.200 8.200 0 0 1 11 0M26.600 7.600a5.200 5.200 0 0 1 6.800 0" fill="none" stroke="#111" stroke-width="1.700" stroke-linecap="round"/><circle cx="30" cy="10.400" r="1.500"/><rect x="43.500" y="1.200" width="21.500" height="10.800" rx="3.200" fill="none" stroke="#888" stroke-width="1"/><rect x="45.200" y="2.900" width="11" height="7.400" rx="1.500"/></svg>
+ <div class="gl" style="left:17px;top:46px;width:34px;height:34px;border-radius:50%"><svg width="34" height="34"><path d="M19.500 10l-7 7 7 7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="a" style="left:64px;top:45px;width:36px;height:36px;border-radius:50%;overflow:hidden;background:#888"><img src="avatar.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+ <div class="a" style="left:108px;top:48px;font-size:14px;font-weight:700;letter-spacing:-.2px;white-space:nowrap">Zhi Hao <span style="font-size:15px">❤️</span></div>
+ <div class="a" id="sub" style="left:108px;top:66px;font-size:9.8px;color:#6b6b6b">online</div>
+ <div class="gl" style="left:250px;top:46px;width:95px;height:34px;border-radius:17px"><svg width="95" height="34"><rect x="14" y="10.500" width="15" height="13" rx="3" fill="none" stroke="#111" stroke-width="1.700"/><path d="M29 15l6-3.500v11L29 19z" fill="none" stroke="#111" stroke-width="1.700" stroke-linejoin="round"/><path d="M64 10.500c0 8 5 13 13 13l2.500-3-4-3-2 1.500c-2-1-3.500-2.500-4.500-4.500l1.500-2-3-4z" fill="none" stroke="#111" stroke-width="1.700" stroke-linejoin="round"/></svg></div>
+</div>
+<div id="hook">I typed for 20 minutes.</div>
+<div id="rd"><div class="ol" style="left:14px;top:11px;width:21px;height:21px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>
+ <div class="a" id="rdt" style="left:43px;top:13px;font-size:12.6px;font-weight:600;white-space:nowrap"></div>
+ <div class="a" style="left:15px;top:30px;font-size:38px;font-weight:800;letter-spacing:-1.4px;white-space:nowrap"><span id="rdn"></span><span style="font-size:14.5px;font-weight:400;color:#888;letter-spacing:0"> &nbsp;of 68,204</span></div>
+ <div class="a" style="left:15px;top:74px;width:306px;height:3.500px;border-radius:2px;background:#e3e3e3"><div id="rdb" style="height:100%;border-radius:2px;background:#3f72d8"></div></div>
+ <div class="cp" style="left:15px;width:148px" id="c1"></div><div class="cp" style="left:171px;width:150px" id="c2"></div></div>
+<div class="a" id="scan" style="left:8px;width:330px;height:2px;background:#3f72d8;box-shadow:0 0 8px 2px rgba(63,114,216,.35);z-index:8"><div class="ol" style="left:313px;top:-15px;width:31px;height:31px;border:2px solid #3f72d8"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+<div id="bar">
+ <svg class="a" style="left:17px;top:0" width="34" height="34"><circle cx="17" cy="17" r="17" fill="#fff"/><path d="M17 9.500v15M9.500 17h15" stroke="#111" stroke-width="1.800" stroke-linecap="round"/></svg>
+ <div id="field"><div id="ftx"></div>
+  <svg class="a" id="stk" style="right:10px;bottom:9px" width="18" height="18" viewBox="0 0 18 18"><path d="M11 16.500H5.500a4 4 0 0 1-4-4v-7a4 4 0 0 1 4-4h7a4 4 0 0 1 4 4V11zM11 16.500V13a2 2 0 0 1 2-2h3.500" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/></svg></div>
+ <svg class="a" id="cam" style="left:270px;bottom:8px" width="24" height="20" viewBox="0 0 24 20"><path d="M3 5h3.500l1.800-2.500h7.400L17.500 5H21a2 2 0 0 1 2 2v9.500a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/><circle cx="12" cy="11.500" r="3.800" fill="none" stroke="#111" stroke-width="1.600"/></svg>
+ <div class="a" id="mic" style="left:309px;bottom:0;width:36px;height:36px;border-radius:50%;background:#1daa53"></div>
+</div>
+<div id="kb"></div>
+<div class="ov" id="dim" style="background:rgba(0,0,0,.28)"></div>
+<div class="ov" id="menu"><div class="gl" style="left:95px;top:88px;width:232px;height:186px;border-radius:22px;font-size:14.8px">
+ <div class="a" style="left:52px;top:17px">Contact info</div><div class="a" style="left:52px;top:59px">Search</div><div class="a" style="left:52px;top:102px">Mute notifications</div><div class="a" style="left:14px;right:14px;top:137px;height:1px;background:#e3e3e3"></div><div class="a" style="left:52px;top:154px">Export chat</div>
+ <svg class="a" style="left:18px;top:15px" width="22" height="165"><g fill="none" stroke="#111" stroke-width="1.600"><circle cx="11" cy="11" r="9"/><circle cx="11" cy="8.500" r="3"/><path d="M5 17.500c1.500-3 10.500-3 12 0"/><circle cx="10" cy="52" r="6.500"/><path d="M15 57l5 5" stroke-linecap="round"/><path d="M5 100c0-9 2-11 6-11s6 2 6 11l2 3H3zM2 86l18 20" stroke-linejoin="round"/><path d="M7 144H4.500v14h13v-14H15M11 151v-14M7.500 140.500L11 137l3.500 3.500" stroke-linejoin="round" stroke-linecap="round"/></g></svg></div></div>
+<div class="ov" id="dlg"><div class="gl" id="dlgc" style="left:42px;top:186px;width:282px;height:138px;border-radius:26px">
+ <div class="a" style="left:23px;top:20px;font-size:14.6px;font-weight:600">Export chat with Zhi Hao?</div><div class="a" style="left:23px;top:46px;font-size:12.4px;color:#555">All 68,204 messages will be shared.</div>
+ <div class="a" style="left:14px;top:80px;width:118px;height:43px;border-radius:22px;background:#ebebeb;font-size:15px;line-height:43px;text-align:center">Cancel</div><div class="a" style="left:142px;top:80px;width:118px;height:43px;border-radius:22px;background:#1daa53;color:#fff;font-size:15px;font-weight:500;line-height:43px;text-align:center">Export</div></div></div>
+<div class="ov" id="exp" style="background:#f1efe9"><div class="card" id="expc" style="left:46px;top:102px;width:268px;height:248px;text-align:center">
+ <div class="a" style="left:106px;top:21px;width:56px;height:56px;border-radius:50%;overflow:hidden"><img src="avatar.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+ <div class="a" style="left:146px;top:59px;width:19px;height:19px;border-radius:50%;background:#1daa53;border:2px solid #fff;color:#fff;font-size:11px;line-height:15px;font-weight:700" id="bdg">↑</div>
+ <div class="a" id="ext" style="left:0;right:0;top:86px;font-size:12.6px;font-weight:600"></div>
+ <div class="a" id="exn" style="left:0;right:0;top:101px;font-size:50px;font-weight:800;letter-spacing:-2px;line-height:64px"></div>
+ <div class="a" style="left:0;right:0;top:162px;font-size:11.4px;color:#777">messages</div>
+ <div class="a" style="left:24px;top:190px;width:220px;height:4.500px;border-radius:3px;background:#e7e7e7"><div id="exb" style="height:100%;border-radius:3px;background:#1daa53"></div></div>
+ <div class="a" id="exf" style="left:0;right:0;top:212px;font-size:10px;color:#888"></div></div></div>
+<div id="sheet"><div class="a" style="left:160px;top:7px;width:38px;height:3px;border-radius:2px;background:#d6d0c5"></div>
+ <div class="ol" style="left:29px;top:100px;width:31px;height:31px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>
+ <div class="a" style="left:67px;top:102px;font-size:12px;font-weight:700">Ollie</div><div class="a" style="left:67px;top:118px;font-size:8.300px;color:#777">read 4 years of their WhatsApp</div>
+ <div id="rt"></div>
+ <div id="blr"><div class="bl" style="top:222px;left:245px;width:60px">from the</div><div class="bl" style="top:246px;height:72px;white-space:normal">bored one and the tired one. They both look the same on a screen, and you have read this one as the first for a long time now.</div><div class="bl" style="top:330px;height:96px;white-space:normal">Zhi Hao has answered like this since the second year. When he is out of words he sends the thumb, and when he is with you he asks about lunch, which is the same message.</div><div class="bl" style="top:438px;height:48px;white-space:normal">So before you decide what the two letters mean, look at what he did the next morning.</div></div>
+ <div class="a" id="tap" style="left:28px;top:481px;font-size:12px;font-weight:600">Tap Learn More to read the rest.</div></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const last=(f,a)=>{let r=a[0][1];for(const[x,v]of a)if(f>=x)r=v;return r};
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+const tick='<svg width="15" height="9" viewBox="0 0 15 9"><path d="M1 5l2.600 2.800L9 1.300M6.300 7.500l.6.500L12.800 1.300" fill="none" stroke="#53a4eb" stroke-width="1.200" stroke-linecap="round"/></svg>';
+const LET='i know you’re tired and i’m not trying to start anything. but lately we only talk about who’s fetching who and what time you’re reaching home. i can’t remember the last time you asked me how my day was. i miss when you used to ask me things. i miss us talking about nothing until 2am. i don’t need a trip or flowers or anything. just one night a week where we put our phones down and actually talk. i’m scared that if i don’t say this now we’ll become two people who just share a calendar. can we try';
+const LETB='i know you’re tired and i’m not<br>trying to start anything. but lately<br>we only talk about who’s fetching<br>who and what time you’re<br>reaching home. i can’t remember<br>the last time you asked me how<br>my day was. i miss when you used<br>to ask me things. i miss us talking<br>about nothing until 2am. i don’t<br>need a trip or flowers or anything.<br>just one night a week where we<br>put our phones down and actually<br>talk. i’m scared that if i don’t say<br>this now we’ll become two people<br>who just share a calendar. can we<br>try';
+/* chat content: [id, side, html, height, gapBefore] */
+const M=[['m0','o','i fetch you? <small>18:31 '+tick+'</small>',31,0],['m1','i','no need, i grab <small>18:31</small>',31,12],['m2','i','sleeping first <small>22:05</small>',31,9],['c0','c','Today',19,34],['m3','i','reaching late tonight <small>17:12</small>',31,16],['m4','o','how late <small>17:13 '+tick+'</small>',31,17],['m5','i','10 maybe <small>17:40</small>',31,17],['m6','o','reached? <small>21:45 '+tick+'</small>',31,17],['m7','i','just reached, tired. shower first<br><small style="float:right;top:-3px">22:20</small>',48,13],
+ ['L','o',LETB+'<small style="float:right;top:1px">22:31 '+tick+'</small>',338,14],['dots','i','<span style="letter-spacing:2px;color:#999;font-size:20px;line-height:14px">•••</span>',29,12],['ok','i','ok can <small>22:52</small>',31,12],['th','i','<span style="font-size:44px;line-height:54px">👍</span><small style="top:16px">22:52</small>',66,6]];
+const E={};M.forEach(m=>{const d=document.createElement('div');d.className=m[1]=='c'?'chip':'b '+m[1];d.innerHTML=m[2];d.style.height=m[3]+'px';if(m[0]=='L')d.style.right='15px';$('chat').appendChild(d);E[m[0]]=d});
+/* reading-phase chat */
+const R=document.createElement('div');R.id='rc';R.style.cssText='position:absolute;left:0;right:0;top:0';R.innerHTML='<div class="chip" style="top:235px">5 Nov 2022</div><div class="b i" style="top:258px;height:52px">hey it’s Zhi Hao, we met at Ming’s<br>housewarming<small style="float:right;top:4px">20:15</small></div><div class="b o" style="top:324px;height:52px">hi! the one who ate all the<br>pineapple tarts <small style="float:right;top:4px">20:21 '+tick+'</small></div><div class="b i" style="top:388px;height:31px">guilty <small>20:22</small></div><div class="b o" style="top:436px;height:31px">haha <small>20:23 '+tick+'</small></div><div class="b i" style="top:484px;height:31px">coffee this week? <small>20:25</small></div><div class="chip" style="top:551px">6 Nov 2022</div>';$('chatwrap').appendChild(R);
+/* keyboard */
+let h='';const k=(x,y,w,t,id,c)=>{h+=`<div class="k ${c||''}" data-k="${id||''}" style="left:${x}px;top:${y}px;width:${w}px">${t}</div>`};
+[...'qwertyuiop'].forEach((c,i)=>k(4+i*35.5,37,31,c,c));[...'asdfghjkl'].forEach((c,i)=>k(22+i*35.5,87,31,c,c));k(4,137,42,'⇧','','g');[...'zxcvbnm'].forEach((c,i)=>k(58+i*35.5,137,31,c,c));k(314,137,42,'⌫','','g');k(4,187,84,'123','','g');k(94,187,167,'<span style="font-size:15px;font-weight:400">space</span>',' ');k(267,187,89,'return','','g');
+$('kb').innerHTML='<div id="sug"></div>'+h+'<svg class="a" style="left:22px;top:242px" width="24" height="24"><circle cx="12" cy="12" r="10.500" fill="none" stroke="#555" stroke-width="1.500"/><circle cx="8.500" cy="10" r="1.200" fill="#555"/><circle cx="15.500" cy="10" r="1.200" fill="#555"/><path d="M7.500 14.500c2 3 7 3 9 0" fill="none" stroke="#555" stroke-width="1.500" stroke-linecap="round"/></svg><svg class="a" style="left:316px;top:240px" width="18" height="28"><rect x="5.500" y="1" width="7" height="15" rx="3.500" fill="none" stroke="#555" stroke-width="1.500"/><path d="M1.500 12a7.500 7.500 0 0 0 15 0M9 20v6" fill="none" stroke="#555" stroke-width="1.500" stroke-linecap="round"/></svg>';
+/* typed text timeline */
+const T1=[[19,0],[30,44],[60,330],[90,LET.length-3],[92,LET.length]];
+const S2='i wrote all that and you';
+function typed(f){
+ if(f<93)return LET.slice(0,Math.round(kf(f,T1)));
+ if(f<209)return'';
+ if(f<=254){return 'that’s it?'.slice(0,Math.round(kf(f,[[211,0],[239,10]])))}
+ if(f<=296){return 'that’s it?'.slice(0,Math.round(kf(f,[[254,10],[257,8],[267,8],[273,4],[279,4],[287,0]])))}
+ if(f<=346)return S2.slice(0,Math.round(kf(f,[[297,0],[337,24]])));
+ return S2.slice(0,Math.round(kf(f,[[346,24],[349,22],[361,22],[368,16],[373,16],[377,9],[389,9],[393,1],[404,1],[406,0]])));}
+const sendIcon='<svg width="36" height="36"><path d="M26 10.500L10 17l6 2.500 2.500 6z M16 19.500l10-9" fill="#fff" stroke="#fff" stroke-width="1.500" stroke-linejoin="round"/></svg>',micIcon='<svg width="36" height="36"><rect x="14.500" y="8.500" width="7" height="12" rx="3.500" fill="#fff"/><path d="M11.500 17a6.500 6.500 0 0 0 13 0M18 23.500v3.500" fill="none" stroke="#fff" stroke-width="1.700" stroke-linecap="round"/></svg>';
+window.render=f=>{
+ const read=f>=585&&f<640,sheet=f>=629;
+ /* keyboard progress */
+ const kbp=kf(f,[[11,0],[14,.58],[18,.92],[21,1],[108,1],[112,.35],[117,0],[201,0],[204,.55],[208,.9],[211,1],[435,1],[438,.44],[443,0]]);
+ const tx=typed(f);const lines=cl(Math.ceil((tx.length||1)/27),1,5);const fh=38+(lines-1)*18.6;
+ const kbTop=640-kbp*300;$('kb').style.top=kbTop+'px';$('kb').style.display=kbp>0&&f<520?'block':'none';
+ const barBottom=lerp(604,kbTop-18,kbp);const bar=$('bar');bar.style.top=(barBottom-fh)+'px';bar.style.height=fh+'px';bar.style.display=f<522||read?'block':'none';
+ $('field').style.height=fh+'px';$('field').style.top='0';bar.children[0].style.top=(fh-36)+'px';
+ const send=tx.length>0;$('field').style.width=(send?232:210)+'px';$('cam').style.display=send?'none':'block';$('mic').innerHTML=send?sendIcon:micIcon;
+ const blink=(f%32)<18;$('ftx').innerHTML=tx.replace(/</g,'&lt;')+`<span style="display:inline-block;width:1.500px;height:17px;background:#1daa53;vertical-align:-3px;opacity:${kbp>.9&&(send||blink)?1:0}"></span>`;
+ /* suggestions + key popup */
+ const w=(tx.split(' ').pop()||'');const sg=tx&&w?[`“${w}”`,w,'']:tx?['the','to','and']:['I','The','I’m'];
+ $('sug').innerHTML=sg.map((x,i)=>`<div class="sg" style="left:${i*120}px">${x}</div>`).join('')+'<div class="a" style="left:120px;top:4px;width:1px;height:22px;background:#bfc2c9"></div><div class="a" style="left:240px;top:4px;width:1px;height:22px;background:#bfc2c9"></div>';
+ document.querySelectorAll('.pop').forEach(e=>e.remove());
+ const prev=typed(f-1);if(tx.length>prev.length&&f>209||(f>=19&&f<93&&f%3==0)){const c=tx.slice(-1).toLowerCase();const e=[...document.querySelectorAll('.k')].find(e=>e.dataset.k==c&&c!=' ');if(e){const d=document.createElement('div');d.className='pop';d.style.left=(parseFloat(e.style.left)-7.500)+'px';d.style.top=(parseFloat(e.style.top)-50)+'px';d.textContent=c;$('kb').appendChild(d)}}
+ /* which bubbles exist */
+ const vis={L:f>=93,dots:f>=129&&f<151,ok:f>=151,th:f>=175};
+ let y=0;const pos={};M.forEach(m=>{const on=vis[m[0]]===undefined||vis[m[0]];E[m[0]].style.display=on?'block':'none';if(!on)return;y+=m[4];pos[m[0]]=y;E[m[0]].style.top=y+'px';y+=m[3]});
+ E.th.style.transform=`scale(${kf(f,[[175,.6],[179,1.06],[182,1]])})`;E.th.style.transformOrigin='0 100%';E.ok.style.opacity=kf(f,[[151,0],[154,1]]);
+ E.L.style.opacity=kf(f,[[93,0],[96,1]]);
+ /* anchor: content bottom above the bar */
+ const gap=16+40*(1-kbp);let off=(barBottom-fh)-gap-y;
+ if(f>=445&&f<585)off=kf(f,[[445,off],[460,off]]);
+ $('chat').style.top=off+'px';$('chat').style.display=read?'none':'block';
+ $('hook').style.opacity=kf(f,[[92,1],[97,0]]);$('hook').style.display=f<98?'block':'none';
+ $('clock').textContent=f<84?'22:30':f<121?'22:31':'22:52';$('sub').textContent=f>=127&&f<151?'typing…':'online';
+ /* menu, dialog, export */
+ $('menu').style.display=f>=458&&f<488?'block':'none';$('menu').style.opacity=kf(f,[[458,0],[463,1],[483,1],[488,0]]);
+ $('dim').style.display=f>=486&&f<530?'block':'none';$('dim').style.opacity=kf(f,[[486,0],[492,1],[516,1],[530,0]]);
+ $('dlg').style.display=f>=488&&f<526?'block':'none';$('dlg').style.opacity=kf(f,[[488,0],[494,1],[516,1],[526,0]]);$('dlgc').style.transform=`scale(${kf(f,[[488,.9],[494,1]])})`;
+ const ex=f>=520&&f<590;$('exp').style.display=ex?'block':'none';$('exp').style.opacity=kf(f,[[520,0],[531,1],[574,1],[588,0]]);
+ const n=kf(f,[[531,0],[545,17996],[556,59623],[562,68204]]);const done=f>=563;$('exn').textContent=fmt(n);$('ext').textContent=done?'Chat exported':'Exporting chat with Zhi Hao';$('exb').style.width=(n/68204*100)+'%';$('bdg').textContent=done?'✓':'↑';
+ $('exf').innerHTML=done?'<span style="background:#f0f0f0;border-radius:5px;padding:4px 8px;color:#333;font-weight:600">▯ WhatsApp Chat - Zhi Hao.zip <span style="font-weight:400;color:#999">16,2 MB</span></span>':'Nov 2022 – Nov 2026 · everything';
+ /* reading */
+ $('rd').style.display=read?'block':'none';$('rc').style.display=read&&f<614?'block':'none';$('stk2').style.display=f>=601&&f<614?'block':'none';$('stk2').style.opacity=kf(f,[[601,0],[604,1],[611,1],[614,0]]);$('stk2').style.backgroundPositionY=(-f*61)+'px';$('scan').style.display=read&&f<631?'block':'none';
+ if(read){const rn=kf(f,[[585,700],[588,1071],[592,1494],[600,2343],[605,6851],[610,46461],[616,68204]]),fin=f>=616;$('rdt').textContent=fin?'Ollie has finished reading':'Ollie is reading your chat';$('rdn').textContent=fmt(rn);$('rdb').style.width=(rn/68204*100)+'%';
+  const z=kf(f,[[588,643],[592,896],[600,1406],[605,4040],[610,23250],[616,34428]]);$('c1').innerHTML=fmt(z)+' <span>from Zhi</span>';$('c2').innerHTML=fmt(rn-z)+' <span>from you</span>';
+  $('scan').style.top=kf(f,[[585,330],[588,350],[592,423],[600,489],[610,500],[616,470],[620,433],[628,372]])+'px';$('scan').style.opacity=kf(f,[[624,1],[630,0]]);
+  const sc=kf(f,[[592,0],[600,10],[613,2600]]);$('rc').style.top=(-sc)+'px';$('rc').style.filter=f>=598?`blur(${kf(f,[[598,0],[602,3],[613,6]])}px)`:'none';
+  if(f>=614){$('chat').style.display='block';const yy=pos.th+66;$('chat').style.top=(508-yy)+'px';E.th.style.transform='none'}
+  $('hook').style.display='none'}
+ $('rd').style.opacity=1;
+ /* sheet */
+ const sh=$('sheet');sh.style.display=sheet?'block':'none';sh.style.top=kf(f,[[629,640],[632,236],[636,40],[640,0]])+'px';sh.style.borderRadius=f>=641?'0':'26px 26px 0 0';
+ if(sheet){$('top').style.display=f>=640?'none':'block';const W=[['You',0],['wrote',0],['him',0],['a',0],['letter.',0],['He',1],['approved',1,1],['it',1],['like',1],['a',1],['leave',1],['application.',1],['But',0],['this',0,1],['“ok',0],['can”',0],['isn’t',0],['the',0],['bored',0],['one.',0],['It’s',0]];const nw=kf(f,[[640,0],[660,10],[682,W.length]]);
+  $('rt').innerHTML=W.map((x,i)=>`<span style="opacity:${cl(nw-i,0,1)};${x[1]?'background:linear-gradient(transparent 42%,#ffe566 42%,#ffe566 94%,transparent 94%)':''}">${x[0]}${x[2]||(W[i+1]&&W[i+1][1]!=x[1])?'':' '}</span>${x[2]?'<br>':(W[i+1]&&W[i+1][1]!=x[1])?' ':''}`).join('');
+  $('blr').style.opacity=kf(f,[[686,0],[698,.8]]);$('tap').style.opacity=kf(f,[[696,0],[700,.3],[712,1]])}
+ else $('top').style.display='block';
+ if(ex&&f>=531){$('top').style.opacity=.0}else $('top').style.opacity=1;
+};
+</script></body></html>
