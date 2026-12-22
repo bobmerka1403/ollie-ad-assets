@@ -1,0 +1,192 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-family:'Inter','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#111}
+.a{position:absolute}
+.full{position:absolute;left:0;top:0;width:360px;height:640px;overflow:hidden}
+#band{position:absolute;left:0;right:0;top:96px;height:59px;background:rgba(48,48,48,.93);color:#fff;font-weight:500;font-size:16.4px;line-height:23.5px;text-align:center;padding-top:6px;letter-spacing:-.2px;z-index:50}
+.cap{position:absolute;left:0;right:0;text-align:center;color:#fff;font-weight:700;font-size:16.5px;letter-spacing:-.4px;z-index:51}
+.cap span{display:inline-block;background:#0b0b0b;border-radius:6px;padding:0 8px;height:28px;line-height:28px}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.gl{position:absolute;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+.b{position:absolute;border-radius:14px;font-size:14.6px;line-height:20px;padding:5px 10px 6px;white-space:nowrap;box-shadow:0 1px .5px rgba(0,0,0,.08);height:31px}
+.b.i{left:11px;background:#fff}.b.o{right:11px;background:#d9fdd3}
+.b small{font-size:9.6px;color:#8a8f8d;margin-left:14px;position:relative;top:3px}
+.chip{position:absolute;left:50%;transform:translateX(-50%);background:#fff;border-radius:9px;font-size:10.5px;font-weight:600;padding:3px 10px;white-space:nowrap;box-shadow:0 1px .5px rgba(0,0,0,.08)}
+.grp{position:absolute;left:14px;width:332px;background:#fff;border-radius:13px}
+.row{position:absolute;left:0;right:0;height:46px;font-size:15.2px;line-height:46px;padding-left:47px;white-space:nowrap}
+.row.g{color:#1d9a55;padding-left:15px}.row.r{color:#e0322b;padding-left:15px}
+.row em{position:absolute;right:14px;font-style:normal;color:#9a9a9a;font-size:14px}
+.row svg{position:absolute;left:14px;top:13px}
+.ln{position:absolute;left:15px;right:0;height:1px;background:#ececec}
+.tile{position:absolute;width:145px;height:38px;border-radius:7px;background:#f1f1f1;padding:3px 9px;font-size:14.6px;font-weight:700;line-height:18px}
+.tile span{display:block;font-size:8.8px;font-weight:400;color:#777;line-height:11px}
+.p{position:absolute;left:27px;font-size:17.6px;line-height:29.3px;white-space:nowrap;letter-spacing:-.1px;color:#1d1a17}
+mark{background:linear-gradient(transparent 12%,#ffe566 12%,#ffe566 92%,transparent 92%);color:inherit}
+.ic{position:absolute;left:155px;width:50px;height:50px;border-radius:50%;background:#fff;box-shadow:0 1px 7px rgba(0,0,0,.14);font-size:22px;line-height:50px;text-align:center}
+.h1{position:absolute;left:0;right:0;text-align:center;font-family:Gara;font-weight:500;font-size:29px;line-height:36px;letter-spacing:-.3px;color:#1d1a17}
+.orn{position:absolute;left:140px;width:80px;height:1px;background:#bbb}.orn:after{content:'◆';position:absolute;left:35px;top:-7px;font-size:9px;background:#fbf8f2;padding:0 3px;color:#222;line-height:14px}
+#tap{position:absolute;width:30px;height:30px;border-radius:50%;background:rgba(150,150,150,.45);border:1px solid rgba(255,255,255,.6);z-index:60;display:none}
+</style></head><body>
+<!-- chat -->
+<div class="full" id="chatS" style="background:#efe9df">
+ <div id="msgs" class="a" style="left:0;top:0;width:360px;height:640px">
+  <div class="b i" style="top:161px">sorry was at the gym <small>20:31</small></div>
+  <div class="b o" style="top:202px">do what you want <small>20:32 ✓✓</small></div>
+  <div class="chip" style="top:245px">14 October 2019</div>
+  <div class="b i" style="top:277px">morning ☀️ <small>07:41</small></div>
+  <div class="b o" style="top:318px">morning <small>07:42 ✓✓</small></div>
+  <div class="chip" style="top:360px">20 October 2019</div>
+  <div class="b i" style="top:392px">can we talk? <small>21:00</small></div>
+  <div class="b o" style="top:433px">not now <small>21:26 ✓✓</small></div>
+  <div class="b i" style="top:474px">ok <small>21:27</small></div>
+  <div class="chip" style="top:517px">21 October 2019</div>
+  <div class="b i" style="top:548px">morning ☀️ <small>07:45</small></div>
+ </div>
+ <div class="a" id="rc" style="left:0;top:0;width:360px;display:none">
+  <div class="chip" style="top:418px">8 October 2016</div>
+  <div class="b i" style="top:450px;height:70px">hi Hannah, it’s Liam, the one<br>with the stats notes 😊<br><small style="float:right;top:-2px">19:20</small></div>
+  <div class="b o" style="top:535px">oh yes! thanks again <small>19:22 ✓✓</small></div>
+  <div class="chip" style="top:578px">14 October 2016</div>
+ </div>
+ <div class="a" id="stk" style="left:0;right:0;top:400px;height:190px;display:none;filter:blur(3px);background:repeating-linear-gradient(90deg,rgba(255,255,255,.7) 0 5px,transparent 5px 14px,rgba(217,253,211,.9) 14px 18px,transparent 18px 31px),linear-gradient(90deg,transparent 50%,rgba(190,240,185,.85) 58%,rgba(190,240,185,.85) 95%,transparent)"></div>
+ <div class="a" id="scan" style="left:8px;width:316px;height:2px;background:#2fbd62;box-shadow:0 0 8px 2px rgba(47,189,98,.35);display:none"><div class="ol" style="left:300px;top:-15px;width:31px;height:31px;border:2px solid #2fbd62"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+ <div class="a" style="left:0;right:0;top:0;height:96px;background:linear-gradient(#efe9df 80%,rgba(239,233,223,0))"></div>
+ <div class="a" style="left:41px;top:18px;font-size:15px;font-weight:600">21:07</div><div class="a sb" style="left:267px;top:20px"></div>
+ <div class="gl" style="left:12px;top:52px;width:36px;height:36px;border-radius:50%"><svg width="36" height="36"><path d="M20.500 11l-7 7 7 7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="gl" style="left:56px;top:52px;width:200px;height:36px;border-radius:18px"><img src="avatar.jpg" style="position:absolute;left:3px;top:3px;width:30px;height:30px;border-radius:50%;object-fit:cover"><div class="a" style="left:42px;top:4px;font-size:13px;font-weight:700">Liam</div><div class="a" id="sub" style="left:42px;top:20px;font-size:9.200px;color:#6b6b6b;white-space:nowrap">tap here for contact info</div></div>
+ <div class="gl" style="left:264px;top:52px;width:84px;height:36px;border-radius:18px"><svg width="84" height="36"><rect x="12" y="12" width="14" height="12" rx="3" fill="none" stroke="#111" stroke-width="1.600"/><path d="M26 16l5.500-3v10L26 20z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/><path d="M54 12c0 7.500 4.500 12 12 12l2.300-2.800-3.700-2.800-1.900 1.400c-1.900-.9-3.300-2.300-4.200-4.200l1.400-1.900-2.800-3.700z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/></svg></div>
+ <div class="a" style="left:14px;top:592px;font-size:24px;font-weight:300;line-height:22px">+</div>
+ <div class="a" style="left:47px;top:588px;width:216px;height:30px;border-radius:15px;background:#fff;border:1px solid #ddd;font-size:14.5px;line-height:28px;padding-left:12px;color:#9a9a9a">Message</div>
+ <div class="a" style="left:272px;top:588px;width:76px;height:30px"><svg width="76" height="30"><path d="M18 21.500h-5a3.500 3.500 0 0 1-3.500-3.500v-6A3.500 3.500 0 0 1 13 8.500h6A3.500 3.500 0 0 1 22.500 12v5zM18 21.500v-3a1.500 1.500 0 0 1 1.500-1.500h3" fill="none" stroke="#111" stroke-width="1.500"/><rect x="52" y="6" width="7" height="12" rx="3.500" fill="none" stroke="#111" stroke-width="1.500"/><path d="M48.500 14.500a7 7 0 0 0 14 0M55.500 21.500v4" fill="none" stroke="#111" stroke-width="1.500" stroke-linecap="round"/></svg></div>
+ <!-- reading card -->
+ <div class="gl" id="rd" style="left:13px;top:140px;width:334px;border-radius:20px;display:none;overflow:hidden">
+  <div class="ol" style="left:15px;top:14px;width:20px;height:20px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>
+  <div class="a" id="rdt" style="left:44px;top:15px;font-size:12.600px;font-weight:500;white-space:nowrap"></div>
+  <div class="a" style="left:17px;top:33px;font-size:47px;font-weight:800;letter-spacing:-1.200px;line-height:60px;white-space:nowrap"><span id="rdn"></span><span style="font-size:14px;font-weight:400;color:#888;letter-spacing:0"> &nbsp;of 27,931</span></div>
+  <div class="a" style="left:17px;top:99px;width:300px;height:3.500px;border-radius:2px;background:#e3e3e3"><div id="rdb" style="height:100%;border-radius:2px;background:#2fbd62"></div></div>
+  <div class="tile" style="left:17px;top:114px"><i id="t1" style="font-style:normal"></i><span>morning</span></div><div class="tile" style="left:172px;top:114px"><i id="t2" style="font-style:normal"></i><span>“good luck”</span></div>
+  <div class="tile" style="left:17px;top:160px"><i id="t3" style="font-style:normal"></i><span>“???”</span></div><div class="tile" style="left:172px;top:160px"><i id="t4" style="font-style:normal"></i><span>“do what you want”</span></div>
+  <div class="a" style="left:17px;top:211px;width:300px;height:40px;border-radius:20px;background:#141414;color:#fff;font-size:13.600px;font-weight:700;line-height:40px;text-align:center">Open the report &nbsp;›</div></div>
+</div>
+<!-- contact info -->
+<div class="full" id="info" style="background:#f2f2f6;display:none">
+ <div class="a" id="ip" style="left:0;top:0;width:360px">
+  <img src="avatar.jpg" class="a" style="left:136px;top:104px;width:88px;height:88px;border-radius:50%;object-fit:cover">
+  <div class="a" style="left:0;right:0;top:203px;text-align:center;font-size:22.500px;font-weight:700;letter-spacing:-.4px">Liam</div>
+  <div class="grp" style="top:255px;width:104px;height:60px;color:#1d9a55;font-size:11px;font-weight:500;text-align:center;padding-top:37px"><svg style="position:absolute;left:43px;top:11px" width="18" height="18"><path d="M3 2.500c0 8 4.500 12.500 12.500 12.500l2-2.500-3.500-2.800-1.800 1.300c-1.800-.9-3.100-2.200-4-4l1.300-1.800L6.700.800z" fill="none" stroke="#1d9a55" stroke-width="1.500" stroke-linejoin="round"/></svg>Audio</div>
+  <div class="grp" style="top:255px;left:128px;width:104px;height:60px;color:#1d9a55;font-size:11px;font-weight:500;text-align:center;padding-top:37px"><svg style="position:absolute;left:42px;top:12px" width="20" height="16"><rect x="1" y="2" width="12" height="11" rx="3" fill="none" stroke="#1d9a55" stroke-width="1.500"/><path d="M13 6l5-3v9l-5-3z" fill="none" stroke="#1d9a55" stroke-width="1.500" stroke-linejoin="round"/></svg>Video</div>
+  <div class="grp" style="top:255px;left:242px;width:104px;height:60px;color:#1d9a55;font-size:11px;font-weight:500;text-align:center;padding-top:37px"><svg style="position:absolute;left:43px;top:11px" width="18" height="18"><circle cx="8" cy="8" r="5.500" fill="none" stroke="#1d9a55" stroke-width="1.500"/><path d="M12 12l4.500 4.500" stroke="#1d9a55" stroke-width="1.500" stroke-linecap="round"/></svg>Search</div>
+  <div class="grp" style="top:330px;height:92px"><div class="row" style="top:0"><svg width="18" height="18"><rect x="1.500" y="3" width="15" height="12" rx="2.500" fill="none" stroke="#111" stroke-width="1.400"/><circle cx="6" cy="7.500" r="1.300" fill="#111"/><path d="M3 13l4-3.500 3 2.500 2.500-2 3 3" fill="none" stroke="#111" stroke-width="1.300"/></svg>Media, links and docs<em>1,284 ›</em></div><div class="ln" style="top:46px;left:47px"></div><div class="row" style="top:46px"><svg width="18" height="18"><path d="M9 1.800l2.200 4.600 5 .7-3.600 3.500.9 5L9 13.200l-4.500 2.400.9-5L1.800 7.100l5-.7z" fill="none" stroke="#111" stroke-width="1.400" stroke-linejoin="round"/></svg>Starred messages<em>›</em></div></div>
+  <div class="grp" style="top:439px;height:138px"><div class="row" style="top:0"><svg width="18" height="18"><circle cx="9" cy="9.500" r="6.500" fill="none" stroke="#111" stroke-width="1.400"/><path d="M9 6v4l2.500 1.500M7 1.500h4" fill="none" stroke="#111" stroke-width="1.400" stroke-linecap="round"/></svg>Disappearing messages<em>Off ›</em></div><div class="ln" style="top:46px;left:47px"></div><div class="row" style="top:46px"><svg width="18" height="18"><rect x="3.500" y="8" width="11" height="8" rx="2" fill="none" stroke="#111" stroke-width="1.400"/><path d="M6 8V5.500a3 3 0 0 1 6 0V8" fill="none" stroke="#111" stroke-width="1.400"/></svg>Lock chat<div style="position:absolute;right:14px;top:9px;width:46px;height:28px;border-radius:14px;background:#e4e4e6"><div style="position:absolute;left:2px;top:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25)"></div></div></div><div class="ln" style="top:92px;left:47px"></div><div class="row" style="top:92px"><svg width="18" height="18"><path d="M9 1.500l6 2.200v4.600c0 3.700-2.500 6.700-6 8.200-3.500-1.500-6-4.500-6-8.200V3.700z" fill="none" stroke="#111" stroke-width="1.400" stroke-linejoin="round"/><path d="M6.300 9l2 2 3.500-3.800" fill="none" stroke="#111" stroke-width="1.400"/></svg>Encryption<em>›</em></div></div>
+  <div class="grp" style="top:594px;height:46px"><div class="row" style="top:0"><svg width="18" height="18"><circle cx="9" cy="5.500" r="3.300" fill="none" stroke="#111" stroke-width="1.400"/><path d="M2.500 16c.8-3.500 3.300-5 6.500-5s5.700 1.500 6.500 5" fill="none" stroke="#111" stroke-width="1.400" stroke-linecap="round"/></svg>Contact details<em>›</em></div></div>
+  <div class="grp" style="top:656px;height:230px"><div class="row g" style="top:0">Share contact</div><div class="ln" style="top:46px"></div><div class="row g" style="top:46px">Add to Favourites</div><div class="ln" style="top:92px"></div><div class="row g" style="top:92px">Add to list</div><div class="ln" style="top:138px"></div><div class="row g" id="exr" style="top:138px">Export chat</div><div class="ln" style="top:184px"></div><div class="row r" style="top:184px">Clear chat</div></div>
+  <div class="grp" style="top:903px;height:92px"><div class="row r" style="top:0">Block Liam</div><div class="ln" style="top:46px"></div><div class="row r" style="top:46px">Report Liam</div></div>
+ </div>
+ <div class="a" style="left:0;right:0;top:0;height:96px;background:#f2f2f6"></div>
+ <div class="a" style="left:41px;top:18px;font-size:15px;font-weight:600">21:07</div><div class="a sb" style="left:267px;top:20px"></div>
+ <div class="gl" style="left:14px;top:52px;width:36px;height:36px;border-radius:50%"><svg width="36" height="36"><path d="M20.500 11l-7 7 7 7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="a" id="ih" style="left:0;right:0;top:60px;text-align:center;font-size:15.500px;font-weight:600">Liam</div>
+ <div class="gl" style="left:284px;top:52px;width:64px;height:36px;border-radius:18px;font-size:14.500px;font-weight:500;line-height:36px;text-align:center">Edit</div>
+ <div class="a" id="dim" style="inset:0;background:rgba(0,0,0,.2)"></div>
+ <div class="a" id="sheet" style="left:7px;width:346px;height:200px;border-radius:30px;background:#f2f2f6;box-shadow:0 -2px 20px rgba(0,0,0,.12)"><div class="a" style="left:0;right:0;top:22px;text-align:center;font-size:15.500px;font-weight:600">Export chat</div><div class="a" style="right:16px;top:17px;width:28px;height:28px;border-radius:50%;background:#fff;font-size:13px;line-height:28px;text-align:center">✕</div>
+  <div class="grp" style="left:13px;top:64px;width:320px;height:102px"><div class="row" style="top:0;height:51px;line-height:51px"><svg width="18" height="18" style="top:16px"><rect x="1.500" y="3" width="15" height="12" rx="2.500" fill="none" stroke="#111" stroke-width="1.400"/><circle cx="6" cy="7.500" r="1.300" fill="#111"/><path d="M3 13l4-3.500 3 2.500 2.500-2 3 3" fill="none" stroke="#111" stroke-width="1.300"/></svg>Attach media</div><div class="ln" style="top:51px;left:47px"></div><div class="row" id="wm" style="top:51px;height:51px;line-height:51px"><svg width="18" height="18" style="top:16px"><path d="M4.500 1.500h6l3.500 3.500v11.500h-9.500z M6.500 8h5M6.500 11h5" fill="none" stroke="#111" stroke-width="1.400" stroke-linejoin="round"/></svg>Without media</div></div></div>
+</div>
+<!-- export card -->
+<div class="full" id="exp" style="display:none;background:rgba(240,239,235,.78);backdrop-filter:blur(14px)">
+ <div class="a" style="left:41px;top:18px;font-size:15px;font-weight:600">21:07</div><div class="a sb" style="left:267px;top:20px"></div>
+ <div class="gl" id="card" style="left:20px;top:128px;width:320px;height:344px;border-radius:38px;box-shadow:0 8px 40px rgba(60,160,80,.22);text-align:center">
+  <img src="avatar.jpg" class="a" style="left:130px;top:34px;width:60px;height:60px;border-radius:50%;object-fit:cover"><div class="a" id="bdg" style="left:172px;top:74px;width:20px;height:20px;border-radius:50%;background:#1daa53;border:2px solid #fff;color:#fff;font-size:11px;line-height:16px;font-weight:700">↑</div>
+  <div class="a" id="ext" style="left:0;right:0;top:106px;font-size:14.600px;font-weight:500"></div>
+  <div class="a" id="exn" style="left:0;right:0;top:128px;font-size:67px;font-weight:800;letter-spacing:-2.500px;line-height:92px"></div>
+  <div class="a" style="left:0;right:0;top:216px;font-size:16.500px;color:#333">messages</div>
+  <div class="a" style="left:32px;top:253px;width:256px;height:6px;border-radius:3px;background:#e7e7e7"><div id="exb" style="height:100%;border-radius:3px;background:#1daa53"></div></div>
+  <div class="a" id="exf" style="left:0;right:0;top:279px;font-size:11.800px;color:#999"></div></div>
+</div>
+<!-- site -->
+<div class="full" id="site" style="display:none;background:#fbf8f2;border-radius:14px 14px 0 0">
+ <div class="a" id="pg" style="left:0;top:0;width:360px">
+  <div class="a" style="left:27px;top:148px;font-family:Gara;font-weight:500;font-size:32.500px;line-height:41px;letter-spacing:-.5px;white-space:nowrap;color:#1d1a17"><span style="font-size:24px">🔍</span> Plot twist: I read<br>everything. The problem<br>was Hannah (80% of it)</div>
+  <div class="a" style="left:27px;top:310px;width:306px;height:97px;border-radius:13px;border:1px solid #e3ddd0;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.07)"><div class="ol" style="left:17px;top:28px;width:40px;height:40px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="a" style="left:69px;top:12px;font-size:14.500px;font-weight:600">Ollie</div><div class="a" style="left:69px;top:31px;font-size:13.200px;line-height:17.500px;color:#8c8377;white-space:nowrap">An AI with no filter who’s seen too<br>many relationships to buy your<br>version.</div></div>
+  <div class="a" style="left:27px;top:424px;width:306px;height:40px;border-radius:9px;border:1px solid #e3ddd0;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.07);font-size:14px;font-weight:500;line-height:38px;text-align:center">27,931 messages read</div>
+  <div class="p" style="top:545px">Hi Hannah, I’m Ollie. You asked me<br>to prove it was all Liam’s fault. I<br>read everything, from the first “hi”<br>to the last “morning”. <mark>I’ve got</mark><br><mark>bad news, and I’m telling you with</mark><br><mark>love.</mark></div>
+  <div class="ic" style="top:747px">⚖️</div><div class="h1" style="top:819px">Whose fault it was: 80 to 20</div><div class="orn" style="top:876px"></div>
+  <div class="a" style="left:27px;top:909px;width:306px;height:1.500px;background:#222"></div>
+  <div class="a" style="left:27px;top:922px;font-size:10px;font-weight:600;white-space:nowrap"><span style="border:1px solid #222;padding:1px 4px;font-size:8px;letter-spacing:.5px;margin-right:7px">FIG. 1</span>Whose fault it was</div>
+  <div class="a" style="left:27px;top:949px;font-size:11.500px">Liam</div><div class="a" style="left:27px;top:969px;width:55px;height:10px;background:#8a8a8a"></div><div class="a" style="left:90px;top:965px;font-size:13px;font-weight:700">20</div>
+  <div class="a" style="left:27px;top:992px;font-size:11.500px">Hannah</div><div class="a" style="left:27px;top:1013px;width:220px;height:10px;background:#111"></div><div class="a" style="left:255px;top:1009px;font-size:13px;font-weight:700">80</div>
+  <div class="a" style="left:27px;top:1042px;width:306px;height:1px;background:#ddd6c8"></div>
+  <div class="p" style="top:1071px">Liam didn’t leave because he didn’t<br>love you. <mark>He left because every</mark><br><mark>day was a test.</mark></div>
+  <div class="ic" style="top:1182px;color:#c0392b;font-weight:700">?</div><div class="h1" style="top:1254px">The “???”s</div><div class="orn" style="top:1311px"></div>
+  <div class="p" style="top:1336px">Every time Liam didn’t reply straight<br>away, your “???” arrived. Then “ok.”<br>Then “do what you want”.</div>
+  <div class="a" style="right:27px;top:1461px;width:58px;height:52px;border-radius:7px;background:#d9fdd3;padding:5px 10px;font-size:14.500px;line-height:21px"><span style="font-size:10.500px;color:#4c7a52;display:block;line-height:16px">Hannah</span>???</div>
+  <div class="a" style="left:27px;top:1528px;width:244px;height:56px;border-radius:7px;background:#fff;border:1px solid #e3ddd0;padding:6px 11px;font-size:14.500px;line-height:22px;white-space:nowrap"><span style="font-size:10.500px;color:#666;display:block;line-height:17px;font-weight:600">Liam</span>sorry babe was driving</div>
+  <div class="p" style="top:1608px">He was driving, at the gym, at the<br>dentist. <mark>I started counting his</mark><br><mark>“sorry”s. At some point I stopped,</mark><br><mark>out of respect.</mark></div>
+  <div class="ic" style="top:1735px">☀️</div><div class="h1" style="top:1807px">Who texted first</div><div class="orn" style="top:1868px"></div>
+  <div class="p" style="top:1900px">The good mornings, almost every day,<br>were his. Even after the fights. Even<br>after your “do what you want”.</div>
+  <div class="p" style="top:2011px"><mark>He texted you “good luck” before</mark><br><mark>every exam. You never said</mark><br><mark>thanks.</mark></div>
+ </div>
+ <div class="a" style="left:0;right:0;top:0;height:101px;border-bottom:1px solid #e7e1d6;background:#fbf8f2"><div class="a" style="left:32px;top:14px;font-size:15px;font-weight:600">21:07</div><div class="a sb" style="left:270px;top:16px"></div><div class="ol" style="left:15px;top:52px;width:40px;height:40px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="a" style="left:66px;top:63px;font-size:15px;font-weight:600;letter-spacing:-.2px">whatolliethinks.com</div></div>
+ <div class="cap" id="c1" style="top:479px"><span>sorry??</span></div>
+ <div class="cap" id="c2" style="top:112px"><span>80% ME??</span></div>
+ <div class="cap" id="c3" style="top:106px"><span style="font-size:14.500px;height:26px;line-height:26px">ok but the ??? were justified</span></div>
+</div>
+<div id="band">7 years of blaming my ex and<br>NOW I FIND THIS 😂😂😂</div>
+<div class="cap" id="fc" style="top:61px;display:none"><span></span></div>
+<div id="tap"></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const ez=t=>{t=cl(t,0,1);return t*t*(3-2*t)},fmt=n=>Math.round(n).toLocaleString('en-US');
+document.querySelectorAll('.sb').forEach(e=>e.innerHTML='<svg width="68" height="13" viewBox="0 0 68 13"><rect x="0" y="8" width="3" height="4.500" rx=".8"/><rect x="4.700" y="6" width="3" height="6.500" rx=".8"/><rect x="9.400" y="3.500" width="3" height="9" rx=".8"/><rect x="14.100" y="1" width="3" height="11.500" rx=".8"/><path d="M24.500 5.200a8.200 8.200 0 0 1 11 0M26.600 7.600a5.200 5.200 0 0 1 6.800 0" fill="none" stroke="#111" stroke-width="1.700" stroke-linecap="round"/><circle cx="30" cy="10.400" r="1.500"/><rect x="43.500" y="1.200" width="21.500" height="10.800" rx="3.200" fill="none" stroke="#888" stroke-width="1"/><rect x="45.200" y="2.900" width="13" height="7.400" rx="1.500"/></svg>');
+const SUB=[[318,'ollie is reading the chat…'],[345,'checking who texts first…'],[385,'reading the “???”…'],[425,'getting to the last morning…'],[455,'piecing it together…'],[505,'tap here for contact info']];
+window.render=(f,mode)=>{
+ const face=f<82||(f>=860&&f<914)||f>=1021;
+ document.body.style.background=face?'transparent':'#000';
+ ['chatS','info','exp','site'].forEach(i=>$(i).style.display='none');$('tap').style.display='none';
+ $('band').style.display=(f<286||(f>=860&&f<914)||f>=1021)?'block':'none';
+ $('fc').style.display=(f>=860&&f<914)||f>=1021?'block':'none';$('fc').firstChild.textContent=f>=1021?'do I call him?':'no they weren’t';
+ if(face)return;
+ if(f<527+17){ // chat world
+  $('chatS').style.display='block';
+  // contact info slide
+  const sl=f<132?0:f<220?ez((f-132)/10):1-ez((f-222)/14);
+  $('chatS').style.transform=`translateX(${-sl*110}px)`;
+  if(sl>0){$('info').style.display='block';$('info').style.transform=`translateX(${(1-sl)*360}px)`;
+   const sc=430*ez((f-146)/15);$('ip').style.top=(-sc)+'px';$('ih').style.opacity=cl((sc-150)/80,0,1);
+   $('exr').style.background=f>=176&&f<181?'#e2e2e4':'transparent';
+   const sh=f<181?0:f<220?ez((f-181)/10):1-ez((f-220)/8);$('sheet').style.top=(640-sh*192)+'px';$('dim').style.opacity=sh;
+   $('wm').style.background=f>=213&&f<220?'#e2e2e4':'transparent';
+   if(f>=175&&f<181){$('tap').style.display='block';$('tap').style.left='108px';$('tap').style.top='373px'}
+   if(f>=212&&f<220){$('tap').style.display='block';$('tap').style.left='126px';$('tap').style.top='574px'}}
+  // export card
+  if(f>=241&&f<318){$('exp').style.display='block';$('exp').style.opacity=kf(f,[[241,0],[247,1],[310,1],[317,0]]);
+   const n=kf(f,[[246,0],[250,140],[265,10490],[280,26053],[287,27931]]),done=f>=288;$('exn').textContent=fmt(n);$('exb').style.width=(n/27931*100)+'%';$('ext').textContent=done?'Chat exported':'Exporting chat with Liam';$('bdg').textContent=done?'✓':'↑';
+   $('exf').innerHTML=done?'<span style="background:#f1f1f1;border-radius:6px;padding:6px 10px;color:#333;font-weight:600;font-size:11.500px">▯ &nbsp;WhatsApp Chat with Liam.zip <span style="font-weight:400;color:#aaa">6.6 MB</span></span>':'Oct 2016 – Oct 2019 · entire chat';
+   $('card').style.transform=`scale(${kf(f,[[241,.94],[248,1],[284,1],[290,1.030]])})`}
+  // reading
+  const rd=f>=312;$('rd').style.display=rd?'block':'none';
+  if(rd){$('rd').style.opacity=kf(f,[[312,0],[320,1]]);
+   const n=kf(f,[[318,0],[330,1128],[360,8855],[400,16569],[440,22152],[480,26510],[492,27931]]),p=n/27931,fin=f>=493;
+   $('rdn').textContent=fmt(n);$('rdb').style.width=(p*100)+'%';$('rdt').textContent=fin?'Ollie has finished reading':'Ollie is reading your chat';
+   $('t1').textContent=Math.round(1046*p);$('t2').textContent=Math.round(23*p);$('t3').textContent=Math.round(312*p);$('t4').textContent=Math.round(61*p);
+   $('rd').style.height=kf(f,[[493,212],[500,264]])+'px';
+   let s='';SUB.forEach(x=>{if(f>=x[0])s=x[1]});$('sub').textContent=s;$('sub').style.color=f<505?'#1d9a55':'#6b6b6b';
+   const early=f<345;$('rc').style.display=early?'block':'none';$('msgs').style.display=f>=470?'block':'none';$('msgs').style.top=(f>=470?-13:0)+'px';
+   $('rc').style.top=(-kf(f,[[330,0],[345,160]]))+'px';
+   $('stk').style.display=f>=340&&f<474?'block':'none';$('stk').style.opacity=kf(f,[[340,0],[346,1],[466,1],[474,0]]);$('stk').style.backgroundPositionX=(f*37%200)+'px';$('stk').style.top=(390+30*Math.sin(f/9))+'px';
+   $('scan').style.display=f<512?'block':'none';$('scan').style.top=kf(f,[[318,430],[330,388],[360,503],[400,367],[440,500],[480,372],[500,460],[511,470]])+'px';$('scan').style.opacity=kf(f,[[504,1],[511,0]]);
+   if(f>=516&&f<527){$('tap').style.display='block';$('tap').style.left='202px';$('tap').style.top='356px'}
+  }else{$('sub').textContent='tap here for contact info';$('sub').style.color='#6b6b6b';$('rc').style.display='none';$('stk').style.display='none';$('scan').style.display='none';$('msgs').style.display='block';$('msgs').style.top='0px'}
+ }
+ if(f>=527){ // site
+  $('site').style.display='block';$('site').style.top=kf(f,[[527,640],[530,330],[534,60],[538,0]])+'px';$('site').style.borderRadius=f>=538?'0':'14px 14px 0 0';
+  const sy=437*ez((f-588)/12)+208*ez((f-672)/10)+553*ez((f-754)/11)+430*ez((f-914)/10);$('pg').style.top=(-sy)+'px';
+  $('c1').style.display=f>=541&&f<590?'block':'none';$('c2').style.display=f>=680&&f<756?'block':'none';$('c3').style.display=f>=766&&f<860?'block':'none';
+ }
+};
+</script></body></html>
