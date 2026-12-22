@@ -1,0 +1,16 @@
+# Definitieve versies, stand 22-12-2026 22:30
+
+Van elke nagemaakte video alleen de nieuwste versie. Oudere versies en de vergelijkingen staan in ../uit/. Niets hiervan staat in Meta.
+
+| Bestand | Bron bij Brandon | Oordeel Ivar |
+|---|---|---|
+| Ollie 01 generaal v2 | 1193876819725824 | open: generaal moet boos kijken en bewegen |
+| Ollie 02 traded privacy v2 | 1429752535811389 | "Oké, top" |
+| Ollie 03 haha v5 | 1937725347240077 | "Dit is top" |
+| Ollie 04 over him v2 | 1676838027516324 | "Top" |
+| Ollie 05 notitie ex v1 | 1708301860716275 (KR) | geen apart oordeel; letterlijk vertaald |
+| Ollie 06 ok can v1 | 1180392444576600 | geen apart oordeel |
+| Ollie 07 boss texted v1 | 1144390148501071 | geen apart oordeel |
+| Ollie 08 hey stranger v1 | rang 249 | geen apart oordeel |
+| Ollie 09 day 5 v1 | 2354966422008273 (PT) | "Oké, top" |
+| Ollie 10 kantoor v2 | 1602005865013873 (NL) | "Heel top" |
