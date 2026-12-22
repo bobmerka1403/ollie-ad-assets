@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-family:'Inter','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased}
+.a{position:absolute}
+#pn{position:absolute;left:26.8px;top:83.6px;width:306.6px;background:#000;border-radius:4px;overflow:hidden}
+#sh{position:absolute;left:26.8px;top:83.6px;width:306.6px;border-radius:4px;box-shadow:0 5px 12px rgba(20,24,30,.42),0 1px 3px rgba(20,24,30,.3)}
+.it{position:absolute;left:0;width:306.6px}
+.bb{position:absolute;color:#fff;font-size:13px;font-weight:450;line-height:16.7px;padding:4.6px 9.2px;white-space:nowrap;letter-spacing:-.28px;border-radius:13px}
+.r .bb{right:7.4px;background:#1986fd}.r .bb.t{border-bottom-right-radius:2.5px}
+.l .bb{left:33.2px;background:#26252a;border-bottom-left-radius:2.5px}
+.nm{position:absolute;left:38.2px;font-size:7.7px;line-height:10px;font-weight:450;color:#a0a0a6;white-space:nowrap}
+.av{position:absolute;left:7.3px;width:21px;height:21px;border-radius:50%;background-size:200% 200%}
+.p0{background-position:0 0}.p1{background-position:100% 0}.p2{background-position:0 100%}.p3{background-position:100% 100%}
+.av,.gv{background-image:url(faces.jpg)}
+.cd{position:absolute;right:7.4px;background:#f6f3ec;color:#1d1a17;border-radius:10px;overflow:hidden}
+mark{background:linear-gradient(transparent 6%,#f8d871 6%,#f8d871 94%,transparent 94%);color:inherit;padding:0 1.2px;margin:0 -1.2px;-webkit-box-decoration-break:clone}
+.ol{position:absolute;border-radius:50%;background:#fff;border:.8px solid #ddd5c8}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.dt i{position:absolute;width:5px;height:5px;border-radius:50%;top:8px;background:#fff}
+</style></head><body><div id="sh"></div><div id="pn"></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t;
+const N=['Marcus','Dev','Chris'];
+const R=(t,w,tail=1)=>({k:'r',t,w,tail}),L=(n,t,w)=>({k:'l',n,t,w});
+const card=(ti,b)=>({k:'c',h:132.7,html:`<div class="ol" style="left:11.7px;top:9.6px;width:23.4px;height:23.4px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="a" style="left:40.8px;top:9.8px;font-size:10px;line-height:13px;font-weight:700;letter-spacing:-.1px">Ollie</div><div class="a" style="left:40.8px;top:21.6px;font-size:8px;line-height:11px;color:#8c8a86;white-space:nowrap;letter-spacing:-.05px">read 1,206 messages</div><div class="a" style="left:11.4px;top:38.500px;font-family:Gara,'Noto Color Emoji';font-weight:500;font-size:16.5px;line-height:22px;white-space:nowrap;-webkit-text-stroke:.25px #1d1a17;letter-spacing:-.1px">${ti}</div><div class="a" style="left:11.6px;top:63.2px;font-size:10.35px;font-weight:450;line-height:14.65px;white-space:nowrap;letter-spacing:-.12px">${b}</div>`,w:219.8});
+const emily={k:'c',h:75,w:200,html:`<div class="a" style="left:0;right:0;top:0;height:43.6px;background:#f4f4f7;border-bottom:.5px solid #e4e4e8"></div><div class="av p3" style="left:89.4px;top:5.2px"></div><div class="a" style="left:0;right:0;top:28.5px;text-align:center;font-size:7.6px;line-height:11px;color:#111;letter-spacing:-.1px">Emily 🌸</div><div class="a" style="left:6px;top:49.6px;height:18.700px;border-radius:9.3px;background:#e9e9eb;font-size:9.2px;font-weight:450;line-height:18.4px;padding:0 6.500px;color:#111;white-space:nowrap;letter-spacing:-.12px">are we still on for friday? 🙈</div>`,white:1};
+/* pages: start frame, header?, items [frame,item]; dots {from,to,who} */
+const PG=[
+{s:0,hd:1,it:[[8,R('boys',0,0)],[31,R('she replied “haha” after 4 hours',195.900,0)],[90,R('am i cooked',86.800)],[118,L(0,'cooked',60)],[134,L(1,'it&#39;s over bro',83.700)],[158,L(2,'“haha” is the friend zone in 4 letters',217.500)]],dots:[110,118,0]},
+{s:210,it:[[210,L(1,'delete hinge. move to alaska',177.300)],[282,L(2,'what did you text her',136)],[304,R('“had fun last night 😊”',142.300)],[328,L(0,'the emoji. bro.',96.300)],[365,L(1,'the SMILING emoji 💀',140.700)],[389,R('we had 3 dates bro. she laughed at<br>all my jokes',222)],[456,L(0,'she laughed at the waiter&#39;s jokes too',223.500)]]},
+{s:496,it:[[496,L(2,'wait. put the chat in ollie',0)],[539,R('the AI thing?',89.800)],[561,L(2,'my sister used it. it reads the whole<br>chat and tells you if she&#39;s actually<br>into you',223.800)],[646,R('ok uploading. if i&#39;m cooked i&#39;m<br>moving to alaska',222)],[719,L(1,'🫡',31.800)]]},
+{s:736,blue:1},
+{s:752,it:[[752,card('Jake &amp; Emily','You double-texted 14 times. She double-<br>texted zero… but she asked you <mark>31<br>questions. Dry texters don&#39;t ask<br>questions.</mark>')],[1028,L(0,'31 QUESTIONS??',121.500)],[1059,L(2,'bro she&#39;s interviewing you',165.500)],[1093,R('so why the 4 hours',125.800)]]},
+{s:1127,it:[[1127,card('The “haha” <span style="font-size:.86em">🫠</span>','Her “haha” took 4 hours because it was<br>her sister&#39;s wedding. She told you on<br>Tuesday. <mark>She texted you from the<br>bathroom.</mark>')],[1298,L(1,'BRO YOU FORGOT HER SISTER&#39;S<br>WEDDING',223.800)],[1366,R('i forgot her sister&#39;s wedding',174)],[1397,L(0,'you&#39;re not cooked. you&#39;re stupid',198)],[1437,L(2,'huge difference',106.800)]]},
+{s:1464,it:[[1464,L(1,'what do you even say now',166.400)],[1492,L(0,'say sorry about the wedding',178.600)],[1524,L(2,'do NOT say sorry. he didn&#39;t know',204)],[1574,R('i did know. she told me tuesday',194)],[1618,L(0,'then say sorry 😭',114.500)],[1642,R('WAIT SHE&#39;S TEXTING',146)]]},
+{s:1668,blue:1},
+{s:1688,it:[[1688,emily],[1717,L(0,'WE&#39;RE SO BACK',115)],[1763,L(1,'WE&#39;RE SO BACK 🗣️',131)],[1790,L(2,'ask about the wedding you idiot',197.700)],[1823,R('typing “how was your sister&#39;s<br>wedding” rn',222)]]}];
+const SC=[0,.77,.865,.945,1,1.02,1.024,1.018,1.008,1],DY=[0,7.4,3.7,1.6,0,-.7,-.8,-.6,-.3,0],OP=[0,.32,.96,1,1,1,1,1,1,1];
+for(const p of PG){let y=p.hd?56:0,prev=null;for(const e of p.it||[]){const m=e[1];const n=(m.t||'').split('<br>').length;m.bh=m.h||n*16.7+9.2;
+ if(m.k=='c'){m.top=y+7.9;m.off=0}
+ else if(m.k=='l'){const g=prev?16.95:18.8;m.top=y+g;}
+ else m.top=y+(prev?(prev.k=='r'?2.3:6.1):7);
+ y=m.top+m.bh;m.end=y+8;prev=m}}
+const HD=`<div class="a" style="left:0;top:0;width:306.6px;height:56px;background:#252428"></div><svg class="a" style="left:7.500px;top:8px" width="8" height="11" viewBox="0 0 8 11"><path d="M6 1L1.500 5.500 6 10" fill="none" stroke="#1986fd" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="a" style="left:16px;top:7.700px;width:18px;height:11px;border-radius:5.500px;background:#1986fd;color:#fff;font-size:7.300px;font-weight:600;line-height:11px;text-align:center">12</div>
+<div class="gv p2 a" style="left:160.500px;top:5.500px;width:28px;height:28px;border-radius:50%;background-size:200% 200%"></div><div class="gv p1 a" style="left:139.200px;top:5.500px;width:28px;height:28px;border-radius:50%;background-size:200% 200%"></div><div class="gv p0 a" style="left:118px;top:5.500px;width:28px;height:28px;border-radius:50%;background-size:200% 200%"></div>
+<div class="a" style="left:0;width:306.6px;top:38px;text-align:center;color:#fff;font-size:8.800px;line-height:12px;font-weight:600;letter-spacing:-.1px">the boys 🏀 <span style="color:#8e8e93;font-weight:400">›</span></div>
+<svg class="a" style="left:280px;top:9.500px" width="17" height="11" viewBox="0 0 17 11"><rect x=".8" y="1" width="10.200" height="8.400" rx="2" fill="none" stroke="#1986fd" stroke-width="1.200"/><path d="M11.200 4.200L15.800 1.500v7.400l-4.600-2.700z" fill="none" stroke="#1986fd" stroke-width="1.200" stroke-linejoin="round"/></svg>`;
+function dots(f,x,w,blue){let h='';for(let i=0;i<3;i++){const a=.35+.45*(.5+.5*Math.sin((f*.42)-i*1.1));h+=`<i style="${blue?'background:#8fa3bd;':''}left:${x+i*8.700}px;opacity:${a.toFixed(2)}"></i>`}return h}
+window.render=f=>{let p=PG[0];for(const q of PG)if(f>=q.s)p=q;
+ let h=p.hd?HD:'',H=p.hd?71.4:0;
+ if(p.blue){h+=`<div class="a dt" style="right:7.4px;top:13.600px;width:42.300px;height:21px;border-radius:10.500px;background:#1986fd">${dots(f,9.900,0,1)}</div>`;H=42.500}
+ for(const[s,m]of p.it||[]){if(f<s)continue;H=m.end;const k=Math.min(9,f-s),l=m.k=='l';
+  let c='';if(m.k=='c')c=`<div class="cd" style="top:0;width:${m.w}px;height:${m.h}px;${m.white?'background:#fff':''}">${m.html}</div>`;
+  else if(l)c=`<div class="nm" style="top:-11.300px">${N[m.n]}</div><div class="av p${m.n}" style="top:${m.bh-22.500}px"></div><div class="bb" style="top:0;height:${m.bh}px;${m.w?`width:${m.w}px;`:''}letter-spacing:${m.ls}px">${m.t}</div>`;
+  else c=`<div class="bb ${m.tail?'t':''}" style="top:0;height:${m.bh}px;${m.w?`width:${m.w}px;`:''}letter-spacing:${m.ls}px">${m.t}</div>`;
+  h+=`<div class="it ${m.k}" style="top:${m.top}px;height:${m.bh}px;opacity:${OP[k]};transform-origin:${l?'7px':'299px'} 100%;transform:translateY(${DY[k]}px) scale(${SC[k]})">${c}</div>`}
+ if(p.dots&&f>=p.dots[0]&&f<p.dots[1]){h+=`<div class="av p${p.dots[2]}" style="top:153px"></div><div class="a dt" style="left:33.200px;top:153.200px;width:42.300px;height:21px;border-radius:10.500px;background:#26252a">${dots(f,9.900)}</div>`;H=181}
+ $('pn').innerHTML=h;$('pn').style.height=$('sh').style.height=H+'px';}
+window.fit=()=>{const d=document.createElement('div');d.className='l';d.innerHTML='<div class="bb" style="letter-spacing:0"></div>';document.body.appendChild(d);const b=d.firstChild;const o=[];
+for(const p of PG)for(const[s,m]of p.it||[]){if(!m.t||!m.w)continue;b.innerHTML=m.t;if(m.t.includes('<br>')){m.ls=null;continue}const n=[...b.textContent].length;m.ls=(m.w-b.getBoundingClientRect().width)/n;o.push(m.ls)}
+const av=o.filter(x=>Math.abs(x)<.7).sort((a,b)=>a-b)[o.length>>1];for(const p of PG)for(const[s,m]of p.it||[])if(m.t&&m.ls==null)m.ls=av;d.remove();return o.map(x=>x.toFixed(2)).join(' ')+' med '+av.toFixed(2)}
+</script></body></html>

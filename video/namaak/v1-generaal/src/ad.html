@@ -1,0 +1,337 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+@font-face{font-family:Gara;font-weight:400;src:url(fonts/eb-garamond-latin-400-normal.woff2)}
+@font-face{font-family:Gara;font-weight:400;font-style:italic;src:url(fonts/eb-garamond-latin-400-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'Inter','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+/* hook */
+#hook{position:absolute;left:0;right:0;top:100px;text-align:center;color:#fff;font-family:'Inter Display','Inter','Noto Color Emoji';font-weight:700;font-size:21.2px;line-height:26.4px;letter-spacing:-.15px;z-index:50;display:none}
+/* general */
+.band{position:absolute;left:0;width:360px;overflow:hidden;background:#000}
+.band img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 40%}
+.band .fade{position:absolute;left:0;right:0;bottom:0;height:22px;background:linear-gradient(to bottom,rgba(0,0,0,0),#000)}
+/* upload panel (Ollie cream) */
+#up{position:absolute;left:0;top:218px;width:360px;height:272px;background:#f7f2ea}
+#up h3{position:absolute;left:0;right:0;top:14px;text-align:center;font-weight:800;font-size:20.6px;letter-spacing:-.45px;color:#1d1a17}
+#box{position:absolute;left:33px;top:52px;width:294px;height:155px;border-radius:12px;border:1.5px dashed #cdc3b4;background:#fbf8f3;overflow:hidden}
+#box.over{border:1.6px solid #e2ad12;background:#fff3c9}
+#box .ic{position:absolute;left:131px;top:38px;width:32px;height:38px}
+#box .ct{position:absolute;left:0;right:0;top:98px;text-align:center;font-size:12.6px;font-weight:500;color:#4a443c}
+#wave{position:absolute;left:-20px;right:-20px;bottom:0;height:0;background:#ffe08a}
+#wave.z:before{display:none}#wave:before{content:'';position:absolute;left:0;right:0;top:-7px;height:14px;border-radius:50%;background:#ffe08a}
+.bub{position:absolute;width:14px;height:11px;border-radius:4px;background:rgba(255,255,255,.75)}
+#upmsg{position:absolute;left:0;right:0;top:70px;text-align:center;font-size:14.5px;font-weight:600;color:#1d1a17;display:none}
+#cnt{position:absolute;left:0;right:0;top:36px;text-align:center;font-weight:800;font-size:64px;line-height:64px;letter-spacing:-2px;color:#1d1a17;display:none;white-space:nowrap}
+#cnt svg{width:40px;height:40px;vertical-align:-1px;margin-left:5px}
+#sig{position:absolute;left:0;right:0;top:112px;text-align:center;font-size:14.5px;font-weight:500;color:#4a443c;display:none}
+#btn{position:absolute;left:33px;top:221px;width:294px;height:37px;border-radius:9px;background:#dcd6cc;color:#8d867b;font-weight:600;font-size:14.5px;text-align:center;line-height:37px}
+#btn.on{background:#1d1a17;color:#fff}
+#file{position:absolute;width:72px;height:90px;display:none;z-index:5}
+#file .pg{position:absolute;left:6px;top:0;width:62px;height:74px;border-radius:5px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+#file .pg i{position:absolute;left:10px;height:3px;border-radius:2px;background:#c9c3ba}
+#file .lb{position:absolute;left:-12px;top:66px;white-space:nowrap;background:#2f6fdc;color:#fff;font-size:11px;font-weight:600;padding:2px 6px;border-radius:3px}
+.cur{position:absolute;width:17px;height:24px;z-index:9}
+/* loading */
+#ld{position:absolute;left:0;top:218px;width:360px;height:272px;background:#15120f;overflow:hidden}
+#chat{position:absolute;left:0;top:0;width:360px}
+.m{position:absolute;max-width:260px;padding:5px 11px 6px;border-radius:9px;font-size:13px;line-height:15px;color:#e9e5de;background:#25211d;box-shadow:0 0 0 1px rgba(255,255,255,.03)}
+.m small{display:block;font-size:8.5px;font-weight:700;color:#4fd18b;margin-bottom:1px;line-height:10px}
+.m.l{left:33px}.m.r{right:34px;color:#b9b3a9}
+.m.hl{background:#ffd84d;color:#1d1a17}.m.hl small{color:#1d1a17}
+#scan{position:absolute;left:20px;right:20px;height:2px;background:#ffd84d;box-shadow:0 0 10px 3px rgba(255,216,77,.55);border-radius:2px}
+#ldfade{position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(to bottom,rgba(21,18,15,.0) 0,rgba(21,18,15,0) 70%,rgba(21,18,15,.95) 100%);pointer-events:none}
+#ldfadeT{position:absolute;left:0;right:0;top:0;height:30px;background:linear-gradient(to bottom,#15120f,rgba(21,18,15,0))}
+#ldfoot{position:absolute;left:0;right:0;top:196px;height:76px;background:#15120f}
+#st{position:absolute;left:0;right:0;top:211px;text-align:center;color:#fff;font-weight:600;font-size:15.4px;letter-spacing:-.2px;white-space:nowrap}
+#bar{position:absolute;left:113px;top:244px;width:134px;height:3px;border-radius:2px;background:#3a352f}
+#bar i{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:#ffd84d}
+#ready{position:absolute;inset:0;display:none;background:radial-gradient(ellipse 210px 150px at 50% 45%,rgba(255,216,77,.13),rgba(21,18,15,0) 70%),#15120f;text-align:center}
+#ready .ck{position:absolute;left:157px;top:43px;width:46px;height:46px;border-radius:50%;background:#ffd84d;box-shadow:0 0 18px rgba(255,216,77,.5)}
+#ready .t{position:absolute;left:0;right:0;top:115px;color:#fff;font-weight:700;font-size:26.5px;letter-spacing:-.6px}
+#ready .b{position:absolute;left:86px;top:163px;width:188px;height:41px;border-radius:21px;background:#ffd84d;color:#1d1a17;font-weight:700;font-size:15.8px;line-height:41px}
+/* report pages (Ollie report style: cream paper, Garamond headings) */
+.pgp{position:absolute;left:0;top:0;width:360px;height:640px;background:#f7f2ea;color:#1d1a17}
+.hd{position:absolute;left:24px;right:24px;top:52px;height:20px;display:flex;align-items:center;gap:7px;font-weight:700;font-size:11.2px}
+.hd em{margin-left:auto;font-style:normal;font-weight:500;color:#8c8377;font-size:10.5px;letter-spacing:.3px}
+.hr{position:absolute;left:24px;right:24px;top:82px;height:1px;background:#e2dacd}
+.ol{display:inline-flex;flex:none;border-radius:50%;background:#fff;border:1px solid #d9d2c6;align-items:center;justify-content:center;gap:16%;position:relative;width:20px;height:20px}
+.ol i{width:13%;height:30%;border-radius:50%;background:#1d1a17;display:block;margin-top:-6%}
+.ol:before,.ol:after{content:'';position:absolute;bottom:24%;width:17%;height:11%;border-radius:50%;background:#f6a9b4}.ol:before{left:13%}.ol:after{right:13%}
+.h1{position:absolute;left:23px;right:16px;font-family:Gara,serif;font-weight:500;font-size:38px;line-height:33.5px;letter-spacing:-.6px;-webkit-text-stroke:.5px #1d1a17}
+.lab{position:absolute;left:24px;font-size:14.6px;color:#8c8377;font-weight:500}
+.big{position:absolute;left:21px;font-family:Gara,serif;font-weight:500;font-size:72px;line-height:60px;letter-spacing:-1.5px;-webkit-text-stroke:1px #1d1a17}
+.rb{position:absolute;left:24px;height:16px;border-radius:3px;background:#1d1a17}
+.rb.y{background:#f2c200}
+.body{position:absolute;left:24px;right:22px;font-size:14.6px;line-height:23.4px;color:transparent;background:linear-gradient(to bottom,#3f3a33 0%,#5c554c 45%,#b3ab9e 100%);-webkit-background-clip:text;background-clip:text}
+.body .f2{color:#8c8377}.body .f3{color:#ada597}
+.gn{position:absolute;left:24px;padding:0 15px;height:49px;line-height:49px;border-radius:11px;background:#ebe4d8;font-size:22.5px;color:#1d1a17;transform-origin:20% 50%}
+.tag{position:absolute;left:23px;padding:0 9px;height:44px;line-height:45px;background:#ffe066;font-weight:800;font-size:30.5px;letter-spacing:-.9px;color:#1d1a17;transform-origin:10% 50%;white-space:nowrap}
+.para{position:absolute;left:24px;width:300px;padding:7px 8px;border-radius:6px;background:#ebe4d8;font-size:12.3px;line-height:16.1px;color:#2b2620;transform-origin:15% 20%}
+.you{position:absolute;right:25px;font-size:13.4px;color:#8c8377;font-weight:500}
+.grn{position:absolute;right:25px;padding:0 17px;height:52px;line-height:52px;border-radius:11px;background:#d9fdd3;font-size:23.5px;color:#1d1a17;transform-origin:90% 50%}
+mark{background:transparent;color:inherit}
+/* verdict card instead of photo */
+.vc{position:absolute;left:26px;top:92px;width:310px;height:275px;background:#fff;border-radius:3px;box-shadow:0 6px 16px rgba(60,40,10,.18),0 1px 3px rgba(0,0,0,.12);transform:rotate(-1.6deg);overflow:hidden}
+.vc .q{position:absolute;left:0;right:0;top:20px;text-align:center;font-size:9.5px;font-weight:700;letter-spacing:1.6px;color:#8c8377}
+.vc .q2{position:absolute;left:14px;right:14px;top:36px;text-align:center;font-family:Gara,serif;font-weight:500;font-size:22px;line-height:23px}
+.per{position:absolute;top:96px;width:120px;text-align:center}
+.per .av{width:84px;height:84px;border-radius:50%;margin:0 auto 9px;position:relative;overflow:hidden}
+.per b{display:block;font-size:16px;font-weight:700}.per span{display:block;font-size:11px;color:#8c8377;margin-top:2px}
+.vs{position:absolute;left:146px;top:130px;width:20px;text-align:center;font-family:Gara,serif;font-style:italic;font-size:18px;color:#8c8377}
+.vc .ft{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:9.5px;color:#ada597;letter-spacing:.3px}
+#ring{position:absolute;left:113px;top:42px;width:96px;height:122px;overflow:visible}
+.iy{position:absolute;left:18px;top:386px;font-family:'Inter';font-weight:800;font-size:35.5px;line-height:46px;letter-spacing:-1.3px;padding:0 6px;white-space:nowrap;z-index:1}
+.iy .hlb{position:absolute;left:0;top:3px;bottom:2px;background:#ffe066;z-index:-1}
+/* whatsapp (coords measured from original, 360x640) */
+#wa{position:absolute;inset:0;background:#efe7dd}
+#wa .wall{position:absolute;inset:0;opacity:.08;background-image:radial-gradient(circle at 10px 10px,#5a4a3a 1.3px,transparent 1.6px);background-size:24px 24px}
+#wa .sb{position:absolute;left:0;right:0;top:0;height:46px;z-index:4}
+#wa .sb .tm{position:absolute;left:30px;top:15px;font-weight:600;font-size:15.5px;color:#111}
+#wa .hdr{position:absolute;left:0;right:0;top:0;height:96px;z-index:3;background:linear-gradient(to bottom,rgba(244,240,234,.96) 0,rgba(244,240,234,.8) 55%,rgba(244,240,234,0) 100%);backdrop-filter:blur(10px)}
+#wa .bk{position:absolute;left:15px;top:43px;width:40px;height:34px;border-radius:17px;background:rgba(255,255,255,.9);font-size:16px;line-height:34px;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.1);z-index:5}
+#wa .who{position:absolute;left:66px;top:45px;z-index:5;display:flex;align-items:center;gap:9px}
+#wa .who b{font-size:15.5px;display:block}#wa .who small{font-size:10px;color:#8a8a8a;display:block;margin-top:-1px}
+#wa .cal{position:absolute;left:252px;top:44px;width:93px;height:38px;border-radius:19px;background:rgba(255,255,255,.9);z-index:5;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+#thread{position:absolute;left:0;right:0;top:0}
+.ob{position:absolute;left:83px;width:262px;background:#d9fdd3;border-radius:12px;box-shadow:0 1px 1px rgba(0,0,0,.12)}
+.ob .tm{font-size:10px;color:#667781;text-align:right}
+.ib{position:absolute;left:5px;right:5px;top:5px;height:180px;border-radius:9px;overflow:hidden;background:#f7f2ea}
+.cap{position:absolute;left:11px;right:11px;top:192px;font-size:13.4px;line-height:17px;color:#111}
+.inp{position:absolute;left:0;right:0;top:284px;height:42px}
+.inp .pl{position:absolute;left:23px;top:6px;font-size:28px;font-weight:300;line-height:28px;color:#111}
+.inp .fld{position:absolute;left:60px;top:3px;width:240px;height:36px;border-radius:18px;background:#fff;font-size:15.5px;line-height:36px;padding-left:11px;color:#111;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.inp .fld .ca{display:inline-block;width:1.5px;height:19px;background:#1a9b4b;vertical-align:-4px;margin-left:.5px}
+.inp .stk{position:absolute;left:252px;top:13px;width:16px;height:16px;border:1.6px solid #111;border-radius:5px 5px 9px 5px}
+.inp .snd{position:absolute;left:308px;top:3px;width:37px;height:37px;border-radius:50%;background:#25d366}
+.kb{position:absolute;left:0;right:0;top:330px;bottom:0;background:#d3d5db}
+.sug{position:absolute;left:0;right:0;top:4px;height:32px;display:flex;font-size:15px;color:#111}
+.sug div{flex:1;text-align:center;line-height:32px;position:relative}.sug div+div:before{content:'';position:absolute;left:0;top:7px;bottom:7px;width:1px;background:#b9bcc3}
+.row{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:3.7px}
+.k{width:31.6px;height:40px;border-radius:6px;background:#fff;box-shadow:0 1px 0 #898a8d;font-size:21px;line-height:40px;text-align:center;color:#111}
+.k.g{background:#adb1b9;font-size:15px}
+.pop{position:absolute;width:46px;height:60px;border-radius:10px 10px 7px 7px;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.28);font-size:30px;text-align:center;line-height:52px;z-index:6}
+/* outro */
+#outro{position:absolute;inset:0;background:#000;text-align:center;color:#fff}
+#o1{position:absolute;left:0;right:0;top:205px;font-family:'Inter Display','Inter';font-weight:700;font-size:30.5px;line-height:38px;letter-spacing:-.4px;transform-origin:50% 50%}
+#o2{position:absolute;left:0;right:0;top:300px;font-family:'Inter Display','Inter';font-weight:700;font-size:31.5px;color:#ffd84d;letter-spacing:-.4px;transform-origin:50% 50%}
+#o3{position:absolute;left:0;right:0;top:369px}
+#o3 .ii{display:inline-block;width:31px;height:31px;border-radius:8px;margin:0 5px;position:relative}
+#o3 p{font-size:13.8px;color:#c9c3b9;margin-top:14px}
+</style></head>
+<body>
+<div id="hook">Me exporting 187,412<br>private messages with<br>my girlfriend just to hear<br>an AI say I’m the toxic one.</div>
+
+<div class="sc" id="sA"><div class="band" id="bandA" style="top:218px;height:192px"><img id="imgA" src="general.jpg"><div class="fade"></div></div></div>
+<div class="sc" id="sB"><div class="band" id="bandB" style="top:244px;height:151px"><img id="imgB" src="general.jpg"></div></div>
+
+<div class="sc" id="sU"><div id="up">
+  <h3>Drop your conversation here</h3>
+  <div id="box">
+    <svg class="ic" viewBox="0 0 32 38"><path d="M4 1h17l9 9v25a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="none" stroke="#4a443c" stroke-width="1.8"/><path d="M16 13v13M10.5 20.5 16 26l5.5-5.5" fill="none" stroke="#4a443c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="ct" id="ct">or click to upload</div>
+    <div id="wave"></div><div id="bubs"></div>
+    <div id="upmsg"></div>
+    <div id="cnt"><span id="cntn">0</span><svg viewBox="0 0 24 24"><path d="M12 3.5c4.9 0 8.5 3.4 8.5 7.7s-3.6 7.7-8.5 7.7c-1.2 0-2.4-.2-3.4-.6L4 20l1.3-3.8C4.2 14.8 3.5 13.1 3.5 11.2 3.5 6.9 7.1 3.5 12 3.5z" fill="none" stroke="#1d1a17" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
+    <div id="sig"><svg width="16" height="12" viewBox="0 0 16 12" style="vertical-align:-1px;margin-right:3px"><rect x="0" y="8" width="3" height="4" fill="#2fbf5b"/><rect x="4.3" y="5.5" width="3" height="6.5" fill="#2fbf5b"/><rect x="8.6" y="3" width="3" height="9" fill="#2fbf5b"/><rect x="12.9" y="0" width="3" height="12" fill="#2fbf5b"/></svg>Strong signal</div>
+  </div>
+  <div id="btn">Continue →</div>
+  <div id="file"><div class="pg"><i style="top:16px;width:30px"></i><i style="top:24px;width:30px"></i><i style="top:32px;width:30px"></i><i style="top:40px;width:22px"></i></div><div class="lb">WhatsApp Chat - Jolene ❤️.zip</div></div>
+  <svg class="cur" id="cur" viewBox="0 0 17 24"><path d="M1 1v19.5l5-4.6 3.4 7.4 3.3-1.5-3.3-7.2h6.8z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+</div></div>
+
+<div class="sc" id="sL"><div id="ld">
+  <div id="chat"></div>
+  <div id="scan"></div>
+  <div id="ldfadeT"></div>
+  <div id="ldfoot"></div>
+  <div id="st"></div>
+  <div id="bar"><i id="bari"></i></div>
+  <div id="ready"><div class="ck"><svg viewBox="0 0 42 42" width="46" height="46"><path d="M13 21.5l5.5 5.5L29.5 15.5" fill="none" stroke="#1d1a17" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="t">Your report is ready</div><div class="b">Read the report →</div></div>
+</div></div>
+
+<!-- report pages -->
+<div class="sc" id="sP1"><div class="pgp" id="p1">
+  <div class="hd"><span class="ol"><i></i><i></i></span>Ollie’s report<em>1/6</em></div><div class="hr"></div>
+  <div class="h1" style="top:93px">“you angry<br>with me ah?”</div>
+  <div class="lab" style="top:170px">Times Jolene asked</div>
+  <div class="big" id="n1" style="top:193px">0</div>
+  <div class="rb" id="b1" style="top:261px;width:0"></div>
+  <div class="lab" id="l2" style="top:295px">Times you asked</div>
+  <div class="big" id="n2" style="top:318px">1</div>
+  <div class="rb y" id="b2" style="top:386px;width:4px"></div>
+  <div class="body" style="top:430px">She asked at the dentist, Darren. She asked twice during a movie you were both watching. You said “no” 388 times and never once asked why she kept asking.</div>
+</div></div>
+<div class="sc" id="sP3"><div class="pgp">
+  <div class="hd"><span class="ol"><i></i><i></i></span>Ollie’s report<em>3/6</em></div><div class="hr"></div>
+  <div class="h1" style="top:93px">You stopped<br>saying good<br>night. She didn’t.</div>
+  <div class="gn" id="g1" style="top:202px">good night ❤️</div>
+  <div class="gn" id="g2" style="top:261px">good night ❤️</div>
+  <div class="gn" id="g3" style="top:321px">good night ❤️</div>
+  <div class="tag" id="tg" style="top:381px">47 nights in a row.</div>
+  <div class="body" style="top:446px">On night 31 she added a question mark. You were online.</div>
+</div></div>
+<div class="sc" id="sP4"><div class="pgp">
+  <div class="hd"><span class="ol"><i></i><i></i></span>Ollie’s report<em>4/6</em></div><div class="hr"></div>
+  <div class="h1" style="top:93px">She sent 212<br>words at 2 am.</div>
+  <div class="para" id="pa" style="top:169px">hey i know it’s late and i’m not trying to start anything, i just feel like i’m the only one who notices when we’re not ok. like today i asked about sunday and you sent me an otter. i love the otter. but i wanted to talk about sunday, and i don’t need you to fix it, i just need to know you’re in this with me…</div>
+  <div class="you" id="yo" style="top:303px">You, 11:40 am</div>
+  <div class="grn" id="gr" style="top:330px">sry fell asleep. later?</div>
+  <div class="body" style="top:404px">You were not asleep. You sent the otter to four other people.</div>
+</div></div>
+<div class="sc" id="sP6"><div class="pgp">
+  <div class="hd"><span class="ol"><i></i><i></i></span>Ollie’s report<em>6/6</em></div><div class="hr"></div>
+  <div class="vc" id="vc">
+    <img src="couple.jpg" style="position:absolute;left:6px;top:6px;width:298px;height:263px;object-fit:cover;object-position:50% 40%">
+    <svg id="ring" viewBox="0 0 120 158" preserveAspectRatio="none"><path id="ringp" d="M62 6 C 22 4, 4 40, 8 82 C 12 128, 40 152, 66 150 C 98 148, 116 116, 113 74 C 110 34, 92 8, 56 10 C 48 11, 42 14, 38 17" fill="none" stroke="#e8222a" stroke-width="3.4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+  </div>
+  <div class="iy" id="iy"><span class="hlb" id="hlb" style="width:0"></span>It’s you, Darren.</div>
+  <div class="body" style="top:480px">I checked twice, because she asked me to. She thinks it’s her. She has thought it was her 388 times.</div>
+</div></div>
+
+<div class="sc" id="sW"><div id="wa"><div class="wall"></div>
+  <div id="thread">
+    <div class="ob" id="ob1" style="top:20px;height:243px">
+      <div class="ib" id="shot"></div>
+      <div class="cap">Darren &amp; Jolene: 187,412 Messages And One Toxic Person</div>
+      <div class="tm" style="position:absolute;right:10px;bottom:6px">10:14 pm <span style="color:#53bdeb">✓✓</span></div>
+    </div>
+    <div class="ob" id="ob2" style="left:auto;right:15px;width:auto;top:276px;height:30px;padding:0 10px;display:none;align-items:center;gap:9px;font-size:14px;color:#111"><span>You were right</span><span class="tm" id="tick2">10:14 pm ◷</span></div>
+  </div>
+  <div class="hdr"></div>
+  <div class="sb"><span class="tm">10:14</span><svg style="position:absolute;right:22px;top:17px" width="62" height="13" viewBox="0 0 62 13"><rect x="0" y="8" width="3" height="4" rx="1" fill="#111"/><rect x="5" y="6" width="3" height="6" rx="1" fill="#111"/><rect x="10" y="3.5" width="3" height="8.5" rx="1" fill="#111"/><rect x="15" y="1" width="3" height="11" rx="1" fill="#111"/><path d="M24 4.5a9 9 0 0 1 12 0M26.5 7.3a5.4 5.4 0 0 1 7 0M29 10a1.6 1.6 0 0 1 2 0" fill="none" stroke="#111" stroke-width="1.7" stroke-linecap="round"/><rect x="40" y="1.5" width="19" height="10" rx="3" fill="none" stroke="#111" stroke-width="1.1"/><rect x="41.8" y="3.3" width="13" height="6.4" rx="1.6" fill="#111"/></svg></div>
+  <div class="bk">‹ 2</div>
+  <div class="who"><div id="avW" style="width:35px;height:35px;border-radius:50%;overflow:hidden;position:relative"></div><div><b>Jolene ❤️</b><small>online</small></div></div>
+  <div class="cal"><svg viewBox="0 0 93 38" width="93" height="38"><rect x="19" y="13" width="17" height="13" rx="3" fill="none" stroke="#111" stroke-width="1.7"/><path d="M36 17.5l6-3.5v11l-6-3.5z" fill="none" stroke="#111" stroke-width="1.7" stroke-linejoin="round"/><path d="M61 12c1 5 4 9 9 11l2.5-2.5c1-.6 2.2 0 3.2 1l-1 3.5c-7 0-14-7-15-14l3.5-1c1 1 1.5 2.3.9 3.3z" fill="none" stroke="#111" stroke-width="1.6"/></svg></div>
+  <div class="inp"><div class="pl">+</div><div class="fld" id="fld"><span id="typed"></span><span class="ca"></span></div><div class="stk"></div><div class="snd" id="snd"><svg id="arw" viewBox="0 0 37 37" width="37" height="37"><path d="M11 18.5 26 11.5l-5 15-3-6z" fill="#fff"/></svg><svg id="mic" viewBox="0 0 37 37" width="37" height="37" style="position:absolute;left:0;top:0"><rect x="15" y="9" width="7" height="13" rx="3.5" fill="#fff"/><path d="M12 18.5a6.5 6.5 0 0 0 13 0M18.5 25v3.5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></div><svg id="cam" style="position:absolute;left:276px;top:11px" width="22" height="20" viewBox="0 0 22 20"><path d="M2 6h4l2-3h6l2 3h4v11H2z" fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/><circle cx="11" cy="11" r="3.4" fill="none" stroke="#111" stroke-width="1.6"/></svg></div>
+  <div class="kb" id="kb"><div class="sug" id="sug"></div><div id="keys"></div></div>
+</div></div>
+
+<div class="sc" id="sO"><div id="outro"><div id="o1">Every chat<br>hides a story.</div><div id="o2">Investigate yours.</div>
+<div id="o3"><span class="ii" style="background:linear-gradient(#5ff777,#1fbf47)"><svg viewBox="0 0 25 25" width="25" height="25"><path d="M12.5 5.5a7 7 0 0 0-6 10.6L5.5 19.5l3.5-1a7 7 0 1 0 3.5-13z" fill="none" stroke="#fff" stroke-width="1.6"/></svg></span><span class="ii" style="background:linear-gradient(45deg,#f9a03a,#e33b73 50%,#8d3ad9)"><svg viewBox="0 0 25 25" width="25" height="25"><rect x="6" y="6" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="12.5" cy="12.5" r="3" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="16.3" cy="8.7" r=".9" fill="#fff"/></svg></span><p>whatolliethinks.com</p></div></div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const eo=t=>1-Math.pow(1-clamp(t,0,1),3);
+const eio=t=>{t=clamp(t,0,1);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+function pop(t){ // 0..1 -> scale with overshoot like a spring pop
+  t=clamp(t,0,1); const c=1.70158*1.3; return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2);}
+function kf(f,keys){ // keys [[frame,val],...] linear
+  if(f<=keys[0][0])return keys[0][1];
+  for(let i=1;i<keys.length;i++){if(f<=keys[i][0]){const[a,va]=keys[i-1],[b,vb]=keys[i];return lerp(va,vb,(f-a)/(b-a));}}
+  return keys[keys.length-1][1];}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+// avatars (drawn, no photos)
+function avatar(el,skin,hair,shirt,fem){el.innerHTML=`<svg viewBox="0 0 84 84" width="100%" height="100%"><rect width="84" height="84" fill="${fem?'#f9d9de':'#d8e4f0'}"/><path d="M14 84c2-16 14-24 28-24s26 8 28 24z" fill="${shirt}"/><ellipse cx="42" cy="38" rx="15" ry="18" fill="${skin}"/>${fem?`<path d="M25 40c-2-18 8-27 17-27s20 8 17 27c-2-7-4-12-6-14-6 4-14 5-22 4-3 2-5 6-6 10z" fill="${hair}"/><path d="M25 38c-3 14-1 24 3 28l3-20z M59 38c3 14 1 24-3 28l-3-20z" fill="${hair}"/>`:`<path d="M27 35c-1-14 7-20 15-20s16 5 15 20c-3-5-9-8-15-8s-12 3-15 8z" fill="${hair}"/>`}<ellipse cx="36.5" cy="40" rx="1.6" ry="2.2" fill="#2a2018"/><ellipse cx="47.5" cy="40" rx="1.6" ry="2.2" fill="#2a2018"/><path d="M37 48c3 2.5 7 2.5 10 0" fill="none" stroke="#a8665a" stroke-width="1.6" stroke-linecap="round"/></svg>`;}
+$('avW').innerHTML='<img src="couple.jpg" style="position:absolute;width:300%;left:-38%;top:-88%">';
+// screenshot of Ollie report cover inside WhatsApp image bubble
+$('shot').innerHTML=`<img src="couple.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%">`;
+
+// ---------- loading chat content ----------
+const LOOP=[['l','you angry with me ah?'],['r','no'],['l','sure?'],['r','yes'],['l','u don’t need to talk, just reach home<br>tell me'],['r','look at this otter lol'],['l','an otter, darren.'],['l','hung soup on ur gate. it’s still hot'],['r','k thx'],['l','good night ❤️'],['l','good night ❤️'],['l','you angry with me ah?'],['l','you angry with me ah?'],['r','no']];
+const chat=$('chat');let y=0;const items=[];
+for(let rep=0;rep<7;rep++)for(const[s,t]of LOOP){const d=document.createElement('div');d.className='m '+s;d.innerHTML=(s=='l'?'<small>Jolene</small>':'')+t;d.style.top=y+'px';chat.appendChild(d);const h=(s=='l'?(t.includes('<br>')?44:30):22);items.push({d,y,h,s});y+=h+(s=='l'?17:20);}
+const STAT=[[0,'Catching up on 187,412 messages…'],[341,'Getting to know Jolene…'],[345,'Counting “you angry ah?”…'],[349,'Still counting…'],[353,'Getting to know Darren…'],[357,'Reading the 2 am paragraph…'],[361,'Reading Darren’s reply…'],[365,'That was the whole reply…'],[368,'Looking at the otter…'],[372,'Finding the soup…'],[376,'Counting the good nights…'],[380,'Counting Darren’s good nights…'],[384,'Finding the toxic one…'],[388,'Noticing who left Jolene on read…'],[392,'Double-checking…'],[396,'Triple-checking…'],[400,'Sorry, Darren…']];
+const SCAN=[[312,190],[326,14],[340,190],[342,16],[349,190],[356,14],[364,190],[371,16],[380,190],[388,14],[395,190],[403,14]];
+function scanY(f){for(let i=1;i<SCAN.length;i++){if(f<=SCAN[i][0]){const[a,va]=SCAN[i-1],[b,vb]=SCAN[i];return lerp(va,vb,eio((f-a)/(b-a)));}}return 14;}
+// counter values (OCR of original, frames 200-245)
+const CNT={200:2126,201:11079,202:19791,203:28262,204:36495,205:44489,206:52241,207:59769,208:67057,209:74112,210:80935,211:87528,212:93891,213:100027,214:105936,215:111620,216:117081,217:122320,218:127339,219:132138,220:136721,221:141088,222:145242,223:149183,224:152915,225:156438,226:159756,227:162870,228:165782,229:168494,230:171010,231:173331,232:175461,233:177401,234:179156,235:180728,236:182121,237:183338,238:184385,239:185264,240:185982,241:186544,242:186958,243:187231,244:187376,245:187412};
+const N1={419:0,420:61,421:115,422:163,423:205,424:242,425:273,426:299,427:321,428:340,429:354,430:365,431:374,432:380,433:384,434:386,435:387,436:388};
+const TYPE=[[616,'Y'],[619,'Yo'],[621,'You'],[626,'You '],[632,'You w'],[636,'You we'],[639,'You wer'],[643,'You were'],[646,'You were '],[651,'You were r'],[655,'You were ri'],[658,'You were rig'],[661,'You were righ'],[665,'You were right']];
+function sugFor(s){if(!s)return['I','Ok','Haha'];if(s.endsWith(' '))return['u','the','and'];const w=s.split(' ').pop();const m={'Y':['“Y”','You','your'],'Yo':['“Yo”','You','your'],'You':['“You”','You','Your'],'w':['w','were','we'],'we':['“we”','were','we'],'wer':['“wer”','were','wet'],'were':['“were”','we’re','were'],'r':['r','right','really'],'ri':['“ri”','right','rich'],'rig':['“rig”','right','rigid'],'righ':['“righ”','right','rights'],'right':['“right”','right','rights']};return m[w]||['I','Ok','Haha'];}
+const R1='qwertyuiop',R2='asdfghjkl',R3='zxcvbnm';
+function keys(upper){const c=s=>upper?s.toUpperCase():s;let h='';
+ h+=`<div class="row" style="top:47px">${[...R1].map(k=>`<div class="k" data-k="${k}">${c(k)}</div>`).join('')}</div>`;
+ h+=`<div class="row" style="top:97px">${[...R2].map(k=>`<div class="k" data-k="${k}">${c(k)}</div>`).join('')}</div>`;
+ h+=`<div class="row" style="top:147px"><div class="k g" style="width:40px;margin-right:13px">⇧</div>${[...R3].map(k=>`<div class="k" data-k="${k}">${c(k)}</div>`).join('')}<div class="k g" style="width:40px;margin-left:13px">⌫</div></div>`;
+ h+=`<div class="row" style="top:199px;gap:6px"><div class="k g" style="width:89px;font-size:15px">123</div><div class="k" style="width:164px;font-size:15px" data-k=" ">space</div><div class="k g" style="width:87px;font-size:15px">return</div></div>`;
+ h+=`<svg style="position:absolute;left:25px;top:263px" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="none" stroke="#555" stroke-width="1.5"/><circle cx="8.5" cy="10" r="1.1" fill="#555"/><circle cx="15.5" cy="10" r="1.1" fill="#555"/><path d="M7.5 14.5c2.5 3 6.5 3 9 0" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round"/></svg><svg style="position:absolute;left:313px;top:262px" width="18" height="26" viewBox="0 0 18 26"><rect x="5" y="1" width="8" height="15" rx="4" fill="none" stroke="#555" stroke-width="1.5"/><path d="M2 12a7 7 0 0 0 14 0M9 19v5" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round"/></svg>`;return h;}
+
+const SC=['sA','sB','sU','sL','sP1','sP3','sP4','sP6','sW','sO'];
+function show(id){for(const s of SC)$(s).style.display=(s==id)?'block':'none';}
+function slideIn(el,f,f0){const k=f-f0;const off=[20,10,5,2,0.6][k];el.style.transform=off?`translateY(${off}px)`:'';}
+
+window.render=function(f){
+ $('hook').style.display=f<419?'block':'none';
+ if(f<130){show('sA');const t=f/129;$('imgA').style.transform=`scale(${lerp(1.0,1.045,t)}) translate(${lerp(1.5,-1.5,t)}px,${lerp(0,1.2,t)}px)`;}
+ else if(f<269){show('sU');upload(f);}
+ else if(f<312){show('sB');const t=(f-269)/42;{const sc=lerp(1.06,1.11,t),im=$('imgB');im.style.objectFit='fill';im.style.width=(360*sc)+'px';im.style.height=(192*sc)+'px';im.style.left=(-(360*sc-360)/2+lerp(14,12,t))+'px';im.style.top=(41-70*sc)+'px';im.style.transform=`rotate(${lerp(-.6,.5,t)}deg)`;}}
+ else if(f<419){show('sL');loading(f);}
+ else if(f<466){show('sP1');p1(f);slideIn($('sP1').firstElementChild,f,419);}
+ else if(f<513){show('sP3');p3(f);slideIn($('sP3').firstElementChild,f,466);}
+ else if(f<560){show('sP4');p4(f);slideIn($('sP4').firstElementChild,f,513);}
+ else if(f<607){show('sP6');p6(f);slideIn($('sP6').firstElementChild,f,560);}
+ else if(f<732){show('sW');wa(f);}
+ else{show('sO');outro(f);}
+};
+function upload(f){
+ const box=$('box'),file=$('file'),cur=$('cur');
+ // file drag path (panel coords)
+ const fx=kf(f,[[135,390],[136,345],[139,294],[145,232],[151,197],[157,182],[163,180],[169,179]]), fy=kf(f,[[135,222],[136,207],[139,180],[145,152],[151,130],[157,120],[163,121],[169,122]]);
+ if(f>=135&&f<175){file.style.display='block';const sh=f<169?1:lerp(1,.55,(f-169)/5);file.style.left=(fx-37)+'px';file.style.top=(fy-37)+'px';file.style.transform=`scale(${sh})`;file.style.opacity=f<169?1:lerp(1,0,(f-169)/5);}else file.style.display='none';
+ box.className=f>=155?'over':'';
+ $('ct').style.display=f<175?'block':'none';
+ box.querySelector('.ic').style.display=f<157?'block':'none';
+ // cursor
+ let cx,cy; if(f<135){cx=380;cy=200;}else if(f<175){cx=fx+8;cy=fy+2;}else cx=kf(f,[[175,210],[180,258],[185,296],[200,301],[245,295],[250,270],[255,246],[262,233],[268,236]]),cy=kf(f,[[175,149],[180,165],[185,188],[200,188],[245,193],[250,216],[255,238],[262,244],[268,248]]);
+ cur.style.left=cx+'px';cur.style.top=cy+'px';
+ // wave + bubbles
+ const wh=f<175?0:kf(f,[[175,0],[178,10],[185,30],[200,60],[205,155],[268,160]]);
+ $('wave').style.height=wh+'px';$('wave').className=wh<1?'z':'';
+ let bh='';if(f>=180){for(let i=0;i<14;i++){const bx=(i*53+17)%280,sp=.6+((i*37)%10)/12,by=155-((f-180)*sp*1.6+i*23)%170;if(155-by<wh+6)bh+=`<div class="bub" style="left:${bx}px;top:${by}px;opacity:${.55+.4*((i%3)/2)}"></div>`;}}
+ $('bubs').innerHTML=bh;
+ const um=$('upmsg');if(f>=175&&f<200){um.style.display='block';um.textContent=f<185?'Uploading…':'Checking messages…';}else um.style.display='none';
+ const c=$('cnt');if(f>=200){c.style.display='block';$('cntn').textContent=fmt(CNT[Math.min(f,245)]);}else c.style.display='none';
+ const sg=$('sig');if(f>=244){sg.style.display='block';sg.style.opacity=f==244?.4:1;}else sg.style.display='none';
+ $('btn').className=f>=245?'on':'';
+ $('btn').style.transform=(f>=262&&f<266)?'scale(.98)':'';
+}
+function loading(f){
+ const ready=f>=404;$('ready').style.display=ready?'block':'none';
+ // scroll
+ const k=f-312; const off=k<=29?k*3.9:29*3.9+(k-29)*16.9;
+ chat.style.transform=`translateY(${8-off}px)`;
+ const sy=scanY(f);$('scan').style.top=sy+'px';
+ for(const it of items){const top=it.y+8-off;const hit=it.s=='l'&&sy>=top-3&&sy<=top+it.h+3;it.d.classList.toggle('hl',hit);}
+ let s=STAT[0][1];for(const[a,t]of STAT)if(f>=a)s=t;$('st').textContent=s;
+ $('bari').style.width=(clamp((f-313)/(403-313),0,1)*134)+'px';
+}
+function p1(f){
+ const n=f>=436?388:(N1[f]??0);$('n1').textContent=n;$('b1').style.width=(312*n/388)+'px';
+ const vis=f>=434;$('l2').style.opacity=vis?1:0;$('n2').style.opacity=vis?1:0;$('b2').style.opacity=vis?1:0;
+ $('n2').textContent=f>=443?4:f>=439?3:f>=436?2:1;
+}
+function popEl(el,f,f0,dur=6,from=.3){if(f<f0){el.style.opacity=0;return;}el.style.opacity=1;const t=(f-f0)/dur;el.style.transform=t>=1?'':`scale(${lerp(from,1,1)*pop(t)*(1) - (1-pop(t))*0 })`;if(t<1){const s=from+(1-from)*pop(t);el.style.transform=`scale(${s})`;}}
+function p3(f){popEl($('g1'),f,470);popEl($('g2'),f,477);popEl($('g3'),f,485);
+ const tg=$('tg');if(f<492)tg.style.opacity=0;else{tg.style.opacity=1;const t=(f-492)/5;const s=t>=1?1:1.35-.35*eo(t);tg.style.transform=`rotate(-2deg) scale(${s})`;}}
+function p4(f){popEl($('pa'),f,515,6,.45);const on=f>=529;$('yo').style.opacity=on?1:0;popEl($('gr'),f,529,6,.4);}
+function p6(f){
+ const p=$('ringp');const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L*(1-eo((f-565)/11));
+ $('hlb').style.width=(f<576?0:lerp(0,$('iy').offsetWidth,eo((f-576)/5)))+'px';
+ const t=(f-560)/46;$('vc').style.transform=`rotate(-1.6deg) scale(${lerp(1,1.025,t)})`;
+}
+let kbUpper=null;
+function wa(f){
+ let s='';for(const[a,t]of TYPE)if(f>=a)s=t;
+ const sent=f>=683; if(sent)s='';
+ $('typed').textContent=s;$('arw').style.display=s?'block':'none';$('mic').style.display=s?'none':'block';$('cam').style.display=s?'none':'block';$('fld').style.width=s?'240px':'206px';document.querySelector('.inp .stk').style.left=s?'272px':'244px';
+ const up=(s==='');if(up!==kbUpper){$('keys').innerHTML=keys(up);kbUpper=up;}
+ $('sug').innerHTML=sugFor(s).map(x=>`<div>${x}</div>`).join('');
+ // key popup
+ document.querySelectorAll('.pop').forEach(e=>e.remove());
+ for(const[a,t]of TYPE){if(f>=a&&f<a+3&&!sent){const ch=t[t.length-1];if(ch===' ')break;const kel=[...document.querySelectorAll('.k')].find(e=>e.dataset.k===ch.toLowerCase());if(kel){const r=kel.getBoundingClientRect();const d=document.createElement('div');d.className='pop';d.textContent=ch;d.style.left=(r.left+r.width/2-22)+'px';d.style.top=(r.top-36)+'px';document.body.appendChild(d);}}}
+ 
+ const ob2=$('ob2');ob2.style.display=sent?'flex':'none';
+ const sh=sent?eo((f-683)/15)*-60:0;$('thread').style.transform=`translateY(${sh}px)`;
+ $('tick2').innerHTML=f>=710?'10:14 pm <span style="color:#53bdeb">✓✓</span>':'10:14 pm ◷';
+}
+function outro(f){
+ const t=(f-732)/4;$('o1').style.transform=`scale(${t>=1?1:lerp(1.12,1,eo(t))})`;$('o1').style.opacity=t>=1?1:lerp(.3,1,eo(t));
+ const o2=$('o2');if(f<779)o2.style.opacity=0;else{const u=(f-779)/4;o2.style.opacity=u>=1?1:lerp(.2,1,u);o2.style.transform=`scale(${u>=1?1:lerp(1.12,1,eo(u))})`;}
+ const o3=$('o3');if(f<810)o3.style.opacity=0;else{const u=(f-810)/4;o3.style.opacity=u>=1?1:u;o3.style.transform=`translateY(${u>=1?0:lerp(6,0,eo(u))}px)`;}
+}
+</script></body></html>
