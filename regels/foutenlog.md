@@ -80,8 +80,26 @@ Let op (21-12): Ivar heeft het maximum aan testsets geschrapt. De regels bij 12 
 27. Voor de inhoud van de opvolgers koos ik Brandon-bronnen met een ander verhaal (zoals "just friends" of "We'll see") en plakte onze bevinding erin. Brandon heeft zelf een langlopende ad met precies onze invalshoek: NL #1 1201271555561546, "ik dacht dat hij het probleem was", 37 dagen live. Die had de bron moeten zijn.
     - Regel: bij een opvolger zoek ik eerst de concurrent-ad met dezelfde invalshoek als onze winnaar, en pas daarna een look. De bron moet passen bij de bevinding, niet alleen bij het formaat.
 
+## 21-12 avond (avondrun, keuring NL 22-12 compare bestevriend opvolgers)
+28. In de NL-carrousel (kaart 7) stond "vrijdag film bij mij?" onder "Vandaag", terwijl de eerste vrijdag na de start Eerste Kerstdag is. Drie eerdere keuringsrondes misten dit, omdat alleen datums op lockscreens werden nagekeken.
+    - Regel: ook weekdagen en tijdwoorden in chatregels ("vrijdag", "dit weekend", "morgen") leg ik naast de kalender van de hele looptijd, inclusief feestdagen. Bij twijfel een woord zonder vaste dag.
+29. In het geprinte rapport (NL) ontbrak de conclusie van de winnaar in beeld ("Zes jaar chat zegt iets anders"); "ONTHULD" stond boven zijn ontkenning. Dat is fout 6 en kringloop-fout j opnieuw.
+    - Regel: per opvolger wijs ik in het beeld de letterlijke conclusiezin van de winnaar aan. Staat hij er niet, dan is de ad niet klaar. (Uitzondering: foto zonder tekst, dan staat hij in de tekst boven.)
+30. In de tekening (NL) sneed het gele markeervlak van regel 2 de onderkant van g en j in regel 1 af. In het hele beeld viel dat niet op.
+    - Regel: elke regel met een markeervlak bekijk ik uitvergroot op afgesneden letters.
+31. In het Esther-verhaal (NL) botst de overgenomen Brandon-zin "ze hield het vier minuten vol" met onze bevinding "3 min: zo snel reageert hij meestal".
+    - Regel: na het plakken van winnaarbevindingen in een bronverhaal lees ik het geheel als één verhaal en controleer ik of cijfers en gebeurtenissen elkaar niet tegenspreken.
+
+## 22-12 (ochtendrun)
+32. Mijn eerste Shopify-query (created_at:>=2026-12-14T23:00:00Z zonder aanhalingstekens) gaf een verkeerd venster: Shopify las de dubbele punt in de tijd als een ander zoekveld (waarschuwing "invalid_field 00") en begon bij een willekeurige order. Ik zag het pas aan de eerste en laatste ordertijd.
+    - Regel: tijden in een Shopify-zoekopdracht altijd tussen enkele aanhalingstekens; na elke query de waarschuwingen in extensions.search lezen en de eerste en laatste createdAt naast het bedoelde venster leggen. Filteren op tijd gebeurt daarna nog eens in het script.
+33. In de concept-besluitlijst zette ik UK 16-12 BF2 en NL 18-12 BF2 onder "laatste keer laten vervallen", terwijl ze nooit eerder gevraagd waren en NL 18-12 BF2 pas 5 dagen ligt. De onafhankelijke keurder vond het.
+    - Regel: "laatste keer" en "7 dagen oud" controleer ik per set in de documenten (datum eerste keer gevraagd in winnaars-en-opvolgers.md of het statusdocument, en de bouwdatum), niet op het gevoel van de lijst.
+34. Een getal uit de `_attr`-terugval veranderde het beeld: NL 17-11 POOL 7d 1,20 met terugval, 0,96 alleen op `_first_ad_id` (3 orders van 20-12 op naam gekoppeld). Ik noemde alleen 1,20.
+    - Regel: bij een set die rond een grens zit (1,0 of 1,3) noem ik beide getallen: met en zonder `_attr`-terugval.
+
 ## 22-12 (middag, namaken van Brandons video's)
-28. In de namaak van Brandons "haha after 4 hours" nam ik de audio 1-op-1 over en dacht dat het alleen muziek en geluidjes waren. De berichten worden voorgelezen en er werd twee keer "Brandon" gezegd (17,5 s en 24,9 s; de tweede staat niet in beeld). Ivar hoorde het.
+35. In de namaak van Brandons "haha after 4 hours" nam ik de audio 1-op-1 over en dacht dat het alleen muziek en geluidjes waren. De berichten worden voorgelezen en er werd twee keer "Brandon" gezegd (17,5 s en 24,9 s; de tweede staat niet in beeld). Ivar hoorde het.
     - Regel: bij elke video die ik namaak schrijf ik eerst de audio uit en zoek ik op "Brandon", vóór ik iets bouw. Voor ik verstuur, schrijf ik de audio van het eindbestand opnieuw uit.
     - Hersteld: v2 met twee nieuwe stemmen, muziek en geluidjes van het origineel.
 
