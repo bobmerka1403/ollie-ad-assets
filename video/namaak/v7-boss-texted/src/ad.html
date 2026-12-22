@@ -1,0 +1,113 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-family:'Inter','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#111}
+.a{position:absolute}
+#pn{position:absolute;left:19.5px;top:67px;width:320.5px;border-radius:9px;background:#efe9df;overflow:hidden;box-shadow:0 3px 14px rgba(0,0,0,.35)}
+#hd{position:absolute;left:0;right:0;top:0;height:50px;z-index:5;background:linear-gradient(rgba(239,233,223,.98) 70%,rgba(239,233,223,0))}
+.gl{position:absolute;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.12)}
+.av{border-radius:50%;background-image:url(faces.jpg);background-size:200% 200%}
+#chat{position:absolute;left:0;right:0;bottom:8px;display:flex;flex-direction:column}
+.it{overflow:hidden;flex:none}
+.row{position:relative;padding:4.3px 0;display:flex}
+.row.o{justify-content:flex-end;padding-right:14px}
+.row.i{padding-left:35px}
+.row .av{position:absolute;left:6px;bottom:5px;width:23px;height:23px}
+.b{border-radius:11px;font-size:13.5px;line-height:18px;padding:5px 9px 5px;max-width:232px;box-shadow:0 1px .5px rgba(0,0,0,.08);position:relative}
+.o .b{background:#d9fdd3}.i .b{background:#fff}
+.b small{font-size:9px;color:#8a8f8d;margin-left:9px;position:relative;top:3px;white-space:nowrap;float:right;line-height:18px}
+.b small svg{vertical-align:-1px;margin-left:2px}
+.nm{font-size:11.5px;font-weight:700;line-height:15px;display:block}
+.chip{display:block;width:fit-content;margin:4px auto 6px !important;background:#fff;border-radius:8px;font-size:9.5px;font-weight:600;padding:3px 9px;margin:4px 0 6px}
+.poll{width:232px}.poll b{font-size:13.6px}.poll .s{font-size:10px;color:#6d756f;line-height:16px}
+.op{position:relative;height:37px}.op i{position:absolute;left:1px;top:6px;width:16px;height:16px;border-radius:50%;border:1.3px solid #9aa39c}
+.op span{position:absolute;left:28px;top:4px;font-size:13.5px}.op em{position:absolute;right:0;top:5px;font-size:11.5px;font-style:normal;color:#555}
+.op u{position:absolute;left:28px;right:0;top:29px;height:3.5px;border-radius:2px;background:rgba(0,0,0,.09)}.op u s{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:#1daa53}
+.vv{border-top:1px solid rgba(0,0,0,.08);margin:6px -9px 0;padding:8px 0 4px;text-align:center;color:#178f6f;font-size:13.5px}
+.va{position:absolute;right:16px;top:4px;display:flex}.va .av{position:static;width:15px;height:15px;margin-left:-5px;border:1px solid #fff}
+.dots{letter-spacing:2px;color:#9a9a9a;font-size:19px;line-height:14px;padding:6px 10px 8px}
+.fw{position:absolute;left:-30px;top:8px;width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.22)}
+.card{position:absolute;left:19.5px;width:320.5px;border-radius:9px;background:#fbf8f1;box-shadow:0 3px 14px rgba(0,0,0,.35);overflow:hidden}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.ch{position:absolute;left:36px;top:11px;font-size:11.5px;font-weight:700;white-space:nowrap}.ch span{font-weight:400;color:#8a8478;font-size:10.5px}
+.ct{position:absolute;left:12px;top:30px;font-family:Gara;font-weight:500;font-size:17.5px;white-space:nowrap;-webkit-text-stroke:.25px #1d1a17}
+.cl{position:absolute;font-size:10.5px;font-weight:600;color:#8a8478;white-space:nowrap}
+.cb{position:absolute;background:#fff;border-radius:9px;font-size:11px;line-height:14.5px;padding:5px 9px;box-shadow:0 1px 1px rgba(0,0,0,.1);white-space:nowrap}
+.cb small{font-size:7.5px;color:#999;float:right;margin-left:8px;position:relative;top:4px}
+.cx{position:absolute;left:12px;right:10px;font-size:11.6px;line-height:15.6px;color:#2a2622;white-space:nowrap}
+.cB{position:absolute;left:12px;font-size:14.2px;line-height:18.2px;font-weight:700;letter-spacing:-.3px;white-space:nowrap}
+.cB span{background-repeat:no-repeat;background-image:linear-gradient(#ffe566,#ffe566)}
+#end{position:absolute;inset:0;background:#000;display:none;color:#fff;text-align:center}
+</style></head><body>
+<div id="pn"><div id="chat"></div>
+ <div id="hd"><div class="gl" style="left:15px;top:9px;width:30px;height:30px;border-radius:50%"><svg width="30" height="30"><path d="M17 9l-6 6 6 6" fill="none" stroke="#111" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="a av" style="left:56px;top:7px;width:33px;height:33px;background-size:100% 100%"></div>
+  <div class="a" style="left:96px;top:10px;font-size:12.8px;font-weight:700;letter-spacing:-.15px">unpaid overtime</div><div class="a" id="sub" style="left:96px;top:26px;font-size:9px;color:#666"></div>
+  <div class="gl" style="left:262px;top:10px;width:42px;height:28px;border-radius:14px"><svg width="42" height="28"><rect x="9" y="8.500" width="13" height="11" rx="2.500" fill="none" stroke="#111" stroke-width="1.500"/><path d="M22 12.500l5-3v9l-5-3z" fill="none" stroke="#111" stroke-width="1.500" stroke-linejoin="round"/><path d="M30.500 13l2 2 2-2" fill="none" stroke="#111" stroke-width="1.200" stroke-linecap="round"/></svg></div></div></div>
+<div class="card" id="c1" style="height:298px">
+ <div class="ol" style="left:12px;top:9px;width:19px;height:19px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="ch">Ollie <span>read 2 years of Cam &amp; Grant</span></div>
+ <div class="ct">From the Henderson Deck to a Smiley</div>
+ <div class="cl" style="left:13px;top:55px">January · 9:40 PM</div><div class="cb" style="left:22px;top:70px">did the henderson deck go out?<br><small style="top:-1px">9:40 PM</small></div>
+ <div id="c1b"><div class="cl" style="left:44px;top:109px">June · 10:05 PM</div><div class="cb" style="left:50px;top:123px">still there? go home, that’s an<br>order<small>10:05 PM</small></div></div>
+ <div id="c1c"><div class="cl" style="left:66px;top:168px;color:#222;font-weight:700">tonight · 10:40 PM</div><div class="cb" style="left:72px;top:183px">still at the office? 🙂<small>10:40 PM</small></div></div>
+ <div class="cx" style="top:216px">In January his late texts were about a deck. Tonight<br>there is no deck. There is a smiley.</div>
+ <div class="cB" style="top:250px"><span id="h1a">Yes. He’s flirting. He stopped pretending it</span><br><span id="h1b">was work in June.</span></div></div>
+<div class="card" id="c2" style="height:231px">
+ <div class="ol" style="left:12px;top:9px;width:19px;height:19px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="ch">Ollie <span>read 2 years of Cam &amp; Grant</span></div>
+ <div class="ct">Now You, Camille</div>
+ <div class="cl" style="left:12px;top:54px">before 9 p.m.</div><div class="a" style="left:12px;right:11px;top:69px;height:18px;border-radius:3px;background:#c9c2ae;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:right;padding-right:7px"><span id="c2l">3 h 12 min</span></div>
+ <div id="c2a"><div class="cl" style="left:12px;top:97px">after 9 p.m.</div><div class="a" style="left:12px;top:117px;width:4.500px;height:20px;background:#ffe033;border-radius:1px"></div></div>
+ <div class="a" id="c2n" style="left:25px;top:109px;font-size:27px;font-weight:800;letter-spacing:-1.2px;white-space:nowrap">90 seconds</div>
+ <div class="cx" style="top:151px">During the day you make him wait three hours. After<br>9 p.m. you answer in ninety seconds.</div>
+ <div class="cB" style="top:185px"><span id="h2a">You asked your friends if he’s flirting. You</span><br><span id="h2b">didn’t ask if you are.</span></div></div>
+<div id="end"><div class="a" style="left:0;right:0;top:268px;font-size:21.5px;font-weight:700;letter-spacing:-.6px">Every chat hides something.</div><div class="a" style="left:92px;top:303px;width:176px;white-space:nowrap;height:31px;border-radius:3px;background:#ffe14d;color:#141414;font-size:19.5px;font-weight:800;line-height:31px;letter-spacing:-.5px">Investigate yours.</div></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const ease=t=>{t=cl(t,0,1);return 1-Math.pow(1-t,3)};
+const T2='<svg width="15" height="9" viewBox="0 0 15 9"><path d="M1 5l2.600 2.800L9 1.300M6.300 7.500l.6.500L12.800 1.300" fill="none" stroke="COL" stroke-width="1.200" stroke-linecap="round"/></svg>';
+const tk=(id)=>`<span class="tk" data-t="${id}"></span>`;
+const P={Zoe:['#1fa08a','0 0'],Ade:['#6a52c8','100% 0'],Frankie:['#b5622f','0 100%'],Grant:['#333','100% 100%']};
+const av=n=>`<div class="av" style="background-position:${P[n][1]}"></div>`;
+const I=(n,t,tm)=>`<div class="row i">${av(n)}<div class="b"><span class="nm" style="color:${P[n][0]}">${n}</span>${t}<small>${tm}</small></div></div>`;
+const O=(t,tm,id)=>`<div class="row o"><div class="b">${t}<small>${tm} ${tk(id)}</small></div></div>`;
+const D=n=>`<div class="row i">${av(n)}<div class="b dots">•••</div></div>`;
+const op=(l,id)=>`<div class="op"><i></i><span>${l}</span><div class="va" id="va${id}"></div><em id="n${id}">0</em><u><s id="s${id}"></s></u></div>`;
+const mini1=`<div style="background:#fbf8f1;border-radius:7px;padding:5px 7px 6px;width:214px;font-size:7.6px;line-height:10.2px;white-space:nowrap">In January his late texts were about a deck. Tonight<br>there is no deck. There is a smiley.<br><b style="font-size:9.3px;line-height:12px;background:#ffe566">Yes. He’s flirting. He stopped pretending it<br>was work in June.</b></div>`;
+const mini2=`<div style="background:#fbf8f1;border-radius:7px;padding:6px 7px 6px;width:214px;font-size:7.6px;line-height:10.2px;white-space:nowrap"><span style="color:#8a8478;font-weight:600">after 9 p.m.</span><br><span style="display:inline-block;width:3px;height:13px;background:#ffe033;vertical-align:-2px"></span> <b style="font-size:17.5px;line-height:21px;letter-spacing:-.8px">90 seconds</b><br>During the day you make him wait three hours. After<br>9 p.m. you answer in ninety seconds.<br><b style="font-size:9.3px;line-height:12px;background:#ffe566">You asked your friends if he’s flirting. You<br>didn’t ask if you are.</b></div>`;
+const fwd='<div class="fw"><svg width="22" height="22"><path d="M12 6.500l5 4.500-5 4.500v-3c-3.500 0-5.500 1-7 3 .5-4 3-6 7-6.200z" fill="#fff"/></svg></div>';
+const shot=`<div style="width:214px;font-size:11px"><div style="position:relative;height:30px"><div class="gl" style="left:6px;top:4px;width:22px;height:22px;border-radius:50%"><svg width="22" height="22"><path d="M12.500 6.500l-4.500 4.500 4.500 4.500" fill="none" stroke="#111" stroke-width="1.500" stroke-linecap="round"/></svg></div><div class="av" style="position:absolute;left:36px;top:3px;width:24px;height:24px;background-position:100% 100%"></div><b style="position:absolute;left:68px;top:6px;font-size:11.5px">Grant</b><svg style="position:absolute;right:6px;top:8px" width="20" height="14"><rect x="1" y="1.500" width="12" height="11" rx="2.500" fill="none" stroke="#111" stroke-width="1.400"/><path d="M13 5.500l5-3v9l-5-3z" fill="none" stroke="#111" stroke-width="1.400" stroke-linejoin="round"/></svg></div><div style="text-align:center"><span style="background:#fff;border-radius:6px;font-size:8px;font-weight:600;padding:2px 7px">Today</span></div><div style="background:#fff;border-radius:9px;margin:6px 0 0 4px;padding:4px 8px 3px;width:186px;line-height:14px">free thursday? not a work thing<br><span style="font-size:7.5px;color:#999;float:right">10:47 PM</span><br style="clear:both"></div><div style="height:12px;margin:0 -9px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.28))"></div></div>`;
+/* [appear, html, removeAt] */
+const M=[[0,'<div class="chip">Today</div>'],[0,O('my boss just texted me "still at<br>the office? 🙂"','10:40 PM','a')],[0,O('it’s 10:40pm','10:40 PM','a')],
+[100,`<div class="row o"><div class="b poll"><b>is my boss flirting with me</b><div class="s">✓ Select one</div>${op('flirting','1')}${op('i’m insane','2')}${op('call HR','3')}<small style="top:-2px">10:40 PM ${tk('a')}</small><div style="clear:both"></div><div class="vv">View votes</div></div></div>`],
+[240,I('Zoe','FLIRTING','10:41 PM')],[246,I('Ade','isn’t he married','10:41 PM')],[272,O('it’s a SMILEY, ade','10:41 PM','a')],[297,D('Frankie'),315],[315,I('Frankie','which smiley','10:41 PM')],[344,O('the small polite one','10:41 PM','a')],[365,D('Frankie'),386],[386,I('Frankie','the polite one is the dangerous<br>one','10:42 PM')],[458,I('Ade','2 votes to 1. we need a judge<br>','10:42 PM')],[511,D('Frankie'),530],[530,I('Frankie','put the chat in ollie','10:42 PM')],[563,D('Zoe'),587],[587,I('Zoe','the AI that read my texts with my<br>mom?? i cried in a target','10:42 PM')],[687,D('Frankie'),715],[715,I('Frankie','it reads the whole chat and tells<br>you what’s actually going on. it<br>doesn’t do "maybe"','10:43 PM')],[858,O('sending it now. loser buys drinks<br>','10:43 PM','b')],
+[915,`<div class="row o"><div class="b" style="padding:4px 4px 5px">${mini1}<small style="margin-right:5px">10:45 PM ${tk('a')}</small></div></div>`],[1050,I('Zoe','I WIN','10:45 PM')],[1093,I('Ade','drafting the email to HR','10:45 PM')],
+[1143,`<div class="row o"><div class="b" style="padding:4px 4px 5px">${fwd}${mini2}<small style="margin-right:5px">10:46 PM ${tk('a')}</small></div></div>`],[1287,I('Frankie','NINETY SECONDS','10:46 PM')],[1315,I('Ade','deleting the email','10:46 PM')],
+[1343,`<div class="row i">${av('Zoe')}<div class="b poll"><span class="nm" style="color:#1fa08a">Zoe</span><b>is CAM flirting with her boss</b><div class="s">✓ Select one</div>${op('yes','4')}${op('yes but louder','5')}<small style="top:-2px">10:46 PM</small><div style="clear:both"></div><div class="vv">View votes</div></div></div>`],
+[1458,O('i type fast at night','10:47 PM','c')],[1515,`<div class="row o"><div class="b" style="padding:4px 9px 5px;background:#d9fdd3">${fwd}${shot}<small>10:48 PM ${tk('a')}</small></div></div>`],[1587,I('Zoe','AAAAAAAAAA','10:48 PM')],[1600,I('Frankie','SAY YES','10:48 PM')],[1629,I('Ade','HE IS STILL MARRIED, CAMILLE<br>','10:48 PM')]];
+const E=M.map(m=>{const d=document.createElement('div');d.className='it';d.innerHTML=m[1];$('chat').appendChild(d);return d});
+let NH=null;window.fit=()=>{$('pn').style.height='400px';NH=E.map(e=>{e.style.height='auto';return e.firstElementChild.offsetHeight});return NH.join(',')};
+const TY=[[297,315,'Frankie'],[365,386,'Frankie'],[511,530,'Frankie'],[563,587,'Zoe'],[687,715,'Frankie']];
+const va=l=>l.map(n=>av(n)).join('');
+window.render=f=>{
+ if(!NH)fit();
+ const end=f>=1686;$('end').style.display=end?'block':'none';$('pn').style.display=end?'none':'block';
+ const ph=kf(f,[[100,176],[116,334],[915,334],[928,96],[1143,96],[1157,162],[1343,162],[1357,334]]);$('pn').style.height=ph+'px';const sc=kf(f,[[915,1],[928,.85],[1143,.85],[1157,1]]);$('pn').style.transform=`scale(${sc})`;$('pn').style.transformOrigin='50% 0';
+ M.forEach((m,i)=>{const on=f>=m[0]&&(!m[2]||f<m[2]);const t=m[2]?1:ease((f-m[0])/10);E[i].style.display=on?'block':'none';E[i].style.height=(NH[i]*t)+'px'});
+ const ty=TY.find(t=>f>=t[0]&&f<t[1]);$('sub').textContent=ty?ty[2]+' is typing…':'Ade, Frankie, Zoe, You';
+ document.querySelectorAll('.tk').forEach(e=>{const k=e.dataset.t;const grey=(k=='b'&&f<900)||(k=='c'&&f<1500);e.innerHTML=T2.replace('COL',grey?'#9aa':'#53a4eb')});
+ const v1=f>=230,v2=f>=1458;$('n1').textContent=v1?2:0;$('n3').textContent=v1?1:0;$('s1').style.width=(v1?66*ease((f-230)/8):0)+'%';$('s3').style.width=(v1?33*ease((f-230)/8):0)+'%';$('va1').innerHTML=v1?va(['Zoe','Frankie']):'';$('va3').innerHTML=v1?va(['Ade']):'';
+ $('n5').textContent=v2?3:0;$('s5').style.width=(v2?100*ease((f-1458)/8):0)+'%';$('va5').innerHTML=v2?va(['Ade','Frankie','Zoe']):'';
+ /* cards */
+ const c1=$('c1'),c2=$('c2');const a1=kf(f,[[915,0],[928,1],[1143,1],[1150,0]]),a2=kf(f,[[1145,0],[1158,1],[1343,1],[1356,0]]);
+ c1.style.display=a1>0&&!end?'block':'none';c1.style.opacity=a1;c1.style.top=(168+(1-ease(a1))*30)+'px';
+ c2.style.display=a2>0&&!end?'block':'none';c2.style.opacity=a2;c2.style.top=(235+(f>=1343?(1-a2)*120:(1-ease(a2))*30))+'px';
+ $('c1b').style.opacity=kf(f,[[932,0],[937,1]]);$('c1c').style.opacity=kf(f,[[939,0],[945,1]]);
+ const hl=(id,t)=>{$(id).style.backgroundSize=(cl(t,0,1)*100)+'% 100%'};hl('h1a',(f-948)/6);hl('h1b',(f-954)/4);hl('h2a',(f-1196)/5);hl('h2b',(f-1201)/3);
+ $('c2l').style.opacity=kf(f,[[1183,0],[1187,1]]);$('c2a').style.opacity=kf(f,[[1183,0],[1187,1]]);$('c2n').style.opacity=kf(f,[[1187,0],[1191,1]]);
+};
+</script></body></html>
