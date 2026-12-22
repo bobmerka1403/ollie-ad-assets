@@ -1,0 +1,144 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-family:'Inter','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#111}
+.a{position:absolute}
+.full{position:absolute;left:0;top:0;width:360px;height:640px;overflow:hidden;display:none}
+.cap{position:absolute;left:0;right:0;text-align:center;color:#fff;font-weight:800;font-size:18.5px;letter-spacing:-.4px;z-index:70;line-height:28.5px}
+.cap span{display:inline-block;background:rgba(8,8,8,.92);border-radius:5px;padding:0 8px;height:27px;line-height:27px}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.gl{position:absolute;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+.m{position:relative;margin:0 12px;clear:both;height:34px}
+.b{display:inline-block;border-radius:14px;font-size:14.6px;line-height:20px;padding:5px 10px 6px;white-space:nowrap;box-shadow:0 1px .5px rgba(0,0,0,.08);background:#fff}
+.o .b{background:#d9fdd3;float:right}
+.b small{font-size:9.6px;color:#8a8f8d;margin-left:12px;position:relative;top:3px}
+.chipw{text-align:center;clear:both;margin:14px 0 12px}.chip{display:inline-block;background:#fff;border-radius:9px;font-size:10.5px;font-weight:600;padding:3px 10px;box-shadow:0 1px .5px rgba(0,0,0,.08)}
+.grp{position:absolute;left:14px;width:332px;background:#fff;border-radius:13px}
+.row{position:absolute;left:0;right:0;height:46px;font-size:15.2px;line-height:46px;padding-left:15px;white-space:nowrap}
+.row.g{color:#1d9a55}.row.r{color:#e0322b}
+.ln{position:absolute;left:15px;right:0;height:1px;background:#ececec}
+.tile{position:absolute;width:145px;height:40px;border-radius:7px;background:#f1f1f1;padding:4px 9px;font-size:14.6px;font-weight:700;line-height:18px}
+.tile span{display:block;font-size:8.6px;font-weight:400;color:#777;line-height:12px}
+.app{position:absolute;top:92px;width:58px;height:58px;border-radius:13px}
+.app span{position:absolute;left:-10px;right:-10px;top:66px;text-align:center;font-size:10.5px;color:#333}
+#tap{position:absolute;width:30px;height:30px;border-radius:50%;background:rgba(150,150,150,.45);border:1px solid rgba(255,255,255,.6);z-index:90;display:none}
+.pgs{position:absolute;left:0;top:66px;width:360px;height:574px}
+.ser{font-family:Gara;font-weight:500;color:#1d1a17;white-space:nowrap}
+mark{background:linear-gradient(transparent 14%,#ffe566 14%,#ffe566 96%,transparent 96%);color:inherit}
+.av{position:absolute;border-radius:50%;background:#2d3a52;color:#fff;font-weight:600;text-align:center}
+</style></head><body>
+<div class="full" id="chatS" style="background:#efe9df">
+ <div class="a" id="msgs" style="left:0;top:112px;width:360px">
+  <div class="chipw"><span class="chip">Sat 9 Nov 2024</span></div>
+  <div class="m"><div class="b">thanks for today! had fun <small>21:10</small></div></div>
+  <div class="m o" style="margin-top:8px"><div class="b">me too. let’s go again <small>21:12 ✓✓</small></div></div>
+  <div class="chipw"><span class="chip">Fri 30 Oct</span></div>
+  <div class="m o"><div class="b">how was today? <small>20:40 ✓✓</small></div></div>
+  <div class="m" style="margin-top:8px"><div class="b">sorry, bit tired today <small>20:42</small></div></div>
+  <div class="chipw"><span class="chip">Tue 3 Nov</span></div>
+  <div class="m o"><div class="b">you ok? <small>23:05 ✓✓</small></div></div>
+  <div class="m o" style="margin-top:6px"><div class="b">did something happen? <small>23:07 ✓✓</small></div></div>
+  <div class="m o" style="margin-top:6px"><div class="b">can you call? <small>23:09 ✓✓</small></div></div>
+ </div>
+ <div class="a" id="rc" style="left:0;top:330px;width:360px;display:none">
+  <div class="chipw"><span class="chip">Sat 9 Nov 2024</span></div>
+  <div class="m"><div class="b">thanks for today! had fun <small>21:10</small></div></div>
+  <div class="m o" style="margin-top:8px"><div class="b">me too. let’s go again <small>21:12 ✓✓</small></div></div>
+  <div class="m" style="margin-top:8px"><div class="b">just got through the barriers <small>21:14</small></div></div>
+  <div class="chipw"><span class="chip">Sun 10 Nov 2024</span></div>
+ </div>
+ <div class="a" id="stk" style="left:0;right:0;top:330px;height:250px;display:none;filter:blur(3px);background:repeating-linear-gradient(90deg,rgba(255,255,255,.75) 0 5px,transparent 5px 13px,rgba(255,255,255,.5) 13px 16px,transparent 16px 180px),repeating-linear-gradient(90deg,transparent 0 210px,rgba(160,235,150,.9) 210px 216px,transparent 216px 224px,rgba(160,235,150,.8) 224px 232px,transparent 232px 360px)"></div>
+ <div class="a" id="scan" style="left:8px;width:316px;height:2px;background:#2fbd62;box-shadow:0 0 8px 2px rgba(47,189,98,.35);display:none"><div class="ol" style="left:300px;top:-15px;width:31px;height:31px;border:2px solid #2fbd62"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+ <div class="a" style="left:0;right:0;top:0;height:92px;background:linear-gradient(#efe9df 82%,rgba(239,233,223,0))"></div>
+ <div class="a" style="left:40px;top:16px;font-size:15.500px;font-weight:600">00:12</div><div class="a sb" style="left:267px;top:19px"></div>
+ <div class="gl" style="left:12px;top:46px;width:36px;height:36px;border-radius:50%"><svg width="36" height="36"><path d="M20.500 11l-7 7 7 7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="gl" style="left:56px;top:46px;width:200px;height:36px;border-radius:18px"><img src="avatar.jpg" style="position:absolute;left:3px;top:3px;width:30px;height:30px;border-radius:50%;object-fit:cover"><div class="a" style="left:42px;top:4px;font-size:13px;font-weight:700">Hannah</div><div class="a" id="sub" style="left:42px;top:20px;font-size:9.200px;color:#6b6b6b;white-space:nowrap">tap here for contact info</div></div>
+ <div class="gl" style="left:264px;top:46px;width:84px;height:36px;border-radius:18px"><svg width="84" height="36"><rect x="12" y="12" width="14" height="12" rx="3" fill="none" stroke="#111" stroke-width="1.600"/><path d="M26 16l5.500-3v10L26 20z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/><path d="M54 12c0 7.500 4.500 12 12 12l2.300-2.800-3.700-2.800-1.900 1.400c-1.900-.9-3.300-2.300-4.200-4.200l1.400-1.900-2.800-3.700z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/></svg></div>
+ <div class="a" style="left:14px;top:590px;font-size:24px;font-weight:300;line-height:22px">+</div>
+ <div class="a" style="left:47px;top:586px;width:216px;height:30px;border-radius:15px;background:#fff;border:1px solid #ddd;font-size:14.500px;line-height:28px;padding-left:12px;color:#9a9a9a">Message</div>
+ <div class="a" style="left:318px;top:584px;width:32px;height:32px;border-radius:50%;background:#1daa53"></div>
+ <div class="gl" id="rd" style="left:13px;top:98px;width:334px;height:224px;border-radius:20px;display:none">
+  <div class="ol" style="left:15px;top:14px;width:20px;height:20px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>
+  <div class="a" style="left:44px;top:15px;font-size:12.600px;font-weight:600;white-space:nowrap">Ollie is reading</div>
+  <div class="a" id="rds" style="left:17px;top:36px;font-size:10px;font-weight:600;color:#1d9a55;white-space:nowrap"></div>
+  <div class="a" style="left:17px;top:46px;font-size:47px;font-weight:800;letter-spacing:-1.200px;line-height:60px;white-space:nowrap"><span id="rdn"></span><span style="font-size:14px;font-weight:400;color:#888;letter-spacing:0"> &nbsp;/ 18,642</span></div>
+  <div class="a" style="left:17px;top:112px;width:300px;height:3.500px;border-radius:2px;background:#e3e3e3"><div id="rdb" style="height:100%;border-radius:2px;background:#2fbd62"></div></div>
+  <div class="tile" style="left:17px;top:126px"><i id="t1" style="font-style:normal"></i><span>messages read</span></div><div class="tile" style="left:172px;top:126px"><i id="t2" style="font-style:normal"></i><span>catchphrases found</span></div>
+  <div class="tile" style="left:17px;top:172px"><i id="t3" style="font-style:normal"></i><span>months gone back</span></div><div class="tile" style="left:172px;top:172px"><i id="t4" style="font-style:normal"></i><span>emoji counted</span></div></div>
+</div>
+<div class="full" id="info" style="background:#f2f2f6">
+ <div class="a" style="left:40px;top:16px;font-size:15.500px;font-weight:600">00:12</div><div class="a sb" style="left:267px;top:19px"></div>
+ <div class="gl" style="left:14px;top:46px;width:36px;height:36px;border-radius:50%"><svg width="36" height="36"><path d="M20.500 11l-7 7 7 7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="a" style="left:0;right:0;top:54px;text-align:center;font-size:15.500px;font-weight:600">Hannah</div>
+ <div class="gl" style="left:284px;top:46px;width:64px;height:36px;border-radius:18px;font-size:14.500px;font-weight:500;line-height:36px;text-align:center">Edit</div>
+ <div class="grp" style="top:104px;height:46px"><div class="row" style="top:0;color:#111">Contact details<span style="position:absolute;right:14px;color:#aaa">›</span></div></div>
+ <div class="grp" style="top:166px;height:230px"><div class="row g" style="top:0">Share contact</div><div class="ln" style="top:46px"></div><div class="row g" style="top:46px">Add to Favourites</div><div class="ln" style="top:92px"></div><div class="row g" style="top:92px">Add to list</div><div class="ln" style="top:138px"></div><div class="row g" id="exr" style="top:138px">Export chat<div style="position:absolute;left:15px;top:30px;font-size:0"></div></div><div class="ln" style="top:184px"></div><div class="row r" style="top:184px">Clear chat</div></div>
+ <div class="grp" style="top:413px;height:92px"><div class="row r" style="top:0">Block Hannah</div><div class="ln" style="top:46px"></div><div class="row r" style="top:46px">Report Hannah</div></div>
+ <div class="a" id="dim" style="inset:0;background:rgba(0,0,0,.22)"></div>
+ <div class="a" id="share" style="left:0;width:360px;height:380px;border-radius:16px 16px 0 0;background:#f2f2f6">
+  <div class="a" style="left:22px;top:22px;width:28px;height:36px;border:1.500px solid #aaa;border-radius:3px;background:#fff"></div><div class="a" style="left:64px;top:22px;font-size:14.500px;font-weight:600;white-space:nowrap">WhatsApp Chat with Hannah.zip<div style="font-size:11px;font-weight:400;color:#8a8a8e;margin-top:3px">1.7 MB</div></div><div class="a" style="right:16px;top:24px;width:28px;height:28px;border-radius:50%;background:#e2e2e6;font-size:12px;line-height:28px;text-align:center">✕</div>
+  <div class="app" style="left:18px;background:linear-gradient(#35a8ff,#1672e8)"><span>AirDrop</span></div><div class="app" style="left:105px;background:linear-gradient(#5ee66a,#22c13a)"><span>Messages</span></div><div class="app" style="left:192px;background:linear-gradient(#3fb1ff,#1a79f0)"><span>Mail</span></div><div class="app" style="left:279px;background:linear-gradient(#ffd83a 28%,#fff 28%)"><span>Notes</span></div>
+  <div class="grp" style="top:196px;height:92px"><div class="row" style="top:0;color:#111">Copy</div><div class="ln" style="top:46px"></div><div class="row" style="top:46px;color:#111">Save to Files</div></div></div>
+</div>
+<div class="full" id="site" style="background:#fbf8f2">
+ <div class="a" style="left:0;right:0;top:0;height:66px;border-bottom:1px solid #e7e1d6;z-index:5;background:#fbf8f2"><div class="ol" style="left:28px;top:27px;width:35px;height:35px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="a" style="left:73px;top:35px;font-size:17px;font-weight:700;letter-spacing:-.3px">whatolliethinks.com</div></div>
+ <div class="pgs" id="p1">
+  <div class="av" style="left:27px;top:55px;width:48px;height:48px;font-size:19px;line-height:48px;border:2px solid #fbf8f2">D</div><div class="av" style="left:62px;top:55px;width:48px;height:48px;font-size:19px;line-height:48px;background:#b96a7a;border:2px solid #fbf8f2">H</div>
+  <div class="ser a" style="left:27px;top:118px;font-size:40px;line-height:48.500px;letter-spacing:-.6px">Dan &amp; Hannah:<br>2 years,<br>18,642<br>messages</div>
+  <div class="a" style="left:27px;top:334px;width:306px;height:87px;border-radius:13px;border:1px solid #e3ddd0;background:#fff"><div class="ol" style="left:15px;top:23px;width:40px;height:40px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="a" style="left:68px;top:14px;font-size:14.500px;font-weight:700">Ollie</div><div class="a" style="left:68px;top:36px;font-size:12.500px;line-height:18px;color:#8c8377;white-space:nowrap">An AI with no filter who’s seen too<br>many relationships to buy your version.</div></div></div>
+ <div class="pgs" id="p2"><div class="a" style="left:27px;top:124px;font-size:11.500px;color:#777;letter-spacing:.5px">THE FIRST LINE OF THE REPORT</div><div class="a" style="left:27px;top:150px;width:306px;height:1.500px;background:#555"></div>
+  <div class="ser a" style="left:27px;top:170px;font-size:66px;line-height:87px;letter-spacing:-1.500px;font-weight:500">Don’t send<br><mark>it tonight.</mark></div></div>
+ <div class="pgs" id="p3"><div class="a" style="left:27px;top:106px;width:306px;height:1.500px;background:#555"></div>
+  <div class="ser a" style="left:27px;top:120px;font-size:36px;line-height:56px;letter-spacing:-.5px">She’s probably<br>not angry.</div><div class="a" style="left:27px;top:244px;width:306px;height:1px;background:#ddd6c8"></div>
+  <div class="ser a" id="p3b" style="left:27px;top:256px;font-size:36px;line-height:56px;letter-spacing:-.5px">Just tired.</div></div>
+ <div class="pgs" id="p4"><div class="a" style="left:27px;top:134px;width:306px;height:242px;border-radius:14px;background:#e4dccd"></div>
+  <div class="a bb" style="top:163px">you ok?</div><div class="a bb" style="top:233px">did something happen?</div><div class="a bb" style="top:304px">can you call?</div>
+  <div class="a" id="p4t" style="left:27px;top:424px;font-size:23.500px;font-weight:700;line-height:40.500px;letter-spacing:-.5px;white-space:nowrap">That’s where Dan<br><mark>sends three in a row,</mark><br><mark>every time.</mark></div></div>
+ <div class="pgs" id="p5"><div class="a" style="left:27px;top:74px;width:306px;height:1.500px;background:#555"></div>
+  <div class="ser a" style="left:27px;top:90px;font-size:31px;line-height:46.500px;letter-spacing:-.4px">I know you love her.<br>So tonight, put the<br>phone down and sleep.</div>
+  <div class="a" id="sig" style="left:27px;top:256px;font-size:12.500px;font-weight:600;line-height:24px;padding-left:34px"><div class="ol" style="left:0;top:0;width:24px;height:24px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>Ollie</div></div>
+</div>
+<div class="cap" id="hk" style="top:394px"><span>No reply from her.</span><br><span>Before my 4th text,</span><br><span>I had 2 years of our chat</span><br><span>read first.</span></div>
+<div id="tap"></div>
+<style>.bb{right:86px;background:#d9fdd3;border-radius:12px;font-size:21px;font-weight:500;line-height:28px;padding:9px 14px;white-space:nowrap;box-shadow:0 1px 1px rgba(0,0,0,.1)}.bb:after{content:'D';position:absolute;right:-52px;top:2px;width:42px;height:42px;border-radius:50%;background:#2d3a52;color:#fff;font-size:17px;font-weight:600;line-height:42px;text-align:center}</style>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const ez=t=>{t=cl(t,0,1);return t*t*(3-2*t)},fmt=n=>Math.round(n).toLocaleString('en-US');
+document.querySelectorAll('.sb').forEach(e=>e.innerHTML='<svg width="68" height="13" viewBox="0 0 68 13"><rect x="0" y="8" width="3" height="4.500" rx=".8"/><rect x="4.700" y="6" width="3" height="6.500" rx=".8"/><rect x="9.400" y="3.500" width="3" height="9" rx=".8"/><rect x="14.100" y="1" width="3" height="11.500" rx=".8"/><path d="M24.500 5.200a8.200 8.200 0 0 1 11 0M26.600 7.600a5.200 5.200 0 0 1 6.800 0" fill="none" stroke="#111" stroke-width="1.700" stroke-linecap="round"/><circle cx="30" cy="10.400" r="1.500"/><rect x="43.500" y="1.200" width="21.500" height="10.800" rx="3.200" fill="none" stroke="#888" stroke-width="1"/><rect x="45.200" y="2.900" width="13" height="7.400" rx="1.500"/></svg>');
+function tap(x,y){const t=$('tap');t.style.display='block';t.style.left=(x-15)+'px';t.style.top=(y-15)+'px'}
+const SUB=[[298,'starting to read…'],[322,'reading 18,642 messages…'],[340,'counting who texts first…'],[378,'counting catchphrases…'],[408,'going back to the very start…'],[438,'nearly done…']];
+const PG=[[487,'p1'],[557,'p2'],[622,'p3'],[696,'p4'],[788,'p5']];
+window.render=f=>{
+ ['chatS','info','site'].forEach(i=>$(i).style.display='none');$('tap').style.display='none';
+ const face=f<150;document.body.style.background=face?'transparent':'#000';$('hk').style.display=face?'block':'none';if(face)return;
+ if(f<487){$('chatS').style.display='block';
+  const inf=f>=175&&f<293;
+  if(inf){$('info').style.display='block';const sl=f<283?ez((f-174)/8):1-ez((f-283)/10);$('info').style.transform=`translateY(${(1-sl)*640}px)`;
+   $('exr').style.background=f>=234&&f<244?'#e6e6e6':'transparent';if(f>=233&&f<240)tap(120,327);
+   const sh=f<244?0:f<283?ez((f-244)/11):1;$('share').style.top=(640-sh*380)+'px';$('dim').style.opacity=sh}
+  if(f>=162&&f<172)tap(152,64);
+  const rd=f>=298;$('rd').style.display=rd?'block':'none';$('rc').style.display=rd&&f<336?'block':'none';$('msgs').style.display=!rd||f>=452?'block':'none';
+  $('sub').textContent='tap here for contact info';
+  if(rd){$('rd').style.opacity=kf(f,[[298,0],[306,1]]);$('rd').style.transform=`scale(${kf(f,[[298,.94],[306,1]])})`;
+   const n=kf(f,[[304,0],[318,571],[331,3358],[345,5996],[359,8297],[373,10304],[387,12056],[401,13596],[414,14871],[428,16115],[442,17268],[456,18368],[462,18642]]),p=n/18642;
+   $('rdn').textContent=fmt(n);$('rdb').style.width=(p*100)+'%';$('t1').textContent=fmt(18642*Math.min(1,p*1.02+.03*(p>0)));$('t2').textContent=Math.round(27*p);$('t3').textContent=Math.round(24*p);$('t4').textContent=fmt(1310*p);
+   let s='';SUB.forEach(x=>{if(f>=x[0])s=x[1]});$('rds').textContent=s;
+   $('rc').style.top=(330-kf(f,[[322,0],[336,200]]))+'px';
+   $('stk').style.display=f>=333&&f<456?'block':'none';$('stk').style.opacity=kf(f,[[333,0],[339,1],[446,1],[456,0]]);$('stk').style.backgroundPositionX=(f*41%360)+'px, '+(-f*23%360)+'px';
+   $('scan').style.display='block';$('scan').style.top=kf(f,[[304,340],[318,348],[331,472],[345,528],[359,518],[373,470],[387,452],[401,470],[414,509],[428,527],[442,432],[456,356],[470,340],[483,400]])+'px';
+   $('msgs').style.top=(f>=452?46:112)+'px';
+  }else{$('rc').style.display='none';$('stk').style.display='none';$('scan').style.display='none';$('msgs').style.top='112px'}
+  return}
+ $('site').style.display='block';
+ let pos=0;PG.slice(1).forEach(p=>{pos+=ez((f-(p[0]-7))/14)});PG.forEach((p,i)=>{$(p[1]).style.left=(360*(i-pos))+'px'});
+ $('p3b').style.opacity=kf(f,[[643,0],[648,1]]);
+ document.querySelectorAll('.bb').forEach((b,i)=>b.style.opacity=f>=[703,712,724][i]?1:0);$('p4t').style.opacity=kf(f,[[743,0],[750,1]]);
+ $('sig').style.opacity=kf(f,[[806,0],[812,1]]);
+ $('site').style.top=kf(f,[[487,0],[487,0]])+'px';
+};
+</script></body></html>
