@@ -86,6 +86,9 @@ De scripts verwijzen naar /home/claude/namaak/v1, v4 en v5. Zet de mappen daar n
 - Stemvergelijking: wespeaker_en_voxceleb_resnet34_LM.onnx (zelfde repo, releases met de sprekermodellen). spk.py verwacht het in /tmp/spk/.
 - huggingface.co en dl.fbaipublicfiles.com zijn vanuit de werkmap niet bereikbaar; GitHub-releases, PyPI, npm en het Higgsfield-CDN wel. Loopt een installatie vast, gebruik dan de Higgsfield-sandbox (sandbox_exec) voor demucs of whisper.
 - Bestanden van Higgsfield haal je op met de result_url uit jobs_wait.
+- Uitschrijven zonder woordtijden, ook Nederlands en Duits: sherpa-onnx met het model sherpa-onnx-whisper-small (GitHub-release, tag asr-models, 640 MB). Het parakeet-model kent alleen Engels. Bij alleen muziek geeft het "[Music]". (Van agent 2, 22-12.)
+- De Meta-tool ads_library_search geeft geen bereik, geen versies en geen beeld; wel actief of niet, de startdatum en de kop onder de ad. Zoek binnen een pagina op een zin uit de ad om versies te tellen. Bereik meten kan alleen in de Ad Library zelf, met Ivars pc. (Van agent 2, 22-12.)
+- Higgsfield weigert een clip als het startbeeld te veel op het origineel lijkt ("copyright restrictions", er wordt niets afgeschreven). Maak het personage vanaf het begin duidelijk eigen: zelfde soort look en blik, andere kleding, kleuren en gezicht. (Les van "over him", 22-12.)
 
 ## 6. Naar Ivar sturen
 Het eindbestand met een naam waar het pijnpunt of concept in staat, plus de vergelijking naast elkaar. In het bericht: wat gelijk is, wat bewust anders is en waarom, wat het kostte, en wat je niet kon controleren. Vraag bij twijfel om de seconde waar het niet klopt.

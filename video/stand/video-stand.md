@@ -117,3 +117,10 @@ Geen van deze staat in Meta. Voorstel set-indeling (22-12, wacht op Ivar): twee 
 - **Ex**: alleen de zwakste film. **Talking stage**: geen video.
 - **DE en NL**: sinds november geen enkele video; alle recente video's zijn UK.
 - **Positieve twist** (Brandons kantoor-concept "he sent me this and I went straight home"): hebben wij in geen enkele vorm.
+
+
+## Aanvulling run 2 (22-12-2026, 19:15). Het projectdocument claude/video-stand.md is de bron en is volledig bijgewerkt.
+- Live set UK 21-12 SIT VIDEO verhaalfilm 2: 76,49 euro, hook rate 48%, 73 klikken, 27 paginabezoeken, 6 checkouts, Shopify 1 order 23,87 (0,31), Meta 2 aankopen 47,86 (0,63).
+- V3 kort 32,51 euro (0 orders), V2 midden 23,44 (Meta 1), V1 lang 20,54 (Shopify 1, klikratio 4,4%).
+- Vorm en hook van zeven video's van 18-11 uit de bestanden gehaald: effort, situationship en changed zijn 3D-animaties van ruim een minuut; B03, A05, E01 en E04 zijn korte video's met woord-voor-woord ondertitel.
+- Klaar en niet live, van de hoofdchat: Ollie_video4_over-him_v2.mp4 (24,9 s) en Ollie_video5_notes_v1.mp4 (12,0 s).
