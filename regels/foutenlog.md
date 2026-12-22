@@ -80,6 +80,11 @@ Let op (21-12): Ivar heeft het maximum aan testsets geschrapt. De regels bij 12 
 27. Voor de inhoud van de opvolgers koos ik Brandon-bronnen met een ander verhaal (zoals "just friends" of "We'll see") en plakte onze bevinding erin. Brandon heeft zelf een langlopende ad met precies onze invalshoek: NL #1 1201271555561546, "ik dacht dat hij het probleem was", 37 dagen live. Die had de bron moeten zijn.
     - Regel: bij een opvolger zoek ik eerst de concurrent-ad met dezelfde invalshoek als onze winnaar, en pas daarna een look. De bron moet passen bij de bevinding, niet alleen bij het formaat.
 
+## 22-12 (middag, namaken van Brandons video's)
+28. In de namaak van Brandons "haha after 4 hours" nam ik de audio 1-op-1 over en dacht dat het alleen muziek en geluidjes waren. De berichten worden voorgelezen en er werd twee keer "Brandon" gezegd (17,5 s en 24,9 s; de tweede staat niet in beeld). Ivar hoorde het.
+    - Regel: bij elke video die ik namaak schrijf ik eerst de audio uit en zoek ik op "Brandon", vóór ik iets bouw. Voor ik verstuur, schrijf ik de audio van het eindbestand opnieuw uit.
+    - Hersteld: v2 met twee nieuwe stemmen, muziek en geluidjes van het origineel.
+
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
 - Ik twijfel aan mijn eigen eerste idee. De vraag is steeds: "is dit de beste optie, of de makkelijkste?"
