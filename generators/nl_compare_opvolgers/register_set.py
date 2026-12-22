@@ -1,4 +1,4 @@
-# Schrijft de 4 ads van "NL 22-12 compare bestevriend opvolgers (4)" (draft-set 120252963716580354) in het register.
+# Schrijft de 4 ads van "NL 24-12 compare (was NL 22-12) bestevriend opvolgers (4)" (draft-set 120252963716580354) in het register.
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(REPO, 'register'))

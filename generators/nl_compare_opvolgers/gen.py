@@ -79,16 +79,16 @@ CHAT = [
    ('out', 'een AI. je exporteert je hele WhatsApp-chat, hij leest elk bericht, zes jaar, en schrijft een rapport over jullie twee', '22:22'),  # A: "kwam voorbij op TikTok" weg (niet te staven)
    ('in', 'wij zijn geen jullie twee', '22:23'), ('out', 'weet ik', '22:23')],                   # B
   [('shot', '22:23'),                                                                            # A: Brandon-linkpreview -> screenshot; titel = hook winnaar (W)
-   ('q', [F_MIN[0] + ': ', ('hl', F_MIN[1])], '22:25')],                                         # W (citaat), plaats van Brandons zaalvoetbal-citaat; r3 (keurder BELANGRIJK 2): "zo app ik met iedereen" weg, Brandons knie-regel niet terug (verwijst naar zaalvoetbal)
+   ('q', [('hl', F_MIN[0] + ': ' + F_MIN[1])], '22:25')],                                         # W (citaat), plaats van Brandons zaalvoetbal-citaat; r3 (keurder BELANGRIJK 2): "zo app ik met iedereen" weg, Brandons knie-regel niet terug (verwijst naar zaalvoetbal)
   [('in', 'oké ik lees het', '22:26'),                                                           # B
-   ('q', ['Zij vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio.'], '22:44'),  # B
+   ('q', ['Je vertelt hem over elke date. De jongen van Hinge, de collega van sales, de fysio.'], '22:44'),  # B, r5: "Zij" -> "Je" (het rapport spreekt haar aan, net als de winnaarszinnen; keurder r4)
    ('q', [('hl', F_HALF[0] + ': ' + F_HALF[1] + '.')], '22:44'),  # W (eigen bubbel, keurder r1)
    ('in', 'dat is toeval', '22:45')],                                                            # B (bij Brandon van haar; hier van hem)
   [('q', [('hl', F_41[0] + ' ' + F_41[1] + '.')], '22:49'),  # W (eigen bubbel); r4 22-12: de zin "Jullie hebben een vast woord: my person" geschrapt (niet van de winnaar, keurder 21-12)
-   ('q', ['Op 11 november vraagt ze of hij het erg vindt dat ze met iemand anders uitgaat. Hij: “nee joh, veel plezier”.'], '22:58')],  # B letterlijk (r3, keurder BELANGRIJK 2: terug naar Brandons "nee joh, veel plezier")
-  [('q', [('hl', F_HINT[0] + ' ' + F_HINT[1] + '.')], '22:58'),  # W (eigen bubbel)
-   ('in', 'ja', '23:06'), ('out', 'ja wat', '23:06'), ('in', 'gewoon ja', '23:07'), ('out', 'Ruben', '23:07')],  # B
-  [('in', 'film bij mij?', '23:11'),  # r4 22-12: "vrijdag" weg (eerste vrijdag na start is Eerste Kerstdag, foutenlog 28: woord zonder vaste dag)
+   ('q', ['Op 11 november vraag je of hij het erg vindt dat je met iemand anders uitgaat. Hij: “nee joh, veel plezier”.'], '22:58'),  # B, r5: ze -> je  # B letterlijk (r3, keurder BELANGRIJK 2: terug naar Brandons "nee joh, veel plezier")
+   ('q', [('hl', F_HINT[0] + ' ' + F_HINT[1] + '.')], '22:58')],  # W (eigen bubbel); r5: naar kaart 5
+  [('in', 'ja', '23:06'), ('out', 'ja wat', '23:06'), ('in', 'gewoon ja', '23:07'), ('out', 'Ruben', '23:07'),  # B; r5: kaart 6 en 7 samen (6 kaarten, elke kaart vol)
+   ('in', 'film bij mij?', '23:11'),  # r4 22-12: "vrijdag" weg (eerste vrijdag na start is Eerste Kerstdag, foutenlog 28: woord zonder vaste dag)
    ('out', 'is dat een date', '23:11'),                # B
    ('in', 'nee', '23:12'), ('out', 'oké', '23:12')],  # B (slot; "trek wel die groene trui aan" geschrapt: verwijst naar Brandons rapporttitel, keurder r1)
 ]
@@ -147,9 +147,9 @@ def chatcarousel():
             body += f'<div class="h"><span class="bk">‹</span><div class="av">R</div><div><b>Ruben</b><small>online</small></div><div class="ic">📹 📞</div></div>'
             lines += ['[kop] Ruben / online']; top = 190; inner = ''
         else:
-            # r4 22-12: de hele vorige kaart staat erboven (loopt bovenaan uit beeld), zodat geen kaart bovenaan leeg is
-            prevs = CHAT[i - 2]; inner = ''.join(row_html(r, True) for r in prevs); top = 0
-            lines.append(f'[bovenaan, doorlopend van kaart {i - 1}, herhaling die bovenaan uit beeld loopt; laatste bericht: {row_txt(prevs[-1])}]')
+            # r5 22-12: alleen het laatste bericht van de vorige kaart herhaald (r4 herhaalde de hele kaart: storend, keurder r4)
+            prev = CHAT[i - 2][-1]; inner = row_html(prev, True); top = 0
+            lines.append(f'[bovenaan, afgesneden doorlopend van kaart {i - 1}: {row_txt(prev)}]')
         inner += ''.join(row_html(r) for r in rows); lines += [row_txt(r) for r in rows]
         body += f'<div class="c" style="top:{top}px">{inner}</div>'
         if i < n:
