@@ -103,6 +103,10 @@ Let op (21-12): Ivar heeft het maximum aan testsets geschrapt. De regels bij 12 
     - Regel: bij elke video die ik namaak schrijf ik eerst de audio uit en zoek ik op "Brandon", vóór ik iets bouw. Voor ik verstuur, schrijf ik de audio van het eindbestand opnieuw uit.
     - Hersteld: v2 met twee nieuwe stemmen, muziek en geluidjes van het origineel.
 
+36. De nieuwe stemmen in v2 van dezelfde video klonken naar AI. Ik had ze tot 1,6x versneld, in losse stukjes geknipt en samengedrukt. De voordracht was ook te gespeeld: de toonhoogte ging ongeveer 2x zo sterk op en neer als bij Brandon. Ik verstuurde het zonder de klank naast het origineel te meten.
+    - Regel: stemmen neem ik op in lange stukken, meteen in het juiste tempo (Seed Audio 1.5, speech_rate 35-60, stijl "deadpan, flat, throwaway"). Ik rek of versnel ze niet. Vóór verzending vergelijk ik toonhoogte, spreiding en woorden per seconde met het origineel en meet ik de natuurlijkheid (NISQA).
+    - Hersteld: v3 met Landon (verteller) en Brooks (Ollie), geen enkele zin versneld.
+
 ## Werkwijze tegen luiheid
 - Bij elke beslissing: eerst deze log, de documenten en de Perdriau-regels lezen, dan het register en Ads Manager, dan de Ad Library. Pas daarna kiezen.
 - Ik twijfel aan mijn eigen eerste idee. De vraag is steeds: "is dit de beste optie, of de makkelijkste?"
