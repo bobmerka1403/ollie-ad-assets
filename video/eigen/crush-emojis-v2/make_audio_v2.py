@@ -295,8 +295,8 @@ put(fx, pop(700), 8.75, 0.5, pan=-0.2)
 put(fx, pop(820), 8.95, 0.5, pan=0.2)
 # S3 10.0
 screen_whoosh(10.0)
-put(fx, pop(560), 10.2, 0.65, pan=-0.15)
-put(fx, pop(660), 11.0, 0.65, pan=0.15)
+put(fx, pop(560), 10.08, 0.65, pan=-0.15)
+put(fx, pop(660), 10.9, 0.65, pan=0.15)
 # S4 12.0 finalists 1-2-3, rising
 screen_whoosh(12.0)
 put(fx, pop(520), 12.12, 0.65)

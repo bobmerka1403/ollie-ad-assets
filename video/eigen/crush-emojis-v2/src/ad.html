@@ -72,19 +72,19 @@ mark{background:linear-gradient(#ffe45c,#ffe45c) no-repeat 0 62%/var(--w,0%) 78%
  </div>
 </div>
 
-<!-- S3 10.0-12.0 what his texts really mean -->
+<!-- S3 10.0-12.0 green flags / red flags -->
 <div class="scr" id="s3">
  <div class="badge"><i></i><span>What <b>Ollie</b> Thinks</span></div>
- <div class="cap"><div class="pill" id="s3p1">it decoded his texts 👀</div></div>
- <div class="card" id="s3c" style="top:150px">
-  <div class="kick">What his texts really mean</div>
-  <div class="row" id="s3r1" style="background:#fff3c9">
-   <div class="q">🟢 “haha yeah I think so”</div>
-   <div class="n">He didn't panic. He didn't ghost. <b>Low bar, but he cleared it.</b></div>
+ <div class="cap"><div class="pill" id="s3p1">the flags it found 👀</div></div>
+ <div class="card" id="s3c" style="top:132px">
+  <div class="kick">Green flags / red flags</div>
+  <div class="row" id="s3r1" style="background:#e3f8ea">
+   <div class="q" style="font-size:15.4px">🟢 He remembers your mum's name, your order and your dog's name from 2016</div>
+   <div class="n">That's not obsession. That's a man who's been <b>quietly building a life around you.</b></div>
   </div>
-  <div class="row" id="s3r2" style="background:#ffd9e6">
-   <div class="q">🟢 “u up” at 1:47am</div>
-   <div class="n">That wasn't about <b>being unable to sleep.</b></div>
+  <div class="row" id="s3r2" style="background:#ffe1e1">
+   <div class="q" style="font-size:15.4px">🚩 Calls you “literally like a sister”</div>
+   <div class="n">Eleven minutes before texting that sister <b>“you up”.</b></div>
   </div>
  </div>
 </div>
@@ -95,9 +95,9 @@ mark{background:linear-gradient(#ffe45c,#ffe45c) no-repeat 0 62%/var(--w,0%) 78%
  <div class="cap"><div class="pill" id="s4p1">the hints I missed 💀</div></div>
  <div class="card" id="s4c" style="top:128px">
   <div class="kick">What he tried to tell you</div>
-  <div class="row" id="s4r1" style="background:#f3f1ee;display:flex"><span class="num">1</span><div><div class="q" style="font-size:14.6px">“emma's literally like a sister to me”</div><div class="n">Jake, 11 minutes before texting that sister “you up”</div></div></div>
-  <div class="row" id="s4r2" style="background:#f3f1ee;display:flex"><span class="num">2</span><div><div class="q" style="font-size:14.6px">“oh who's ryan”</div><div class="n">Jake, four seconds after hearing the name</div></div></div>
-  <div class="row" id="s4r3" style="background:#f3f1ee;display:flex"><span class="num">3</span><div><div class="q" style="font-size:14.6px">“not that it matters lol just curious”</div><div class="n">Jake, mattering enormously</div></div></div>
+  <div class="row" id="s4r1" style="background:#f3f1ee;display:flex"><span class="num">1</span><div><div class="q" style="font-size:14.6px">“oh who's ryan”</div><div class="n">Jake, four seconds after hearing the name</div></div></div>
+  <div class="row" id="s4r2" style="background:#f3f1ee;display:flex"><span class="num">2</span><div><div class="q" style="font-size:14.6px">“not that it matters lol just curious”</div><div class="n">Jake, mattering enormously</div></div></div>
+  <div class="row" id="s4r3" style="background:#f3f1ee;display:flex"><span class="num">3</span><div><div class="q" style="font-size:14.6px">“u up” at 1:47am</div><div class="n">That wasn't about being unable to sleep</div></div></div>
  </div>
 </div>
 
@@ -178,7 +178,7 @@ window.render=function(f){
  {const p=cl((t-8.0)/.34);const c=$('s2c');c.style.opacity=cl(p*4);c.style.transform=`scale(${1.35-.35*spring(p)}) rotate(${(1-spring(p))*-3}deg)`;
   $('s2m').style.setProperty('--w',(eo((t-8.45)/.3)*100)+'%');pop($('s2k1'),t,8.75,.22);pop($('s2k2'),t,8.95,.22)}
  // S3
- pop($('s3p1'),t,10.0,.22);slideIn($('s3c'),t,10.0,.3);rowIn($('s3r1'),t,10.2);rowIn($('s3r2'),t,11.0);
+ pop($('s3p1'),t,10.0,.22);slideIn($('s3c'),t,10.0,.3);rowIn($('s3r1'),t,10.08);rowIn($('s3r2'),t,10.9);
  // S4
  pop($('s4p1'),t,12.0,.22);slideIn($('s4c'),t,12.0,.26);rowIn($('s4r1'),t,12.12,.2);rowIn($('s4r2'),t,12.5,.2);rowIn($('s4r3'),t,13.0,.2);
  // S5
