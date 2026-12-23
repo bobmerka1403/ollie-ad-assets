@@ -1,5 +1,7 @@
 # Logboek video-agent 2
 
+> Let op: dit is de kopie van 22-12-2026. De nieuwste versie staat in het project (bijgewerkt 23-12-2026, run 2 van video-agent 2).
+
 Bron is het projectdocument claude/agent-video-2-logboek.md; kopie in de repo onder concurrenten/. Nieuwste run bovenaan.
 
 ## Run 1: 22-12-2026, 17:38–18:40 (gepland, cloud, geen pc)

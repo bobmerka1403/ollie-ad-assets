@@ -1,5 +1,7 @@
 # Video's van concurrenten (bijgehouden door video-agent 2)
 
+> Let op: dit is de kopie van 22-12-2026. De nieuwste versie staat in het project (bijgewerkt 23-12-2026, run 2 van video-agent 2).
+
 Stand 22-12-2026, 18:30 (eerste run). Bron is het projectdocument claude/video-concurrenten.md; kopie in de repo onder concurrenten/. Opdracht: claude/agent-video-opdracht.md. Wachtrij: claude/namaak-lijst-brandon-ai-en.md (van agent 1). Statics van concurrenten staan in claude/concurrent-ads-tracker.md en claude/nagemaakt-register.md; dit document gaat alleen over video.
 
 ## 1. Hoe ik meet, en wat vandaag niet kon
