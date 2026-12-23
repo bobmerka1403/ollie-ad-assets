@@ -1,8 +1,8 @@
-# Overzicht nagemaakte video-ads van What Brandon Thinks (stand 23-12-2026)
+# Overzicht nagemaakte video-ads van What Brandon Thinks (stand 23-12-2026, 22 video's)
 
 Voor de video-agents. Dit is de lijst van wat al van Brandon is nagemaakt, hoe sterk elk origineel is, en waar je verder moet zoeken. Gemaakt door de hoofdchat op 23-12 ±13:45.
 
-Ivar 23-12 13:21: deze 21 video's gaan allemaal live ("stuk voor stuk top"). Welke set, welk budget en welke dag beslist Ivar per set; niets gaat live zonder zijn ja. Er staat op dit moment nog niets van deze 21 in Meta.
+Ivar 23-12 13:21: deze 21 video's gaan allemaal live ("stuk voor stuk top"). Welke set, welk budget en welke dag beslist Ivar per set; niets gaat live zonder zijn ja. De hoofdchat heeft geen van deze 21 in Meta gezet; of een agent dat wel heeft gedaan is hier niet nagekeken.
 
 ## 1. Hoe je de sterkte van een origineel leest
 
@@ -14,7 +14,7 @@ Spend en weergaven zijn in de Ad Library niet zichtbaar. Wat wel zichtbaar is:
 
 Alle cijfers hieronder zijn op 23-12 ±13:30 uit de Ad Library gelezen, tenzij anders vermeld.
 
-## 2. De 21 nagemaakte video's
+## 2. De 22 nagemaakte video's
 
 Bestanden: repo ollie-ad-assets, `video/namaak/definitief-2026-12-22/` (alleen de nieuwste versie per video) en per video een bouwmap `video/namaak/vNN-…/`. Vergelijkingen (links Brandon, rechts Ollie) in `video/namaak/uit/`.
 
@@ -41,6 +41,7 @@ Bestanden: repo ollie-ad-assets, `video/namaak/definitief-2026-12-22/` (alleen d
 | 19 | Everyone told me to leave him. I stayed. Ollie read our 6 years of messages | 1118899037721322 | FR | 74 | 19 nov (34) | 107.905 | 312 | 373 | v2 | goed (23-12) |
 | 20 | Everyone says never go back to your ex. I'm going back. Here is why: | 4565808940351805 | EN | 77 | 19 nov (34) | 12.287 | 10.212 | 1.360 | v2 | goed (23-12) |
 | 21 | 9 years of PARANOIA and nobody ever told me about this?! | 1411950410743326 | IT | 81 | 14 nov (39) | 147.466 | 1.013 | 509 | v2 | goed (23-12) |
+| 22 | POV: "we're not together", but we talk every day | 2879630295741220 | IT | 26 | 14 nov (39) | 289.559 | 914 | 352 | v1 | verstuurd 23-12 ±14:10, nog geen oordeel |
 
 "Goed (23-12)" is Ivars algemene oordeel over de hele reeks van 23-12 13:21; de andere zijn per video door hem goedgekeurd.
 
@@ -62,7 +63,8 @@ Dit is een rangschikking van hoe sterk het origineel bij Brandon is. Het zegt no
 5. Video 14: rang 43, 34 dagen, 194.831 EU.
 6. Video 21: rang 81, 39 dagen, 147.466 EU.
 7. Video 19: rang 74, 34 dagen, 107.905 EU.
-8. Video 1: rang 30, pas 10 dagen live en al 100.286 EU plus VK. Snelste groeier, Engels. Eerst het open punt (generaal) oplossen.
+8. Video 22: rang 26, 39 dagen, 289.559 EU. Italiaans origineel, bij ons Engels; nog geen oordeel van Ivar.
+9. Video 1: rang 30, pas 10 dagen live en al 100.286 EU plus VK. Snelste groeier, Engels. Eerst het open punt (generaal) oplossen.
 
 **Daarna (hoge rang in Azië of Brazilië, of kleiner Engels bereik):**
 9. Video 13 (rang 14), 5 (rang 6), 10 (KR-versie rang 9; NL-versie 35.523 EU).
@@ -72,7 +74,7 @@ Dit is een rangschikking van hoe sterk het origineel bij Brandon is. Het zegt no
 
 **Als laatste:** video 7 (rang 126) en 8 (rang 228).
 
-Voor de set-indeling: video 1, 2, 3, 5, 13 en 16 zijn vanuit een man verteld; 4, 10, 11, 12, 14, 15 en 17 tot en met 21 vanuit een vrouw. Van 6, 7, 8 en 9 is dat hier niet vastgelegd: eerst nakijken. Niet mengen in één set (regel 8-12). Video 1 en 2 hebben dezelfde generaal; video 19 en 20 dezelfde vrouw.
+Voor de set-indeling: video 1, 2, 3, 5, 13 en 16 zijn vanuit een man verteld; 4, 10, 11, 12, 14, 15 en 17 tot en met 22 vanuit een vrouw. Van 6, 7, 8 en 9 is dat hier niet vastgelegd: eerst nakijken. Niet mengen in één set (regel 8-12). Video 1 en 2 hebben dezelfde generaal; video 19 en 20 dezelfde vrouw.
 
 ## 4. Wat al bezet is (niet opnieuw oppakken)
 
@@ -86,8 +88,7 @@ Naast de 21 ID's hierboven zijn ook deze versies van dezelfde ads bezet:
 
 ## 5. Wat nog open ligt bij Brandon
 
-**Sterkste kandidaat die we nog niet hebben:**
-- 2879630295741220 (IT, 11 s, "POV niet samen"): rang 26, 39 dagen live, **289.559 bereik EU**. De tweede helft is een gefilmd laptopscherm; Ivar denkt dat het te maken is. Origineel in `video/namaak/ref-volgende/`.
+**Gemaakt op 23-12 (nu video 22):** 2879630295741220, de Italiaanse POV. Ivar 23-12 13:43: in het Engels, en de schermen direct in beeld in plaats van gefilmd.
 
 **On hold:**
 - 1113559384847421 (EN, groepschat, vier meiden achter laptops): rang 55, sinds 28 nov, 34.632 EU en 21.897 VK. Het laptopdeel is echt gefilmd; Ivar laat iemand met een MacBook filmen.

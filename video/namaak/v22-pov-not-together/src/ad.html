@@ -1,0 +1,111 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-family:'Inter','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#111}
+.a{position:absolute}
+.full{position:absolute;left:0;top:0;width:360px;height:640px;overflow:hidden;display:none;transform-origin:0 0}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.bar{position:absolute;left:0;right:0;top:546px;height:94px;background:#f4f4f7;border-top:1px solid #e3e3e6;z-index:40}
+/* captions */
+#pov{position:absolute;left:34px;top:57px;width:292px;height:88px;border-radius:9px;background:#000;color:#fff;font-weight:700;font-size:17.5px;line-height:29px;letter-spacing:-.35px;text-align:center;z-index:90;padding-top:1px}
+#c2{position:absolute;left:0;right:0;text-align:center;color:#fff;font-weight:600;z-index:91;letter-spacing:-.3px;display:none}
+/* site */
+#pg{position:absolute;left:0;top:0;width:360px;padding:0 22px 600px;color:#1d1a17}
+#pg p{font-size:14.5px;line-height:23.5px;margin:0 0 14px;letter-spacing:-.1px}
+#pg h2{font-family:Gara;font-weight:500;font-size:23px;line-height:28px;text-align:center;margin:38px 0 0}
+#pg .orn{height:22px;margin:4px 0 20px;text-align:center;font-size:8px;line-height:22px;color:#1d1a17;letter-spacing:6px}
+#pg .wb{display:inline-block;border-radius:9px;background:#d9fdd3;padding:8px 22px 9px 13px;font-size:14.5px;line-height:21px;margin:0 0 15px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="vb" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur id="vbb" stdDeviation="0 0"/></filter></svg>
+
+<!-- UPLOAD -->
+<div class="full" id="up" style="background:#fbf8f2">
+ <div class="a" id="upt" style="left:18px;top:110px;font-size:16.5px;font-weight:600;letter-spacing:-.2px">Upload your WhatsApp chat</div>
+ <div class="a" style="left:18px;top:150px;width:324px;height:240px;border-radius:14px;background:#fff;border:1px solid #e8e2d6;box-shadow:0 1px 3px rgba(0,0,0,.06);text-align:center"><svg style="margin-top:44px" width="44" height="56" viewBox="0 0 44 56"><path d="M5 3h22l12 12v38H5z" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/><path d="M22 18v18M14 29l8 8 8-8" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="22" y="48" font-size="7" font-weight="700" text-anchor="middle" font-family="Inter">ZIP</text></svg><div style="font-size:14.5px;font-weight:500;margin-top:14px">Click to upload</div><div style="font-size:10.5px;color:#8c8377;margin-top:5px">Or drag and drop</div><div style="font-size:10.5px;color:#6f675c;margin-top:38px">🛡 Your data stays private <u>Learn more</u></div></div>
+ <div class="a" style="left:18px;top:408px;width:324px;height:54px;border-radius:12px;background:#fff;border:1px solid #e8e2d6;font-size:14.5px;font-weight:500;line-height:52px;padding-left:16px">See the tutorial<div style="position:absolute;right:13px;top:10px;width:32px;height:32px;border-radius:50%;background:#2f6fe8;color:#fff;font-size:12px;line-height:32px;text-align:center">▶</div></div>
+ <div class="a" style="left:18px;top:484px;width:324px;height:46px;border-radius:10px;background:#9b9b9b;color:#fff;font-size:13.5px;font-weight:700;line-height:46px;text-align:center">Continue →</div>
+ <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;font-size:13.6px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.5px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><div class="a" style="left:117px;top:83px;width:126px;height:4.5px;border-radius:3px;background:#111"></div></div>
+</div>
+
+<!-- SCAN -->
+<div class="full" id="scanS" style="background:#0b0d14;color:#fff">
+ <div class="a sb w" style="left:274px;top:15px"></div>
+ <div id="sbub"></div>
+ <div class="a" style="left:0;right:0;top:0;height:290px;background:linear-gradient(#0b0d14 85%,rgba(11,13,20,0))"></div>
+ <div class="a" style="left:0;right:0;top:128px;text-align:center;font-size:12px;color:#b9bcc6">Ollie is reading</div>
+ <div class="a" id="scn" style="left:0;right:0;top:150px;text-align:center;font-size:47px;font-weight:800;letter-spacing:-1px;line-height:56px"></div>
+ <div class="a" style="left:0;right:0;top:206px;text-align:center;font-size:11px;color:#b9bcc6">of 38,412 messages</div>
+ <div class="a" style="left:18px;top:236px;width:324px;height:6px;border-radius:3px;background:#2a2d38"><div id="scb" style="height:100%;border-radius:3px;background:linear-gradient(90deg,#fb8a3c,#f0455a)"></div></div>
+ <div class="a" id="sline" style="left:0;right:0;height:1.5px;background:linear-gradient(90deg,rgba(251,138,60,0),#fb8a3c 20%,#f0455a 80%,rgba(240,69,90,0));box-shadow:0 0 14px 4px rgba(244,100,75,.4)"><div class="ol" style="left:160px;top:-20px;width:40px;height:40px;border:2px solid #f6a07a"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+ <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;color:#111;font-size:13.6px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.5px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><div class="a" style="left:117px;top:83px;width:126px;height:4.5px;border-radius:3px;background:#111"></div></div>
+</div>
+
+<!-- REPORT -->
+<div class="full" id="site" style="background:#fbf8f2">
+ <div id="pg">
+  <div style="height:66px"></div>
+  <div style="margin-bottom:10px"><img src="avd.jpg" style="width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:middle;border:2px solid #fbf8f2"><img src="avt.jpg" style="width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:middle;border:2px solid #fbf8f2;margin-left:-10px"></div>
+  <div style="font-family:Gara;font-weight:500;font-size:27px;line-height:33px;letter-spacing:-.2px;text-transform:uppercase">Teo isn’t with Didi. But 60% of him wants to be.</div>
+  <div style="position:relative;height:70px;margin-top:18px;border-radius:13px;border:1px solid #e3ddd0;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.07)"><div class="ol" style="left:14px;top:16px;width:37px;height:37px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="a" style="left:62px;top:11px;font-size:13.5px;font-weight:600">Ollie</div><div class="a" style="left:62px;top:30px;font-size:11.5px;line-height:16px;color:#8c8377;white-space:nowrap">An AI with no filter who’s seen too many<br>relationships to buy your version.</div></div>
+  <div style="font-size:10.5px;color:#6f675c;margin:14px 0 22px">🛡 Your data stays completely private and under your control <u>Learn more</u></div>
+  <p id="p1">Oh. I’m Ollie. I read all 84,312 messages between Didi and Teo, three full years of them, and what the two of you call “a friends thing that slips now and then” smells, from where I’m standing, like a wedding in a football stadium with the derby as the gift list.</p>
+  <p>All of it. The six-minute voice notes recorded on the tram. The New Year’s pact. The message deleted on Valentine’s night. The 611 times one of you wrote “it’s not like we’re putting a label on it”.</p>
+  <p>The verdict is in the title. The reasoning is below. And fair warning: I changed my mind three times while reading. Three. That has never happened to me, and I swear I’ve read chats that would make a notary cry.</p>
+  <h2 id="hc">The cast</h2><div class="orn">— ◆ —</div>
+  <p><b>Didi.</b> You think you are: the free girl, the one who’s “fine on her own”, the queen of not-together who has it all under control. You are, in fact, a customer service desk open 24 hours a day with one single customer, and that customer is called Teo. Your average reply time is 6 minutes. On 3 November he texts you at 23:58 while you’re out at dinner with your grandmother, and you reply:</p>
+  <div class="wb">go on tell me everything, I’m reading</div>
+  <p>Didi. There was a saffron risotto going cold on your plate because Teo had doubts about a girl he’d seen twice. Grandma Lucia is still giving you that look.</p>
+  <p>You know his door code, his usual order at the bar (no olive, breadsticks, and never the crisps because “they taste like cardboard”) and what time he leaves the gym. That is not friend stuff. That is living together without the lease.</p>
+  <p id="pt"><b>Teo.</b> You think you are: the relaxed one, the guy who keeps things simple, the strategist who has it handled. You wrote “we’re fine like this, relax” 611 times in three years. That is not reassurance. That is a prayer. You repeat it so nobody asks you anything.</p>
+  <div class="wb">but we’re good like this come on RELAX :)</div>
+  <p>Nobody writes “relax” in capitals about something relaxed, Teo. Capitals are a smoke alarm, and yours has been going off for three years.</p>
+  <h2 id="ho">The official story</h2><div class="orn">— ◆ —</div>
+  <p><b>How they met (March 2022).</b> Drinks by the canal, at a friend of a friend’s. Didi was planted next to the bar because “it was the only spot where the crowd didn’t land on you”. Teo turns up to order his third spritz. They talk for two hours in the middle of the crush. First message the day after, sent by her. Note who made the first move, we’ll come back to it.</p>
+  <div class="wb" style="width:262px">it’s the girl from the bar by the canal, apparently we’re friends now</div>
+  <p>“Apparently.” From the very first message this girl puts the responsibility on a rumour. Three years later, nothing has changed.</p>
+  <p><b>The running joke: the loser’s spritz.</b> Rule set in 2022: every time one of them gets turned down, the other pays for the drinks. The count is kept with a precision I’d like to see in certain multinationals. Current score: Didi 9, Teo 5.</p>
+ </div>
+ <div class="a" style="left:0;right:0;top:0;height:44px;background:#fbf8f2;z-index:30"></div>
+ <div class="a sb" style="left:274px;top:15px;z-index:31"></div>
+ <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;font-size:13.6px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.5px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><div class="a" style="left:117px;top:83px;width:126px;height:4.5px;border-radius:3px;background:#111"></div></div>
+</div>
+
+<div id="pov">POV: “we’re not together”,<br>but we talk<br>every day 😭</div>
+<div id="c2"></div>
+
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const ez=t=>{t=cl(t,0,1);return t*t*(3-2*t)},fmt=n=>Math.round(n).toLocaleString('en-US');
+const SB=c=>`<svg width="68" height="13" viewBox="0 0 68 13" fill="${c}"><rect x="0" y="8" width="3" height="4.5" rx=".8"/><rect x="4.7" y="6" width="3" height="6.5" rx=".8"/><rect x="9.4" y="3.5" width="3" height="9" rx=".8"/><rect x="14.1" y="1" width="3" height="11.5" rx=".8" opacity=".4"/><path d="M24.5 5.2a8.2 8.2 0 0 1 11 0M26.6 7.6a5.2 5.2 0 0 1 6.8 0" fill="none" stroke="${c}" stroke-width="1.7" stroke-linecap="round"/><circle cx="30" cy="10.4" r="1.5"/><rect x="43.5" y="1.2" width="21.5" height="10.8" rx="3.2" fill="none" stroke="${c}" stroke-opacity=".5" stroke-width="1"/><rect x="45.2" y="2.9" width="17" height="7.4" rx="1.5"/></svg>`;
+document.querySelectorAll('.sb').forEach(e=>e.innerHTML=SB(e.classList.contains('w')?'#fff':'#111'));
+let sb='';{let y=262,r=5;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};for(let i=0;i<70;i++){const o=rnd()<.6,w=70+Math.floor(rnd()*110),h=rnd()<.35?24:36;sb+=`<div class="a" style="${o?'right':'left'}:22px;top:${y}px;width:${w}px;height:${h}px;border-radius:10px;background:${o?'#1f6b3a':'#2a2c36'}"></div>`;y+=h+(rnd()<.3?26:13)}}$('sbub').innerHTML=sb;
+function c2(html,top,fs,lh,sw){const c=$('c2');c.style.display='block';c.style.top=top+'px';c.style.fontSize=fs+'px';c.style.lineHeight=lh+'px';{const r=sw/3.2,a=[];for(let i=0;i<20;i++){const t=i/20*6.2832;a.push((Math.cos(t)*r).toFixed(2)+'px '+(Math.sin(t)*r).toFixed(2)+'px 0 #000')}a.push('0 1px 3px rgba(0,0,0,.55)');c.style.textShadow=a.join(',')}c.innerHTML=html}
+// zoom helper: scale s around (cx,cy), then move that point to (tx,ty)
+function zoom(el,s,cx,cy,tx,ty){el.style.transform=`translate(${tx-cx*s}px,${ty-cy*s}px) scale(${s})`}
+const SEG=f=>{const P=id=>$(id).offsetTop;const K=[[162,0],[212,14],[246,P('p1')-150],[252,P('p1')-146],[272,P('hc')-150],[277,P('hc')-146],[328,P('ho')-124],[334,P('ho')-120]];
+ if(f<=K[0][0])return 0;for(let i=1;i<K.length;i++)if(f<=K[i][0]){const t=(f-K[i-1][0])/(K[i][0]-K[i-1][0]),hold=(i==1||i==3||i==5||i==7);return lerp(K[i-1][1],K[i][1],hold?t:ez(t))}return K[K.length-1][1]};
+const SYs=f=>{let s=0;for(let d=-1;d<=1;d++)s+=SEG(f+d);return s/3};
+window.render=f=>{
+ ['up','scanS','site'].forEach(i=>$(i).style.display='none');$('c2').style.display='none';
+ document.body.style.background=f<69?'transparent':'#000';
+ $('pov').style.display=f<125?'block':'none';
+ if(f<69)return;
+ if(f<125){const u=$('up');u.style.display='block';
+  if(f<103){const t=(f-69)/34;$('upt').style.display='block';document.body.style.background='#fbf8f2';zoom(u,1+.03*t,180,120,180,352-5*t);c2('Upload it<br>TO<br>‘Whatolliethinks.com’',236,19.5,27.5,4.5)}
+  else{const t=(f-103)/22;$('upt').style.display='none';document.body.style.background='#fbf8f2';zoom(u,1.42+.05*t,180,262,180,392-4*t);c2('Upload it<br>TO<br>‘Whatolliethinks.com’',150,23.5,33,5.5)}
+  return}
+ if(f<162){const s=$('scanS');s.style.display='block';const t=(f-125)/37;
+  const n=kf(f,[[125,25650],[135,26393],[144,28660],[156,31003],[161,31420]]);$('scn').textContent=fmt(n);$('scb').style.width=(n/38412*100)+'%';
+  $('sline').style.top=(270+235*ez(t*1.05))+'px';$('sbub').style.transform=`translateY(${-(60*t+520*ez(t))}px)`;$('sbub').style.filter='blur(.6px)';
+  zoom(s,1+.16*ez(t),180,250,180,250-10*t);
+  c2('Wait while your<br>full analysis<br>report is<br>generated',270,20,27.5,4.5);return}
+ const st=$('site');st.style.display='block';const sy=SYs(f),v=Math.abs(SYs(f+.5)-SYs(f-.5));
+ $('pg').style.top=(-sy)+'px';$('vbb').setAttribute('stdDeviation','0 '+(v>3?Math.min(7,v*.22).toFixed(2):0));$('pg').style.filter=v>3?'url(#vb)':'none';
+ c2('<span style="font-size:24px;font-weight:700">REAL MESSAGES</span><br>from your chat',245,22.5,32,5.5);
+};
+</script></body></html>
