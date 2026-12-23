@@ -146,11 +146,14 @@ const ez=t=>{t=cl(t,0,1);return t*t*(3-2*t)},fmt=n=>Math.round(n).toLocaleString
 document.querySelectorAll('.sb').forEach(e=>e.innerHTML='<svg width="68" height="13" viewBox="0 0 68 13"><rect x="0" y="8" width="3" height="4.500" rx=".8"/><rect x="4.700" y="6" width="3" height="6.500" rx=".8"/><rect x="9.400" y="3.500" width="3" height="9" rx=".8"/><rect x="14.100" y="1" width="3" height="11.500" rx=".8"/><path d="M24.500 5.200a8.200 8.200 0 0 1 11 0M26.600 7.600a5.200 5.200 0 0 1 6.800 0" fill="none" stroke="#111" stroke-width="1.700" stroke-linecap="round"/><circle cx="30" cy="10.400" r="1.500"/><rect x="43.500" y="1.200" width="21.500" height="10.800" rx="3.200" fill="none" stroke="#888" stroke-width="1"/><rect x="45.200" y="2.900" width="13" height="7.400" rx="1.500"/></svg>');
 const SUB=[[318,'ollie is reading the chat…'],[345,'checking who texts first…'],[385,'reading the “???”…'],[425,'getting to the last morning…'],[455,'piecing it together…'],[505,'tap here for contact info']];
 const POOL=["morning ☀️", "morning", "???", "ok.", "do what you want", "sorry babe was driving", "good luck today!", "where are you", "at the gym, back at 8", "can we talk?", "not now", "call you later", "miss you", "fine", "you never listen", "sorry", "home in 10", "dinner at mine?", "who’s Sara", "just a friend from work", "ok", "whatever", "goodnight ❤️", "night", "are you ignoring me", "phone was on silent", "sure it was", "I said I’m sorry", "exam at 9, wish me luck", "good luck, you’ve got this", "??", "hello???", "was at the dentist", "you could have told me", "I did, yesterday", "did you eat?", "yes mum 😄", "love you", "you too", "we need to talk about saturday", "can it wait", "no", "pizza tonight?", "if you want", "morning ☀️ sleep ok?", "fine", "running late sorry", "of course you are", "on my way", "don’t bother"];
-(()=>{let r=11;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};let h='',y=0,d=new Date(2016,9,14),n=0;
- while(y<9400){ if(n%7==0){d=new Date(d.getTime()+86400000*(4+Math.floor(rnd()*30)));h+=`<div class="chip" style="top:${y+6}px">${d.getDate()} ${d.toLocaleString('en-GB',{month:'long'})} ${d.getFullYear()}</div>`;y+=40}
+(()=>{let r=11;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};
+ const shift=(el,dy)=>{let h='';el.querySelectorAll(':scope>div').forEach(d=>{const c=d.cloneNode(true);c.style.top=(parseFloat(d.style.top)+dy)+'px';h+=c.outerHTML});return h};
+ let h=shift($('rc'),-96),y=530,d=new Date(2016,9,14),n=1;
+ while(y<5600){ if(n%7==0){d=new Date(d.getTime()+86400000*(4+Math.floor(rnd()*30)));h+=`<div class="chip" style="top:${y+6}px">${d.getDate()} ${d.toLocaleString('en-GB',{month:'long'})} ${d.getFullYear()}</div>`;y+=40}
   const out=rnd()<.42,t=POOL[Math.floor(rnd()*POOL.length)],hh=String(7+Math.floor(rnd()*16)).padStart(2,'0'),mm=String(Math.floor(rnd()*60)).padStart(2,'0');
   h+=`<div class="b ${out?'o':'i'}" style="top:${y}px">${t} <small>${hh}:${mm}${out?' ✓✓':''}</small></div>`;y+=rnd()<.5?41:37;n++}
- $('stki').innerHTML=h;$('stki').style.height=y+'px'})();
+ window.YEND=y-40;h+=shift($('msgs'),window.YEND-96-13);
+ $('stki').innerHTML=h;$('stki').style.height=(y+700)+'px'})();
 window.render=(f,mode)=>{
  const face=f<82||(f>=860&&f<914)||f>=1021;
  document.body.style.background=face?'transparent':'#000';
@@ -183,11 +186,11 @@ window.render=(f,mode)=>{
    $('t1').textContent=Math.round(1046*p);$('t2').textContent=Math.round(23*p);$('t3').textContent=Math.round(312*p);$('t4').textContent=Math.round(61*p);
    $('rd').style.height=kf(f,[[493,212],[500,264]])+'px';
    let s='';SUB.forEach(x=>{if(f>=x[0])s=x[1]});$('sub').textContent=s;$('sub').style.color=f<505?'#1d9a55':'#6b6b6b';
-   const early=f<345;$('rc').style.display=early?'block':'none';$('msgs').style.display=f>=467?'block':'none';$('msgs').style.top=(f>=470?-13:0)+'px';
-   $('rc').style.top=(-kf(f,[[330,0],[345,160]]))+'px';$('rc').style.opacity=kf(f,[[334,1],[341,0]]);$('msgs').style.opacity=kf(f,[[467,0],[473,1]]);
-   const on=f>=336&&f<478;$('stk').style.display=on?'block':'none';
-   if(on){const t=cl((f-338)/(470-338),0,1),e=t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,t2=cl((f-337)/(470-338),0,1),e2=t2<.5?4*t2*t2*t2:1-Math.pow(-2*t2+2,3)/2;
-    const y=8800*e,v=Math.abs(8800*(e-e2));$('stki').style.top=(484-420-y)+'px';$('stk').style.opacity=kf(f,[[336,0],[341,1],[467,1],[473,0]]);$('stk').style.filter=`blur(${Math.min(2.2,v/45).toFixed(2)}px)`}
+   $('rc').style.display='none';$('msgs').style.display=f>=470?'block':'none';$('msgs').style.top=(f>=470?-13:0)+'px';
+   $('rc').style.top=(-kf(f,[[330,0],[345,160]]))+'px';$('msgs').style.opacity=1;
+   const on=f<470;$('stk').style.display=on?'block':'none';$('stk').style.opacity=1;
+   {const E=t=>{t=cl(t,0,1);return t*t*t*(t*(t*6-15)+10)},p=x=>YEND*E((x-328)/(470-328)),y=p(f),v=Math.abs(y-p(f-1));
+    $('stki').style.top=(-y)+'px';$('stk').style.filter=v>6?`blur(${Math.min(1.8,v/40).toFixed(2)}px)`:'none'}
    const sw=f<512;$('scan').style.display=sw?'block':'none';const sy=kf(f,[[318,430],[334,392],[346,392]]) + (f>346? 78*(1-Math.cos((f-346)/26))*kf(f,[[346,0],[372,1],[486,1],[506,.45]]):0);
    $('scan').style.top=sy+'px';$('scan').style.opacity=kf(f,[[504,1],[511,0]]);
    $('glow').style.display=sw&&f>=340?'block':'none';$('glow').style.top=(sy-70)+'px';$('glow').style.opacity=kf(f,[[340,0],[350,1],[500,1],[510,0]]);
