@@ -21,5 +21,5 @@ Van elke nagemaakte video alleen de nieuwste versie. Oudere versies en de vergel
 - Ollie 20 going back v2.mp4 — Brandon rang 85 (EN, 4565808940351805)
 - Ollie 21 paranoia v2.mp4 — Brandon rang 89 (IT, 1411950410743326)
 - Ollie 22 pov not together v1.mp4 — Brandon rang 26 (IT, 2879630295741220)
-- Ollie 23 deleted her number v2.mp4 — Brandon rang 3 (EN, 1173487855216273)
-- Ollie 24 blaming my ex 8 years v1.mp4 — Brandon rang 4 (EN, 978875538285860)
+- Ollie 23 deleted her number v3.mp4 — Brandon rang 3 (EN, 1173487855216273)
+- Ollie 24 blaming my ex 8 years v2.mp4 — Brandon rang 4 (EN, 978875538285860)

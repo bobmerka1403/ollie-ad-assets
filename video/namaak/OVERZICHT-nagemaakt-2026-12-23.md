@@ -42,8 +42,8 @@ Bestanden: repo ollie-ad-assets, `video/namaak/definitief-2026-12-22/` (alleen d
 | 20 | Everyone says never go back to your ex. I'm going back. Here is why: | 4565808940351805 | EN | 77 | 19 nov (34) | 12.287 | 10.212 | 1.360 | v2 | goed (23-12) |
 | 21 | 9 years of PARANOIA and nobody ever told me about this?! | 1411950410743326 | IT | 81 | 14 nov (39) | 147.466 | 1.013 | 509 | v2 | goed (23-12) |
 | 22 | POV: "we're not together", but we talk every day | 2879630295741220 | IT | 26 | 14 nov (39) | 289.559 | 914 | 352 | v1 | verstuurd 23-12 ±14:10, nog geen oordeel |
-| 23 | I deleted her number but then did this! | 1173487855216273 | EN | 3 | 21 nov (32) | niet gemeten | | | v2 | v1: Ivar 14:43 "goed", maar WhatsApp en browser moesten echter; v2 verstuurd ±15:00 |
-| 24 | Blaming my ex for 8 years and... NOW I FIND THIS | 978875538285860 | EN | 4 | 21 nov (32) | niet gemeten | | | v1 | verstuurd 23-12 ±15:35, nog geen oordeel |
+| 23 | I deleted her number but then did this! | 1173487855216273 | EN | 3 | 21 nov (32) | niet gemeten | | | v3 | Ivar 14:43 "goed"; v2 echte iPhone-schermen; v3 (±15:50) bronkeuze met de vijf iconen van onze site en Safari-werkbalk |
+| 24 | Blaming my ex for 8 years and... NOW I FIND THIS | 978875538285860 | EN | 4 | 21 nov (32) | niet gemeten | | | v2 | Ivar 15:28 "goed", maar de quizstappen misten iconen; v2 verstuurd ±15:50 |
 
 "Goed (23-12)" is Ivars algemene oordeel over de hele reeks van 23-12 13:21; de andere zijn per video door hem goedgekeurd.
 
@@ -146,5 +146,6 @@ Volledige regels: `claude/namaak-hoofdchat-2026-12-22.md` en `claude/video-werkw
 - Rapporten krijgen echte ronde profielfoto's, geen letterrondjes. Hoofdpersoon is dezelfde persoon als in de eerste scène.
 - Analyse-animatie (chat wordt gelezen): echte chatballonnen die in één doorlopende beweging heel snel voorbij scrollen en uitkomen op de laatste berichten net boven de typbalk. Geen strepen, geen stop-en-opnieuw, geen sprong aan het eind. Hier mag je van Brandon afwijken.
 - WhatsApp- en browserschermen moeten eruitzien als op een echte iPhone (Ivar 23-12 14:43): notch, echte navigatiebalk, ballonnen met staartje en blauwe vinkjes, gegroepeerde lijsten met pictogrammen, echt toetsenbord. Geen verzonnen tegels of nep-icoontjes. Voorbeeld: video 23 v2 (repo video/namaak/v23-deleted-her-number/src/ad.html). Logo's van andere merken (Apple, Google, Facebook) tekenen we niet na; gebruik in de browser de suggestielijst die Safari tijdens het typen toont.
+- Quizstappen (Ivar 23-12 15:28): de bronkeuze "Where's your chat from?" heeft vijf regels met de iconen van onze eigen site (WhatsApp, iMessage, Instagram, Messenger, Telegram; gradient-vakje plus wit pictogram, overgenomen uit whatolliethinks.com/pages/setup stap 2), de stapteller "2 of 7" / "3 of 7" en onderaan de echte Safari-werkbalk (adresbalk, terug, delen, bladwijzers, tabbladen). Kant-en-klaar in `video/namaak/patch_quiz.py` en in de HTML van video 23 en 24. Brandon toont als vijfde KakaoTalk; onze site heeft Telegram.
 - Ollie heeft geen deellink en geen vraagfunctie; "encrypted" wordt "private"; nooit Trustpilot noemen.
 - Video 11 en 13 hebben nog letterrondjes in het rapport in plaats van profielfoto's; 10, 12 en 14 zijn daarop niet nagekeken. Vanaf video 15 zitten de foto's erin.
