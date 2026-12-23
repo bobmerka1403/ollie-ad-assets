@@ -34,6 +34,7 @@ mark{background:linear-gradient(transparent 12%,#ffe566 12%,#ffe566 92%,transpar
 </style></head><body>
 <!-- chat -->
 <div class="full" id="chatS" style="background:#efe9df">
+ <div id="wall" style="position:absolute;left:0;top:0;width:360px;height:640px;opacity:.1"></div>
  <div id="msgs" class="a" style="left:0;top:0;width:360px;height:640px">
   <div class="b i" style="top:161px">sorry was at the gym <small>20:31</small></div>
   <div class="b o" style="top:202px">do what you want <small>20:32 ✓✓</small></div>
@@ -204,4 +205,6 @@ window.render=(f,mode)=>{
   $('c1').style.display=f>=541&&f<590?'block':'none';$('c2').style.display=f>=680&&f<756?'block':'none';$('c3').style.display=f>=766&&f<860?'block':'none';
  }
 };
+
+{let r=11;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};let w='<svg width="360" height="640" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#8a6f4a" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round">';const S=['M0 6a6 6 0 1 0 12 0a6 6 0 1 0-12 0','M6 0l1.800 4 4.200.500-3 3 .800 4.500L6 10l-3.800 2 .800-4.500-3-3 4.200-.500z','M0 3c2-4 5-4 6 0c1-4 4-4 6 0c0 4-4 7-6 9c-2-2-6-5-6-9','M0 10c3-9 6 4 9-5s5 4 7-3','M1 1h10v8H6l-3 3V9H1z','M0 8l5-8 5 8zM2 8v5h6V8','M2 0v12M0 3l2-3 2 3M8 2a4 4 0 1 0 0 8','M0 2h12M2 2v9h8V2M4 5v4M8 5v4','M6 0v12M0 6h12M2 2l8 8M10 2l-8 8','M0 9a6 6 0 0 1 12 0zM6 3V0'];for(let y=0;y<17;y++)for(let x=0;x<9;x++){const p=S[Math.floor(rnd()*S.length)],rot=Math.round(rnd()*70-35);w+=`<path transform="translate(${x*41+(y%2?20:1)+rnd()*8} ${y*39+4+rnd()*8}) rotate(${rot} 6 6) scale(${1.15+rnd()*.35})" d="${p}"/>`}w+='</g></svg>';document.getElementById('wall').innerHTML=w}
 </script></body></html>
