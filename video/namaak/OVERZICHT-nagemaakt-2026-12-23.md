@@ -1,4 +1,4 @@
-# Overzicht nagemaakte video-ads van What Brandon Thinks (stand 23-12-2026, 22 video's)
+# Overzicht nagemaakte video-ads van What Brandon Thinks (stand 23-12-2026, 23 video's)
 
 Voor de video-agents. Dit is de lijst van wat al van Brandon is nagemaakt, hoe sterk elk origineel is, en waar je verder moet zoeken. Gemaakt door de hoofdchat op 23-12 ±13:45.
 
@@ -14,7 +14,7 @@ Spend en weergaven zijn in de Ad Library niet zichtbaar. Wat wel zichtbaar is:
 
 Alle cijfers hieronder zijn op 23-12 ±13:30 uit de Ad Library gelezen, tenzij anders vermeld.
 
-## 2. De 22 nagemaakte video's
+## 2. De 23 nagemaakte video's
 
 Bestanden: repo ollie-ad-assets, `video/namaak/definitief-2026-12-22/` (alleen de nieuwste versie per video) en per video een bouwmap `video/namaak/vNN-…/`. Vergelijkingen (links Brandon, rechts Ollie) in `video/namaak/uit/`.
 
@@ -42,6 +42,7 @@ Bestanden: repo ollie-ad-assets, `video/namaak/definitief-2026-12-22/` (alleen d
 | 20 | Everyone says never go back to your ex. I'm going back. Here is why: | 4565808940351805 | EN | 77 | 19 nov (34) | 12.287 | 10.212 | 1.360 | v2 | goed (23-12) |
 | 21 | 9 years of PARANOIA and nobody ever told me about this?! | 1411950410743326 | IT | 81 | 14 nov (39) | 147.466 | 1.013 | 509 | v2 | goed (23-12) |
 | 22 | POV: "we're not together", but we talk every day | 2879630295741220 | IT | 26 | 14 nov (39) | 289.559 | 914 | 352 | v1 | verstuurd 23-12 ±14:10, nog geen oordeel |
+| 23 | I deleted her number but then did this! | 1173487855216273 | EN | 3 | 21 nov (32) | niet gemeten | | | v1 | verstuurd 23-12 ±14:40, nog geen oordeel |
 
 "Goed (23-12)" is Ivars algemene oordeel over de hele reeks van 23-12 13:21; de andere zijn per video door hem goedgekeurd.
 
@@ -64,6 +65,7 @@ Dit is een rangschikking van hoe sterk het origineel bij Brandon is. Het zegt no
 6. Video 21: rang 81, 39 dagen, 147.466 EU.
 7. Video 19: rang 74, 34 dagen, 107.905 EU.
 8. Video 22: rang 26, 39 dagen, 289.559 EU. Italiaans origineel, bij ons Engels; nog geen oordeel van Ivar.
+9. Video 23: rang 3 wereldwijd, Engels origineel, 32 dagen live; bereik per regio nog niet gemeten, dus plek in deze lijst is voorlopig.
 9. Video 1: rang 30, pas 10 dagen live en al 100.286 EU plus VK. Snelste groeier, Engels. Eerst het open punt (generaal) oplossen.
 
 **Daarna (hoge rang in Azië of Brazilië, of kleiner Engels bereik):**
@@ -74,11 +76,11 @@ Dit is een rangschikking van hoe sterk het origineel bij Brandon is. Het zegt no
 
 **Als laatste:** video 7 (rang 126) en 8 (rang 228).
 
-Voor de set-indeling: video 1, 2, 3, 5, 13 en 16 zijn vanuit een man verteld; 4, 10, 11, 12, 14, 15 en 17 tot en met 22 vanuit een vrouw. Van 6, 7, 8 en 9 is dat hier niet vastgelegd: eerst nakijken. Niet mengen in één set (regel 8-12). Video 1 en 2 hebben dezelfde generaal; video 19 en 20 dezelfde vrouw.
+Voor de set-indeling: video 1, 2, 3, 5, 13, 16 en 23 zijn vanuit een man verteld; 4, 10, 11, 12, 14, 15 en 17 tot en met 22 vanuit een vrouw. Van 6, 7, 8 en 9 is dat hier niet vastgelegd: eerst nakijken. Niet mengen in één set (regel 8-12). Video 1 en 2 hebben dezelfde generaal; video 19 en 20 dezelfde vrouw.
 
 ## 4. Wat al bezet is (niet opnieuw oppakken)
 
-Naast de 22 ID's hierboven zijn ook deze versies van dezelfde ads bezet:
+Naast de 23 ID's hierboven zijn ook deze versies van dezelfde ads bezet:
 - Video 9: Spaanse versie 1184183731115375 en Chinese versie 1700807671635149.
 - Video 10: Chinese versie 2155755778385971.
 - Video 11: de Hebreeuwse en de Nederlandse versie (rang 66 en 74 op 22-12). De Nederlandse (27 s) is bruikbaar als we video 11 voor NL maken.
@@ -100,7 +102,7 @@ Sinds 23-12 13:43 mag een gefilmd scherm vervangen worden door het scherm direct
 | Rang | Library-ID | Taal, lengte | Live sinds | Wat het is |
 |---|---|---|---|---|
 | 1 | 1959567045204513 | EN, 59 s | 5 dec | "this is going to ruin SOOO many friendships": creator, gefilmde tablet met statistiekkaarten |
-| 3 | 1173487855216273 | EN, 41 s | 21 nov | "I deleted her number but then did this!": man, gefilmde telefoon, tekstkaartjes |
+| 3 | 1173487855216273 | EN, 41 s | 21 nov | GEMAAKT als video 23 (23-12) |
 | 4 | 978875538285860 | EN, 28 s | 21 nov | "Blaming my ex for 8 years and… NOW I FIND THIS": vrouw, gefilmde telefoon; zelfde verhaal als video 11 |
 | 7 | 1447080813614772 | EN, 19 s | 15 nov | "watch me breakup with my bf of 10 years": geen gezicht, gefilmde tablet (chat, export, rapport) |
 | 10 | 1506098604697928 | EN, 25 s | 21 nov | "Panicking because my guy best friend figured out I have a huge crush on him": creator, gefilmde telefoon |
