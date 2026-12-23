@@ -112,7 +112,7 @@ mark{background:linear-gradient(transparent 10%,#ffe566 10%,#ffe566 94%,transpar
  <div class="a" id="scn" style="left:0;right:0;top:150px;text-align:center;font-size:47px;font-weight:800;letter-spacing:-1px;line-height:56px"></div>
  <div class="a" style="left:0;right:0;top:206px;text-align:center;font-size:11px;color:#b9bcc6">of 9,214 messages</div>
  <div class="a" style="left:18px;top:236px;width:324px;height:6px;border-radius:3px;background:#2a2d38"><div id="scb" style="height:100%;border-radius:3px;background:linear-gradient(90deg,#fb8a3c,#f0455a)"></div></div>
- <div class="a" id="sline" style="left:0;right:0;height:1.500px;background:#4f86f7;box-shadow:0 0 14px 4px rgba(79,134,247,.45)"><div class="ol" style="left:160px;top:-20px;width:40px;height:40px;border:2px solid #9db9ff"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+ <div class="a" id="sline" style="left:0;right:0;height:1.500px;background:linear-gradient(90deg,rgba(251,138,60,0),#fb8a3c 20%,#f0455a 80%,rgba(240,69,90,0));box-shadow:0 0 14px 4px rgba(244,100,75,.4)"><div class="ol" style="left:160px;top:-20px;width:40px;height:40px;border:2px solid #f6a07a"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
  <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;color:#111;font-size:13.600px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.500px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><div class="a" style="left:117px;top:83px;width:126px;height:4.500px;border-radius:3px;background:#111"></div></div>
 </div>
 <!-- REPORT -->
@@ -159,7 +159,7 @@ document.querySelectorAll('.sb').forEach(e=>e.innerHTML=SB(e.classList.contains(
 let h='';const k=(x,y,w,t,id,c)=>{h+=`<div class="k ${c||''}" data-k="${id||''}" style="left:${x}px;top:${y}px;width:${w}px">${t}</div>`};
 [...'qwertyuiop'].forEach((c,i)=>k(4+i*35.5,37,31,c,c));[...'asdfghjkl'].forEach((c,i)=>k(22+i*35.5,87,31,c,c));k(4,137,42,'⇧','','g');[...'zxcvbnm'].forEach((c,i)=>k(58+i*35.5,137,31,c,c));k(314,137,42,'⌫','','g');k(4,187,84,'123','','g');k(94,187,167,'<span style="font-size:15px;font-weight:400">space</span>',' ');k(267,187,89,'return','','g');
 $('kb').innerHTML='<div id="sug"></div>'+h;
-let sb='';for(let i=0;i<14;i++){const o=i%3!=0,w=60+(i*37%90);sb+=`<div class="a" style="${o?'right':'left'}:22px;top:${260+i*56}px;width:${w+60}px;height:${i%4==1?28:44}px;border-radius:9px;background:${o?'#1f6b3a':'#2a2c36'}"></div>`}$('sbub').innerHTML=sb;
+let sb='';{let y=262,r=5;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};for(let i=0;i<34;i++){const o=rnd()<.6,w=70+Math.floor(rnd()*110),h=rnd()<.35?24:36;sb+=`<div class="a" style="${o?'right':'left'}:22px;top:${y}px;width:${w}px;height:${h}px;border-radius:10px;background:${o?'#1f6b3a':'#2a2c36'}"></div>`;y+=h+(rnd()<.3?26:13)}}$('sbub').innerHTML=sb;
 const T='so what are we exactly',N=T.length;
 const typed=f=>T.slice(0,Math.round(kf(f,[[328,0],[345,8],[360,16],[376,N],[398,N],[437,0]])));
 const sendI='<svg width="38" height="38"><path d="M27 11L11 18l6 2.500 2.500 6z M17 20.500l10-9.500" fill="#fff" stroke="#fff" stroke-width="1.500" stroke-linejoin="round"/></svg>',micI='<svg width="38" height="38"><rect x="15.500" y="9" width="7" height="12" rx="3.500" fill="#fff"/><path d="M12.500 18a6.500 6.500 0 0 0 13 0M19 24.500v3.500" fill="none" stroke="#fff" stroke-width="1.700" stroke-linecap="round"/></svg>';
@@ -198,7 +198,7 @@ window.render=f=>{
   cap(f<552?'Back to the site':f<560?'Import':f<589?'Choose the file':'Imported',468);
   if(f<552)cap('Back to the site',468);
   return}
- if(f<630){ $('scanS').style.display='block';const n=kf(f,[[608,0],[609,3],[615,611],[622,4722],[628,8386],[630,9214]]);$('scn').textContent=fmt(n);$('scb').style.width=(n/9214*100)+'%';$('sline').style.top=kf(f,[[608,262],[615,330],[622,160],[628,110]])+'px';$('sbub').style.transform=`translateY(${-(f-608)*38}px)`;return}
+ if(f<630){ $('scanS').style.display='block';const n=kf(f,[[608,0],[609,3],[615,611],[622,4722],[628,8386],[630,9214]]);$('scn').textContent=fmt(n);$('scb').style.width=(n/9214*100)+'%';{const E=t=>{t=cl(t,0,1);return t*t*(3-2*t)},t=(f-608)/22;$('sline').style.top=(258+60*E((f-608)/7)-208*E((f-615)/13))+'px';$('sbub').style.transform=`translateY(${-(40*t+470*E(t))}px)`;$('sbub').style.filter='blur(.6px)'}return}
  $('site').style.display='block';
  const P=$('pg'),top=id=>$(id).offsetTop;
  const S=[0,top('h1')-101,top('d1')-117,top('h3')-168,top('h4')-144,top('bet')-100];

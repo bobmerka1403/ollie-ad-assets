@@ -51,8 +51,9 @@ mark{background:linear-gradient(transparent 14%,#ffe566 14%,#ffe566 96%,transpar
   <div class="m" style="margin-top:8px"><div class="b">just got through the barriers <small>21:14</small></div></div>
   <div class="chipw"><span class="chip">Sun 10 Nov 2024</span></div>
  </div>
- <div class="a" id="stk" style="left:0;right:0;top:330px;height:250px;display:none;filter:blur(3px);background:repeating-linear-gradient(90deg,rgba(255,255,255,.75) 0 5px,transparent 5px 13px,rgba(255,255,255,.5) 13px 16px,transparent 16px 180px),repeating-linear-gradient(90deg,transparent 0 210px,rgba(160,235,150,.9) 210px 216px,transparent 216px 224px,rgba(160,235,150,.8) 224px 232px,transparent 232px 360px)"></div>
- <div class="a" id="scan" style="left:8px;width:316px;height:2px;background:#2fbd62;box-shadow:0 0 8px 2px rgba(47,189,98,.35);display:none"><div class="ol" style="left:300px;top:-15px;width:31px;height:31px;border:2px solid #2fbd62"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+ <div class="a" id="stk" style="left:0;right:0;top:92px;height:488px;overflow:hidden;display:none"><div id="stki" style="position:absolute;left:0;top:0;width:360px;padding-top:238px"></div></div>
+ <div class="a" id="glow" style="left:0;right:0;height:70px;display:none;background:linear-gradient(rgba(47,189,98,0),rgba(47,189,98,.16))"></div>
+ <div class="a" id="scan" style="left:8px;width:316px;height:2px;border-radius:1px;background:linear-gradient(90deg,rgba(47,189,98,0),#2fbd62 12%,#2fbd62);box-shadow:0 0 10px 2px rgba(47,189,98,.3);display:none"><div class="ol" style="left:300px;top:-15px;width:31px;height:31px;border:2px solid #2fbd62"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
  <div class="a" style="left:0;right:0;top:0;height:92px;background:linear-gradient(#efe9df 82%,rgba(239,233,223,0))"></div>
  <div class="a" style="left:40px;top:16px;font-size:15.500px;font-weight:600">00:12</div><div class="a sb" style="left:267px;top:19px"></div>
  <div class="gl" style="left:12px;top:46px;width:36px;height:36px;border-radius:50%"><svg width="36" height="36"><path d="M20.500 11l-7 7 7 7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -113,6 +114,12 @@ document.querySelectorAll('.sb').forEach(e=>e.innerHTML='<svg width="68" height=
 function tap(x,y){const t=$('tap');t.style.display='block';t.style.left=(x-15)+'px';t.style.top=(y-15)+'px'}
 const SUB=[[298,'starting to read…'],[322,'reading 18,642 messages…'],[340,'counting who texts first…'],[378,'counting catchphrases…'],[408,'going back to the very start…'],[438,'nearly done…']];
 const PG=[[487,'p1'],[557,'p2'],[622,'p3'],[696,'p4'],[788,'p5']];
+const POOL=["morning!", "made it home?", "yes, just in", "that film was so good", "told you 😄", "lunch tomorrow?", "can’t, meeting till 2", "dinner then", "deal", "you’re funny", "I know", "what are you up to", "nothing much, you?", "thinking about saturday", "me too", "call you after work", "ok 😊", "running late, sorry!", "no rush", "here", "coming down", "sleep well", "you too x", "how was the interview", "went ok I think", "knew it would", "busy week", "same here", "coffee sunday?", "maybe, I’ll let you know", "sure", "did you get my message?", "sorry, just saw it", "no worries", "long day", "want to talk about it?", "not really", "ok", "are we still on for friday?", "let me check", "?", "sorry, bit tired today", "rest up", "thanks", "miss you", "haha", "you ok?", "yeah fine"];
+(()=>{let r=23;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};let h=$('rc').innerHTML,d=new Date(2024,10,10);
+ for(let n=1;n<120;n++){ if(n%7==0){d=new Date(d.getTime()+86400000*(3+Math.floor(rnd()*14)));h+=`<div class="chipw"><span class="chip">${d.toLocaleString('en-GB',{weekday:'short'})} ${d.getDate()} ${d.toLocaleString('en-GB',{month:'short'})}${d.getFullYear()<2026?' '+d.getFullYear():''}</span></div>`}
+  const out=rnd()<.5,t=POOL[Math.floor(rnd()*POOL.length)],hh=String(8+Math.floor(rnd()*15)).padStart(2,'0'),mm=String(Math.floor(rnd()*60)).padStart(2,'0');
+  h+=`<div class="m${out?' o':''}" style="margin-top:${rnd()<.5?8:6}px"><div class="b">${t} <small>${hh}:${mm}${out?' ✓✓':''}</small></div></div>`}
+ h+='<div id="stke" style="clear:both;height:1px"></div><div>'+$('msgs').innerHTML+'</div><div style="height:700px;clear:both"></div>';$('stki').innerHTML=h})();
 window.render=f=>{
  ['chatS','info','site'].forEach(i=>$(i).style.display='none');$('tap').style.display='none';
  const face=f<150;document.body.style.background=face?'transparent':'#000';$('hk').style.display=face?'block':'none';if(face)return;
@@ -122,17 +129,20 @@ window.render=f=>{
    $('exr').style.background=f>=234&&f<244?'#e6e6e6':'transparent';if(f>=233&&f<240)tap(120,327);
    const sh=f<244?0:f<283?ez((f-244)/11):1;$('share').style.top=(640-sh*380)+'px';$('dim').style.opacity=sh}
   if(f>=162&&f<172)tap(152,64);
-  const rd=f>=298;$('rd').style.display=rd?'block':'none';$('rc').style.display=rd&&f<336?'block':'none';$('msgs').style.display=!rd||f>=452?'block':'none';
+  const rd=f>=298;$('rd').style.display=rd?'block':'none';$('rc').style.display='none';$('msgs').style.display=!rd||f>=456?'block':'none';
   $('sub').textContent='tap here for contact info';
   if(rd){$('rd').style.opacity=kf(f,[[298,0],[306,1]]);$('rd').style.transform=`scale(${kf(f,[[298,.94],[306,1]])})`;
    const n=kf(f,[[304,0],[318,571],[331,3358],[345,5996],[359,8297],[373,10304],[387,12056],[401,13596],[414,14871],[428,16115],[442,17268],[456,18368],[462,18642]]),p=n/18642;
    $('rdn').textContent=fmt(n);$('rdb').style.width=(p*100)+'%';$('t1').textContent=fmt(18642*Math.min(1,p*1.02+.03*(p>0)));$('t2').textContent=Math.round(27*p);$('t3').textContent=Math.round(24*p);$('t4').textContent=fmt(1310*p);
    let s='';SUB.forEach(x=>{if(f>=x[0])s=x[1]});$('rds').textContent=s;
-   $('rc').style.top=(330-kf(f,[[322,0],[336,200]]))+'px';
-   $('stk').style.display=f>=333&&f<456?'block':'none';$('stk').style.opacity=kf(f,[[333,0],[339,1],[446,1],[456,0]]);$('stk').style.backgroundPositionX=(f*41%360)+'px, '+(-f*23%360)+'px';
-   $('scan').style.display='block';$('scan').style.top=kf(f,[[304,340],[318,348],[331,472],[345,528],[359,518],[373,470],[387,452],[401,470],[414,509],[428,527],[442,432],[456,356],[470,340],[483,400]])+'px';
-   $('msgs').style.top=(f>=452?46:112)+'px';
-  }else{$('rc').style.display='none';$('stk').style.display='none';$('scan').style.display='none';$('msgs').style.top='112px'}
+   const on=f<456;$('stk').style.display=on?'block':'none';
+   {const E=t=>{t=cl(t,0,1);return t*t*t*(t*(t*6-15)+10)},YE=$('stke').offsetTop+1+46-92,p=x=>YE*E((x-318)/(456-318)),yy=p(f),v=Math.abs(yy-p(f-1));
+    $('stki').style.top=(-yy)+'px';$('stk').style.filter=v>6?`blur(${Math.min(1.8,v/40).toFixed(2)}px)`:'none'}
+   const A=kf(f,[[304,0],[332,1],[452,1],[482,.35]]),sy=340+A*(105+85*Math.sin((f-332)/24));
+   $('scan').style.display='block';$('scan').style.top=sy+'px';
+   $('glow').style.display=f>=310?'block':'none';$('glow').style.top=(sy-70)+'px';$('glow').style.opacity=kf(f,[[310,0],[325,1],[470,1],[485,.4]]);
+   $('msgs').style.top=(f>=456?46:112)+'px';
+  }else{$('rc').style.display='none';$('stk').style.display='none';$('glow').style.display='none';$('scan').style.display='none';$('msgs').style.top='112px'}
   return}
  $('site').style.display='block';
  let pos=0;PG.slice(1).forEach(p=>{pos+=ez((f-(p[0]-7))/14)});PG.forEach((p,i)=>{$(p[1]).style.left=(360*(i-pos))+'px'});
