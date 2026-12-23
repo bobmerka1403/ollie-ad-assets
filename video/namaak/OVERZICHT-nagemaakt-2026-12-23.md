@@ -2,7 +2,7 @@
 
 Voor de video-agents. Dit is de lijst van wat al van Brandon is nagemaakt, hoe sterk elk origineel is, en waar je verder moet zoeken. Gemaakt door de hoofdchat op 23-12 ±13:45.
 
-Ivar 23-12 13:21: deze 21 video's gaan allemaal live ("stuk voor stuk top"). Welke set, welk budget en welke dag beslist Ivar per set; niets gaat live zonder zijn ja. De hoofdchat heeft geen van deze 21 in Meta gezet; of een agent dat wel heeft gedaan is hier niet nagekeken.
+Ivar 23-12 13:21: video 1 tot en met 21 gaan allemaal live ("stuk voor stuk top"). Welke set, welk budget en welke dag beslist Ivar per set; niets gaat live zonder zijn ja. De hoofdchat heeft geen van deze video's in Meta gezet; of een agent dat wel heeft gedaan is hier niet nagekeken.
 
 ## 1. Hoe je de sterkte van een origineel leest
 
@@ -67,10 +67,10 @@ Dit is een rangschikking van hoe sterk het origineel bij Brandon is. Het zegt no
 9. Video 1: rang 30, pas 10 dagen live en al 100.286 EU plus VK. Snelste groeier, Engels. Eerst het open punt (generaal) oplossen.
 
 **Daarna (hoge rang in Azië of Brazilië, of kleiner Engels bereik):**
-9. Video 13 (rang 14), 5 (rang 6), 10 (KR-versie rang 9; NL-versie 35.523 EU).
-10. Video 9 (rang 34, 309.536 BR) en 18 (rang 73, 143.535 BR).
-11. Video 4 (47.530 EU plus VK in 10 dagen), 6 (41.287), 20 (22.499, Engels origineel).
-12. Video 15, 16, 17 (rang 52 tot 69, Azië).
+10. Video 13 (rang 14), 5 (rang 6), 10 (KR-versie rang 9; NL-versie 35.523 EU).
+11. Video 9 (rang 34, 309.536 BR) en 18 (rang 73, 143.535 BR).
+12. Video 4 (47.530 EU plus VK in 10 dagen), 6 (41.287), 20 (22.499, Engels origineel).
+13. Video 15, 16, 17 (rang 52 tot 69, Azië).
 
 **Als laatste:** video 7 (rang 126) en 8 (rang 228).
 
@@ -78,7 +78,7 @@ Voor de set-indeling: video 1, 2, 3, 5, 13 en 16 zijn vanuit een man verteld; 4,
 
 ## 4. Wat al bezet is (niet opnieuw oppakken)
 
-Naast de 21 ID's hierboven zijn ook deze versies van dezelfde ads bezet:
+Naast de 22 ID's hierboven zijn ook deze versies van dezelfde ads bezet:
 - Video 9: Spaanse versie 1184183731115375 en Chinese versie 1700807671635149.
 - Video 10: Chinese versie 2155755778385971.
 - Video 11: de Hebreeuwse en de Nederlandse versie (rang 66 en 74 op 22-12). De Nederlandse (27 s) is bruikbaar als we video 11 voor NL maken.
