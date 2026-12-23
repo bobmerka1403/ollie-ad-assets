@@ -93,16 +93,33 @@ Naast de 22 ID's hierboven zijn ook deze versies van dezelfde ads bezet:
 **On hold:**
 - 1113559384847421 (EN, groepschat, vier meiden achter laptops): rang 55, sinds 28 nov, 34.632 EU en 21.897 VK. Het laptopdeel is echt gefilmd; Ivar laat iemand met een MacBook filmen.
 
-**Schermvideo's zonder persoon, nog niet gedaan (rang van 22-12, bereik niet gemeten):**
-- 1171583805334156 (KR, 93%-kaart, rang 12), 4681806768757558 (JP, chatlijst, rang 15), 1668366141439950 (rang 17), 1108854485248040 (IT, chat, rang 22).
-- Engels: 1418831156698570 (rang 215, 2.353 EU plus VK), 1711999090279259 (rang 252), 1129902913137667 (regen op voorruit, rang 253).
+**Top 35 opnieuw doorgelopen op 23-12 ±14:00 (rang van dat moment; bereik niet gemeten). Aan Ivar gestuurd om zelf te beoordelen:**
+
+Sinds 23-12 13:43 mag een gefilmd scherm vervangen worden door het scherm direct in beeld (zo is video 22 gemaakt). Daardoor zijn de creator-ads met een gefilmde telefoon of tablet niet meer bij voorbaat afgevallen; Ivar beslist per video.
+
+| Rang | Library-ID | Taal, lengte | Live sinds | Wat het is |
+|---|---|---|---|---|
+| 1 | 1959567045204513 | EN, 59 s | 5 dec | "this is going to ruin SOOO many friendships": creator, gefilmde tablet met statistiekkaarten |
+| 3 | 1173487855216273 | EN, 41 s | 21 nov | "I deleted her number but then did this!": man, gefilmde telefoon, tekstkaartjes |
+| 4 | 978875538285860 | EN, 28 s | 21 nov | "Blaming my ex for 8 years and… NOW I FIND THIS": vrouw, gefilmde telefoon; zelfde verhaal als video 11 |
+| 7 | 1447080813614772 | EN, 19 s | 15 nov | "watch me breakup with my bf of 10 years": geen gezicht, gefilmde tablet (chat, export, rapport) |
+| 10 | 1506098604697928 | EN, 25 s | 21 nov | "Panicking because my guy best friend figured out I have a huge crush on him": creator, gefilmde telefoon |
+| 12 | 1171583805334156 | KR, 12 s | 14 nov | 93%-kaart, alleen scherm |
+| 15 | 4681806768757558 | JP, 11 s | 14 nov | chatlijst, alleen scherm |
+| 17 | 1668366141439950 | KR, 13 s | 3 dec | Threads-post, alleen scherm |
+| 18 | 1455309496032063 | EN, 49 s | 21 nov | "trying to save our marriage and turns out I am the bad guy": gefilmde telefoon, ondertiteld |
+| 20 | 2259970424569546 | EN, 41 s | 14 nov | "POV: he ghosts you so you do THIS": creator, gefilmde laptop |
+| 22 | 1108854485248040 | IT, 41 s | 14 nov | "gezien sinds 3 dagen, ik liet Brandon 2 jaar chat lezen": volledig op het scherm (chat, export, leeskaart, rapport) |
+| 25 | 2696257490890872 | EN, 21 s | 21 nov | "How to break no contact": creator, gefilmde tablet |
+| 27 | 2097413320993060 | EN, 29 s | 21 nov | "This is going to RUINN soo many relationships!": creator, gefilmde telefoon en laptop |
+| 30 | 1292638986380993 | EN, 17 s | 15 nov | "Situationship dropped a new banger": creator, gefilmde telefoon |
+
+Niet gestuurd uit de top 35: rang 2 (EN creator-versie van video 11), 8 (EN, pratende creator met laptop), 16 (gefilmde tablet zonder hook), 19 (PT-versie van video 1), 21 (PT, dashboard en gefilmde laptop), 24 (EN "9 years of OVERTHINKING", zelfde ad als video 21), 26, 31 en 33 (Spaans, creator), 29 (KR klaslokaal), 34 (KR-versie van video 10), 35 (FR groepschat op regenrit, opzet van video 3). Originelen: werkmap /home/claude/namaak/top2312 en bij Ivar in "Brandon top nog niet gemaakt 2026-12-23".
 
 **AI-scène plus scherm, nog niet gedaan (cijfers van 21-12):**
-- 949511468096080 (IT, meisje op bed, 67.455 EU), 2205701977039584 (HE, "bedroom cam"), 2229714067895275 (KR, klaslokaal), 29424047250541157 (DE, klaslokaal, 76.702 EU; heeft een gefilmde schermopname).
+- 949511468096080 (IT, meisje op bed, 67.455 EU), 2205701977039584 (HE, "bedroom cam"), 2229714067895275 (KR, klaslokaal, rang 29), 29424047250541157 (DE, klaslokaal, 76.702 EU; heeft een gefilmde schermopname).
 
-**Niet geschikt (iemand filmt een telefoon, tablet of laptop met de hand), rangen van 22-12:** 1, 2, 3, 4, 7, 8, 10, 16, 18, 20, 21, 24, 25, 26, 27, 30, 31, 33, 43, 44, 46, 47, 49, 50, 51, 55, 58, 59, 61, 64, 68, 69, 73, 83, 91, 93, 95. Ivar 22-12 19:42: die komen er nooit precies hetzelfde uit.
-
-Rang 97 en lager is op 22-12 alleen op startbeeld bekeken, niet per video. Daar kan nog bruikbaar materiaal zitten.
+Rang 36 tot 96 is op 22-12 per video bekeken met de oude regel (gefilmd scherm valt af); dat moet opnieuw met de nieuwe regel. Rang 97 en lager is op 22-12 alleen op startbeeld bekeken, niet per video. Daar kan nog bruikbaar materiaal zitten.
 
 ## 6. Verder zoeken: werkwijze
 
