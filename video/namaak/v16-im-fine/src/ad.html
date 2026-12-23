@@ -53,8 +53,9 @@ mark{background:linear-gradient(transparent 14%,#ffe566 14%,#ffe566 96%,transpar
   <div class="m o" style="margin-top:8px"><div class="b">you too. let’s do it again <small>19:12 ✓✓</small></div></div>
   <div class="m" style="margin-top:8px"><div class="b">looks like rain <small>19:16</small></div></div>
  </div>
- <div class="a" id="stk" style="left:0;right:0;top:330px;height:250px;display:none;filter:blur(3px);background:repeating-linear-gradient(90deg,rgba(255,255,255,.75) 0 5px,transparent 5px 13px,rgba(255,255,255,.5) 13px 16px,transparent 16px 180px),repeating-linear-gradient(90deg,transparent 0 210px,rgba(160,235,150,.9) 210px 216px,transparent 216px 224px,rgba(160,235,150,.8) 224px 232px,transparent 232px 360px)"></div>
- <div class="a" id="scan" style="left:8px;width:316px;height:2px;background:#2fbd62;box-shadow:0 0 8px 2px rgba(47,189,98,.35);display:none"><div class="ol" style="left:300px;top:-15px;width:31px;height:31px;border:2px solid #2fbd62"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+ <div class="a" id="stk" style="left:0;right:0;top:92px;height:488px;overflow:hidden;display:none"><div id="stki" style="position:absolute;left:0;top:0;width:360px;padding-top:238px"></div></div>
+ <div class="a" id="glow" style="left:0;right:0;height:70px;display:none;background:linear-gradient(rgba(47,189,98,0),rgba(47,189,98,.16))"></div>
+ <div class="a" id="scan" style="left:8px;width:316px;height:2px;border-radius:1px;background:linear-gradient(90deg,rgba(47,189,98,0),#2fbd62 12%,#2fbd62);box-shadow:0 0 10px 2px rgba(47,189,98,.3);display:none"><div class="ol" style="left:300px;top:-15px;width:31px;height:31px;border:2px solid #2fbd62"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
  <div class="a" style="left:0;right:0;top:0;height:92px;background:linear-gradient(#efe9df 82%,rgba(239,233,223,0))"></div>
  <div class="a" id="clk" style="left:40px;top:16px;font-size:15.500px;font-weight:600">23:34</div><div class="a sb" style="left:267px;top:19px"></div>
  <div class="gl" style="left:12px;top:46px;width:36px;height:36px;border-radius:50%"><svg width="36" height="36"><path d="M20.500 11l-7 7 7 7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -113,7 +114,7 @@ mark{background:linear-gradient(transparent 14%,#ffe566 14%,#ffe566 96%,transpar
   <div class="a" id="sig" style="left:27px;top:212px;font-size:12.500px;font-weight:600;line-height:24px;padding-left:34px"><div class="ol" style="left:0;top:0;width:24px;height:24px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>Ollie</div></div>
 </div>
 <div class="cap" id="hk" style="top:46px"><span>I believed my wife’s “I’m fine”</span><br><span>for 22 years.</span></div>
-<div id="tap"></div>
+<svg width="0" height="0" style="position:absolute"><filter id="vb" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur id="vbg" stdDeviation="0 0"/></filter></svg><div id="tap"></div>
 <style>.bb{right:86px;background:#d9fdd3;border-radius:12px;font-size:21px;font-weight:500;line-height:28px;padding:9px 14px;white-space:nowrap;box-shadow:0 1px 1px rgba(0,0,0,.1)}.bb:after{content:'D';position:absolute;right:-52px;top:2px;width:42px;height:42px;border-radius:50%;background:#2d3a52;color:#fff;font-size:17px;font-weight:600;line-height:42px;text-align:center}</style>
 <script>
 const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -124,6 +125,15 @@ function tap(x,y){const t=$('tap');t.style.display='block';t.style.left=(x-15)+'
 const SUB=[[280,'starting to read…'],[300,'reading 37,420 messages…'],[340,'counting who texts first…'],[372,'counting catchphrases…'],[390,'going back to the very start…'],[425,'nearly done…']];
 const PG=[[469,'p1'],[536,'p2'],[634,'p3'],[714,'p4'],[806,'p5']];
 const TY='can we talk tonight?';
+const POOL=["morning", "made it home?", "yes, just in", "lunch tomorrow?", "can’t, meeting till 2", "dinner then", "deal", "what are you up to", "nothing much, you?", "call you after work", "ok", "running late, sorry", "no rush", "here", "coming down", "sleep well", "you too", "busy week", "same here", "sure", "did you get my message?", "sorry, just saw it", "no worries", "long day", "want to talk about it?", "not really", "are we still on for friday?", "let me check", "?", "thanks", "haha", "you ok?", "yeah fine", "on my way", "need anything from the shop?", "milk please", "done", "I’m fine", "home late, don’t wait up", "dinner’s in the oven", "thanks love", "how’s your mum?", "she’s fine", "sorry about sunday", "I’m fine, really", "kids are asleep", "did you eat?", "I’m fine", "work again?", "yes, sorry", "it’s ok"];
+(()=>{let r=23;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};let h=$('rc').innerHTML,d=new Date(2013,3,20);
+ for(let n=1;n<400;n++){ if(n%7==0){d=new Date(d.getTime()+86400000*(3+Math.floor(rnd()*9)));h+=`<div class="chipw"><span class="chip">${d.toLocaleString('en-GB',{weekday:'short'})} ${d.getDate()} ${d.toLocaleString('en-GB',{month:'short'})} ${d.getFullYear()}</span></div>`}
+  const out=rnd()<.5,t=POOL[Math.floor(rnd()*POOL.length)],hh=String(8+Math.floor(rnd()*15)).padStart(2,'0'),mm=String(Math.floor(rnd()*60)).padStart(2,'0');
+  h+=`<div class="m${out?' o':''}" style="margin-top:${rnd()<.5?8:6}px"><div class="b">${t} <small>${hh}:${mm}${out?' ✓✓':''}</small></div></div>`}
+ h+='<div id="stke" style="clear:both;height:1px"></div><div>'+$('msgs').innerHTML+'</div><div style="height:700px;clear:both"></div>';$('stki').innerHTML=h})();
+const SP=(F0,F1,Y)=>{const ss=t=>{t=cl(t,0,1);return t*t*(3-2*t)},P=[0];for(let f=F0+1;f<=F1;f++)P.push(P[P.length-1]+ss((f-F0)/14)*Math.pow(ss((F1-f)/62),1.6));const T=P[P.length-1];return x=>Y*P[cl(Math.round(x)-F0,0,F1-F0)]/T};
+const VB=v=>{$('vbg').setAttribute('stdDeviation','0 '+Math.min(16,v/8).toFixed(1));$('stk').style.filter=v>5?'url(#vb)':'none'};
+const GFT=()=>{const m=$('msgs'),d=m.style.display;m.style.display='block';const h=m.offsetHeight;m.style.display=d;return 570-h};
 window.render=f=>{
  ['chatS','info','site'].forEach(i=>$(i).style.display='none');$('tap').style.display='none';
  const face=f<132;document.body.style.background=face?'transparent':'#000';$('hk').style.display=face?'block':'none';if(face)return;
@@ -134,18 +144,20 @@ window.render=f=>{
    $('exr').style.background=f>=217&&f<228?'#e6e6e6':'transparent';if(f>=216&&f<224)tap(120,327);
    const sh=f<228?0:f<265?ez((f-228)/10):1;$('share').style.top=(640-sh*380)+'px';$('dim').style.opacity=sh}
   if(f>=146&&f<156)tap(152,64);
-  const rd=f>=280&&!end;$('rd').style.display=rd?'block':'none';$('rc').style.display=rd&&f<322?'block':'none';$('msgs').style.display=!rd||f>=425?'block':'none';
+  const rd=f>=280&&!end;$('rd').style.display=rd?'block':'none';$('rc').style.display='none';$('msgs').style.display=!rd||f>=425?'block':'none';
   $('sub').textContent='tap here for contact info';
-  const sent=f>=946;$('endm').style.display=sent?'block':'none';$('msgs').style.top=(end?(sent?52:96):(rd&&f>=425?140:96))+'px';
+  const sent=f>=946;$('endm').style.display=sent?'block':'none';$('msgs').style.top=(end?(sent?52:96):(rd&&f>=425?GFT():96))+'px';
   $('fld').style.color=end&&!sent?'#111':'#9a9a9a';$('fld').textContent=end&&!sent?TY.slice(0,Math.round(kf(f,[[898,3],[940,TY.length]])))+'|':'Message';
   if(rd){$('rd').style.opacity=kf(f,[[280,0],[288,1]]);$('rd').style.transform=`scale(${kf(f,[[280,.94],[288,1]])})`;
    const n=kf(f,[[290,0],[311,5923],[352,19866],[392,29090],[433,36088],[445,37420]]),p=n/37420;
    $('rdn').textContent=fmt(n);$('rdb').style.width=(p*100)+'%';$('t1').textContent=fmt(37420*Math.min(1,p*1.02+.03*(p>0)));$('t2').textContent=Math.round(38*p);$('t3').textContent=Math.round(150*p);$('t4').textContent=fmt(1480*p);
    let s='';SUB.forEach(x=>{if(f>=x[0])s=x[1]});$('rds').textContent=s;
-   $('rc').style.top=(330-kf(f,[[306,0],[322,200]]))+'px';
-   $('stk').style.display=f>=318&&f<430?'block':'none';$('stk').style.opacity=kf(f,[[318,0],[324,1],[420,1],[430,0]]);$('stk').style.backgroundPositionX=(f*41%360)+'px, '+(-f*23%360)+'px';
-   $('scan').style.display='block';$('scan').style.top=kf(f,[[290,380],[311,385],[352,543],[392,558],[433,533],[450,470],[468,430]])+'px';
-  }else{$('rc').style.display='none';$('stk').style.display='none';$('scan').style.display='none'}
+   const FT=GFT(),on=f<425;$('stk').style.display=on?'block':'none';
+   {const YE=$('stke').offsetTop+1+92-FT,p=SP(306,425,YE),yy=p(f),v=Math.abs(yy-p(f-1));$('stki').style.top=(-yy)+'px';VB(v)}
+   const A=kf(f,[[286,0],[306+14,1],[425-4,1],[425+26,.35]]),sy=340+A*(105+85*Math.sin((f-306-14)/24));
+   $('scan').style.display='block';$('scan').style.top=sy+'px';
+   $('glow').style.display=f>=286+6?'block':'none';$('glow').style.top=(sy-70)+'px';$('glow').style.opacity=kf(f,[[286+6,0],[286+20,1],[425+14,1],[425+29,.4]]);
+  }else{$('rc').style.display='none';$('stk').style.display='none';$('glow').style.display='none';$('scan').style.display='none'}
   return}
  $('site').style.display='block';
  let pos=0;PG.slice(1).forEach(p=>{pos+=ez((f-(p[0]-5))/11)});PG.forEach((p,i)=>{$(p[1]).style.left=(360*(i-pos))+'px'});

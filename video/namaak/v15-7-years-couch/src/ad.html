@@ -52,8 +52,9 @@ mark{background:linear-gradient(transparent 14%,#ffe566 14%,#ffe566 96%,transpar
   <div class="m o" style="margin-top:8px"><div class="b">loved it ☺️ <small>21:12 ✓✓</small></div></div>
   <div class="chipw"><span class="chip">Sat 22 Apr 2017</span></div>
  </div>
- <div class="a" id="stk" style="left:0;right:0;top:330px;height:250px;display:none;filter:blur(3px);background:repeating-linear-gradient(90deg,rgba(255,255,255,.75) 0 5px,transparent 5px 13px,rgba(255,255,255,.5) 13px 16px,transparent 16px 180px),repeating-linear-gradient(90deg,transparent 0 210px,rgba(160,235,150,.9) 210px 216px,transparent 216px 224px,rgba(160,235,150,.8) 224px 232px,transparent 232px 360px)"></div>
- <div class="a" id="scan" style="left:8px;width:316px;height:2px;background:#2fbd62;box-shadow:0 0 8px 2px rgba(47,189,98,.35);display:none"><div class="ol" style="left:300px;top:-15px;width:31px;height:31px;border:2px solid #2fbd62"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+ <div class="a" id="stk" style="left:0;right:0;top:92px;height:488px;overflow:hidden;display:none"><div id="stki" style="position:absolute;left:0;top:0;width:360px;padding-top:238px"></div></div>
+ <div class="a" id="glow" style="left:0;right:0;height:70px;display:none;background:linear-gradient(rgba(47,189,98,0),rgba(47,189,98,.16))"></div>
+ <div class="a" id="scan" style="left:8px;width:316px;height:2px;border-radius:1px;background:linear-gradient(90deg,rgba(47,189,98,0),#2fbd62 12%,#2fbd62);box-shadow:0 0 10px 2px rgba(47,189,98,.3);display:none"><div class="ol" style="left:300px;top:-15px;width:31px;height:31px;border:2px solid #2fbd62"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
  <div class="a" style="left:0;right:0;top:0;height:92px;background:linear-gradient(#efe9df 82%,rgba(239,233,223,0))"></div>
  <div class="a" style="left:40px;top:16px;font-size:15.500px;font-weight:600">23:41</div><div class="a sb" style="left:267px;top:19px"></div>
  <div class="gl" style="left:12px;top:46px;width:36px;height:36px;border-radius:50%"><svg width="36" height="36"><path d="M20.500 11l-7 7 7 7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -114,7 +115,7 @@ mark{background:linear-gradient(transparent 14%,#ffe566 14%,#ffe566 96%,transpar
 </div>
 <style>.lb{top:40px;font-size:10.500px;color:#8c8377;letter-spacing:.3px}.gc{left:27px;top:65px;width:146px;height:283px;border-radius:14px;background:#efede8}.wc{left:186px;top:65px;width:147px;height:283px;border-radius:14px;background:#fff;border:1px solid #e3ddd0}.bar{width:40px;bottom:82px;border-radius:7px}.num{text-align:center;font-size:21px;font-weight:800}.nm{top:254px;width:40px;text-align:center;font-size:11.500px;font-weight:700}.tx{left:27px;top:356px;font-size:19.500px;line-height:32px;white-space:nowrap;letter-spacing:-.2px}</style>
 <div class="cap" id="hk" style="top:52px"><span>7 years of blaming</span><br><span>my ex for everything,</span><br><span>and now I find this 😭😭😭</span></div>
-<div id="tap"></div>
+<svg width="0" height="0" style="position:absolute"><filter id="vb" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur id="vbg" stdDeviation="0 0"/></filter></svg><div id="tap"></div>
 <style>.bb{right:86px;background:#d9fdd3;border-radius:12px;font-size:21px;font-weight:500;line-height:28px;padding:9px 14px;white-space:nowrap;box-shadow:0 1px 1px rgba(0,0,0,.1)}.bb:after{content:'D';position:absolute;right:-52px;top:2px;width:42px;height:42px;border-radius:50%;background:#2d3a52;color:#fff;font-size:17px;font-weight:600;line-height:42px;text-align:center}</style>
 <script>
 const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -126,6 +127,15 @@ const SUB=[[295,'starting to read…'],[322,'reading 18,904 messages…'],[345,'
 const PG=[[484,'p1'],[569,'p2'],[697,'p3'],[843,'p4'],[963,'p5']];
 function bars(a,na,b,nb,va,vb,mx){const ha=148*va/mx,hb=Math.max(3,148*vb/mx);$(a).style.height=ha+'px';$(b).style.height=hb+'px';$(na).textContent=Math.round(va);$(nb).textContent=Math.round(vb);$(na).style.bottom=(86+ha)+'px';$(nb).style.bottom=(86+hb)+'px'}
 function arc(a0,a1,r,fill,dx,dy){const p=a=>[(r*Math.sin(a)).toFixed(2),(-r*Math.cos(a)).toFixed(2)];const s=p(a0),e=p(a1),lg=(a1-a0)>Math.PI?1:0;return `<path transform="translate(${dx||0},${dy||0})" d="M0 0L${s[0]} ${s[1]}A${r} ${r} 0 ${lg} 1 ${e[0]} ${e[1]}Z" fill="${fill}"/>`}
+const POOL=["morning", "made it home?", "yes, just in", "lunch tomorrow?", "can’t, meeting till 2", "dinner then", "deal", "what are you up to", "nothing much, you?", "call you after work", "ok", "running late, sorry", "no rush", "here", "coming down", "sleep well", "you too", "busy week", "same here", "sure", "did you get my message?", "sorry, just saw it", "no worries", "long day", "want to talk about it?", "not really", "are we still on for friday?", "let me check", "?", "thanks", "haha", "you ok?", "yeah fine", "on my way", "need anything from the shop?", "milk please", "done", "home yet?", "home", "text me when you’re in", "forget it", "let’s talk properly", "want me to pick you up?", "no, getting a taxi", "well done today", "whatever", "it’s fine", "you always do this", "do what?", "never mind"];
+(()=>{let r=23;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};let h=$('rc').innerHTML,d=new Date(2017,3,20);
+ for(let n=1;n<400;n++){ if(n%7==0){d=new Date(d.getTime()+86400000*(3+Math.floor(rnd()*9)));h+=`<div class="chipw"><span class="chip">${d.toLocaleString('en-GB',{weekday:'short'})} ${d.getDate()} ${d.toLocaleString('en-GB',{month:'short'})} ${d.getFullYear()}</span></div>`}
+  const out=rnd()<.5,t=POOL[Math.floor(rnd()*POOL.length)],hh=String(8+Math.floor(rnd()*15)).padStart(2,'0'),mm=String(Math.floor(rnd()*60)).padStart(2,'0');
+  h+=`<div class="m${out?' o':''}" style="margin-top:${rnd()<.5?8:6}px"><div class="b">${t} <small>${hh}:${mm}${out?' ✓✓':''}</small></div></div>`}
+ h+='<div id="stke" style="clear:both;height:1px"></div><div>'+$('msgs').innerHTML+'</div><div style="height:700px;clear:both"></div>';$('stki').innerHTML=h})();
+const SP=(F0,F1,Y)=>{const ss=t=>{t=cl(t,0,1);return t*t*(3-2*t)},P=[0];for(let f=F0+1;f<=F1;f++)P.push(P[P.length-1]+ss((f-F0)/14)*Math.pow(ss((F1-f)/62),1.6));const T=P[P.length-1];return x=>Y*P[cl(Math.round(x)-F0,0,F1-F0)]/T};
+const VB=v=>{$('vbg').setAttribute('stdDeviation','0 '+Math.min(16,v/8).toFixed(1));$('stk').style.filter=v>5?'url(#vb)':'none'};
+const GFT=()=>{const m=$('msgs'),d=m.style.display;m.style.display='block';const h=m.offsetHeight;m.style.display=d;return 570-h};
 window.render=f=>{
  ['chatS','info','site'].forEach(i=>$(i).style.display='none');$('tap').style.display='none';
  const face=f<147;document.body.style.background=face?'transparent':'#000';$('hk').style.display=face?'block':'none';if(face)return;
@@ -135,17 +145,19 @@ window.render=f=>{
    $('exr').style.background=f>=231&&f<243?'#e6e6e6':'transparent';if(f>=230&&f<238)tap(120,327);
    const sh=f<243?0:f<280?ez((f-243)/10):1;$('share').style.top=(640-sh*380)+'px';$('dim').style.opacity=sh}
   if(f>=160&&f<170)tap(152,64);
-  const rd=f>=295;$('rd').style.display=rd?'block':'none';$('rc').style.display=rd&&f<336?'block':'none';$('msgs').style.display=!rd||f>=440?'block':'none';
+  const rd=f>=295;$('rd').style.display=rd?'block':'none';$('rc').style.display='none';$('msgs').style.display=!rd||f>=440?'block':'none';
   $('sub').textContent='tap here for contact info';
   if(rd){$('rd').style.opacity=kf(f,[[295,0],[303,1]]);$('rd').style.transform=`scale(${kf(f,[[295,.94],[303,1]])})`;
    const n=kf(f,[[311,0],[331,4009],[350,7453],[370,10449],[389,12806],[409,14889],[428,16599],[448,18231],[460,18904]]),p=n/18904;
    $('rdn').textContent=fmt(n);$('rdb').style.width=(p*100)+'%';$('t1').textContent=fmt(18904*Math.min(1,p*1.02+.03*(p>0)));$('t2').textContent=Math.round(37*p);$('t3').textContent=Math.round(24*p);$('t4').textContent=fmt(2380*p);
    let s='';SUB.forEach(x=>{if(f>=x[0])s=x[1]});$('rds').textContent=s;
-   $('rc').style.top=(330-kf(f,[[322,0],[336,200]]))+'px';
-   $('stk').style.display=f>=333&&f<446?'block':'none';$('stk').style.opacity=kf(f,[[333,0],[339,1],[436,1],[446,0]]);$('stk').style.backgroundPositionX=(f*41%360)+'px, '+(-f*23%360)+'px';
-   $('scan').style.display='block';$('scan').style.top=kf(f,[[311,375],[331,495],[350,543],[370,424],[389,375],[409,490],[428,537],[448,424],[467,445],[483,470]])+'px';
-   $('msgs').style.top=(f>=440?120:92)+'px';
-  }else{$('rc').style.display='none';$('stk').style.display='none';$('scan').style.display='none';$('msgs').style.top='92px'}
+   const FT=GFT(),on=f<440;$('stk').style.display=on?'block':'none';
+   {const YE=$('stke').offsetTop+1+92-FT,p=SP(322,440,YE),yy=p(f),v=Math.abs(yy-p(f-1));$('stki').style.top=(-yy)+'px';VB(v)}
+   const A=kf(f,[[301,0],[322+14,1],[440-4,1],[440+26,.35]]),sy=340+A*(105+85*Math.sin((f-322-14)/24));
+   $('scan').style.display='block';$('scan').style.top=sy+'px';
+   $('glow').style.display=f>=301+6?'block':'none';$('glow').style.top=(sy-70)+'px';$('glow').style.opacity=kf(f,[[301+6,0],[301+20,1],[440+14,1],[440+29,.4]]);
+   $('msgs').style.top=(f>=440?FT:92)+'px';
+  }else{$('rc').style.display='none';$('stk').style.display='none';$('glow').style.display='none';$('scan').style.display='none';$('msgs').style.top='92px'}
   return}
  $('site').style.display='block';
  let pos=0;PG.slice(1).forEach(p=>{pos+=ez((f-(p[0]-5))/11)});PG.forEach((p,i)=>{$(p[1]).style.left=(360*(i-pos))+'px'});

@@ -113,7 +113,7 @@ mark{background:linear-gradient(transparent 10%,#ffe566 10%,#ffe566 94%,transpar
  <div class="a" id="scn" style="left:0;right:0;top:150px;text-align:center;font-size:47px;font-weight:800;letter-spacing:-1px;line-height:56px"></div>
  <div class="a" style="left:0;right:0;top:206px;text-align:center;font-size:11px;color:#b9bcc6">of 96,503 messages</div>
  <div class="a" style="left:18px;top:236px;width:324px;height:6px;border-radius:3px;background:#2a2d38"><div id="scb" style="height:100%;border-radius:3px;background:linear-gradient(90deg,#fb8a3c,#f0455a)"></div></div>
- <div class="a" id="sline" style="left:0;right:0;height:1.500px;background:#4f86f7;box-shadow:0 0 14px 4px rgba(79,134,247,.45)"><div class="ol" style="left:160px;top:-20px;width:40px;height:40px;border:2px solid #9db9ff"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
+ <div class="a" id="sline" style="left:0;right:0;height:1.500px;background:linear-gradient(90deg,rgba(251,138,60,0),#fb8a3c 20%,#f0455a 80%,rgba(240,69,90,0));box-shadow:0 0 14px 4px rgba(244,100,75,.4)"><div class="ol" style="left:160px;top:-20px;width:40px;height:40px;border:2px solid #f6a07a"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
  <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;color:#111;font-size:13.600px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.500px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><div class="a" style="left:117px;top:83px;width:126px;height:4.500px;border-radius:3px;background:#111"></div></div>
 </div>
 <!-- REPORT -->
@@ -159,7 +159,7 @@ document.querySelectorAll('.sb').forEach(e=>e.innerHTML=SB(e.classList.contains(
 let h='';const k=(x,y,w,t,id,c)=>{h+=`<div class="k ${c||''}" data-k="${id||''}" style="left:${x}px;top:${y}px;width:${w}px">${t}</div>`};
 [...'qwertyuiop'].forEach((c,i)=>k(4+i*35.5,37,31,c,c));[...'asdfghjkl'].forEach((c,i)=>k(22+i*35.5,87,31,c,c));k(4,137,42,'⇧','','g');[...'zxcvbnm'].forEach((c,i)=>k(58+i*35.5,137,31,c,c));k(314,137,42,'⌫','','g');k(4,187,84,'123','','g');k(94,187,167,'<span style="font-size:15px;font-weight:400">space</span>',' ');k(267,187,89,'return','','g');
 $('kb').innerHTML='<div id="sug"></div>'+h;
-let sb='';for(let i=0;i<14;i++){const o=i%3!=0,w=60+(i*37%90);sb+=`<div class="a" style="${o?'right':'left'}:22px;top:${260+i*56}px;width:${w+60}px;height:${i%4==1?28:44}px;border-radius:9px;background:${o?'#1f6b3a':'#2a2c36'}"></div>`}$('sbub').innerHTML=sb;
+let sb='';{let y=262,r=5;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};for(let i=0;i<70;i++){const o=rnd()<.6,w=70+Math.floor(rnd()*110),h=rnd()<.35?24:36;sb+=`<div class="a" style="${o?'right':'left'}:22px;top:${y}px;width:${w}px;height:${h}px;border-radius:10px;background:${o?'#1f6b3a':'#2a2c36'}"></div>`;y+=h+(rnd()<.3?26:13)}}$('sbub').innerHTML=sb;
 const MH=$('msgs');
 function tap(x,y){const t=$('tap');t.style.display='block';t.style.left=(x-14)+'px';t.style.top=(y-14)+'px'}
 function cap(t,y){const c=$('cp');c.style.display='block';c.style.top=y+'px';c.innerHTML=t.split('|').map(x=>`<span>${x}</span>`).join('<br>')}
@@ -190,7 +190,7 @@ window.render=f=>{
   if(f>=427)cap(f<441?'Back to the site':f<458?'Upload':f<497?'Pick the file':'Uploaded',468);
   return}
  if(f<429)return;
- if(f<549){ $('scanS').style.display='block';const n=kf(f,[[513,0],[516,384],[523,10715],[533,56957],[542,94625],[549,96503]]);$('scn').textContent=fmt(n);$('scb').style.width=(n/96503*100)+'%';$('sline').style.top=kf(f,[[513,262],[516,210],[523,232],[542,90]])+'px';$('sbub').style.transform=`translateY(${-(f-513)*30}px)`;return}
+ if(f<549){ $('scanS').style.display='block';const n=kf(f,[[513,0],[516,384],[523,10715],[533,56957],[542,94625],[549,96503]]);$('scn').textContent=fmt(n);$('scb').style.width=(n/96503*100)+'%';{const E=t=>{t=cl(t,0,1);return t*t*(3-2*t)},t=(f-513)/36;$('sline').style.top=(258+50*E((f-513)/10.8)-212*E((f-526.0)/21.6))+'px';$('sbub').style.transform=`translateY(${-(40*t+792*E(t))}px)`;$('sbub').style.filter='blur(.6px)'}return}
  $('site').style.display='block';
  const P=$('pg'),top=id=>$(id).offsetTop;
  const S=[0,136,top('h1')-203,top('h2')-177,top('h3')-179,top('h3')-138,top('h4')-177];
