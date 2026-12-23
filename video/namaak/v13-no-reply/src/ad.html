@@ -104,7 +104,7 @@ mark{background:linear-gradient(transparent 14%,#ffe566 14%,#ffe566 96%,transpar
   <div class="a" id="sig" style="left:27px;top:256px;font-size:12.500px;font-weight:600;line-height:24px;padding-left:34px"><div class="ol" style="left:0;top:0;width:24px;height:24px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>Ollie</div></div>
 </div>
 <div class="cap" id="hk" style="top:394px"><span>No reply from her.</span><br><span>Before my 4th text,</span><br><span>I had 2 years of our chat</span><br><span>read first.</span></div>
-<div id="tap"></div>
+<svg width="0" height="0" style="position:absolute"><filter id="vb" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur id="vbg" stdDeviation="0 0"/></filter></svg><div id="tap"></div>
 <style>.bb{right:86px;background:#d9fdd3;border-radius:12px;font-size:21px;font-weight:500;line-height:28px;padding:9px 14px;white-space:nowrap;box-shadow:0 1px 1px rgba(0,0,0,.1)}.bb:after{content:'D';position:absolute;right:-52px;top:2px;width:42px;height:42px;border-radius:50%;background:#2d3a52;color:#fff;font-size:17px;font-weight:600;line-height:42px;text-align:center}</style>
 <script>
 const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -116,10 +116,12 @@ const SUB=[[298,'starting to read…'],[322,'reading 18,642 messages…'],[340,'
 const PG=[[487,'p1'],[557,'p2'],[622,'p3'],[696,'p4'],[788,'p5']];
 const POOL=["morning!", "made it home?", "yes, just in", "that film was so good", "told you 😄", "lunch tomorrow?", "can’t, meeting till 2", "dinner then", "deal", "you’re funny", "I know", "what are you up to", "nothing much, you?", "thinking about saturday", "me too", "call you after work", "ok 😊", "running late, sorry!", "no rush", "here", "coming down", "sleep well", "you too x", "how was the interview", "went ok I think", "knew it would", "busy week", "same here", "coffee sunday?", "maybe, I’ll let you know", "sure", "did you get my message?", "sorry, just saw it", "no worries", "long day", "want to talk about it?", "not really", "ok", "are we still on for friday?", "let me check", "?", "sorry, bit tired today", "rest up", "thanks", "miss you", "haha", "you ok?", "yeah fine"];
 (()=>{let r=23;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};let h=$('rc').innerHTML,d=new Date(2024,10,10);
- for(let n=1;n<120;n++){ if(n%7==0){d=new Date(d.getTime()+86400000*(3+Math.floor(rnd()*14)));h+=`<div class="chipw"><span class="chip">${d.toLocaleString('en-GB',{weekday:'short'})} ${d.getDate()} ${d.toLocaleString('en-GB',{month:'short'})}${d.getFullYear()<2026?' '+d.getFullYear():''}</span></div>`}
+ for(let n=1;n<400;n++){ if(n%7==0){d=new Date(d.getTime()+86400000*(3+Math.floor(rnd()*14)));h+=`<div class="chipw"><span class="chip">${d.toLocaleString('en-GB',{weekday:'short'})} ${d.getDate()} ${d.toLocaleString('en-GB',{month:'short'})}${d.getFullYear()<2026?' '+d.getFullYear():''}</span></div>`}
   const out=rnd()<.5,t=POOL[Math.floor(rnd()*POOL.length)],hh=String(8+Math.floor(rnd()*15)).padStart(2,'0'),mm=String(Math.floor(rnd()*60)).padStart(2,'0');
   h+=`<div class="m${out?' o':''}" style="margin-top:${rnd()<.5?8:6}px"><div class="b">${t} <small>${hh}:${mm}${out?' ✓✓':''}</small></div></div>`}
  h+='<div id="stke" style="clear:both;height:1px"></div><div>'+$('msgs').innerHTML+'</div><div style="height:700px;clear:both"></div>';$('stki').innerHTML=h})();
+const SP=(F0,F1,Y)=>{const ss=t=>{t=cl(t,0,1);return t*t*(3-2*t)},P=[0];for(let f=F0+1;f<=F1;f++)P.push(P[P.length-1]+ss((f-F0)/14)*Math.pow(ss((F1-f)/62),1.6));const T=P[P.length-1];return x=>Y*P[cl(Math.round(x)-F0,0,F1-F0)]/T};
+const VB=v=>{$('vbg').setAttribute('stdDeviation','0 '+Math.min(16,v/8).toFixed(1));$('stk').style.filter=v>5?'url(#vb)':'none'};
 window.render=f=>{
  ['chatS','info','site'].forEach(i=>$(i).style.display='none');$('tap').style.display='none';
  const face=f<150;document.body.style.background=face?'transparent':'#000';$('hk').style.display=face?'block':'none';if(face)return;
@@ -136,8 +138,7 @@ window.render=f=>{
    $('rdn').textContent=fmt(n);$('rdb').style.width=(p*100)+'%';$('t1').textContent=fmt(18642*Math.min(1,p*1.02+.03*(p>0)));$('t2').textContent=Math.round(27*p);$('t3').textContent=Math.round(24*p);$('t4').textContent=fmt(1310*p);
    let s='';SUB.forEach(x=>{if(f>=x[0])s=x[1]});$('rds').textContent=s;
    $('msgs').style.display='block';const FT=570-$('msgs').offsetHeight;$('msgs').style.display=f>=456?'block':'none';const on=f<456;$('stk').style.display=on?'block':'none';
-   {const E=t=>{t=cl(t,0,1);return t*t*t*(t*(t*6-15)+10)},YE=$('stke').offsetTop+1+92-FT,p=x=>YE*E((x-318)/(456-318)),yy=p(f),v=Math.abs(yy-p(f-1));
-    $('stki').style.top=(-yy)+'px';$('stk').style.filter=v>6?`blur(${Math.min(1.8,v/40).toFixed(2)}px)`:'none'}
+   {const YE=$('stke').offsetTop+1+92-FT,p=SP(318,456,YE),yy=p(f),v=Math.abs(yy-p(f-1));$('stki').style.top=(-yy)+'px';VB(v)}
    const A=kf(f,[[304,0],[332,1],[452,1],[482,.35]]),sy=340+A*(105+85*Math.sin((f-332)/24));
    $('scan').style.display='block';$('scan').style.top=sy+'px';
    $('glow').style.display=f>=310?'block':'none';$('glow').style.top=(sy-70)+'px';$('glow').style.opacity=kf(f,[[310,0],[325,1],[470,1],[485,.4]]);
