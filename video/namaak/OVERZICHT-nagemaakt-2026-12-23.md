@@ -1,4 +1,4 @@
-# Overzicht nagemaakte video-ads van What Brandon Thinks (stand 23-12-2026, 23 video's)
+# Overzicht nagemaakte video-ads van What Brandon Thinks (stand 23-12-2026, 24 video's)
 
 Voor de video-agents. Dit is de lijst van wat al van Brandon is nagemaakt, hoe sterk elk origineel is, en waar je verder moet zoeken. Gemaakt door de hoofdchat op 23-12 ±13:45.
 
@@ -14,7 +14,7 @@ Spend en weergaven zijn in de Ad Library niet zichtbaar. Wat wel zichtbaar is:
 
 Alle cijfers hieronder zijn op 23-12 ±13:30 uit de Ad Library gelezen, tenzij anders vermeld.
 
-## 2. De 23 nagemaakte video's
+## 2. De 24 nagemaakte video's
 
 Bestanden: repo ollie-ad-assets, `video/namaak/definitief-2026-12-22/` (alleen de nieuwste versie per video) en per video een bouwmap `video/namaak/vNN-…/`. Vergelijkingen (links Brandon, rechts Ollie) in `video/namaak/uit/`.
 
@@ -43,6 +43,7 @@ Bestanden: repo ollie-ad-assets, `video/namaak/definitief-2026-12-22/` (alleen d
 | 21 | 9 years of PARANOIA and nobody ever told me about this?! | 1411950410743326 | IT | 81 | 14 nov (39) | 147.466 | 1.013 | 509 | v2 | goed (23-12) |
 | 22 | POV: "we're not together", but we talk every day | 2879630295741220 | IT | 26 | 14 nov (39) | 289.559 | 914 | 352 | v1 | verstuurd 23-12 ±14:10, nog geen oordeel |
 | 23 | I deleted her number but then did this! | 1173487855216273 | EN | 3 | 21 nov (32) | niet gemeten | | | v2 | v1: Ivar 14:43 "goed", maar WhatsApp en browser moesten echter; v2 verstuurd ±15:00 |
+| 24 | Blaming my ex for 8 years and... NOW I FIND THIS | 978875538285860 | EN | 4 | 21 nov (32) | niet gemeten | | | v1 | verstuurd 23-12 ±15:35, nog geen oordeel |
 
 "Goed (23-12)" is Ivars algemene oordeel over de hele reeks van 23-12 13:21; de andere zijn per video door hem goedgekeurd.
 
@@ -80,7 +81,7 @@ Voor de set-indeling: video 1, 2, 3, 5, 13, 16 en 23 zijn vanuit een man verteld
 
 ## 4. Wat al bezet is (niet opnieuw oppakken)
 
-Naast de 23 ID's hierboven zijn ook deze versies van dezelfde ads bezet:
+Naast de 24 ID's hierboven zijn ook deze versies van dezelfde ads bezet:
 - Video 9: Spaanse versie 1184183731115375 en Chinese versie 1700807671635149.
 - Video 10: Chinese versie 2155755778385971.
 - Video 11: de Hebreeuwse en de Nederlandse versie (rang 66 en 74 op 22-12). De Nederlandse (27 s) is bruikbaar als we video 11 voor NL maken.
@@ -103,7 +104,7 @@ Sinds 23-12 13:43 mag een gefilmd scherm vervangen worden door het scherm direct
 |---|---|---|---|---|
 | 1 | 1959567045204513 | EN, 59 s | 5 dec | "this is going to ruin SOOO many friendships": creator, gefilmde tablet met statistiekkaarten |
 | 3 | 1173487855216273 | EN, 41 s | 21 nov | GEMAAKT als video 23 (23-12) |
-| 4 | 978875538285860 | EN, 28 s | 21 nov | "Blaming my ex for 8 years and… NOW I FIND THIS": vrouw, gefilmde telefoon; zelfde verhaal als video 11 |
+| 4 | 978875538285860 | EN, 28 s | 21 nov | GEMAAKT als video 24 (23-12) |
 | 7 | 1447080813614772 | EN, 19 s | 15 nov | "watch me breakup with my bf of 10 years": geen gezicht, gefilmde tablet (chat, export, rapport) |
 | 10 | 1506098604697928 | EN, 25 s | 21 nov | "Panicking because my guy best friend figured out I have a huge crush on him": creator, gefilmde telefoon |
 | 12 | 1171583805334156 | KR, 12 s | 14 nov | 93%-kaart, alleen scherm |
@@ -141,6 +142,7 @@ Volledige regels: `claude/namaak-hoofdchat-2026-12-22.md` en `claude/video-werkw
 - Exacte kopie: zelfde lengte, tempo, cuts op de muziek, teksten en betekenis; de schermen in Ollie-stijl; Brandons muziek en geluiden.
 - Vertalingen in native Engels, niet woord voor woord. Bij een Engels origineel de teksten letterlijk overnemen.
 - Eerste scène: eigen fictieve AI-persoon die zo veel mogelijk op de scène van Brandon lijkt (zelfde emotie, kleding, omgeving), nooit een kopie van hun persoon. Zachte "telefooncamera"-nabewerking, niet haarscherp.
+- Eerste scène nooit haarscherp (Ivar 23-12 15:01): dat oogt als AI. Recept van video 24: clip naar 432 breed, gblur 1,0, tmix over 3 beelden (bewegingsonscherpte), contrast en verzadiging iets omlaag, korrel, tussencodering op crf 31 en dan pas vergroten naar 1080. En de uitdrukking moet kloppen met het origineel: eerst de beelden van het origineel naast elkaar leggen en de pose van het eerste beeld in de prompt van het startbeeld zetten.
 - Rapporten krijgen echte ronde profielfoto's, geen letterrondjes. Hoofdpersoon is dezelfde persoon als in de eerste scène.
 - Analyse-animatie (chat wordt gelezen): echte chatballonnen die in één doorlopende beweging heel snel voorbij scrollen en uitkomen op de laatste berichten net boven de typbalk. Geen strepen, geen stop-en-opnieuw, geen sprong aan het eind. Hier mag je van Brandon afwijken.
 - WhatsApp- en browserschermen moeten eruitzien als op een echte iPhone (Ivar 23-12 14:43): notch, echte navigatiebalk, ballonnen met staartje en blauwe vinkjes, gegroepeerde lijsten met pictogrammen, echt toetsenbord. Geen verzonnen tegels of nep-icoontjes. Voorbeeld: video 23 v2 (repo video/namaak/v23-deleted-her-number/src/ad.html). Logo's van andere merken (Apple, Google, Facebook) tekenen we niet na; gebruik in de browser de suggestielijst die Safari tijdens het typen toont.
