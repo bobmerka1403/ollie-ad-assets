@@ -4,7 +4,6 @@ def rep(a,b):
     global s
     assert a in s,a[:70];s=s.replace(a,b,1)
 rep('''<div class="a" style="left:14px;top:590px;font-size:24px;font-weight:300;line-height:22px">+</div>''','''<svg class="a" style="left:12px;top:589px" width="24" height="24"><path d="M12 4v16M4 12h16" fill="none" stroke="#111" stroke-width="1.700" stroke-linecap="round"/></svg>
- <svg class="a" style="left:242px;top:593px;z-index:3" width="18" height="18" viewBox="0 0 18 18"><path d="M11 16.500H5.500a4 4 0 0 1-4-4v-7a4 4 0 0 1 4-4h7a4 4 0 0 1 4 4V11zM11 16.500V13a2 2 0 0 1 2-2h3.500" fill="none" stroke="#111" stroke-width="1.500" stroke-linejoin="round"/></svg>
  <svg class="a" style="left:281px;top:589px" width="26" height="24" viewBox="0 0 26 24"><path d="M3 8.500a2 2 0 0 1 2-2h3l1.600-2.500h6.800L18 6.500h3a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/><circle cx="13" cy="13" r="3.600" fill="none" stroke="#111" stroke-width="1.600"/></svg>''')
 rep('''<div class="a" style="left:318px;top:584px;width:32px;height:32px;border-radius:50%;background:#1daa53"></div>''','''<div class="a" style="left:316px;top:583px;width:34px;height:34px;border-radius:50%;background:#1daa53"><svg width="34" height="34"><rect x="14" y="8" width="6" height="11" rx="3" fill="#fff"/><path d="M11.300 16a5.700 5.700 0 0 0 11.400 0M17 21.700v3.300" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round"/></svg></div>''')
 I=lambda d,c:f'<svg style="position:absolute;left:14px;top:13px" width="20" height="20" viewBox="0 0 20 20"><g fill="none" stroke="{c}" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"><path d="{d}"/></g></svg>'
@@ -29,4 +28,11 @@ rep('<span>Mail</span>',W('M4 8h24v16H4zM4 9l12 9 12-9')+'<span>Mail</span>')
 rep('<span>Notes</span>','<svg style="position:absolute;left:0;top:0" width="58" height="58"><path d="M12 28h34M12 37h34M12 46h24" stroke="#c9c9ce" stroke-width="1.600" fill="none"/></svg><span>Notes</span>')
 rep('<div class="row" style="top:0;color:#111">Copy</div>','<div class="row" style="top:0;color:#111;padding-left:15px">Copy<svg style="position:absolute;right:14px;top:13px" width="20" height="20"><g fill="none" stroke="#111" stroke-width="1.500" stroke-linejoin="round"><path d="M7 6h9v11H7zM4 14V3h9"/></g></svg></div>')
 rep('<div class="ln" style="top:46px"></div><div class="row" style="top:46px;color:#111">Save to Files</div>','<div class="ln" style="top:46px;left:15px"></div><div class="row" style="top:46px;color:#111;padding-left:15px">Save to Files<svg style="position:absolute;right:14px;top:13px" width="20" height="20"><g fill="none" stroke="#111" stroke-width="1.500" stroke-linejoin="round"><path d="M2.500 5h5l1.500 2h8.500v9h-15z"/></g></svg></div>')
+import re
+m=re.search(r'<div class="a" style="left:47px;top:586px[^>]*>Message</div>',s);assert m
+s=s.replace(m.group(0),m.group(0)+'<svg class="a" style="left:242px;top:593px" width="18" height="18" viewBox="0 0 18 18"><path d="M11 16.500H5.500a4 4 0 0 1-4-4v-7a4 4 0 0 1 4-4h7a4 4 0 0 1 4 4V11zM11 16.500V13a2 2 0 0 1 2-2h3.500" fill="none" stroke="#111" stroke-width="1.500" stroke-linejoin="round"/></svg>',1)
+a='<div class="full" id="chatS" style="background:#efe9df">';assert a in s
+s=s.replace(a,a+'\n <div id="wall" style="position:absolute;left:0;top:0;width:360px;height:640px;opacity:.1"></div>',1)
+js=open('/home/claude/namaak/v21/src/ad.html').read();i=js.rindex("{let r=11;const rnd");j=js.rindex('</script>')
+k=s.rindex('</script>');s=s[:k]+'\n'+js[i:j]+s[k:]
 open(fn,'w').write(s);print('ok')
