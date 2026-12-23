@@ -46,88 +46,120 @@ html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-f
 .lm .w small{font-size:11px;font-weight:400;letter-spacing:0;margin-left:5px}
 .lm .d{font-size:10px;color:#6f675c;margin-bottom:10px}
 .lm .t{border-radius:11px;background:#f8f5ef;padding:10px 12px;font-size:12.5px;line-height:18.5px}
+
+.isl{position:absolute;left:125px;top:9px;width:110px;height:31px;border-radius:16px;background:#000;z-index:61}
+#chat .m{position:relative;margin:8px 10px 0;clear:both;height:36px}
+#chat .b{display:inline-block;position:relative;border-radius:17px;font-size:16.5px;line-height:22px;padding:6px 11px 7px 12px;white-space:nowrap;background:#242a2e;color:#fff;letter-spacing:-.2px}
+#chat .o .b{background:#144d37;float:right}
+#chat .t.i .b:before{content:'';position:absolute;left:-5px;bottom:0;width:14px;height:14px;background:#242a2e;clip-path:path('M5 0 C5 8 3 12 0 14 C7 14 11 12 14 8 Z')}
+#chat .t.o .b:after{content:'';position:absolute;right:-5px;bottom:0;width:14px;height:14px;background:#144d37;clip-path:path('M9 0 C9 8 11 12 14 14 C7 14 3 12 0 8 Z')}
+.tm2{font-size:11px;color:#ffffff99;margin-left:9px;position:relative;top:4px;letter-spacing:0;line-height:14px}
+.tk{display:inline-block;width:17px;height:10px;margin-left:3px;background:no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='10'%3E%3Cpath d='M1 5.500l3 3 6-7.500M7.500 8l.6.500 6-7.500' fill='none' stroke='%2353bdeb' stroke-width='1.500' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.ab{flex:1;height:62px;border-radius:12px;background:#1c1c1e;text-align:center;font-size:12.5px;color:#30d158;padding-top:38px;position:relative}
+.ab svg{position:absolute;left:50%;top:10px;margin-left:-12px}
+.grp{margin:20px 16px 0;border-radius:12px;background:#1c1c1e;overflow:hidden}
+.rw{position:relative;height:46px;line-height:46px;padding-left:58px;font-size:16.5px;letter-spacing:-.2px}
+.rw:after{content:'';position:absolute;right:14px;top:17px;width:8px;height:8px;border-right:2px solid #5a5a5f;border-top:2px solid #5a5a5f;transform:rotate(45deg)}
+.rw:not(:last-child):before{content:'';position:absolute;left:58px;right:0;bottom:0;height:1px;background:#2f2f31}
+.rw small{position:absolute;right:32px;top:0;color:#8e8e93;font-size:16px}
+.rw .ic{position:absolute;left:14px;top:8px;width:30px;height:30px;border-radius:8px}
+.rw.nx{padding-left:16px}.rw.nx:after{display:none}.rw.nx:not(:last-child):before{left:16px}
+.rw.gr{color:#30d158}.rw.rd{color:#ff453a}
+.rw.g2{height:60px;line-height:21px;padding-top:9px}.rw.g2 div{font-size:13px;color:#8e8e93;line-height:17px}.rw.g2 img,.rw.g2 span{position:absolute;left:10px;top:11px;width:38px;height:38px;border-radius:50%;object-fit:cover;text-align:center;line-height:38px;font-size:17px}
+.sr{position:relative;height:50px;line-height:50px;padding-left:52px;border-bottom:1px solid #3a3a3c}.sr svg{position:absolute;left:14px;top:13px}
+.sg{height:44px;line-height:44px;padding-left:44px;font-size:16px;border-bottom:1px solid #3a3a3c;position:relative}
+.sg:before{content:'';position:absolute;left:14px;top:13px;width:11px;height:11px;border:2px solid #8e8e93;border-radius:50%}.sg:after{content:'';position:absolute;left:25px;top:26px;width:6px;height:2px;background:#8e8e93;transform:rotate(45deg)}
+.k{position:absolute;background:#6f6f73;border-radius:5.5px;text-align:center;color:#fff;font-size:23px;font-weight:300;height:43px;line-height:40px;box-shadow:0 1px 0 rgba(0,0,0,.55)}
+.k.g{background:#48484b;font-size:16px;font-weight:400;line-height:43px}
 </style></head><body>
 <div id="hk">I deleted her number<br>but then did this!</div>
 <div id="cp"></div>
 <div id="tap"></div>
 
 <!-- 1 CHAT -->
-<div class="full wd" id="chat">
+<div class="full" id="chat" style="background:#0b141a;color:#fff">
+ <div class="a" id="wall" style="inset:0;opacity:.055"></div>
  <div class="a" id="msgs" style="left:0;width:360px">
-  <div style="text-align:center;margin-bottom:10px"><span style="display:inline-block;background:#1d282f;border-radius:8px;font-size:11px;font-weight:600;padding:4px 10px;color:#aebac1">Today</span></div>
-  <div class="m"><div class="b">It’s available at Lulu <small>4:58 PM</small></div></div>
-  <div class="m o" style="margin-top:8px"><div class="b">😂😂😂😂 <small>4:59 PM ✓✓</small></div></div>
-  <div class="m o" style="margin-top:8px"><div class="b">Should I get it? <small>4:59 PM ✓✓</small></div></div>
-  <div class="m" style="margin-top:8px;height:58px"><div class="b" style="width:236px;height:56px;border-radius:14px"><span style="position:absolute;left:14px;top:16px;font-size:16px;color:#aebac1">▶</span><span style="position:absolute;left:42px;top:26px;width:132px;height:3px;border-radius:2px;background:repeating-linear-gradient(90deg,#8696a0 0 2px,transparent 2px 5px)"></span><span style="position:absolute;left:42px;top:36px;font-size:10px;color:#8696a0">0:24</span><span style="position:absolute;left:140px;top:36px;font-size:10px;color:#8696a0">4:59 PM</span><img src="ava.jpg" style="position:absolute;left:188px;top:9px;width:38px;height:38px;border-radius:50%;object-fit:cover"></div></div>
-  <div class="m o" style="margin-top:8px"><div class="b">Trousers too <small>5:00 PM ✓✓</small></div></div>
-  <div class="m o" style="margin-top:6px"><div class="b">I’m wearing them right now <small>5:00 PM ✓✓</small></div></div>
-  <div class="m o" style="margin-top:6px"><div class="b">And I brought your 2 as well <small>5:01 PM ✓✓</small></div></div>
-  <div class="m" style="margin-top:8px"><div class="b">Okie <small>5:01 PM</small></div></div>
-  <div class="m o" style="margin-top:8px;height:104px"><div class="b" style="background:none;font-size:64px;line-height:84px;padding:6px 4px 0">🥹<small style="position:absolute;right:6px;bottom:4px;top:auto;background:#005c4b;border-radius:8px;padding:1px 7px;line-height:15px">5:01 PM ✓✓</small></div></div>
-  <div class="m o" style="margin-top:8px"><div class="b">Almost there <small>5:03 PM ✓✓</small></div></div>
+  <div style="text-align:center;margin-bottom:10px"><span style="display:inline-block;background:#1c262c;border-radius:9px;font-size:12px;font-weight:500;padding:4px 11px;color:#d5dadd">Today</span></div>
+  <div class="m i t"><div class="b">It’s available at Lulu<span class="tm2">4:58 PM</span></div></div>
+  <div class="m o"><div class="b">😂😂😂😂<span class="tm2">4:59 PM<i class="tk"></i></span></div></div>
+  <div class="m o t" style="margin-top:3px"><div class="b">Should I get it?<span class="tm2">4:59 PM<i class="tk"></i></span></div></div>
+  <div class="m i t" style="height:62px"><div class="b" style="width:262px;height:60px;padding:0"><img src="ava.jpg" style="position:absolute;left:8px;top:8px;width:44px;height:44px;border-radius:50%;object-fit:cover"><svg style="position:absolute;left:38px;top:36px" width="16" height="16"><circle cx="8" cy="8" r="8" fill="#242a2e"/><rect x="6" y="3" width="4" height="7" rx="2" fill="#53bdeb"/><path d="M4.500 8a3.500 3.500 0 0 0 7 0M8 11.500v2" fill="none" stroke="#53bdeb" stroke-width="1.200"/></svg><svg style="position:absolute;left:64px;top:19px" width="16" height="20"><path d="M2 2l12 8-12 8z" fill="#aeb6bb"/></svg><div id="wavef" style="position:absolute;left:90px;top:16px;width:158px;height:26px"></div><span style="position:absolute;left:90px;top:42px;font-size:11px;color:#ffffff99">0:24</span><span class="tm2" style="position:absolute;right:10px;top:40px;float:none;margin:0">4:59 PM</span></div></div>
+  <div class="m o"><div class="b">Trousers too<span class="tm2">5:00 PM<i class="tk"></i></span></div></div>
+  <div class="m o" style="margin-top:3px"><div class="b">I’m wearing them right now<span class="tm2">5:00 PM<i class="tk"></i></span></div></div>
+  <div class="m o t" style="margin-top:3px"><div class="b">And I brought your 2 as well<span class="tm2">5:01 PM<i class="tk"></i></span></div></div>
+  <div class="m i t"><div class="b">Okie<span class="tm2">5:01 PM</span></div></div>
+  <div class="m o" style="height:112px"><div class="b" style="background:none;font-size:84px;line-height:96px;padding:0 2px;height:104px">🥹<span class="tm2" style="position:absolute;right:4px;bottom:0;top:auto;float:none;margin:0;background:#144d37;border-radius:9px;padding:2px 7px">5:01 PM<i class="tk"></i></span></div></div>
+  <div class="m o t"><div class="b">Almost there<span class="tm2">5:03 PM<i class="tk"></i></span></div></div>
  </div>
- <div class="a" style="left:0;right:0;top:0;height:98px;background:#111b21"></div>
- <div class="tm" style="color:#fff">7:22</div><div class="sbar w"></div>
- <div class="a" style="left:12px;top:56px;font-size:17px;color:#e9edef"><span style="font-size:24px;position:relative;top:2px">‹</span> 134</div>
- <img class="a" src="ava.jpg" style="left:70px;top:52px;width:36px;height:36px;border-radius:50%;object-fit:cover">
- <div class="a" style="left:114px;top:60px;font-size:15.5px;font-weight:600;color:#e9edef">Ayesha Baby ❤️</div>
- <svg class="a" style="left:272px;top:58px" width="70" height="24"><rect x="2" y="5" width="18" height="14" rx="3.5" fill="none" stroke="#e9edef" stroke-width="1.7"/><path d="M20 10l7-4v12l-7-4z" fill="none" stroke="#e9edef" stroke-width="1.7" stroke-linejoin="round"/><path d="M48 5c0 8 5 13 13 13l2.500-3-4-3-2 1.500c-2-1-3.500-2.500-4.500-4.500l1.500-2-3-4z" fill="none" stroke="#e9edef" stroke-width="1.700" stroke-linejoin="round"/></svg>
- <div class="a" style="left:0;right:0;top:570px;height:70px;background:#111b21"><div class="a" style="left:16px;top:8px;font-size:26px;font-weight:300;color:#e9edef">+</div><div class="a" style="left:52px;top:8px;width:216px;height:36px;border-radius:18px;background:#1f2c34"></div><div class="a" style="left:308px;top:7px;width:38px;height:38px;border-radius:50%;background:#21c063"></div><div class="a" style="left:118px;top:56px;width:124px;height:4.500px;border-radius:3px;background:#e9edef"></div></div>
+ <div class="a" style="left:0;right:0;top:0;height:100px;background:rgba(18,27,33,.97);border-bottom:1px solid #222d34"></div>
+ <div class="isl"></div><div class="tm" style="color:#fff">7:22</div><div class="sbar w"></div>
+ <svg class="a" style="left:8px;top:58px" width="14" height="24"><path d="M11 3l-8 9 8 9" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="a" style="left:25px;top:59px;font-size:17px;color:#fff">134</div>
+ <img class="a" src="ava.jpg" style="left:64px;top:51px;width:38px;height:38px;border-radius:50%;object-fit:cover">
+ <div class="a" style="left:111px;top:60px;font-size:16.500px;font-weight:600;color:#fff">Ayesha Baby ❤️</div>
+ <svg class="a" style="left:266px;top:57px" width="80" height="26"><rect x="2" y="6" width="19" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.800"/><path d="M21 11l7-4v12l-7-4z" fill="none" stroke="#fff" stroke-width="1.800" stroke-linejoin="round"/><path d="M55 5.500c-1 0-2.500 1.300-2.500 2.800 0 6 6.700 12.700 12.700 12.700 1.500 0 2.800-1.500 2.800-2.500l-3.600-2.700-2 1.200c-1.900-1-3.600-2.700-4.600-4.600l1.200-2z" fill="none" stroke="#fff" stroke-width="1.800" stroke-linejoin="round"/></svg>
+ <div class="a" style="left:0;right:0;top:556px;height:84px;background:rgba(18,27,33,.97);border-top:1px solid #222d34">
+  <svg class="a" style="left:12px;top:11px" width="28" height="28"><path d="M14 6v16M6 14h16" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+  <div class="a" style="left:48px;top:8px;width:216px;height:34px;border-radius:17px;background:#232d33;border:1px solid #2f3a41"><svg style="position:absolute;right:9px;top:6px" width="20" height="20"><path d="M12 18.500H6a4 4 0 0 1-4-4v-9a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v7zM12 18.500V15a2.500 2.500 0 0 1 2.500-2.500H18" fill="none" stroke="#c9d0d4" stroke-width="1.600" stroke-linejoin="round"/></svg></div>
+  <svg class="a" style="left:276px;top:11px" width="28" height="26"><path d="M4 8h4l2-3h8l2 3h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z" fill="none" stroke="#fff" stroke-width="1.700" stroke-linejoin="round"/><circle cx="14" cy="15" r="4.200" fill="none" stroke="#fff" stroke-width="1.700"/></svg>
+  <svg class="a" style="left:318px;top:9px" width="26" height="30"><rect x="9" y="3" width="8" height="15" rx="4" fill="none" stroke="#fff" stroke-width="1.700"/><path d="M5 13a8 8 0 0 0 16 0M13 21v5" fill="none" stroke="#fff" stroke-width="1.700" stroke-linecap="round"/></svg>
+  <div class="a" style="left:113px;top:70px;width:134px;height:5px;border-radius:3px;background:#fff"></div></div>
 </div>
 
 <!-- 2 CONTACT INFO -->
-<div class="full wd" id="info" style="background:#000">
- <div class="a" id="inf" style="left:0;width:360px">
-  <div class="row">Disappearing messages<small>Off ›</small></div>
-  <div class="row">Lock chat<small>›</small></div>
-  <div class="row">Advanced chat privacy<small>Off ›</small></div>
-  <div class="row" style="height:64px;line-height:22px;padding-top:11px">Encryption<div style="font-size:11.5px;color:#8696a0;line-height:15px">Messages and calls are private.</div></div>
-  <div class="row">Contact details<small>›</small></div>
-  <div style="height:38px;line-height:44px;padding-left:22px;font-size:13.5px;color:#8696a0">18 groups in common</div>
-  <div class="row">Add to group</div>
-  <div class="row" style="height:58px;line-height:22px;padding-top:9px">Notes and documents<div style="font-size:12px;color:#8696a0;line-height:16px">Ayesha Baby ❤️, You</div></div>
-  <div class="row" style="height:58px;line-height:22px;padding-top:9px">Weekend plans<div style="font-size:12px;color:#8696a0;line-height:16px">Ayesha Baby ❤️, ~Julia, ~Khush…</div></div>
-  <div class="row" style="height:58px;line-height:22px;padding-top:9px">General<div style="font-size:12px;color:#8696a0;line-height:16px">Ayesha Baby ❤️, ~Bhavana Sah…</div></div>
-  <div class="act" style="margin-bottom:14px">See all</div>
-  <div class="act" style="color:#21c063">Share contact</div>
-  <div class="act" style="color:#21c063">Add to Favorites</div>
-  <div class="act" style="color:#21c063">Add to list</div>
-  <div class="act" id="exr" style="color:#21c063">Export chat</div>
-  <div class="act" style="color:#f15c6d">Clear chat</div>
-  <div class="act" style="color:#f15c6d;margin-top:14px">Block Ayesha Baby ❤️</div>
-  <div class="act" style="color:#f15c6d">Report Ayesha Baby ❤️</div>
+<div class="full" id="info" style="background:#000;color:#fff">
+ <div class="a" id="inf" style="left:0;width:360px;padding-bottom:40px">
+  <div style="text-align:center;padding-top:8px"><img src="ava.jpg" style="width:104px;height:104px;border-radius:50%;object-fit:cover"><div style="font-size:23px;font-weight:700;margin-top:10px">Ayesha Baby ❤️</div><div style="font-size:14px;color:#8e8e93;margin-top:4px">Last seen today at 5:03 PM</div></div>
+  <div style="display:flex;gap:8px;margin:18px 16px 0"><div class="ab" data-i="phone">Audio</div><div class="ab" data-i="video">Video</div><div class="ab" data-i="search">Search</div></div>
+  <div class="grp"><div class="rw" data-i="photo" data-c="#0a84ff">Media, links and docs<small>214</small></div><div class="rw" data-i="star" data-c="#ffd60a">Starred<small>None</small></div></div>
+  <div class="grp"><div class="rw" data-i="bell" data-c="#30d158">Notifications</div><div class="rw" data-i="brush" data-c="#ff375f">Chat theme</div><div class="rw" data-i="down" data-c="#ffd60a">Save to Photos<small>Default</small></div></div>
+  <div class="grp" id="g3"><div class="rw" data-i="timer" data-c="#0a84ff">Disappearing messages<small>Off</small></div><div class="rw" data-i="lock" data-c="#0a84ff">Lock chat</div><div class="rw" data-i="shield" data-c="#0a84ff">Advanced chat privacy<small>Off</small></div><div class="rw" data-i="lock" data-c="#0a84ff" style="height:62px;line-height:20px;padding-top:11px">Encryption<div style="font-size:12px;color:#8e8e93;line-height:16px;font-weight:400">Messages and calls are end-to-end encrypted. Tap to verify.</div></div></div>
+  <div class="grp"><div class="rw" data-i="person" data-c="#8e8e93">Contact details</div></div>
+  <div style="margin:22px 32px 0;font-size:15px;font-weight:600">18 groups in common</div>
+  <div class="grp" style="margin-top:8px"><div class="rw" data-i="plus" data-c="#3a3a3c">Create group with Ayesha Baby ❤️</div><div class="rw" data-i="users" data-c="#3a3a3c">Add to group</div><div class="rw g2"><img src="avm.jpg">Notes and documents<div>Ayesha Baby ❤️, You</div></div><div class="rw g2"><span style="background:#bf5af2">💎</span>Weekend plans<div>Ayesha Baby ❤️, ~Julia, ~Khush…</div></div><div class="rw g2"><span style="background:#636366">💬</span>General<div>Ayesha Baby ❤️, ~Bhavana Sah…</div></div><div class="rw nx" style="padding-left:16px">See all<small style="right:34px">15 more</small></div></div>
+  <div class="grp" id="g7"><div class="rw nx gr">Share contact</div><div class="rw nx gr">Add to Favorites</div><div class="rw nx gr">Add to list</div><div class="rw nx gr" id="exr">Export chat</div></div>
+  <div class="grp"><div class="rw nx rd">Clear chat</div></div>
+  <div class="grp"><div class="rw nx rd">Block Ayesha Baby ❤️</div><div class="rw nx rd">Report Ayesha Baby ❤️</div></div>
  </div>
- <div class="a" style="left:0;right:0;top:0;height:176px;background:#000"></div>
- <div class="tm" style="color:#fff">7:22</div><div class="sbar w"></div>
- <div class="a" style="left:18px;top:50px;font-size:26px;color:#e9edef">‹</div>
- <div class="a" style="left:0;right:0;top:57px;text-align:center;font-size:15.5px;font-weight:600">Ayesha Baby ❤️</div>
- <div class="a" style="right:20px;top:58px;font-size:15px;color:#e9edef">Edit</div>
- <div class="a" id="dim" style="inset:0;background:rgba(0,0,0,.55);display:none"></div>
- <div class="a" id="sheet" style="left:14px;width:332px;height:258px;border-radius:22px;background:#1c1c1e;display:none">
-  <div style="text-align:center;font-size:16px;font-weight:700;line-height:54px">Export chat</div><div class="a" style="right:14px;top:12px;width:30px;height:30px;border-radius:50%;background:#3a3a3c;text-align:center;line-height:29px;font-size:15px">✕</div>
-  <div style="margin:0 14px 12px;border-radius:14px;background:#2c2c2e;text-align:center;font-size:12.5px;line-height:17px;padding:10px 26px;color:#d0d0d5">Attaching media will generate a larger chat archive.</div>
-  <div style="margin:0 14px;border-radius:14px;background:#2c2c2e;font-size:16px;font-weight:600"><div style="height:44px;line-height:44px;padding-left:48px;border-bottom:1px solid #3a3a3c">With all media</div><div style="height:44px;line-height:44px;padding-left:48px;border-bottom:1px solid #3a3a3c">With selected media…</div><div id="wom" style="height:44px;line-height:44px;padding-left:48px;border-radius:0 0 14px 14px">Without media</div></div>
+ <div class="a" style="left:0;right:0;top:0;height:92px;background:rgba(0,0,0,.94)"></div>
+ <div class="isl"></div><div class="tm" style="color:#fff">7:22</div><div class="sbar w"></div>
+ <svg class="a" style="left:10px;top:54px" width="14" height="24"><path d="M11 3l-8 9 8 9" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="a" id="navn" style="left:0;right:0;top:57px;text-align:center;font-size:16.500px;font-weight:600">Ayesha Baby ❤️</div>
+ <div class="a" style="right:18px;top:57px;font-size:16.500px">Edit</div>
+ <div class="a" style="left:113px;top:626px;width:134px;height:5px;border-radius:3px;background:#fff;z-index:70"></div>
+ <div class="a" id="dim" style="inset:0;background:rgba(0,0,0,.5);display:none"></div>
+ <div class="a" id="sheet" style="left:8px;width:344px;height:286px;border-radius:26px;background:#1c1c1e;display:none">
+  <div style="width:36px;height:5px;border-radius:3px;background:#48484a;margin:7px auto 0"></div>
+  <div style="text-align:center;font-size:17px;font-weight:600;line-height:50px">Export chat</div><div class="a" style="right:14px;top:18px;width:30px;height:30px;border-radius:50%;background:#2c2c2e"><svg width="30" height="30"><path d="M10.500 10.500l9 9M19.500 10.500l-9 9" stroke="#aeaeb2" stroke-width="2.200" stroke-linecap="round"/></svg></div>
+  <div style="margin:2px 16px 12px;border-radius:14px;background:#2c2c2e;text-align:center;font-size:13.500px;line-height:18px;padding:12px 26px;color:#ebebf5cc">Attaching media will generate a larger chat archive.</div>
+  <div style="margin:0 16px;border-radius:14px;background:#2c2c2e;font-size:17px"><div class="sr" data-i="photo">With all media</div><div class="sr" data-i="photo">With selected media…</div><div class="sr" id="wom" data-i="doc" style="border:0;border-radius:0 0 14px 14px">Without media</div></div>
  </div>
- <div class="a" id="expd" style="left:62px;top:250px;width:236px;height:128px;border-radius:20px;background:#1e1e20;box-shadow:0 8px 30px rgba(0,0,0,.6);display:none">
-  <div style="font-size:15.5px;font-weight:700;margin:18px 0 0 20px">Exporting chat…</div>
-  <div style="margin:16px 20px 0;height:4px;border-radius:2px;background:#3a3a3c"><div id="expb" style="height:100%;border-radius:2px;background:#30d158"></div></div>
-  <div style="margin:16px 14px 0;height:40px;border-radius:20px;background:#39393c;text-align:center;line-height:40px;font-size:15.5px;font-weight:600;color:#ff5a4f">Cancel</div>
+ <div class="a" id="expd" style="left:45px;top:246px;width:270px;height:138px;border-radius:26px;background:rgba(37,37,40,.98);box-shadow:0 10px 40px rgba(0,0,0,.6);display:none">
+  <div style="font-size:17px;font-weight:600;margin:22px 0 0 22px">Exporting chat…</div>
+  <div style="margin:16px 22px 0;height:4px;border-radius:2px;background:#48484a"><div id="expb" style="height:100%;border-radius:2px;background:#30d158"></div></div>
+  <div style="margin:18px 16px 0;height:44px;border-radius:22px;background:#3a3a3c;text-align:center;line-height:44px;font-size:17px;font-weight:600;color:#ff453a">Cancel</div>
  </div>
 </div>
 
 <!-- 3 BROWSER START -->
 <div class="full" id="brow" style="background:#1c1c1e;color:#fff">
- <div class="tm" style="color:#fff">7:23</div><div class="sbar w"></div>
- <div class="a" style="left:22px;top:62px;font-size:24px;font-weight:700">Favorites</div>
- <div id="favs"></div>
- <div class="a" style="left:12px;top:296px;width:296px;height:40px;border-radius:12px;background:#3a3a3c;font-size:16px;line-height:40px;padding-left:12px"><span style="background:#2f6fe8;border-radius:3px;padding:2px 1px"><span style="color:#b9cdf5">https://www.</span>whatolliethinks.com</span></div>
- <div class="a" style="left:316px;top:300px;width:32px;height:32px;border-radius:50%;background:#3a3a3c;text-align:center;line-height:31px;font-size:15px">✕</div>
- <div class="a" id="kb" style="left:0;right:0;top:346px;height:294px;background:#2b2b2d"></div>
+ <div class="isl"></div><div class="tm" style="color:#fff">7:23</div><div class="sbar w"></div>
+ <div class="a" style="left:0;right:0;top:54px;height:232px;padding:0 16px">
+  <div style="font-size:13px;font-weight:600;color:#8e8e93;margin:6px 4px 6px">Top Hit</div>
+  <div style="border-radius:12px;background:#2c2c2e;height:56px;position:relative"><div style="position:absolute;left:12px;top:12px;width:32px;height:32px;border-radius:8px;background:#fbf8f2"><div class="ol" style="left:5px;top:5px;width:22px;height:22px;border:0"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div><div style="position:absolute;left:56px;top:9px;font-size:16px">What Ollie Thinks</div><div style="position:absolute;left:56px;top:30px;font-size:13px;color:#8e8e93">whatolliethinks.com</div></div>
+  <div style="font-size:13px;font-weight:600;color:#8e8e93;margin:16px 4px 6px">Suggestions</div>
+  <div style="border-radius:12px;background:#2c2c2e"><div class="sg" >whatolliethinks.com</div><div class="sg" style="border:0">what ollie thinks</div></div>
+ </div>
+ <div class="a" style="left:0;right:0;top:290px;height:60px;background:#232325;border-top:1px solid #38383a"></div>
+ <div class="a" style="left:10px;top:299px;width:296px;height:42px;border-radius:21px;background:#3a3a3c;font-size:16.500px;line-height:42px;padding-left:14px;white-space:nowrap;overflow:hidden"><span style="background:#1f5fd0;padding:3px 0"><span style="color:#c7d8f8">https://www.</span>whatolliethinks.com</span><svg style="position:absolute;right:10px;top:11px" width="20" height="20"><circle cx="10" cy="10" r="10" fill="#8e8e93"/><path d="M6.500 6.500l7 7M13.500 6.500l-7 7" stroke="#3a3a3c" stroke-width="2" stroke-linecap="round"/></svg></div>
+ <div class="a" style="left:312px;top:299px;width:42px;height:42px;border-radius:50%;background:#3a3a3c"><svg width="42" height="42"><path d="M15 15l12 12M27 15l-12 12" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/></svg></div>
+ <div class="a" id="kb" style="left:0;right:0;top:350px;height:290px;background:#2a2a2c"></div>
 </div>
 
 <!-- 4 SOURCE -->
 <div class="full site" id="srcS">
- <div class="tm">7:24</div><div class="sbar"></div>
+ <div class="isl"></div><div class="tm">7:24</div><div class="sbar"></div>
  <div class="a" style="left:18px;top:64px;width:324px;height:3.500px;border-radius:2px;background:#e6e0d4"><div style="width:24%;height:100%;border-radius:2px;background:#3d6fe0"></div></div>
  <div class="a" style="left:18px;top:184px;font-size:16.500px;font-weight:600;letter-spacing:-.2px">Where’s your chat from?</div>
  <div class="src card" id="s1" style="top:226px"><i style="background:#25d366"><svg width="42" height="42"><path d="M21 9.500a11 11 0 0 0-9.400 16.700L10 32l6-1.600A11 11 0 1 0 21 9.500z" fill="none" stroke="#fff" stroke-width="2.200" stroke-linejoin="round"/><path d="M17 16.500c0 4 3.500 7.500 7.500 8l1.500-2-2.500-1.500-1 1c-1.500-.6-2.700-1.800-3.300-3.300l1-1L18.700 15z" fill="#fff"/></svg></i>WhatsApp</div>
@@ -137,7 +169,7 @@ html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-f
 
 <!-- 5 UPLOAD -->
 <div class="full site" id="up">
- <div class="tm">7:24</div><div class="sbar"></div>
+ <div class="isl"></div><div class="tm">7:24</div><div class="sbar"></div>
  <div class="a" style="left:18px;top:55px;font-size:20px;line-height:20px">←</div><div class="a" style="left:55px;top:64px;width:286px;height:3.500px;border-radius:2px;background:#e6e0d4"><div style="width:38%;height:100%;border-radius:2px;background:#3d6fe0"></div></div>
  <div class="a" style="left:18px;top:184px;font-size:16.500px;font-weight:600;letter-spacing:-.2px">Upload your WhatsApp chat</div>
  <div class="a card" id="box" style="left:18px;top:222px;width:324px;height:200px;text-align:center;overflow:hidden"><div id="bx0"><svg style="margin-top:28px" width="44" height="56" viewBox="0 0 44 56"><path d="M5 3h22l12 12v38H5z" fill="none" stroke="#111" stroke-width="2.200" stroke-linejoin="round"/><path d="M22 18v18M14 29l8 8 8-8" fill="none" stroke="#111" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><text x="22" y="48" font-size="7" font-weight="700" text-anchor="middle" font-family="Inter">ZIP</text></svg><div style="font-size:14.500px;font-weight:500;margin-top:14px">Click to upload</div><div style="font-size:10.500px;color:#6f675c;margin-top:30px">🛡 Your data stays private <u>Learn more</u></div></div>
@@ -158,7 +190,7 @@ html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-f
 
 <!-- 6 SCAN -->
 <div class="full" id="scanS" style="background:#0b0d14;color:#fff">
- <div class="tm" style="color:#fff">7:24</div><div class="sbar w"></div>
+ <div class="isl"></div><div class="tm" style="color:#fff">7:24</div><div class="sbar w"></div>
  <div id="sbub" class="a" style="left:0;top:0;width:360px"></div>
  <div class="a" style="left:0;right:0;top:0;height:290px;background:linear-gradient(#0b0d14 85%,rgba(11,13,20,0))"></div>
  <div class="a" style="left:0;right:0;top:128px;text-align:center;font-size:12px;color:#b9bcc6">Ollie is reading</div>
@@ -178,11 +210,11 @@ html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-f
   <div class="lm"><div class="n">Ayesha</div><div class="w">43<small>words</small></div><div class="d">11 September 2026</div><div class="t"><span style="font-size:9.500px;color:#6f675c">Ayesha</span><br>the fact that you think sending a reel at 1am is emotional manipulation just proves how emotionally unavailable you still are. you wanted to be mature friends shahirkhan. mature friends don’t throw a tantrum because someone laughed at rohan’s joke at the brunch</div></div>
   <div class="lm"><div class="n">You</div><div class="w"><span id="yw">45</span><small>words</small></div><div class="d">25 September 2026</div><div class="t" style="background:#dff3d6;margin-left:38px">im not defensive ayesha, im pointing out the fact that you decided to bring up the 2024 new years eve incident literally three minutes after sending me a cat reel. you cannot weaponize nostalgia and then call me avoidant when i ask for basic boundaries</div></div>
  </div>
- <div class="a" style="left:0;right:0;top:0;height:176px;background:#fbf8f2;z-index:30"></div><div class="tm">7:24</div><div class="sbar"></div>
+ <div class="a" style="left:0;right:0;top:0;height:176px;background:#fbf8f2;z-index:30"></div><div class="isl"></div><div class="tm">7:24</div><div class="sbar"></div>
  <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;font-size:13.600px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.500px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><div class="a" style="left:117px;top:83px;width:126px;height:4.500px;border-radius:3px;background:#111"></div></div>
 </div>
 <div class="full site" id="wrd">
- <div class="tm">7:25</div><div class="sbar"></div>
+ <div class="isl"></div><div class="tm">7:25</div><div class="sbar"></div>
  <div class="a" style="left:18px;top:66px;font-size:17px;font-weight:600;letter-spacing:-.2px">Your words.</div>
  <div class="a" style="left:18px;top:104px;width:324px;height:164px;border-radius:16px;background:#bfe3da;padding:16px 18px;font-size:14px;line-height:25px"><div style="font-size:14.500px;font-weight:600;margin-bottom:6px">Most used words</div><div style="display:flex"><div style="width:150px"><span style="color:#b0527a">●</span> Ayesha<br><b style="font-weight:500">delusional<br>toxic<br>anyway</b></div><div><span style="color:#c98a16">●</span> You<br><b style="font-weight:500">closure<br>literally<br>mature</b></div></div></div>
  <div class="a" style="left:18px;top:282px;width:324px;height:170px;border-radius:16px;background:#fbe0a3;padding:16px 18px;font-size:14px;line-height:25px"><div style="font-size:14.500px;font-weight:600;margin-bottom:6px">Most used emojis</div><div style="display:flex"><div style="width:150px"><span style="color:#b0527a">●</span> Ayesha<br><span style="font-size:19px;line-height:30px">✨<br>🤣<br>💅</span></div><div><span style="color:#c98a16">●</span> You<br><span style="font-size:19px;line-height:30px">💀<br>🙃<br>🫠</span></div></div></div>
@@ -213,7 +245,7 @@ html,body{width:360px;height:640px;overflow:hidden;background:transparent;font-f
   <div class="wb">i have the charger in my backpack. let’s just do coffee next wednesday to properly hand it over and achieve mutual closure</div>
   <p>Bro, Amazon sells that C-type cable for 199 rupees with same-day delivery. You don’t need coffee in Bandra to hand over copper wiring. You are using a 1-meter charging cable as an emotional anchor to keep the ship docked in her bay.</p>
  </div>
- <div class="a" style="left:0;right:0;top:0;height:176px;background:#fbf8f2;z-index:30;border-bottom:1px solid #ece7dc"></div><div class="a card" style="left:20px;top:100px;width:320px;height:52px;border-radius:12px;z-index:31;font-size:12.500px;font-weight:500;line-height:50px;padding-left:76px;white-space:nowrap"><img src="avm.jpg" style="position:absolute;left:12px;top:9px;width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #fff"><img src="ava.jpg" style="position:absolute;left:34px;top:9px;width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #fff">Shahirkhan &amp; Ayesha · 2,416 messages</div><div class="tm">7:26</div><div class="sbar"></div>
+ <div class="a" style="left:0;right:0;top:0;height:176px;background:#fbf8f2;z-index:30;border-bottom:1px solid #ece7dc"></div><div class="a card" style="left:20px;top:100px;width:320px;height:52px;border-radius:12px;z-index:31;font-size:12.500px;font-weight:500;line-height:50px;padding-left:76px;white-space:nowrap"><img src="avm.jpg" style="position:absolute;left:12px;top:9px;width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #fff"><img src="ava.jpg" style="position:absolute;left:34px;top:9px;width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #fff">Shahirkhan &amp; Ayesha · 2,416 messages</div><div class="isl"></div><div class="tm">7:26</div><div class="sbar"></div>
  <div class="ol" style="left:20px;top:48px;width:28px;height:28px;z-index:31"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div><div class="a" style="left:56px;top:54px;font-size:13px;font-weight:600;z-index:31">WhatOllieThinks.com</div>
  <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;font-size:13.600px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.500px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><div class="a" style="left:117px;top:83px;width:126px;height:4.500px;border-radius:3px;background:#111"></div></div>
 </div>
@@ -226,9 +258,18 @@ const SB=c=>`<svg width="68" height="13" viewBox="0 0 68 13" fill="${c}"><rect x
 document.querySelectorAll('.sbar').forEach(e=>e.innerHTML=SB(e.classList.contains('w')?'#fff':'#111'));
 // keyboard
 {let h='';const k=(x,y,w,t,c)=>{h+=`<div class="k ${c||''}" style="left:${x}px;top:${y}px;width:${w}px">${t}</div>`};
-[...'qwertyuiop'].forEach((c,i)=>k(4+i*35.5,10,31,c));[...'asdfghjkl'].forEach((c,i)=>k(22+i*35.5,62,31,c));k(4,114,42,'⇧','g');[...'zxcvbnm'].forEach((c,i)=>k(58+i*35.5,114,31,c));k(314,114,42,'⌫','g');k(4,166,84,'123','g');k(94,166,130,'<span style="font-size:15px;font-weight:400">space</span>');k(230,166,36,'.');k(272,166,84,'<span id="go">go</span>','g');$('kb').innerHTML=h+'<div class="a" style="left:118px;top:280px;width:124px;height:4.500px;border-radius:3px;background:#e9edef"></div>';$('go').parentElement.style.background='#2f6fe8';$('go').parentElement.style.color='#fff'}
-// favourites tiles (neutral)
-{const T=[['#8e8e93','News'],['#636366','Mail'],['#e8e8ed','Search'],['#5e5ce6','Maps'],['#0a84ff','Social'],['#ff453a','Food'],['#ff9f0a','Video'],['#30d158','Music']];let h='';T.forEach((t,i)=>{const x=22+(i%4)*82,y=108+Math.floor(i/4)*90;h+=`<div class="a" style="left:${x}px;top:${y}px;width:58px;height:58px;border-radius:14px;background:${t[0]}"></div><div class="a" style="left:${x-12}px;top:${y+63}px;width:82px;text-align:center;font-size:11px;color:#d0d0d5">${t[1]}</div>`});$('favs').innerHTML=h}
+[...'qwertyuiop'].forEach((c,i)=>k(3+i*35.6,8,31.5,c));[...'asdfghjkl'].forEach((c,i)=>k(21+i*35.6,62,31.5,c));k(3,116,43,'<svg width="20" height="20" style="margin-top:11px"><path d="M10 2l8 9h-4.500v6h-7v-6H2z" fill="none" stroke="#fff" stroke-width="1.700" stroke-linejoin="round"/></svg>','g');[...'zxcvbnm'].forEach((c,i)=>k(56.500+i*35.6,116,31.5,c));k(314,116,43,'<svg width="24" height="18" style="margin-top:12px"><path d="M8 1h13a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H8L1 9z" fill="none" stroke="#fff" stroke-width="1.600" stroke-linejoin="round"/><path d="M11.500 6l6 6M17.500 6l-6 6" stroke="#fff" stroke-width="1.600" stroke-linecap="round"/></svg>','g');k(3,170,43,'123','g');k(50,170,43,'<span style="font-size:19px">☺</span>','g');k(97,170,140,'<span style="font-size:16px;font-weight:400">space</span>');k(241,170,31.5,'.');k(276.500,170,80.500,'<span id="go">go</span>','g');
+h+='<svg class="a" style="left:28px;top:226px" width="26" height="26"><circle cx="13" cy="13" r="10.500" fill="none" stroke="#d1d1d6" stroke-width="1.600"/><path d="M2.500 13h21M13 2.500c-6 6-6 15 0 21M13 2.500c6 6 6 15 0 21" fill="none" stroke="#d1d1d6" stroke-width="1.600"/></svg><svg class="a" style="left:308px;top:224px" width="24" height="30"><rect x="8" y="2" width="8" height="15" rx="4" fill="none" stroke="#d1d1d6" stroke-width="1.700"/><path d="M4 12a8 8 0 0 0 16 0M12 20v6" fill="none" stroke="#d1d1d6" stroke-width="1.700" stroke-linecap="round"/></svg><div class="a" style="left:113px;top:276px;width:134px;height:5px;border-radius:3px;background:#fff"></div>';
+$('kb').innerHTML=h;$('go').parentElement.style.background='#0a84ff';$('go').parentElement.style.color='#fff'}
+// icons
+{const P={phone:'M7 3.500c-1 0-2.500 1.300-2.500 2.800 0 6 6.700 12.700 12.700 12.700 1.500 0 2.800-1.500 2.800-2.500l-3.600-2.700-2 1.200c-1.900-1-3.600-2.700-4.600-4.600l1.200-2z',video:'M3 7h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zM16 11l6-3v8l-6-3z',search:'M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500l5 5',photo:'M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM2 16l5.500-5 4.500 4 3-2.500 7 5.500M16 9.500a1 1 0 1 0 .01 0',star:'M12 3l2.700 5.800 6.300.7-4.700 4.300 1.300 6.200L12 16.900 6.400 20l1.300-6.200L3 9.500l6.300-.7z',bell:'M12 3a6 6 0 0 0-6 6v4l-2 3.500h16L18 13V9a6 6 0 0 0-6-6zM10 19.500a2 2 0 0 0 4 0',brush:'M12 3a9 9 0 1 0 0 18c1.500 0 2-1 2-2s-.5-1.500-.5-2.500 1-1.500 2-1.500H18a3 3 0 0 0 3-3c0-5-4-9-9-9zM7.500 12a1 1 0 1 0 .01 0M9.500 8a1 1 0 1 0 .01 0M14 7a1 1 0 1 0 .01 0',down:'M12 3v12M7 10.500l5 5 5-5M4 20h16',timer:'M12 6a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 10v4.500l3 1.500M9.500 2.500h5',lock:'M6 11h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1zM8 11V8a4 4 0 0 1 8 0v3',shield:'M12 2.500l8 3v6c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10v-6z',person:'M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21c0-4 3.500-6.500 8-6.500s8 2.500 8 6.500',users:'M9 5a3.500 3.500 0 1 0 0 7 3.500 3.500 0 0 0 0-7zM2 20c0-3.500 3-5.500 7-5.500s7 2 7 5.500M16 5.500a3 3 0 0 1 0 6M18 14.500c2.500.5 4 2.500 4 5',plus:'M12 5v14M5 12h14',doc:'M6 2.500h8l5 5v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-17a1 1 0 0 1 1-1zM14 2.500v5h5M8.500 12.500h7M8.500 16h7'};
+const svg=(n,c,sz)=>`<svg width="${sz}" height="${sz}" viewBox="0 0 24 24"><path d="${P[n]}" fill="none" stroke="${c}" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+document.querySelectorAll('.ab').forEach(e=>e.insertAdjacentHTML('afterbegin',svg(e.dataset.i,'#30d158',24)));
+document.querySelectorAll('.rw[data-i]').forEach(e=>e.insertAdjacentHTML('afterbegin',`<span class="ic" style="background:${e.dataset.c}"><span style="position:absolute;left:5px;top:5px;line-height:0">${svg(e.dataset.i,'#fff',20)}</span></span>`));
+document.querySelectorAll('.sr').forEach(e=>e.insertAdjacentHTML('afterbegin',svg(e.dataset.i,'#fff',24)));}
+// voice waveform + wallpaper
+{let h='',r=3;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};for(let i=0;i<40;i++){const v=4+Math.round(rnd()*20);h+=`<div class="a" style="left:${i*4}px;top:${13-v/2}px;width:2.200px;height:${v}px;border-radius:1px;background:#8b959b"></div>`}$('wavef').innerHTML=h;
+let w='<svg width="360" height="640" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#fff" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round">';const S=['M0 6a6 6 0 1 0 12 0a6 6 0 1 0-12 0','M6 0l1.800 4 4.200.500-3 3 .800 4.500L6 10l-3.800 2 .800-4.500-3-3 4.200-.500z','M0 3c2-4 5-4 6 0c1-4 4-4 6 0c0 4-4 7-6 9c-2-2-6-5-6-9','M0 10c3-9 6 4 9-5s5 4 7-3','M1 1h10v8H6l-3 3V9H1z','M0 8l5-8 5 8zM2 8v5h6V8','M2 0v12M0 3l2-3 2 3M8 2a4 4 0 1 0 0 8'];for(let y=0;y<16;y++)for(let x=0;x<8;x++){const p=S[Math.floor(rnd()*S.length)],rot=Math.round(rnd()*60-30);w+=`<path transform="translate(${x*46+(y%2?22:2)+rnd()*8} ${y*42+6+rnd()*8}) rotate(${rot} 6 6) scale(1.300)" d="${p}"/>`}w+='</g></svg>';$('wall').innerHTML=w}
 // files
 {const F=[['WhatsApp Chat…zip','7:23 PM','2 MB',1],['WhatsApp Chat…ev.zip','13/09/26','1.1 MB'],['WhatsApp Chat…zip','13/09/26','840 KB'],['WhatsApp Chat…yesha','6:55 PM','128 KB']];let h='';F.forEach((t,i)=>{const x=22+(i%3)*112,y=114+Math.floor(i/3)*178;h+=`<div class="a" style="left:${x}px;top:${y}px;width:92px;text-align:center;font-size:12px;line-height:16px;font-weight:600"><svg width="52" height="66" viewBox="0 0 52 66"><path d="M4 2h30l14 14v48H4z" fill="#f2f2f7"/><path d="M34 2v14h14z" fill="#c7c7cc"/></svg><div style="margin-top:6px">${t[0].replace(' Chat','<br>Chat')}</div><div style="font-weight:400;color:#98989f;font-size:11px">${t[1]}<br>${t[2]}</div></div>`});$('files').innerHTML=h}
 // scan bubbles with a few readable lines
@@ -252,14 +293,14 @@ window.render=f=>{
  else if(f>=963&&f<1020)cap('c4',['Fights happen but the','care is always there 🫶'],99,228,212);
  else if(f>=1085)cap('c5',['I mean a little gaslighting','never hurt anyone 😭✌️'],88,217,222);
  if(f<86)return;
- if(f<150){show('chat',-360*ez((f-146)/6));const M=$('msgs');const base=560-M.offsetHeight;M.style.top=(base+158*(1-ez((f-122)/14)))+'px';if(f>=140&&f<147)tap(190,70);if(f<146)return}
- if(f>=146&&f<325){show('info',f<152?360-360*ez((f-146)/6):0);const I=$('inf');const maxS=I.offsetHeight-(628-180);I.style.top=(180-maxS*ez((f-153)/9))+'px';
-  const ey=180-maxS+$('exr').offsetTop+22;$('exr').style.background=f>=180&&f<188?'#1a1a1a':'transparent';if(f>=178&&f<187)tap(70,ey);
+ if(f<150){show('chat',-360*ez((f-146)/6));const M=$('msgs');const base=548-M.offsetHeight;M.style.top=(base+166*(1-ez((f-122)/14)))+'px';if(f>=140&&f<147)tap(180,70);if(f<146)return}
+ if(f>=146&&f<325){show('info',f<152?360-360*ez((f-146)/6):0);const I=$('inf');const y0=180-$('g3').offsetTop+52,y1=612-I.offsetHeight;const top=lerp(y0,y1,ez((f-153)/9));I.style.top=top+'px';
+  $('navn').style.opacity=1;const ey=top+$('exr').offsetTop+23;$('exr').style.background=f>=180&&f<188?'#2c2c2e':'transparent';if(f>=178&&f<187)tap(70,ey);
   const sh=f>=186&&f<226;$('sheet').style.display=sh?'block':'none';$('dim').style.display=f>=186?'block':'none';$('dim').style.opacity=f<226?kf(f,[[186,0],[192,1]]):1;
-  $('sheet').style.top=(640-270*kf(f,[[186,0],[193,1],[221,1],[226,0]]))+'px';$('wom').style.background=f>=215&&f<226?'#3a3a3c':'transparent';if(f>=213&&f<222)tap(120,640-270+212);
+  $('sheet').style.top=(640-308*kf(f,[[186,0],[193,1],[221,1],[226,0]]))+'px';$('wom').style.background=f>=215&&f<226?'#3a3a3c':'transparent';if(f>=213&&f<222)tap(130,640-308+262);
   const ex=f>=223;$('expd').style.display=ex?'block':'none';$('expd').style.opacity=kf(f,[[223,0],[229,1]]);$('expb').style.width=kf(f,[[226,0],[245,22],[270,58],[300,96],[306,100]])+'%';
   if(f<150)return;return}
- if(f<388){show('brow');$('brow').style.opacity=kf(f,[[325,.6],[329,1],[382,1],[388,.2]]);if(f>=372&&f<381)tap(314,346+187);return}
+ if(f<388){show('brow');$('brow').style.opacity=kf(f,[[325,.6],[329,1],[382,1],[388,.2]]);if(f>=372&&f<381)tap(316,350+191);return}
  if(f<452){show('srcS',f>=446?-360*ez((f-446)/6):0);$('srcS').style.opacity=kf(f,[[388,.3],[393,1]]);$('s1').style.background=f>=434?'#eef2fb':'#fff';$('s1').style.borderColor=f>=434?'#8fa9ea':'#e8e2d6';if(f>=430&&f<440)tap(200,260);if(f<446)return}
  if(f>=446&&f<578){show('up',f<452?360-360*ez((f-446)/6):0);
   const ps=f<478?0:f<500?ez((f-478)/7):1-ez((f-503)/6);$('pick').style.top=(640-ps*596)+'px';
