@@ -42,6 +42,7 @@ mark{background:linear-gradient(transparent 10%,#ffe566 10%,#ffe566 94%,transpar
 <div class="pill" id="pill">01:12</div>
 <!-- CHAT -->
 <div class="full" id="chatS" style="background:#efe9df">
+ <div id="wall" style="position:absolute;left:0;top:0;width:360px;height:640px;opacity:.1"></div>
  <div class="a" id="msgs" style="left:0;width:360px">
   <div class="chipw" style="margin-bottom:12px"><span class="chip">14 March 2026</span></div>
   <div class="m" style="height:156px"><div class="b" style="white-space:normal;width:258px;line-height:20.300px">Leah I know you don’t want to talk about it tonight but I feel like we don’t really talk anymore. I write you whole paragraphs and you reply ok. I don’t even know if you still want us to be together. Just tell me one real thing <small style="float:right;top:4px">23:41</small></div></div>
@@ -114,7 +115,7 @@ mark{background:linear-gradient(transparent 10%,#ffe566 10%,#ffe566 94%,transpar
  <div class="a" style="left:0;right:0;top:206px;text-align:center;font-size:11px;color:#b9bcc6">of 28,417 messages</div>
  <div class="a" style="left:18px;top:236px;width:324px;height:6px;border-radius:3px;background:#2a2d38"><div id="scb" style="height:100%;border-radius:3px;background:linear-gradient(90deg,#fb8a3c,#f0455a)"></div></div>
  <div class="a" id="sline" style="left:0;right:0;height:1.500px;background:linear-gradient(90deg,rgba(251,138,60,0),#fb8a3c 20%,#f0455a 80%,rgba(240,69,90,0));box-shadow:0 0 14px 4px rgba(244,100,75,.4)"><div class="ol" style="left:160px;top:-20px;width:40px;height:40px;border:2px solid #f6a07a"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div></div>
- <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;color:#111;font-size:13.600px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.500px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><div class="a" style="left:117px;top:83px;width:126px;height:4.500px;border-radius:3px;background:#111"></div></div>
+ <div class="bar"><div class="a" style="left:14px;top:12px;width:332px;height:34px;border-radius:10px;background:#e7e7ec;color:#111;font-size:13.600px;line-height:34px;text-align:center"><span style="position:absolute;left:12px;font-size:11.500px;font-weight:600">aA</span>🔒 whatolliethinks.com</div><svg class="a" style="left:36px;top:57px" width="300" height="22"><g fill="none" stroke="#2b7cf6" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4l-7 7 7 7M83 4l7 7-7 7M150 9v-7M146 5l4-4 4 4M144 9h-2v11h16V9h-2M218 4h14v14h-14zM225 4v14M290 6h10v10h-10zM294 16v3h-8V9h3"/></g></svg><div class="a" style="left:117px;top:83px;width:126px;height:4.500px;border-radius:3px;background:#111"></div></div>
 </div>
 <!-- REPORT -->
 <div class="full" id="site" style="background:#fbf8f2">
@@ -200,4 +201,6 @@ window.render=f=>{
  E.forEach(x=>{if(f>=x[0]-8&&f<x[0]+6)tap(292,lerp(420,300,cl((f-x[0]+8)/14,0,1)))});
  if(f>=1404){cap(f>=1409?'I showed the report to my friends.|Nobody’s saying a word.':'I showed the report to my friends.',292);$('cp').style.fontSize='18px';$('cp').style.lineHeight='31px';$('cp').querySelectorAll('span').forEach(s=>{s.style.height='28px';s.style.lineHeight='28px';s.style.borderRadius='6px'})}
 };
+
+{let r=11;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};let w='<svg width="360" height="640" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#8a6f4a" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round">';const S=['M0 6a6 6 0 1 0 12 0a6 6 0 1 0-12 0','M6 0l1.800 4 4.200.500-3 3 .800 4.500L6 10l-3.800 2 .800-4.500-3-3 4.200-.500z','M0 3c2-4 5-4 6 0c1-4 4-4 6 0c0 4-4 7-6 9c-2-2-6-5-6-9','M0 10c3-9 6 4 9-5s5 4 7-3','M1 1h10v8H6l-3 3V9H1z','M0 8l5-8 5 8zM2 8v5h6V8','M2 0v12M0 3l2-3 2 3M8 2a4 4 0 1 0 0 8','M0 2h12M2 2v9h8V2M4 5v4M8 5v4','M6 0v12M0 6h12M2 2l8 8M10 2l-8 8','M0 9a6 6 0 0 1 12 0zM6 3V0'];for(let y=0;y<17;y++)for(let x=0;x<9;x++){const p=S[Math.floor(rnd()*S.length)],rot=Math.round(rnd()*70-35);w+=`<path transform="translate(${x*41+(y%2?20:1)+rnd()*8} ${y*39+4+rnd()*8}) rotate(${rot} 6 6) scale(${1.15+rnd()*.35})" d="${p}"/>`}w+='</g></svg>';document.getElementById('wall').innerHTML=w}
 </script></body></html>
