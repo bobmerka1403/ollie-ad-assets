@@ -66,13 +66,13 @@ Dit is een rangschikking van hoe sterk het origineel bij Brandon is. Het zegt no
 7. Video 19: rang 74, 34 dagen, 107.905 EU.
 8. Video 22: rang 26, 39 dagen, 289.559 EU. Italiaans origineel, bij ons Engels; nog geen oordeel van Ivar.
 9. Video 23: rang 3 wereldwijd, Engels origineel, 32 dagen live; bereik per regio nog niet gemeten, dus plek in deze lijst is voorlopig.
-9. Video 1: rang 30, pas 10 dagen live en al 100.286 EU plus VK. Snelste groeier, Engels. Eerst het open punt (generaal) oplossen.
+10. Video 1: rang 30, pas 10 dagen live en al 100.286 EU plus VK. Snelste groeier, Engels. Eerst het open punt (generaal) oplossen.
 
 **Daarna (hoge rang in Azië of Brazilië, of kleiner Engels bereik):**
-10. Video 13 (rang 14), 5 (rang 6), 10 (KR-versie rang 9; NL-versie 35.523 EU).
-11. Video 9 (rang 34, 309.536 BR) en 18 (rang 73, 143.535 BR).
-12. Video 4 (47.530 EU plus VK in 10 dagen), 6 (41.287), 20 (22.499, Engels origineel).
-13. Video 15, 16, 17 (rang 52 tot 69, Azië).
+11. Video 13 (rang 14), 5 (rang 6), 10 (KR-versie rang 9; NL-versie 35.523 EU).
+12. Video 9 (rang 34, 309.536 BR) en 18 (rang 73, 143.535 BR).
+13. Video 4 (47.530 EU plus VK in 10 dagen), 6 (41.287), 20 (22.499, Engels origineel).
+14. Video 15, 16, 17 (rang 52 tot 69, Azië).
 
 **Als laatste:** video 7 (rang 126) en 8 (rang 228).
 
