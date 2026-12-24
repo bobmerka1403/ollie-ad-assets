@@ -1,0 +1,210 @@
+{
+ "A1_BF_oproep_NL": {
+  "land": "NL",
+  "verhaal": "NL beste vriend",
+  "vorm": "wervingsbericht",
+  "bron": "BetterMe 4931239017103638",
+  "lines": [
+   "WE ZOEKEN VROUWEN MET EEN BESTE VRIEND DIE ZEGT: “GEWOON VRIENDEN”",
+   "Upload jullie chat. Ollie leest elk bericht.",
+   "Het duurt een paar minuten. De preview is gratis.",
+   "Zes jaar chat zegt iets anders.",
+   "TIK OM TE BEGINNEN",
+   "What Ollie Thinks"
+  ]
+ },
+ "A2_SIT_aufruf_DE": {
+  "land": "DE",
+  "verhaal": "DE situationship sweetest",
+  "vorm": "wervingsbericht",
+  "bron": "BetterMe 4931239017103638",
+  "lines": [
+   "WIR SUCHEN FRAUEN, DEREN SITUATIONSHIP IMMER DANN SÜSS WIRD, WENN SIE AUF ABSTAND GEHEN",
+   "Lade euren Chat hoch. Ollie liest jede Nachricht.",
+   "Das dauert ein paar Minuten. Die Vorschau ist kostenlos.",
+   "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.",
+   "TIPPEN UND STARTEN",
+   "What Ollie Thinks"
+  ]
+ },
+ "A3_SIT_notice_UK": {
+  "land": "UK",
+  "verhaal": "UK situationship problem",
+  "vorm": "wervingsbericht",
+  "bron": "BetterMe 4931239017103638",
+  "lines": [
+   "WE’RE LOOKING FOR WOMEN WHO WANT TO PROVE IT’S ALL THEIR SITUATIONSHIP’S FAULT",
+   "Upload the chat. Ollie reads every message.",
+   "It takes minutes. The preview is free.",
+   "Then comes the chapter called “Are you the problem?”",
+   "TAP TO START",
+   "What Ollie Thinks"
+  ]
+ },
+ "B1_BF_tekstmuur_NL": {
+  "land": "NL",
+  "verhaal": "NL beste vriend",
+  "vorm": "tekstmuur met gemarkeerde woorden",
+  "bron": "Calm 1641111161133996",
+  "lines": [
+   "Je beste vriend zegt “we zijn gewoon vrienden”.",
+   "Je gelooft hem. Al zes jaar.",
+   "Ollie las elk bericht. Hij reageert meestal binnen 3 minuten. Hij noemde je 41 keer “my person”. Zijn berichten halveerden elke keer dat jij iemand datete.",
+   "9 van zijn 10 hints heb jij nooit gezien.",
+   "Zes jaar chat zegt iets anders. De preview is gratis.",
+   "What Ollie Thinks"
+  ]
+ },
+ "B2_SIT_textwand_DE": {
+  "land": "DE",
+  "verhaal": "DE situationship sweetest",
+  "vorm": "tekstmuur met gemarkeerde woorden",
+  "bron": "Calm 1641111161133996",
+  "lines": [
+   "Er hat 30 mal gesmasht. Und ihr seid immer noch nur ’ne Situationship.",
+   "Du denkst: Manchmal ist er so süß. Das muss doch was heißen.",
+   "Ollie hat euren ganzen Chat gelesen. Seine 10 süßesten Nachrichten kamen alle in den 24 Stunden, nachdem du auf Abstand gegangen bist.",
+   "Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.",
+   "Die Vorschau ist kostenlos.",
+   "What Ollie Thinks"
+  ]
+ },
+ "B3_SIT_textwall_UK": {
+  "land": "UK",
+  "verhaal": "UK situationship problem",
+  "vorm": "tekstmuur met gemarkeerde woorden",
+  "bron": "Calm 1641111161133996",
+  "lines": [
+   "You uploaded the chat with your situationship to prove it was all his fault.",
+   "Seven months of messages. Every late reply. Every “let’s see”.",
+   "Ollie read every one. Then came the chapter called “Are you the problem?”",
+   "Ollie’s honest answer wasn’t the one you expected.",
+   "The preview is free.",
+   "What Ollie Thinks"
+  ]
+ },
+ "C1_BF_tegels_NL": {
+  "land": "NL",
+  "verhaal": "NL beste vriend",
+  "vorm": "tegels \"herken je dit\"",
+  "bron": "BetterMe MH 1928975185217143",
+  "lines": [
+   "ALS JE BESTE VRIEND DIT DOET",
+   "reageert binnen 3 minuten",
+   "noemt je “my person”",
+   "onthoudt wat je één keer zei",
+   "appt minder als jij iemand date",
+   "zegt “ik ben blij voor jullie”",
+   "vraagt hoe je date was",
+   "appt als eerste goedemorgen",
+   "zegt “zo app ik met iedereen”",
+   "noemt je “als een zusje”",
+   "laat hints vallen",
+   "wordt stil na je datefoto",
+   "zegt “gewoon vrienden”",
+   "…dan zegt zes jaar chat iets anders dan hij.",
+   "What Ollie Thinks",
+   "Upload je chat · gratis preview"
+  ]
+ },
+ "C2_SIT_kacheln_DE": {
+  "land": "DE",
+  "verhaal": "DE situationship sweetest",
+  "vorm": "tegels \"herken je dit\"",
+  "bron": "BetterMe MH 1928975185217143",
+  "lines": [
+   "WENN DEINE SITUATIONSHIP DAS MACHT",
+   "schreibt „du fehlst mir“",
+   "…aber nur, wenn du still bist",
+   "schickt Herzen nach Funkstille",
+   "plant nie etwas",
+   "sagt „mal schauen“",
+   "meldet sich um 23 Uhr",
+   "wird süß, wenn du gehst",
+   "wird kühl, wenn du bleibst",
+   "liked deine Story sofort",
+   "antwortet dann drei Tage nicht",
+   "sagt „ich will dich nicht verlieren“",
+   "nennt es nie beim Namen",
+   "…dann ist er nicht liebevoll. Er hat Angst, die Option zu verlieren.",
+   "What Ollie Thinks",
+   "Chat hochladen · Vorschau kostenlos"
+  ]
+ },
+ "C3_SIT_tiles_UK": {
+  "land": "UK",
+  "verhaal": "UK situationship problem",
+  "vorm": "tegels \"herken je dit\"",
+  "bron": "BetterMe MH 1928975185217143",
+  "lines": [
+   "IF YOU’VE DONE THIS IN YOUR SITUATIONSHIP",
+   "said “no worries!”",
+   "stopped asking what you are",
+   "replied in seconds",
+   "waited 3 hours on purpose",
+   "screenshotted it for the group chat",
+   "typed it, then deleted it",
+   "said “i’m fine”",
+   "counted his reply time",
+   "turned it into a joke",
+   "reread the whole chat",
+   "blamed his job",
+   "uploaded it to prove it’s him",
+   "…there’s a chapter called “Are you the problem?”",
+   "What Ollie Thinks",
+   "Upload your chat · free preview"
+  ]
+ },
+ "D1_BF_rapport_NL": {
+  "land": "NL",
+  "verhaal": "NL beste vriend",
+  "vorm": "kop + stukje rapport + knop",
+  "bron": "Flo 2688687444919084 / Noom 2368387880316057",
+  "lines": [
+   "JIJ EN JE BESTE VRIEND",
+   "Hij zegt “gewoon vrienden”. Zes jaar chat zegt iets anders.",
+   "UIT JE RAPPORT",
+   "3 min",
+   "zo snel reageert hij meestal. al zes jaar",
+   "41×",
+   "noemde hij je “my person”",
+   "9 van 10",
+   "hints van hem die jij nooit zag",
+   "What Ollie Thinks",
+   "Bekijk je gratis preview"
+  ]
+ },
+ "D2_SIT_analyse_DE": {
+  "land": "DE",
+  "verhaal": "DE situationship sweetest",
+  "vorm": "kop + stukje rapport + knop",
+  "bron": "Flo 2688687444919084 / Noom 2368387880316057",
+  "lines": [
+   "DU UND DEINE SITUATIONSHIP",
+   "Am süßesten war er, als du Abstand nahmst.",
+   "AUS DEINER ANALYSE",
+   "Seine süßesten Nachrichten",
+   "[grafiek: vier pieken, elk vlak na “Abstand”]",
+   "Alle 10 kamen in den 24 Stunden, nachdem du auf Abstand gegangen bist. Er ist nicht liebevoll. Er hat Angst, die Option zu verlieren.",
+   "What Ollie Thinks",
+   "Kostenlose Vorschau ansehen"
+  ]
+ },
+ "D3_SIT_report_UK": {
+  "land": "UK",
+  "verhaal": "UK situationship problem",
+  "vorm": "kop + stukje rapport + knop",
+  "bron": "Flo 2688687444919084 / Noom 2368387880316057",
+  "lines": [
+   "YOU AND YOUR SITUATIONSHIP",
+   "You uploaded the chat to prove it was all his fault.",
+   "FROM YOUR REPORT · SEVEN MONTHS OF MESSAGES",
+   "Are you the problem?",
+   "Ollie’s honest answer",
+   "[grijze balken]",
+   "It wasn’t the one you expected.",
+   "What Ollie Thinks",
+   "See your free preview"
+  ]
+ }
+}
