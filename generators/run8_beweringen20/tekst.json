@@ -1,0 +1,340 @@
+{
+ "01_SIT_chat_we": {
+  "person": "situationship",
+  "form": "chat met Ollie-kaart",
+  "rapportonderdeel": "The conversation you two are having without saying it",
+  "lines": [
+   "8 months in and he changes the subject every time. still a situationship 💀",
+   "Jake",
+   "ok i put our whole chat into an ai",
+   "The word he dodges",
+   "You wrote “we” 23 times. 21 times he answered with a joke within two messages.",
+   "He isn’t confused. He hears it every time.",
+   "21 out of 23?? explain",
+   "ok… i didn’t realise i do that. sorry"
+  ],
+  "words": 64
+ },
+ "02_SIT_chat_noworries": {
+  "person": "situationship",
+  "form": "chat met Ollie-kaart",
+  "rapportonderdeel": "The sentence she uses when she’s given up asking",
+  "lines": [
+   "i keep texting my situationship “no worries!” 🙃",
+   "Ben",
+   "so i let an ai read our whole chat",
+   "What “no worries” does",
+   "You said “no worries!” 19 times. After each one, his next plan took twice as long.",
+   "He doesn’t read it as chill. He reads it as permission.",
+   "permission??",
+   "ok that’s fair. i thought you were fine with it"
+  ],
+  "words": 60
+ },
+ "03_TALK_chat_plans": {
+  "person": "talking stage",
+  "form": "chat met Ollie-kaart",
+  "rapportonderdeel": "Who goes dry?",
+  "lines": [
+   "5 weeks of dating and he goes quiet every few days 😭",
+   "Tom",
+   "don’t be mad. i gave our chat to an ai",
+   "Where he stalls",
+   "8 of his 9 silences started within an hour of you suggesting a day.",
+   "He likes the chat. Plans are where he stalls.",
+   "so it’s not random??",
+   "no… i panic when it gets real. let me fix that"
+  ],
+  "words": 64
+ },
+ "04_TALK_chat_haha": {
+  "person": "talking stage",
+  "form": "chat met Ollie-kaart",
+  "rapportonderdeel": "What his texts really mean",
+  "lines": [
+   "the guy i’m dating replies “haha” and i never know what it means 💀",
+   "Sam",
+   "ok i put our whole chat into an ai",
+   "What his “haha” means",
+   "31 of his 38 “haha”-only replies were the last message that night.",
+   "It isn’t laughing. It’s leaving.",
+   "explain yourself",
+   "haha"
+  ],
+  "words": 48
+ },
+ "05_PULL_chat_before": {
+  "person": "hij trekt zich terug",
+  "form": "chat met Ollie-kaart",
+  "rapportonderdeel": "The affection curve",
+  "lines": [
+   "he’s pulling away and i thought this was the end 😭",
+   "Dan",
+   "i let an ai read our whole chat",
+   "He’s done this before",
+   "February: 19 quiet days. August: 22. Both times he came back the same way.",
+   "You’re on day 17.",
+   "you do this every 6 months??",
+   "…i didn’t know it was a pattern. i’m not going anywhere"
+  ],
+  "words": 59
+ },
+ "06_MAR_chat_itsfine": {
+  "person": "lange relatie",
+  "form": "chat met Ollie-kaart",
+  "rapportonderdeel": "The sentence she uses when she’s given up asking",
+  "lines": [
+   "11 years married and i tell my husband “it’s fine” every week 🙃",
+   "Rob",
+   "i gave our whole chat to an ai. read this",
+   "The sentence you use now",
+   "“It’s fine, don’t worry about it.” 43 times since June. Before June, you asked.",
+   "He thinks the problem went away.",
+   "did you think it went away?",
+   "honestly? yes. i thought we were good"
+  ],
+  "words": 62
+ },
+ "07_LDR_chat_visits": {
+  "person": "lange afstand",
+  "form": "chat met Ollie-kaart",
+  "rapportonderdeel": "The affection curve",
+  "lines": [
+   "2 years long distance. we keep saying it’ll be fine once we live in the same city 🥲",
+   "Luke",
+   "ok i put our whole chat into an ai",
+   "Your affection curve",
+   "It drops within 3 days of all 9 visits. It peaks when the next one is furthest away.",
+   "You two are best at missing each other.",
+   "all 9 visits??",
+   "…i feel that too. we should talk about it"
+  ],
+  "words": 69
+ },
+ "08_CRUSH_chat_joke": {
+  "person": "crush",
+  "form": "chat met Ollie-kaart",
+  "rapportonderdeel": "What you do brilliantly (and what nobody tells you you get wrong)",
+  "lines": [
+   "3 months texting my crush and i keep it light. that’s attractive right 💀",
+   "Meg",
+   "ok i put my chat with him into an ai",
+   "When he gets serious",
+   "He opened up 5 times. You replied with a joke within a minute, 5 times.",
+   "He hasn’t tried since week 9.",
+   "GIRL",
+   "i know. i know"
+  ],
+  "words": 55
+ },
+ "09_SIT_compare_upperhand": {
+  "person": "situationship",
+  "form": "vergelijkkaart",
+  "rapportonderdeel": "Who has the upper hand: you or him?",
+  "lines": [
+   "Your situationship doesn’t have the upper hand. You never used yours.",
+   "WHAT YOU SAY",
+   "“he decides when we meet”",
+   "“i can’t push him”",
+   "“he’d leave”",
+   "“he’s in control”",
+   "WHAT THE CHAT SAYS",
+   "11 of 11",
+   "conditions you set that he met within a day",
+   "0",
+   "conditions you ever set about a label",
+   "6×",
+   "you held firm. he came round every time",
+   "64%",
+   "upper hand: you",
+   "What Ollie Thinks",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "words": 74
+ },
+ "10_SIT_compare_planning": {
+  "person": "situationship",
+  "form": "vergelijkkaart",
+  "rapportonderdeel": "What his texts really mean",
+  "lines": [
+   "Your situationship says he’s bad at planning. The chat says he’s precise.",
+   "WHAT HE SAYS",
+   "“let’s do something soon”",
+   "“i’m so busy”",
+   "“you pick”",
+   "“i’m bad at this”",
+   "WHAT THE CHAT SAYS",
+   "0",
+   "plans he made more than a day ahead",
+   "17",
+   "same-day invites. all after 9pm",
+   "9 of 9",
+   "weekend plans were yours",
+   "3 weeks",
+   "how far ahead he plans. for other people",
+   "What Ollie Thinks",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "words": 73
+ },
+ "11_PULL_compare_repeating": {
+  "person": "hij trekt zich terug",
+  "form": "vergelijkkaart",
+  "rapportonderdeel": "What he tried to tell you",
+  "lines": [
+   "He’s pulling away? He didn’t go quiet. He stopped repeating himself.",
+   "WHAT HE SAYS",
+   "“i’m just busy”",
+   "“it’s nothing”",
+   "“do what you want”",
+   "“all good”",
+   "WHAT THE CHAT SAYS",
+   "14",
+   "hints he dropped. you saw 2",
+   "11×",
+   "he raised the same subject",
+   "4 months",
+   "he asked before he stopped",
+   "9 March",
+   "his last hint",
+   "What Ollie Thinks",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "words": 63
+ },
+ "12_BF_compare_onegirl": {
+  "person": "beste vriend",
+  "form": "vergelijkkaart",
+  "rapportonderdeel": "Other names in your chat",
+  "lines": [
+   "Your best friend knows every guy you dated. Name one girl he mentioned.",
+   "WHAT HE SAYS",
+   "“tell me everything”",
+   "“nothing to report”",
+   "“he sounds nice”",
+   "“i’m happy for you”",
+   "WHAT THE CHAT SAYS",
+   "14",
+   "names you told him about",
+   "0",
+   "girls he mentioned. in six years",
+   "3 words",
+   "his average reply when you’re seeing someone",
+   "4 days",
+   "how long he goes quiet after each one",
+   "What Ollie Thinks",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "words": 74
+ },
+ "13_REL_compare_differentway": {
+  "person": "lange relatie",
+  "form": "vergelijkkaart",
+  "rapportonderdeel": "How you each show it",
+  "lines": [
+   "Your boyfriend stopped saying “I love you”. He says it a different way now.",
+   "WHAT YOU READ",
+   "“did you eat?”",
+   "“i’ll pick you up”",
+   "“text me when you’re home”",
+   "“ok.”",
+   "WHAT THE CHAT SAYS",
+   "64×",
+   "always on days you said you were tired",
+   "31×",
+   "and you never once asked",
+   "100%",
+   "of your nights out since 2022",
+   "27×",
+   "only ever after you thank him",
+   "What Ollie Thinks",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "words": 72
+ },
+ "14_SIT_letter_feb9": {
+  "person": "situationship",
+  "form": "korte brief",
+  "rapportonderdeel": "The moment things started to change between you",
+  "lines": [
+   "😔",
+   "You think your situationship cooled off in March",
+   "You’ve replayed that argument for months. Eight months of messages say it wasn’t the argument.",
+   "Ollie read every one. The chapter is called “The moment things started to change between you”. The date in it is 9 February.",
+   "It’s the day you sent one sentence. The preview is free.",
+   "Sorry (not sorry),",
+   "What Ollie Thinks"
+  ],
+  "words": 64
+ },
+ "15_EX_letter_nineweeks": {
+  "person": "ex",
+  "form": "korte brief",
+  "rapportonderdeel": "The affection curve",
+  "lines": [
+   "😔",
+   "You don’t miss your ex. You miss nine weeks in 2023",
+   "Three years of messages. You remember all of it as good.",
+   "Ollie read every one and drew the affection curve. It’s high for nine weeks. Then it isn’t.",
+   "The next chapter is “The moment things started to change between you”. The preview is free.",
+   "Sorry (not sorry),",
+   "What Ollie Thinks"
+  ],
+  "words": 62
+ },
+ "16_MAR_letter_loveyou": {
+  "person": "lange relatie",
+  "form": "korte brief",
+  "rapportonderdeel": "The first “I love you”",
+  "lines": [
+   "😔",
+   "You and your husband say “love you” every day",
+   "Twelve years of messages. Ollie read every one.",
+   "Since month 14, every “love you” comes after logistics. Bins, pick-ups, “home by 7”. It closes the chat. It never opens it.",
+   "Ollie found the last one that did. The preview is free.",
+   "Sorry (not sorry),",
+   "What Ollie Thinks"
+  ],
+  "words": 57
+ },
+ "17_TALK_card_toomuch": {
+  "person": "talking stage",
+  "form": "tekstkaart",
+  "rapportonderdeel": "Are you the problem?",
+  "lines": [
+   "i thought i scared off the guy i’m dating by being too much. so i gave an AI our whole chat.",
+   "it found the messages he actually went quiet after. they weren’t my long ones."
+  ],
+  "words": 35
+ },
+ "18_EFFORT_card_fourtimes": {
+  "person": "ik doe al het werk",
+  "form": "tekstkaart",
+  "rapportonderdeel": "What you do brilliantly (and what nobody tells you you get wrong)",
+  "lines": [
+   "i told an AI my boyfriend never plans anything. it read all 9,000 of our messages.",
+   "he tried four times. it showed me what i replied."
+  ],
+  "words": 26
+ },
+ "19_MAR_card_31fights": {
+  "person": "lange relatie",
+  "form": "tekstkaart",
+  "rapportonderdeel": "What you’re really fighting about",
+  "lines": [
+   "my husband and i have had the same fight 31 times. i thought it was about the dishes.",
+   "an AI read our chat. 27 of them started after the same four words. mine."
+  ],
+  "words": 33
+ },
+ "20_BF_card_wentfirst": {
+  "person": "beste vriend",
+  "form": "tekstkaart",
+  "rapportonderdeel": "Who’s more in love",
+  "lines": [
+   "i asked an AI if my best friend likes me. it read six years of our chat.",
+   "the love meter says i went first."
+  ],
+  "words": 24
+ }
+}
