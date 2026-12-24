@@ -1,0 +1,200 @@
+<!doctype html><html><head><meta charset="utf8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'Inter','Noto Color Emoji',sans-serif;color:#111;-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;overflow:hidden}
+#bg{position:absolute;inset:-20px;background:url(bg.jpg) center/cover}
+#veil{position:absolute;inset:0;background:rgba(246,244,241,.38)}
+.scr{position:absolute;inset:0;opacity:0;transform-origin:50% 55%}
+.badge{position:absolute;right:9px;top:30px;background:#fff;border-radius:20px;padding:2.5px 7px 2.5px 5px;font-size:7.6px;font-weight:600;display:flex;align-items:center;gap:3px;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.badge i{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#e6e9ee);position:relative;display:inline-block;box-shadow:inset 0 -1px 1px rgba(0,0,0,.08)}
+.badge i:before,.badge i:after{content:"";position:absolute;top:3.2px;width:1.6px;height:3px;border-radius:1px;background:#222}
+.badge i:before{left:2.8px}.badge i:after{right:2.8px}
+.badge b{color:#1a9a55;font-weight:600}
+.cap{position:absolute;left:0;right:0;top:56px;display:flex;flex-direction:column;align-items:center;gap:3.4px}
+.pill{background:#fff;border-radius:6.5px;padding:2.6px 8.5px 3.4px;font-size:17.6px;font-weight:700;letter-spacing:-.55px;line-height:23px;box-shadow:0 1px 4px rgba(0,0,0,.2);white-space:nowrap;transform-origin:50% 50%}
+.card{position:absolute;left:13px;right:13px;background:#fff;border-radius:16px;box-shadow:0 10px 34px rgba(40,30,20,.22),0 1px 3px rgba(0,0,0,.08);padding:17px 15px 18px;transform-origin:50% 40%}
+.kick{font-size:10.4px;font-weight:700;letter-spacing:1.3px;color:#1a9a55;text-transform:uppercase}
+.h{font-family:'Inter Display','Inter',sans-serif;font-weight:800;letter-spacing:-.9px;line-height:1.02}
+.who{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:12.6px;color:#555;font-weight:500}
+.av{width:36px;height:36px;border-radius:50%;background-size:cover;background-position:center;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.av+.av{margin-left:-17px}
+.chips{display:flex;gap:6px;margin-top:13px;flex-wrap:wrap}
+.chip{font-size:11.2px;font-weight:600;padding:5px 9px;border-radius:20px;background:#eef7f1;color:#157a44}
+.row{border-radius:13px;padding:12px 12px 13px;margin-top:10px;transform-origin:0 50%}
+.q{font-size:16.6px;font-weight:700;letter-spacing:-.3px;line-height:1.22}
+.n{font-size:12.8px;color:#4a4a4a;margin-top:5px;line-height:1.3;font-weight:500}
+.n b{color:#111}
+.num{display:inline-flex;width:20px;height:20px;border-radius:50%;background:#111;color:#fff;font-size:11px;font-weight:700;align-items:center;justify-content:center;margin-right:8px;flex:none;position:relative;top:-1px}
+.bub{background:#d9fdd3;border-radius:12px 12px 3px 12px;padding:12px 13px 20px;font-size:18px;line-height:1.32;font-weight:500;position:relative;margin-top:10px;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.bub .t{position:absolute;right:10px;bottom:5px;font-size:9.5px;color:#5c7a62;font-weight:500}
+mark{background:linear-gradient(#ffe45c,#ffe45c) no-repeat 0 62%/var(--w,0%) 78%;color:inherit;padding:0 1px;border-radius:2px}
+.stamp{display:inline-block;margin-top:14px;font-size:14.5px;font-weight:800;letter-spacing:-.2px;color:#fff;background:#111;padding:5px 10px;border-radius:7px;transform-origin:0 50%}
+.ball{width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 36% 28%,#fff 0,#f4f6f9 45%,#dfe4ea 100%);box-shadow:0 14px 26px rgba(60,70,90,.22),inset 0 -6px 10px rgba(120,130,150,.14);position:relative}
+.ball .e{position:absolute;top:38px;width:8.5px;height:17px;border-radius:5px;background:#1d1d22}
+.ball .e.l{left:33px}.ball .e.r{right:33px}
+.ball .c{position:absolute;top:57px;width:14px;height:7px;border-radius:50%;background:#ffb3c0;opacity:.85;filter:blur(1.2px)}
+.ball .c.l{left:19px}.ball .c.r{right:19px}
+.ball.happy .e{height:9px;background:transparent;border:3px solid #1d1d22;border-bottom:0;border-radius:9px 9px 0 0;width:13px;top:42px}
+.ball.happy .e.l{left:30px}.ball.happy .e.r{right:30px}
+.bar{height:7px;border-radius:4px;background:rgba(0,0,0,.12);overflow:hidden;width:210px}
+.bar i{display:block;height:100%;background:#1a9a55;border-radius:3px}
+.blur{filter:blur(4.2px);user-select:none}
+.lock{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#111;color:#fff;font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:20px;white-space:nowrap;display:flex;gap:5px;align-items:center}
+#end{background:#fbfbfd}
+.blob{position:absolute;border-radius:50%;filter:blur(38px)}
+.btn{display:inline-block;background:#1a9a55;color:#fff;font-weight:700;font-size:16.5px;padding:9.5px 21px;border-radius:30px;box-shadow:0 6px 14px rgba(26,154,85,.32);letter-spacing:-.2px;transform-origin:50% 50%}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head><body><div id="stage">
+<div id="bg"></div><div id="veil"></div>
+
+<!-- S1 6.5-8.0 -->
+<div class="scr" id="s1">
+ <div class="badge"><i></i><span>What <b>Ollie</b> Thinks</span></div>
+ <div class="cap"><div class="pill" id="s1p1">so I gave Ollie</div><div class="pill" id="s1p2">our whole chat 👀</div></div>
+ <div style="position:absolute;left:0;right:0;top:200px;display:flex;flex-direction:column;align-items:center">
+  <div class="ball" id="s1ball"><div class="e l"></div><div class="e r"></div><div class="c l"></div><div class="c r"></div></div>
+  <div style="margin-top:26px;font-family:'Inter Display';font-weight:800;font-size:54px;letter-spacing:-2.2px;line-height:1" id="s1n">0</div>
+  <div style="font-size:16px;font-weight:600;color:#333;margin-top:6px">messages read</div>
+  <div class="bar" style="margin-top:13px"><i id="s1bar" style="width:0"></i></div>
+ </div>
+</div>
+
+<!-- S2 8.0-10.0 verdict -->
+<div class="scr" id="s2">
+ <div class="badge"><i></i><span>What <b>Ollie</b> Thinks</span></div>
+ <div class="cap"><div class="pill" id="s2p1">and it said THIS 😭</div></div>
+ <div class="card" id="s2c" style="top:176px;padding:22px 18px 22px">
+  <div class="kick">Ollie's report</div>
+  <div class="h" style="font-size:57px;margin-top:11px">He's <span style="color:#1a9a55"><mark id="s2m">100%</mark></span><br>into you.</div>
+  <div class="who"><div class="av" style="background-image:url(emma.jpg)"></div><div class="av" style="background-image:url(jake.jpg)"></div><span><b style="color:#111">Emma &amp; Jake</b> · “just friends” · WhatsApp</span></div>
+  <div class="chips"><div class="chip" id="s2k1">41,908 messages read</div><div class="chip" id="s2k2" style="background:#fff3d6;color:#8a5a00">How into each other are you</div></div>
+ </div>
+</div>
+
+<!-- S3 10.0-12.0 green flags / red flags -->
+<div class="scr" id="s3">
+ <div class="badge"><i></i><span>What <b>Ollie</b> Thinks</span></div>
+ <div class="cap"><div class="pill" id="s3p1">the flags it found 👀</div></div>
+ <div class="card" id="s3c" style="top:132px">
+  <div class="kick">Green flags / red flags</div>
+  <div class="row" id="s3r1" style="background:#e3f8ea">
+   <div class="q" style="font-size:15.4px">🟢 He remembers your mom's name, your order and your dog's name from 2016</div>
+   <div class="n">That's not obsession. That's a man who's been <b>quietly building a life around you.</b></div>
+  </div>
+  <div class="row" id="s3r2" style="background:#ffe1e1">
+   <div class="q" style="font-size:15.4px">🚩 Calls you “literally like a sister”</div>
+   <div class="n">Eleven minutes before texting that sister <b>“you up”.</b></div>
+  </div>
+ </div>
+</div>
+
+<!-- S4a 12.0-13.5 finalists -->
+<div class="scr" id="s4">
+ <div class="badge"><i></i><span>What <b>Ollie</b> Thinks</span></div>
+ <div class="cap"><div class="pill" id="s4p1">the hints I missed 💀</div></div>
+ <div class="card" id="s4c" style="top:128px">
+  <div class="kick">What he tried to tell you</div>
+  <div class="row" id="s4r1" style="background:#f3f1ee;display:flex"><span class="num">1</span><div><div class="q" style="font-size:14.6px">“oh who's ryan”</div><div class="n">Jake, four seconds after hearing the name</div></div></div>
+  <div class="row" id="s4r2" style="background:#f3f1ee;display:flex"><span class="num">2</span><div><div class="q" style="font-size:14.6px">“not that it matters lol just curious”</div><div class="n">Jake, mattering enormously</div></div></div>
+  <div class="row" id="s4r3" style="background:#f3f1ee;display:flex"><span class="num">3</span><div><div class="q" style="font-size:14.6px">“u up” at 1:47am</div><div class="n">That wasn't about being unable to sleep</div></div></div>
+ </div>
+</div>
+
+<!-- S4b 13.5-15.0 winner -->
+<div class="scr" id="s5">
+ <div class="badge"><i></i><span>What <b>Ollie</b> Thinks</span></div>
+ <div class="cap"><div class="pill" id="s5p1">THE most obvious one:</div></div>
+ <div class="card" id="s5c" style="top:158px">
+  <div class="kick" style="color:#111">And the winner is</div>
+  <div class="bub" id="s5b">random but do you think people can actually <mark id="s5m">just be friends with someone they used to have feelings for</mark><span class="t">9:14 PM</span></div>
+  <div class="n" style="margin-top:8px"><b>Jake</b>, 9:14pm, a Wednesday, apropos of nothing.</div>
+  <div id="s5s" style="transform-origin:0 50%;margin-top:13px"><div class="kick" style="font-size:9px;color:#1a9a55;margin-bottom:5px">Ollie's honest answer</div><div class="stamp" style="margin-top:0;font-size:15.5px;line-height:1.25;padding:8px 11px;border-radius:9px">Say the real thing once.<br>Out loud. To him.</div></div>
+ </div>
+</div>
+
+<!-- S6 15.0-16.5 exact text -->
+<div class="scr" id="s6">
+ <div class="badge"><i></i><span>What <b>Ollie</b> Thinks</span></div>
+ <div class="cap"><div class="pill" id="s6p1">it even wrote my reply</div></div>
+ <div class="card" id="s6c" style="top:160px;background:#e9fbf1">
+  <div class="kick">The exact text to send him next</div>
+  <div style="position:relative">
+   <div class="bub blur" style="font-size:17px">okay random but I've been thinking about what you asked and honestly I don't think I ever stopped</div>
+   <div class="lock" id="s6l">🔒 in your report</div>
+  </div>
+ </div>
+ <div style="position:absolute;left:0;right:0;top:420px;text-align:center"><span class="pill" id="s6p2" style="display:inline-block">kicking my feet rn 🫶</span></div>
+</div>
+
+<!-- END 16.5-19.0 -->
+<div class="scr" id="end">
+ <div class="blob" style="width:230px;height:230px;left:-60px;top:-50px;background:#ffd9c2"></div>
+ <div class="blob" style="width:200px;height:260px;right:-90px;top:170px;background:#c9f2d6"></div>
+ <div class="blob" style="width:240px;height:200px;left:20px;bottom:-60px;background:#e2d8ff"></div>
+ <div style="position:absolute;left:0;right:0;top:96px;display:flex;flex-direction:column;align-items:center">
+  <div class="ball happy" id="eball" style="width:128px;height:128px"><div class="e l" style="left:38px;top:52px"></div><div class="e r" style="right:38px;top:52px"></div><div class="c l" style="top:70px;left:26px"></div><div class="c r" style="top:70px;right:26px"></div></div>
+  <div style="font-size:23px;font-weight:500;letter-spacing:-.8px;margin-top:38px" id="e1">What <span style="color:#1a9a55">Ollie</span> Thinks</div>
+  <div class="h" style="font-size:25px;text-align:center;margin-top:22px;letter-spacing:-1.1px" id="e2">His texts<br><span style="color:#1a9a55">said it first.</span></div>
+  <div style="margin-top:26px"><span class="btn" id="ebtn">Try it now →</span></div>
+  <div style="font-size:11.4px;color:#444;margin-top:15px;font-weight:500" id="e3">Your preview is free · ⭐ 4.7 stars</div>
+  <div style="font-size:9.6px;color:#888;margin-top:6px">whatolliethinks.com</div>
+  <div style="font-size:7.2px;color:#9a9a9a;margin-top:15px">Ollie is an AI. Reports are for insight and entertainment.</div>
+ </div>
+</div>
+<div id="flash"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-cl(x),3);
+const spring=x=>{x=cl(x);return 1-Math.exp(-7*x)*Math.cos(11*x)*(1-x)};
+function pop(el,t,t0,d=.28,from=.6){const p=cl((t-t0)/d);el.style.opacity=cl(p*3);el.style.transform=`scale(${from+(1-from)*spring(p)})`}
+function slideIn(el,t,t0,d=.3,dy=26){const p=cl((t-t0)/d);el.style.opacity=cl(p*3);el.style.transform=`translateY(${(1-spring(p))*dy}px) scale(${.94+.06*spring(p)})`}
+function rowIn(el,t,t0,d=.26){const p=cl((t-t0)/d);el.style.opacity=cl(p*3);el.style.transform=`translateX(${(1-spring(p))*-22}px) scale(${.9+.1*spring(p)})`}
+const SC=[['s1',6.5,8.0],['s2',8.0,10.0],['s3',10.0,12.0],['s4',12.0,13.5],['s5',13.5,15.0],['s6',15.0,16.5],['end',16.5,19.1]];
+window.render=function(f){
+ const t=f/30;
+ for(const [id,a,b] of SC){
+  const el=$(id);const on=t>=a&&t<b;
+  if(!on){el.style.opacity=0;continue}
+  const u=(t-a)/(b-a);
+  // quick exit in the last 3 frames, slow push-in while on screen
+  const out=id==='end'?0:cl((t-(b-0.1))/0.1);
+  el.style.opacity=1-out*0.9;
+  el.style.transform=`scale(${1+0.035*u+0.06*out})`;
+ }
+ $('bg').style.transform=`scale(${1.04+0.02*Math.sin(t*0.7)}) translateY(${Math.sin(t*0.9)*4}px)`;
+ $('bg').style.opacity=t>=16.5?0:1;$('veil').style.opacity=t>=16.5?0:1;
+ // flashes on the big beats
+ let fl=0;for(const [tb,amt] of [[8.0,.85],[13.5,.6],[16.5,.9]]){const d=t-tb;if(d>=0&&d<.2)fl=Math.max(fl,amt*(1-d/.2))}
+ $('flash').style.opacity=fl;
+ // S1
+ pop($('s1p1'),t,6.5,.25);pop($('s1p2'),t,6.62,.25);
+ {const p=cl((t-6.55)/1.25);const n=Math.round(41908*eo(p));$('s1n').textContent=n.toLocaleString('en-US');$('s1bar').style.width=(eo(p)*100)+'%';
+  const b=$('s1ball');const k=cl((t-6.5)/.3);b.style.transform=`translateY(${Math.sin((t-6.5)*14)*3*(1-p)}px) scale(${.5+.5*spring(k)})`;b.style.opacity=cl(k*3)}
+ // S2
+ pop($('s2p1'),t,8.0,.22);
+ {const p=cl((t-8.0)/.34);const c=$('s2c');c.style.opacity=cl(p*4);c.style.transform=`scale(${1.35-.35*spring(p)}) rotate(${(1-spring(p))*-3}deg)`;
+  $('s2m').style.setProperty('--w',(eo((t-8.45)/.3)*100)+'%');pop($('s2k1'),t,8.75,.22);pop($('s2k2'),t,8.95,.22)}
+ // S3
+ pop($('s3p1'),t,10.0,.22);slideIn($('s3c'),t,10.0,.3);rowIn($('s3r1'),t,10.08);rowIn($('s3r2'),t,10.9);
+ // S4
+ pop($('s4p1'),t,12.0,.22);slideIn($('s4c'),t,12.0,.26);rowIn($('s4r1'),t,12.12,.2);rowIn($('s4r2'),t,12.5,.2);rowIn($('s4r3'),t,13.0,.2);
+ // S5
+ pop($('s5p1'),t,13.5,.22);
+ {const p=cl((t-13.5)/.32);const c=$('s5c');c.style.opacity=cl(p*4);c.style.transform=`scale(${1.3-.3*spring(p)})`;
+  $('s5m').style.setProperty('--w',(eo((t-14.0)/.4)*100)+'%');
+  const s=$('s5s');const q=cl((t-14.45)/.25);s.style.opacity=cl(q*3);s.style.transform=`scale(${1.6-.6*spring(q)}) rotate(${-3+ (1-spring(q))*-6}deg)`}
+ // S6
+ pop($('s6p1'),t,15.0,.22);slideIn($('s6c'),t,15.0,.28);
+ {const q=cl((t-15.4)/.25);const l=$('s6l');l.style.opacity=cl(q*3);l.style.transform=`translate(-50%,-50%) scale(${.5+.5*spring(q)})`;pop($('s6p2'),t,15.75,.25)}
+ // END
+ {const k=cl((t-16.5)/.4);const b=$('eball');b.style.transform=`scale(${.4+.6*spring(k)}) translateY(${Math.sin((t-16.5)*3)*3}px)`;
+  for(const [id,d] of [['e1',.12],['e2',.22],['e3',.5]]){const p=cl((t-16.5-d)/.3);$(id).style.opacity=cl(p*3);$(id).style.transform=`translateY(${(1-eo(p))*14}px)`}
+  const p=cl((t-16.9)/.3);const tap=cl((t-17.6)/.14);const press=tap>0&&tap<1?Math.sin(tap*Math.PI)*.08:0;
+  const pulse=t>17.9?Math.sin((t-17.9)*5)*.025:0;
+  $('ebtn').style.opacity=cl(p*3);$('ebtn').style.transform=`scale(${(.6+.4*spring(p))*(1-press+pulse)})`}
+};
+render(0);
+</script></body></html>
