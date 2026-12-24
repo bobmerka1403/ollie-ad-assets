@@ -1,0 +1,180 @@
+{
+ "SIT_problem_reportpage_UK": {
+  "country": "UK",
+  "dir": "2026-12-25-uk-sit-uitleg",
+  "hook": "YOUR SITUATIONSHIP, ACCORDING TO THE CHAT / ARE YOU THE PROBLEM?",
+  "lines": [
+   "YOUR SITUATIONSHIP, ACCORDING TO THE CHAT",
+   "A CHAPTER IN YOUR REPORT",
+   "ARE YOU THE PROBLEM?",
+   "Ollie’s honest answer",
+   "You uploaded the chat to prove it was all his fault. Seven months of messages. Ollie read every one.",
+   "Ollie’s honest answer wasn’t the one you expected. [geel gemarkeerd]",
+   "[grijze balken, geen tekst]",
+   "🔒 The preview is free.",
+   "What Ollie Thinks [met Ollie]",
+   "⭐ 4.7 stars"
+  ],
+  "look": "rapportpagina (crème papier, schreefkop, antwoord als grijze balken)"
+ },
+ "SIT_problem_steps_UK": {
+  "country": "UK",
+  "dir": "2026-12-25-uk-sit-uitleg",
+  "hook": "3 STEPS. ONE SITUATIONSHIP. / You uploaded the chat to prove it was all his fault.",
+  "lines": [
+   "3 STEPS. ONE SITUATIONSHIP.",
+   "You uploaded the chat to prove it was all his fault.",
+   "1 You upload the chat",
+   "Exported from WhatsApp. Seven months of messages.",
+   "[icoon chatbestand .txt]",
+   "2 Ollie reads every one",
+   "Your report is ready in minutes.",
+   "[Ollie]",
+   "3 Then comes the chapter called “Are you the problem?”",
+   "Ollie’s honest answer wasn’t the one you expected.",
+   "[🔒 CHAPTER 5]",
+   "The preview is free. Only pay if you love it.",
+   "What Ollie Thinks [met Ollie]",
+   "⭐ 4.7 stars"
+  ],
+  "look": "drie stappen (uitleg-static, lichtblauw, genummerde kaarten)"
+ },
+ "SIT_problem_chapters_UK": {
+  "country": "UK",
+  "dir": "2026-12-25-uk-sit-uitleg",
+  "hook": "WHAT’S IN THE REPORT ON YOUR SITUATIONSHIP / Seven months of messages. Ollie read every one.",
+  "lines": [
+   "WHAT’S IN THE REPORT ON YOUR SITUATIONSHIP",
+   "Seven months of messages. Ollie read every one.",
+   "1 Who’s more in love: you or him?",
+   "2 What his texts really mean",
+   "3 The conversation you two are having without saying it",
+   "4 The moment things started to change between you",
+   "5 Are you the problem? [geel gemarkeerd]",
+   "You uploaded the chat to prove it was all his fault.",
+   "6 The exact text to send him next",
+   "+ 8 more chapters. 14 in total.",
+   "Ollie’s honest answer wasn’t the one you expected. The preview is free.",
+   "What Ollie Thinks [met Ollie]",
+   "⭐ 4.7 stars"
+  ],
+  "look": "hoofdstukkenlijst (donker, hoofdstuk 5 geel gemarkeerd)"
+ },
+ "SIT_problem_questions_UK": {
+  "country": "UK",
+  "dir": "2026-12-25-uk-sit-uitleg",
+  "hook": "BEFORE YOU UPLOAD YOUR SITUATIONSHIP / 4 things people ask first",
+  "lines": [
+   "BEFORE YOU UPLOAD YOUR SITUATIONSHIP",
+   "4 things people ask first",
+   "Will he know?",
+   "No. Your report stays in your account.",
+   "How long does it take?",
+   "Ollie reads every one of your messages. Your report is ready in minutes.",
+   "What does it cost to look?",
+   "Nothing. The preview is free. Only pay if you love it.",
+   "What if I’m the problem?",
+   "There’s a chapter called “Are you the problem?” Ollie’s honest answer isn’t always the one you expected.",
+   "What Ollie Thinks [met Ollie]",
+   "⭐ 4.7 stars"
+  ],
+  "look": "vragen vooraf (vraag en antwoord, roze, schreefkop)"
+ },
+ "TALK_compare_geenhaast_NL": {
+  "country": "NL",
+  "dir": "2026-12-25-nl-praatfase",
+  "hook": "Je date zegt “ik heb geen haast”. Drie maanden chat zegt iets anders.",
+  "lines": [
+   "Je date zegt “ik heb geen haast”. Drie maanden chat zegt iets anders.",
+   "WAT HIJ ZEGT",
+   "“ik heb geen haast”",
+   "“we zien wel hoe het loopt”",
+   "“ik ben gewoon slecht in appen”",
+   "“drukke week, sorry”",
+   "WAT DE CHAT ZEGT",
+   "4 min",
+   "zijn reactietijd. die van jou: 11 min",
+   "58%",
+   "hij is meer verliefd dan jij, volgens de chat. jij: 42%",
+   "21%",
+   "van jouw antwoorden is kortaf. van hem: 9%",
+   "71%",
+   "kans dat jullie over zes maanden samen zijn",
+   "What Ollie Thinks",
+   "Gratis preview · ⭐ 4,7 sterren"
+  ],
+  "look": "vergelijkkaart (zelfde sjabloon als de NL-winnaar)"
+ },
+ "TALK_brief_verliefd_NL": {
+  "country": "NL",
+  "dir": "2026-12-25-nl-praatfase",
+  "hook": "We zijn je date een officieel excuus verschuldigd",
+  "lines": [
+   "😔",
+   "We zijn je date een officieel excuus verschuldigd",
+   "Je uploadde de chat om te bewijzen dat hij je aan het lijntje houdt. Drie maanden aan appjes.",
+   "Ollie las ze allemaal. Toen kwam het hoofdstuk over wie er meer verliefd is: jij of hij.",
+   "Ollies eerlijke antwoord was niet wat je had verwacht. De preview is gratis. [vet]",
+   "Sorry (not sorry),",
+   "What Ollie Thinks [met Ollie]"
+  ],
+  "look": "korte excuusbrief (zelfde generator als de UK-winnaar)"
+ },
+ "TALK_reddit_geenhaast_NL": {
+  "country": "NL",
+  "dir": "2026-12-25-nl-praatfase",
+  "hook": "Ik heb 3 maanden “we zien wel hoe het loopt” geüpload naar een website die whatolliethinks.com heet. Blijkt dat de chat allang wist hoe het zat.",
+  "lines": [
+   "Ik heb 3 maanden “we zien wel hoe het loopt” geüpload naar een website die whatolliethinks.com heet. Blijkt dat de chat allang wist hoe het zat.",
+   "Wat we zijn volgens de chat: nog steeds “aan het daten”. Niemand heeft er ooit een naam aan gegeven.",
+   "Wie er meer verliefd is: 58% hij, 42% ik.",
+   "Ollies belangrijkste bevinding: hij gaf 9 hints en ik zag er 2. Hij dacht dat ik geen interesse had.",
+   "Daarna precies het appje om hem te sturen. Ik heb het gestuurd. Volgende week gaan we uit eten.",
+   "Ik wist niet dat dit allemaal in onze chat stond. De preview is gratis, kijk zelf als je echt de waarheid wilt weten.",
+   "Stem · Reageer · Delen"
+  ],
+  "look": "reddit-post (zelfde generator als de UK reddit-post \"let’s see\")"
+ },
+ "TALK_stappen_NL": {
+  "country": "NL",
+  "dir": "2026-12-25-nl-praatfase",
+  "hook": "WEET JE NIET OF JE DATE JE ECHT LEUK VINDT? / In 3 stappen zie je wat jullie chat zegt.",
+  "lines": [
+   "WEET JE NIET OF JE DATE JE ECHT LEUK VINDT?",
+   "In 3 stappen zie je wat jullie chat zegt.",
+   "1 Upload jullie chat",
+   "Exporteer hem uit WhatsApp. Drie maanden aan appjes.",
+   "[icoon chatbestand .txt]",
+   "2 Ollie leest elk bericht",
+   "Je rapport is er binnen een paar minuten.",
+   "[Ollie]",
+   "3 Dan komt het hoofdstuk over wie er meer verliefd is",
+   "Ollies eerlijke antwoord is vaak niet wat je had verwacht.",
+   "[🔒 JIJ OF HIJ?]",
+   "De preview is gratis. Je betaalt alleen als je het top vindt.",
+   "What Ollie Thinks [met Ollie]",
+   "⭐ 4,7 sterren"
+  ],
+  "look": "drie stappen (uitleg-static, lichtblauw, genummerde kaarten)"
+ },
+ "TALK_rapportpagina_NL": {
+  "country": "NL",
+  "dir": "2026-12-25-nl-praatfase",
+  "hook": "JIJ EN JE DATE · DRIE MAANDEN AAN APPJES / WIE IS ER MEER VERLIEFD?",
+  "lines": [
+   "JIJ EN JE DATE · DRIE MAANDEN AAN APPJES",
+   "HOOFDSTUK 1",
+   "WIE IS ER MEER VERLIEFD?",
+   "Jij of hij",
+   "Je uploadde de chat om te bewijzen dat hij je aan het lijntje houdt. Ollie las elk bericht.",
+   "Ollies eerlijke antwoord was niet wat je had verwacht. [geel gemarkeerd]",
+   "LOVE METER",
+   "Jij [percentage vervaagd] · Hij [percentage vervaagd]",
+   "[twee regels onleesbaar vervaagd]",
+   "🔒 De preview is gratis",
+   "What Ollie Thinks [met Ollie]",
+   "⭐ 4,7 sterren"
+  ],
+  "look": "rapportpagina (crème papier, schreefkop, love meter met vervaagde percentages)"
+ }
+}

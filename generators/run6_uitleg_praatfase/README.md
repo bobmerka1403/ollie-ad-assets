@@ -1,0 +1,3 @@
+# Run 6 statics-agent (24-12-2026 avond)
+gen.py bouwt 9 statics (1080x1350): UK situationship "Are you the problem?" in vier uitleg-looks (rapportpagina, drie stappen, hoofdstukkenlijst, vragen vooraf) en NL praatfase (vergelijkkaart, korte brief, reddit-post, drie stappen, rapportpagina). register_set.py schrijft ze in het register.
+Uitkomst keuring (keuring.py 0 FOUT; twee onafhankelijke keurders): geen enkele ad haalt een 8 (4,6 tot 7,0). Niets in Meta gezet. Redenen: de UK-set is een tweede opvolgerset terwijl UK 21-12 opvolgers verliest en de looks zijn zelf bedacht; de NL-vergelijkkaart is hetzelfde sjabloon als de live, versleten NL-winnaar. Zie claude/agent-statics-logboek.md (run 6).
