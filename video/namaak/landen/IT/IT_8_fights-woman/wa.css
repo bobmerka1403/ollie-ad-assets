@@ -1,0 +1,12 @@
+/* WA-BEGIN css: WhatsApp-berichtenscherm (video 7 kan dit blok, het html-blok en het js-blok overnemen) */
+#sI{background:#f0ebe6}
+#wwall{position:absolute;left:0;top:0;width:360px;height:640px;opacity:.085}
+.wgl{position:absolute;background:rgba(250,247,243,.82);box-shadow:0 1px 6px rgba(0,0,0,.10)}
+.wbb{position:absolute;background:#d8fcd2;border-radius:13px;box-shadow:0 1px 1px rgba(0,0,0,.07)}
+.wtm{position:absolute;font-size:10.8px;line-height:12px;color:#6f7d72;white-space:nowrap}
+#wkbw{position:absolute;left:0;right:0;top:330px;bottom:0;background:#dcdde0;border-radius:22px 22px 0 0}
+.wk{position:absolute;height:40px;border-radius:7px;background:#fff;box-shadow:0 1px 0 #a5a7ad;font-size:22.5px;line-height:37px;text-align:center;color:#111}
+.wk.g{background:#aeb2bc}.wk.dn{background:#e3e4e8}.wk.gd{background:#c9ccd3}
+.wpop{position:absolute;width:47px;height:52px;border-radius:9px;background:#fff;box-shadow:0 2px 9px rgba(0,0,0,.22);font-size:31px;line-height:50px;text-align:center;color:#111;z-index:3}
+.wsg{position:absolute;top:13px;width:118px;text-align:center;font-size:14.6px;line-height:20px;color:#111;white-space:nowrap}
+/* WA-END css */
