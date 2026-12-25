@@ -88,8 +88,8 @@ Niet gecontroleerd: het Hebreeuws is niet door een moedertaalspreker gelezen (te
 ## Controle 07:20 (25-12)
 Italië: adset actief, in leerfase, alle 11 ads goedgekeurd en actief; €0,60 uitgegeven, 80 vertoningen. Israël: adset actief, in leerfase, alle 11 ads goedgekeurd en actief; €5,05 uitgegeven, 292 vertoningen, 4 linkklikken, nog geen aankoop. Niets gewijzigd. Singapore: 3 van 8 video's af (5, 6, 4); volgorde hierna 1, 2, 3, 8, 7.
 
-## VS: nieuwe adset als CONCEPT (25-12, 13:13), wacht op go van Ivar
-Campagne OLLIE US 24-12 (120253011197280354, loopt al), nieuwe adset 120253030961030354 "US 25-12 generaal (5) + play-verdict (4) + STATICS (3)", €50 per dag, VS, 18+, aankoop, 7 dagen klik + 1 dag weergave, link /en-us/. Nog NIET live. De lopende VS-adset is niet aangeraakt.
+## VS: nieuwe adset LIVE (gebouwd 25-12 13:13, live 15:04 op go van Ivar)
+Campagne OLLIE US 24-12 (120253011197280354, loopt al), nieuwe adset 120253030961030354 "US 25-12 generaal (5) + play-verdict (4) + STATICS (3)", €50 per dag, VS, 18+, aankoop, 7 dagen klik + 1 dag weergave, link /en-us/. De lopende VS-adset is niet aangeraakt.
 
 Weggelaten omdat ze al live staan in de VS: fights man (= "traded_privacy") en over him / hope ur good (= "over_him").
 
@@ -100,16 +100,16 @@ Weggelaten omdat ze al live staan in de VS: fights man (= "traded_privacy") en o
 | SIT_generaal_5_fridge-space | 120253031069000354 | 1711427533911682 | aan |
 | SIT_generaal_6_soon | 120253031069100354 | 1824482132180349 | aan |
 | REL_generaal_8_fights-woman | 120253031069170354 | 1452797766611524 | aan |
-| REL_play_1_likes-more | 120253031069270354 | 1834054387822908 | uit |
-| REL_play_2_hiding-something | 120253031069340354 | 1453048307902521 | uit |
-| SIT_play_3_not-serious | 120253031069420354 | 1895800134758602 | uit |
-| REL_play_4_carrying | 120253031069630354 | 1758260639344205 | uit |
+| REL_play_1_likes-more | 120253031069270354 | 1727794455548539 | uit |
+| REL_play_2_hiding-something | 120253031069340354 | 1018119870946345 | uit |
+| SIT_play_3_not-serious | 120253031069420354 | 4780624178861811 | uit |
+| REL_play_4_carrying | 120253031069630354 | 2943100959404355 | uit |
 | SIT_static_1_overthink | 120253031070030354 | 2097418914245046 | uit |
 | REL_static_2_letter | 120253031070100354 | 1482287847407452 | uit |
 | REL_static_3_pattern | 120253031070230354 | 977933025251303 | aan |
 
 Statics gekozen op volgorde van vertoningen in de Ad Library (VS): plek 17, 24 en 62, de hoogste Engelse die wij in de VS nog niet hadden. Uitgaven per land zijn daar niet te zien. De play-ads van Brandon draaien sinds 20-12 en hebben in het Engels nog weinig weergaven: onbewezen.
-Open punt: de namen, cijfers en verhalen in de play-ads zijn verzonnen maar staan er als echte klanten.
+De verhalen in de play-ads zijn verzonnen; tekst en beeld brengen ze daarom als voorbeeld ("Imagine", "Say Ava", "What if Ollie read all …").
 
 Fout van deze sessie: gezegd dat VS-sets normaal om 07:00 startten zonder het na te kijken; in Meta startten de meeste om 12:00 Nederlandse tijd. Eerst opzoeken, dan antwoorden.
 
@@ -118,3 +118,5 @@ Fout van deze sessie: gezegd dat VS-sets normaal om 07:00 startten zonder het na
 **13:58:** Ivar keurt de 2 versies met zijn muziekje af (stemmen in het geluid); uit de repo gehaald. Hij kreeg `US_play_hiding-something_zonder-geluid.mp4` en `US_play_carrying_zonder-geluid.mp4` en plakt zelf de muziek eronder. Wachten op zijn versies.
 
 **14:56:** Ivar: "Houd het officiële geluid maar en zet ze live. Laat me eerst even alle ads zien". Geluid blijft dat van Brandon. De 4 play-ads hebben nieuwe advertentietekst ("Imagine… / Say Ava…" in plaats van als echte klant), nieuwe creatives: 1721950119664713, 1171745255823871, 2488706784997948, 1863374017934655. Alle 12 ads aan hem getoond; publiceren na zijn akkoord.
+
+**15:04: LIVE.** Ivar 15:00: "Ja top gooi dit live". Regel in het beeld van de 4 play-ads is nu "What if Ollie read all … texts between … ?" (`US_play_*_v2.mp4`, creatives in de tabel hierboven bijgewerkt; de v1- en v2-creatives worden niet gebruikt). Teruggelezen 15:06: adset actief, €50 per dag, start 15:04:53, 12 ads aan en in beoordeling. Lopende VS-adset (120253011198090354) ongewijzigd actief op €50. Eigen video's van Ivar kunnen later toegevoegd worden.
