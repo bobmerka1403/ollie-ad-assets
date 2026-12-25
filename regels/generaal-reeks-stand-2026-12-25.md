@@ -7,7 +7,7 @@ Let op de nummering: de tabel hierboven gebruikt eigen scriptnummers. Vanaf nu g
 | Brandon nr | Onze video | Bestand (repo video/namaak/definitief-2026-12-25) | Versie | Officier |
 |---|---|---|---|---|
 | 5 | 25 fridge space | 25_fridge_space_Ollie.mp4 | v4 | man (officer_nr5) |
-| 6 | 26 soon | 26_soon_Ollie.mp4 | v3 | vrouw met wit bloempotkapsel (officer_nr6) |
+| 6 | 26 soon | 26_soon_Ollie.mp4 | v4 | vrouw met wit bloempotkapsel (officer_nr6) |
 | 4 | 27 i'm fine | 27_im_fine_Ollie.mp4 | v3 | vrouw met suikerspin en monocle (officer_nr4) |
 | 8 | 28 6-page breakdown, vrouw | 28_fights_woman_Ollie.mp4 | v2 | oma-admiraal (officer_nr8) |
 | 7 | 29 6-page breakdown, man | 29_fights_man_Ollie.mp4 | v1 | generaal met ooglap (grim_clip, hoofd gecentreerd) |
@@ -29,3 +29,4 @@ Map: video/namaak/landen/SG/ (bouwscript bouw.sh). Volgorde 5, 6, 4, 1, 2, 3, 8,
 | Brandon nr | Bestand | Stand | Opmerking |
 |---|---|---|---|
 | 5 | SG_5_fridge-space_Ollie.mp4 | klaar, naar Ivar | hook op 5 regels, bestand "WhatsApp Chat - Rachel 🎸.zip", groene WhatsApp-bubbel, JB/aircon-tekst, officier man met snor (officer_nr5) |
+| 6 | SG_6_soon_Ollie.mp4 | klaar, naar Ivar | Shawn/Amy, Japan/NRT, "see how", bestand "WhatsApp Chat - Shawn 🙃.zip", officier vrouw met wit bloempotkapsel (officer_nr6) |

@@ -159,8 +159,8 @@ function dash(el,t){const n=el.getTotalLength();el.style.strokeDasharray=n;el.st
 function rp(f){let k=0;PG.forEach((p,i)=>{if(f>=p[0])k=i});if(k!=CUR){$('rp').innerHTML=PG[k][1];CUR=k}
  const d=f-PG[k][0];$('rp').style.top=([14,7,3][d]??0)+'px';
  if(k==0){$('b1').style.transform=`scale(${kf(f,[[419,.6],[424,1.03],[427,1]])})`;const n=$('co');n.style.display=f>=433?'block':'none';n.style.transform=`rotate(-1.500deg) scale(${kf(f,[[433,1.16],[436,1.03],[438,1]])})`;$('c1').style.display=f>=445?'block':'none';$('c2').style.display=f>=449?'block':'none';$('c2').style.opacity=kf(f,[[449,.35],[454,1]])}
- if(k==1){$('b2').style.transform=`rotate(-2deg) scale(${kf(f,[[466,.7],[471,1.02],[474,1]])})`;const n=$('sm');n.style.display=f>=479?'block':'none';n.style.transform=`rotate(-7deg) scale(${kf(f,[[479,1.5],[482,.96],[485,1]])})`}
- if(k==2){dash($('w1'),(f-515)/22);dash($('w2'),(f-515)/22);$('g2').style.display=f>=527?'block':'none';$('av').style.display=f>=537?'block':'none'}
+ if(k==1){$('b2').style.transform=`rotate(-2deg) scale(${kf(f,[[466,.7],[471,1.02],[474,1]])})`;const n=$('sm');n.style.display=f>=483?'block':'none';n.style.transform=`rotate(-7deg) scale(${kf(f,[[483,1.5],[486,.96],[489,1]])})`}
+ if(k==2){const t=cl((f-516)/44,0,1),n=Math.max(2,Math.round(98*t));let d1='',d2='',x=24,y1=13,y2=137;for(let i=0;i<=n;i++){const u=t*i/n;x=24+294*u;y1=75-62*Math.cos(4*Math.PI*u);y2=150-y1;d1+=(i?' L':'M')+x.toFixed(1)+' '+y1.toFixed(1);d2+=(i?' L':'M')+x.toFixed(1)+' '+y2.toFixed(1)}$('w1').setAttribute('d',d1);$('w2').setAttribute('d',d2);$('w1').style.strokeDasharray='none';$('w2').style.strokeDasharray='none';const A=$('av').children;A[0].style.left=(x-22)+'px';A[0].style.top=(250+y1-22)+'px';A[1].style.left=(x-22)+'px';A[1].style.top=(250+y2-22)+'px';$('g2').style.display=f>=530?'block':'none';$('av').style.display='block'}
  if(k==3){dash($('tc'),(f-565)/8);$('y1').style.width=206*cl((f-576)/7,0,1)+'px';$('y2').style.width=292*cl((f-585)/6,0,1)+'px'}}
 function place(im,W,x,y){im.style.width=W+'px';im.style.left=x+'px';im.style.top=y+'px'}
 window.render=f=>{
