@@ -34,3 +34,11 @@ Map: video/namaak/landen/SG/ (bouwscript bouw.sh). Volgorde 5, 6, 4, 1, 2, 3, 8,
 ## Verzameld per land (25-12 ±07:00, op verzoek van Ivar 04:15)
 Alle vier de land-agents zijn klaar (8 van 8). Per land staan de 8 losse Ollie-video's plus een submap `vergelijking` op Ivars pc in `Brandon generaal-reeks 2026-12-25\per land\<Korea|Brazilie|Italie|Spaans|Engels VS>\` en zijn ze in de hoofdchat gestuurd. Singapore volgt zodra de 8 af zijn (nu 2: nr 5 en 6).
 Bij het nakijken op stilbeelden (7 momenten per video) gezien: tekst en opbouw overal gelijk aan Brandon; kleine timingverschillen van een paar beelden (labelregels op pagina 1 van nr 5, teller op pagina 1 van nr 3, stempel op pagina 4 van nr 7/8 bij Spaans). Niet op snelheid afgespeeld. Ivar heeft nog niets beoordeeld; niets in Meta.
+
+## Adsets per land: voorbereiding (25-12 04:45, vraag van Ivar 04:31)
+Ivar wil per land een adset: de 8 generaal-video's plus 3 statics, ingepland op de beste tijd per land. Nog niets in Meta gebouwd; wacht op dagbedrag en op de website.
+- Statics staan in de repo: `landen/per_land/<land>/` (commit fe0fda2 van de statics-agent), tekst per ad in `landen/per_land/_teksten en overzichten/<land> - tekst.md`. Het zip dat Ivar in de chat hing was de pagina "Beste ads op ROAS", niet de statics.
+- Opbouw: Brazilië Ad 1 carrousel 8, Ad 2 carrousel 8, Ad 3 één beeld. Italië 9 / 8 / 1. Spaans 9 / 8 / 1. Korea 7 / 8 / 10 (alle drie carrousel). Singapore 3 losse beelden. Alles 1080x1350. Geen statics-map voor Engels VS.
+- BLOKKADE website (gemeten 25-12 04:40): Shopify heeft alleen de talen en, de, nl gepubliceerd. Korea, Brazilië, Italië en Spanje hebben wel een markt (/en-kr/, /en-br/, /en-eu/) maar de pagina is Engels. Singapore (/en-sg/) en VS (/en-us/) zijn in orde.
+- Starttijden bij 07:00 lokaal: Italië/Spanje 07:00 NL, Brazilië 11:00 NL, VS 12:00 NL (vaste afspraak), Korea 23:00 NL, Singapore 00:00 NL.
+- Open: dagbedrag per set, welk land bij "Spaans", Singapore-video's (2 van 8 af).
