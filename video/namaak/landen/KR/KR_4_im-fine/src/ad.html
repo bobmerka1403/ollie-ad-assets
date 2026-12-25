@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Hook;src:url(fonts/hook.woff2)}
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#1d1a17}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.a{position:absolute}
+#hook{position:absolute;left:0;right:0;top:98.6px;text-align:center;color:#fff;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif;font-weight:700;font-size:21px;letter-spacing:-.95px;line-height:26.4px;white-space:nowrap;z-index:5}
+.band{position:absolute;left:0;width:360px;overflow:hidden;background:#000}
+.band img{display:none}
+/* upload */
+#up{position:absolute;left:0;top:216px;width:360px;height:271px;background:#f7f2ea;overflow:hidden}
+#up h3{position:absolute;left:0;right:0;top:13px;text-align:center;font-size:23.4px;font-weight:700;letter-spacing:-1px;white-space:nowrap}
+#box{left:34px;top:54px;width:292px;height:155px;border-radius:10px;border:1.2px dashed #b9ae9d;background:#fbf8f3;overflow:hidden;text-align:center;transform-origin:50% 50%}
+#box .t{position:absolute;left:0;right:0}
+#wave{position:absolute;left:0;right:0;bottom:0;background:#ffe08a}
+#wave:before{content:'';position:absolute;left:-10px;right:-10px;top:-5px;height:10px;border-radius:50%;background:#ffe08a}
+.fl{position:absolute;width:13px;height:10px;border-radius:3px;background:rgba(255,255,255,.55)}
+#btn{left:34px;top:224px;width:292px;height:38px;border-radius:8px;font-size:14.5px;font-weight:600;line-height:38px;text-align:center}
+#file{width:160px;height:120px;transform-origin:50% 40%}
+#file .pg{position:absolute;left:48px;top:0;width:62px;height:78px;border-radius:6px 14px 6px 6px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+#file .pg i{position:absolute;left:11px;height:3.2px;border-radius:2px;background:#c9c2b6}
+#file .lb{position:absolute;left:79px;top:80px;padding:0 7px;background:#2f6fdc;color:#fff;font-size:10.5px;line-height:17px;font-weight:600;text-align:center;border-radius:3px;white-space:nowrap;transform:translateX(-50%) rotate(-3deg)}
+.cur{width:17px;height:24px;z-index:9}
+/* loader */
+#ld{position:absolute;left:0;top:216px;width:360px;height:271px;background:#15120f;overflow:hidden}
+#win{left:0;top:0;width:360px;height:186px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 86%,transparent 100%)}
+.m{position:absolute;border-radius:9px;background:#221e1a;color:#e9e5de;font-size:13.2px;line-height:15px;letter-spacing:-.3px;white-space:nowrap;padding:4.5px 9px 5px}
+.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#6ea4ee}
+.m.r{right:37px;border-radius:11px}.m.l{left:30px}
+.m.hi{background:#ffe033;color:#1d1a17}.m.hi small{color:#1d1a17}
+#scan{left:22px;width:316px;height:2px;background:#ffe033;border-radius:2px;box-shadow:0 0 14px 5px rgba(255,224,51,.33)}
+#st{left:0;right:0;top:213px;text-align:center;color:#fff;font-size:15.6px;line-height:22px;font-weight:700;letter-spacing:-.6px}
+#bar{left:113px;top:247px;width:133px;height:3px;border-radius:2px;background:#322d27;overflow:hidden}
+#bar i{position:absolute;left:0;top:0;bottom:0;background:#ffe033;border-radius:2px}
+#ready{inset:0;background:radial-gradient(circle 95px at 180px 68px,rgba(255,216,77,.2),rgba(21,18,15,0) 70%),#15120f}
+/* report */
+#rp{position:absolute;inset:0;background:#f7f2ea}
+.hd{position:absolute;left:24px;right:24px;top:49px;height:33px;border-bottom:1px solid #e6dfd3}
+.hd span{position:absolute;left:31px;top:5px;font-size:11.6px;font-weight:600;letter-spacing:-.1px}
+.hd em{position:absolute;right:0;top:6px;font-size:11px;font-style:normal;color:#8c8377}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.h{position:absolute;left:24px;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif;font-weight:900;white-space:nowrap;letter-spacing:.4px;font-size:30px;line-height:33px;color:#111}
+.p{position:absolute;left:24px;font-size:15px;line-height:23.4px;letter-spacing:.15px;white-space:nowrap;color:#3a352e}
+.lab{position:absolute;font-size:15px;font-weight:500;letter-spacing:0;color:#8c8377;white-space:nowrap}
+.cal{position:absolute;top:163px;width:150px;height:186px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;box-shadow:0 1px 3px rgba(0,0,0,.12);overflow:hidden}
+.cal u{position:absolute;left:0;right:0;top:0;height:43px;background:#e2162f;color:#fff;font-size:25px;font-weight:700;line-height:43px;text-align:center;text-decoration:none;letter-spacing:.3px}
+.cal s{position:absolute;left:0;right:0;top:52px;text-align:center;font-size:104px;line-height:122px;font-weight:900;letter-spacing:-5px;text-decoration:none;color:#111}
+.bar{position:absolute;width:33px;bottom:276px;background:#111;border-radius:4px 4px 0 0}
+.bv{position:absolute;width:33px;text-align:center;font-size:13.2px;font-weight:700}
+.bm{position:absolute;width:33px;text-align:center;font-size:11.8px;color:#8c8377;top:369px}
+.y{background:#ffe033;border-radius:3px 6px 4px 7px}
+.chip{position:absolute;left:24px;height:30px;border-radius:6px;background:#e9e4da;font-size:14.8px;line-height:29px;padding:0 10px;letter-spacing:-.4px;white-space:nowrap;color:#3a352e}
+.yc{position:absolute;height:28px;font-size:18px;font-weight:900;line-height:27px;padding:0 5px;white-space:nowrap;letter-spacing:-.2px;color:#111}
+#end{position:absolute;inset:0;background:#000;color:#fff;text-align:center;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif;font-weight:700}
+
+.ky{position:absolute;height:41px;border-radius:5px;background:#fff;box-shadow:0 1px 0 #9a9ca3;font-size:19px;line-height:40px;text-align:center;color:#111;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif}.ky.g{background:#cecfd4;font-size:14px}
+.ipill{position:absolute;border-radius:19px;background:#fff;box-shadow:0 1px 9px rgba(0,0,0,.14)}
+</style></head><body>
+<div id="hook">남친이랑 한 사적인 카톡<br>187,412개를 내보내기 해서<br>굳이 AI한테<br>내가 쓰레기란 소리 듣는 나</div>
+<div class="sc" id="sA"><div class="band" style="top:226px;height:195px"><img id="iA" src="officer.jpg"></div></div>
+<div class="sc" id="sB"><div class="band" style="top:244px;height:150px"><img id="iB" src="officer.jpg"></div></div>
+
+<div class="sc" id="sU"><div id="up">
+ <h3>여기에 카톡을 올려 주세요</h3>
+ <div class="a" id="box"><div id="wave"></div><div id="fls"></div>
+  <div id="bx1"><svg style="position:absolute;left:128px;top:39px" width="36" height="48" viewBox="0 0 36 48"><path d="M5 1.500h17l12 12v28a5 5 0 0 1-5 5H5a3.500 3.500 0 0 1-3.500-3.500V5A3.500 3.500 0 0 1 5 1.500z M22 1.500v12h12" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 19v13M12.500 27l5.500 5.500 5.500-5.500" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div class="t" style="top:96px;font-size:13px;font-weight:500;color:#6d655a">또는 눌러서 올리기</div></div>
+  <div id="bx2"><div class="t" id="um" style="top:67px;font-size:15.5px;font-weight:600"></div></div>
+  <div id="bx3"><div id="num" style="position:absolute;left:0;right:0;font-weight:800;letter-spacing:-1.5px;white-space:nowrap"></div>
+   <div class="t" id="sig" style="top:112px;font-size:14px;color:#6d655a"><svg width="19" height="14" viewBox="0 0 19 14" style="vertical-align:-1px"><rect y="9" width="3.500" height="5" fill="#2fbf5b"/><rect x="5" y="6" width="3.500" height="8" fill="#2fbf5b"/><rect x="10" y="3" width="3.500" height="11" fill="#2fbf5b"/><rect x="15" width="3.500" height="14" fill="#2fbf5b"/></svg> 신호 강함</div></div>
+ </div>
+ <div class="a" id="btn">계속 →</div>
+ <div class="a" id="file"><div class="pg"><i style="top:22px;width:36px"></i><i style="top:33px;width:40px"></i><i style="top:44px;width:34px"></i><i style="top:55px;width:28px"></i></div><div class="lb">Kakaotalk_Chat_민석 🐻.txt</div></div>
+ <svg class="a cur" id="cur" viewBox="0 0 17 24"><path d="M1 1v19.500l5-4.600 3.400 7.400 3.300-1.500-3.300-7.200h6.800z" stroke="#fff" stroke-width="1.400"/></svg>
+</div></div>
+
+<div class="sc" id="sL"><div id="ld"><div class="a" id="win"><div class="a" id="ch" style="left:0;right:0;top:0"></div></div><div class="a" id="scan"></div><div class="a" id="st"></div><div class="a" id="bar"><i id="bi"></i></div>
+ <div class="a" id="ready"><div class="a" id="chk" style="left:155px;top:43px;width:50px;height:50px;border-radius:50%;background:#ffe033"><svg width="50" height="50" viewBox="0 0 24 24"><path d="M7.300 12.400l3.300 3.300L17 9" fill="none" stroke="#1d1a17" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="a" style="left:0;right:0;top:112px;text-align:center;color:#fff;font-size:28px;font-weight:700;letter-spacing:-1.1px">리포트가 완성됐어요</div><div class="a" style="left:108px;top:164px;width:144px;height:42px;border-radius:21px;background:#ffe033;font-size:15px;font-weight:700;line-height:42px;text-align:center;color:#1d1a17">리포트 읽기 →</div></div>
+</div></div>
+
+<div class="sc" id="sR"><div id="rp"></div></div>
+<div class="sc" id="sI" style="background:#b1c5d8">
+ <div class="a" id="ith" style="left:0;right:0;top:0">
+  <div class="a" style="left:124px;top:135px;width:225px;height:171px;border-radius:9px;background:#fdfdfd;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:225px;height:118px;object-fit:cover;object-position:50% 30%"><div class="a" style="left:10px;top:127px;font-size:11.6px;font-weight:700;line-height:16px;letter-spacing:-.5px;white-space:nowrap;color:#111">메시지 187,412개, 범인은 한 명</div><div class="a" style="left:10px;top:147px;font-size:9.4px;color:#a9a9ae;letter-spacing:.1px">Ollie의 리포트</div></div>
+  <div class="a" style="left:76px;top:294px;font-size:8.2px;color:#55657a;white-space:nowrap">오후 10:14</div>
+  <div class="a" id="isn" style="right:11px;top:314px;height:25px;border-radius:9px;background:#fee500;color:#191919;font-size:12.6px;line-height:24px;padding:0 9px;letter-spacing:-.4px;white-space:nowrap;transform-origin:100% 100%">나 화 안 났어</div>
+  <div class="a" id="idl" style="left:210px;top:328px;font-size:8.2px;color:#55657a;white-space:nowrap">오후 10:14</div>
+ </div>
+ <div class="a" style="left:0;right:0;top:0;height:92px;background:#b1c5d8"></div>
+ <div class="a" style="left:45px;top:19px;font-size:15.5px;font-weight:600;color:#111">10:14</div>
+ <svg class="a" style="left:256px;top:22px" width="76" height="13" viewBox="0 0 76 13"><rect x="0" y="8" width="3" height="4" rx="1" fill="#111"/><rect x="5" y="6" width="3" height="6" rx="1" fill="#111"/><rect x="10" y="3.5" width="3" height="8.5" rx="1" fill="#111"/><rect x="15" y="1" width="3" height="11" rx="1" fill="#111"/><path d="M26 4.5a9 9 0 0 1 12 0M28.5 7.3a5.4 5.4 0 0 1 7 0M31 10a1.6 1.6 0 0 1 2 0" fill="none" stroke="#111" stroke-width="1.7" stroke-linecap="round"/><rect x="47" y="1.5" width="23" height="10.5" rx="3.3" fill="none" stroke="#111" stroke-width="1.1"/><rect x="49" y="3.4" width="15" height="6.7" rx="1.7" fill="#111"/></svg>
+ <svg class="a" style="left:9px;top:64px" width="34" height="20" viewBox="0 0 34 20"><path d="M11 2.500l-7.500 7.500 7.500 7.500" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="14.500" font-size="12.500" fill="#111" font-family="Inter">2</text></svg>
+ <div class="a" style="left:0;right:0;top:66px;text-align:center;font-size:13.6px;font-weight:600;color:#111;letter-spacing:-.4px">민석 🐻</div>
+ <svg class="a" style="left:289px;top:66px" width="20" height="20" viewBox="0 0 20 20"><circle cx="8.500" cy="8.500" r="5.800" fill="none" stroke="#111" stroke-width="1.800"/><path d="M13 13l5 5" stroke="#111" stroke-width="1.800" stroke-linecap="round"/></svg>
+ <svg class="a" style="left:326px;top:68px" width="18" height="16" viewBox="0 0 18 16"><path d="M1 2h16M1 8h16M1 14h16" stroke="#111" stroke-width="1.700" stroke-linecap="round"/></svg>
+ <div class="a" style="left:0;right:0;top:316px;height:48px;background:#fff"></div>
+ <svg class="a" style="left:11px;top:327px" width="24" height="24" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="#222" stroke-width="1.600"/><path d="M12 7v10M7 12h10" stroke="#222" stroke-width="1.600" stroke-linecap="round"/></svg>
+ <div class="a" style="left:45px;top:323px;width:266px;height:32px;border-radius:16px;background:#f4f4f4"></div>
+ <div class="a" id="itx" style="left:58px;top:330px;font-size:12.6px;line-height:18px;white-space:pre;color:#222;letter-spacing:-.3px"></div>
+ <div class="a" id="icr" style="top:330px;width:1.500px;height:18px;background:#3b6fd6"></div>
+ <svg class="a" style="left:286px;top:329px" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.200" fill="none" stroke="#333" stroke-width="1.400"/><circle cx="7.200" cy="8.300" r="1" fill="#333"/><circle cx="12.800" cy="8.300" r="1" fill="#333"/><path d="M6.500 11.800a4.200 4.200 0 0 0 7 0" fill="none" stroke="#333" stroke-width="1.400" stroke-linecap="round"/></svg>
+ <svg class="a" id="imc" style="left:326px;top:329px" width="20" height="20" viewBox="0 0 20 20"><path d="M7.500 3l-1.500 14M13.500 3l-1.500 14M3 7.500h14M2.500 12.500h14" stroke="#333" stroke-width="1.500" stroke-linecap="round"/></svg>
+ <div class="a" id="isd" style="left:321px;top:324px;width:30px;height:30px;border-radius:15px;background:#fee500"><svg width="30" height="30"><path d="M15 21.500V9M10 13.500l5-5 5 5" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div id="ikbw" style="position:absolute;left:0;right:0;top:364px;bottom:0;background:#e3e4e9;border-radius:0"><div id="ikb" style="position:absolute;inset:0"></div>
+  <svg class="a" style="left:22px;top:238px" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="9" fill="none" stroke="#3c3d42" stroke-width="1.400"/><ellipse cx="11" cy="11" rx="4" ry="9" fill="none" stroke="#3c3d42" stroke-width="1.400"/><path d="M2 11h18M3.500 6.500h15M3.500 15.500h15" stroke="#3c3d42" stroke-width="1.400"/></svg>
+  <svg class="a" style="left:317px;top:236px" width="18" height="26" viewBox="0 0 14 20"><rect x="4" y="1" width="6" height="11" rx="3" fill="none" stroke="#3c3d42" stroke-width="1.300"/><path d="M1 9a6 6 0 0 0 12 0M7 15v4M4 19h6" fill="none" stroke="#3c3d42" stroke-width="1.300"/></svg>
+  <div class="a" style="left:117px;top:265px;width:126px;height:4.500px;border-radius:3px;background:#111"></div></div>
+</div>
+<div class="sc" id="sE"><div id="end">
+ <div class="a" style="left:0;right:0;top:201px;font-size:33.5px;line-height:39px;letter-spacing:-1.2px">사연 없는<br>카톡방은 없다.</div>
+ <div class="a" id="e2" style="left:0;right:0;top:298px;font-size:33.5px;line-height:39px;color:#ffe033;letter-spacing:-1.1px">내 카톡 수사 의뢰하기</div>
+ <div class="a" id="e3" style="inset:0">
+  <svg class="a" style="left:145px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#fbe300"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#3a2a25"/></svg>
+  <svg class="a" style="left:186px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#2f9bf4"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <div class="a" style="left:0;right:0;top:411px;font-weight:400;font-size:15.6px;color:#e4e4e4;letter-spacing:.1px">whatolliethinks.com</div></div>
+</div></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const last=(f,a)=>{let r=a[0][1];for(const[x,v]of a)if(f>=x)r=v;return r};
+const S=['sA','sB','sU','sL','sR','sI','sE'];const show=i=>S.forEach(s=>$(s).style.display=s==i?'block':'none');
+/* loader chat */
+const L=[["T", "우리 괜찮은 거지?"], ["", "나 화 안 났어"], ["T", "오 다행 ㅎㅎ"], ["", "다행???"], ["T", "금요일에 애들이랑 한잔해도 돼?"], ["", "마음대로 해"], ["T", "고마워 자기야!!"], ["", "하"], ["T", "나 뭐 잘못했어...?"], ["", "그걸 몰라서 물어?"], ["T", "미안해 ㅠㅠ"], ["", "뭐가 미안한데"], ["T", "...다?"], ["", "서현이 누구야"], ["T", "내 동생..."]];
+const HI=["나 화 안 났어", "다행???", "마음대로 해", "하", "그걸 몰라서 물어?", "뭐가 미안한데", "서현이 누구야"];
+const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>민석</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,HI.includes(t)]);Y+=n?46:35}
+const PER=L.reduce((a,[n])=>a+(n?46:35),0);
+const ST=[[313, "메시지 187,412개 읽는 중..."], [341, "민석 파악 중..."], [345, "“화 안 났어” 번역 중..."], [349, "화났네..."], [353, "“마음대로 해” 번역 중..."], [357, "민석 님, 하지 마요..."], [361, "비밀 시험 채점 중..."], [365, "서현이 찾는 중..."], [368, "친동생이네..."], [372, "유진 파악 중..."], [376, "사과 91개 읽는 중..."], [380, "민석 죄목 찾는 중..."], [384, "꿈이네..."], [388, "범인 찾는 중..."], [392, "민석은 아닌데...?"], [396, "재수사 중..."], [400, "유진 님, 미안해요..."]];
+const SC=[[312,393],[313,382],[314,369],[315,354],[316,338],[317,321],[318,304],[319,288],[320,272],[321,258],[322,247],[323,238],[324,232],[325,230],[326,232],[327,238],[328,247],[329,259],[330,273],[331,288],[332,305],[333,322],[334,338],[335,354],[336,369],[337,382],[338,393],[339,401],[340,406],[341,231],[342,244],[343,269],[344,300],[345,334],[346,365],[347,390],[348,405],[349,404],[350,389],[351,363],[352,331],[353,297],[354,266],[355,243],[356,231],[357,234],[358,252],[359,279],[360,312],[361,345],[362,375],[363,397],[364,407],[365,400],[366,381],[367,352],[368,320],[369,286],[370,257],[371,237],[372,230],[373,239],[374,260],[375,290],[376,323],[377,356],[378,384],[379,402],[380,406],[381,395],[382,372],[383,341],[384,308],[385,275],[386,249],[387,233],[388,231],[389,245],[390,270],[391,301],[392,335],[393,366],[394,391],[395,405],[396,404],[397,388],[398,362],[399,329],[400,296],[401,265],[402,242],[403,231]];
+function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
+ const o=PER+(f<=340?-5+(f-313)*3.67:101.5+(f-341)*16.556);$('ch').style.transform=`translateY(${-o}px)`;
+ const sy=kf(f,SC)-216;$('scan').style.top=sy+'px';
+ const oo=F=>PER+(F<=340?-5+(F-313)*3.67:101.5+(F-341)*16.556);for(const[d,y,h,k]of MS){const hit=F=>{const c=y-oo(F)+h/2,s=kf(F,SC)-216;return c>-30&&c<220&&Math.abs(s-c)<h/2+15};d.classList.toggle('hi',!!k&&hit(f))}
+ $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';
+ const s=kf(f,[[404,.72],[408,1.06],[411,1]]);$('chk').style.transform=`scale(${s})`}
+/* upload */
+for(let i=0;i<9;i++){const d=document.createElement('div');d.className='fl';$('fls').appendChild(d)}
+const NUMF=60;const fmt=n=>Math.round(n).toLocaleString('en-US');
+function up(f){
+ const fx=kf(f,[[134,346],[138,313],[142,281],[146,245],[150,222],[155,206],[160,201],[168,200],[170,197]]),fy=kf(f,[[134,446],[138,417],[142,391],[146,371],[150,358],[155,350],[160,346],[168,345],[170,345]])-216;
+ const fs=kf(f,[[168,1],[169,.9],[170,.73],[171,.3]]),fo=kf(f,[[169,1],[170,.8],[171,0]]);const dr=f<171;
+ const F=$('file');F.style.display=dr&&f>=134?'block':'none';F.style.left=(fx-80)+'px';F.style.top=(fy-48)+'px';F.style.transform=`scale(${fs})`;F.style.opacity=fo;
+ const over=f>=155;const bx=$('box');bx.style.background=over?'#f1e9d8':'#fbf8f3';bx.style.borderColor=over?'#e2ad12':'#b9ae9d';bx.style.borderStyle=over?'solid':'dashed';
+ bx.style.transform=`scale(${kf(f,[[243,1],[245,1.03],[249,1]])})`;
+ $('bx1').style.display=f<155?'block':'none';$('bx1').style.opacity=1;if(f>=155&&f<166){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[155,1],[166,0]])}
+ $('bx2').style.display=f>=172&&f<197?'block':'none';$('um').textContent=f<183?'올리는 중...':'메시지 확인 중...';
+ $('bx3').style.display=f>=197?'block':'none';const big=f>=245;
+ $('num').innerHTML=fmt(kf(f,[[197,0],[200,2126],[204,36495],[205,44489],[210,80935],[215,111620],[220,136721],[225,156438],[230,171010],[235,180728],[240,185982],[243,187231],[244,187376],[245,187412]]))+` <svg width="41" height="41" viewBox="0 0 24 24" style="vertical-align:-5px"><path d="M12 3.500c4.900 0 8.500 3.400 8.500 7.700s-3.600 7.700-8.500 7.700c-1.200 0-2.400-.2-3.400-.6L4 20l1.300-3.800C4.200 14.800 3.500 13.100 3.500 11.200 3.500 6.900 7.100 3.500 12 3.500z" fill="none" stroke="#1d1a17" stroke-width="2"/></svg>`;
+ $('num').style.fontSize=NUMF+'px';$('num').style.top='35px';$('sig').style.display=big?'block':'none';
+ const wh=kf(f,[[176,0],[185,40],[200,120],[212,160]]);$('wave').style.height=wh+'px';$('wave').style.display=f>=176?'block':'none';
+ [...$('fls').children].forEach((d,i)=>{const p=((f*1.3+i*37)%170);d.style.left=(18+i*31+Math.sin(f/9+i)*6)+'px';d.style.bottom=p+'px';d.style.display=f>=178&&p<wh-8?'block':'none';d.style.opacity=.75-p/260});
+ const on=f>=245;$('btn').style.background=on?'#111':'#d8d2c8';$('btn').style.color=on?'#fff':'#9a9287';
+ const cx=dr?fx+13:kf(f,[[171,210],[175,203],[185,300],[200,302],[246,295],[252,265],[264,240]]),cy=dr?fy+8:kf(f,[[171,353],[175,372],[185,407],[200,408],[246,417],[252,447],[264,462]])-216;$('cur').style.left=cx+'px';$('cur').style.top=cy+'px';$('cur').style.display=f>=134?'block':'none';
+ $('cur').querySelector('path').setAttribute('fill',f>=250?'#fff':'#111');$('cur').querySelector('path').setAttribute('stroke',f>=250?'#111':'#fff')}
+/* report pages */
+const ol=(x,y,s)=>`<div class="ol" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>`;
+const HD=n=>`<div class="hd">${ol(0,0,24)}<span>What Ollie Thinks</span><em>${n} / 6</em></div>`;
+const PG=[
+[419,HD(1)+`<div class="h" style="top:90px">“나 화 안 났어”</div><div class="lab" style="left:24px;top:137px">유진이 말한 횟수</div>
+<div class="a" id="n61" style="left:22px;top:157px;font-size:66px;line-height:72px;font-weight:900;letter-spacing:.5px;color:#111">0</div><div class="a" id="bb" style="left:24px;top:228px;height:18px;border-radius:3px;background:#111"></div>
+<div id="yn"><div class="lab" style="left:24px;top:264px">진짜 화 안 났던 횟수</div><div class="a" style="left:22px;top:285px;font-size:66px;line-height:72px;font-weight:900;letter-spacing:.5px;color:#111">2</div><div class="a" style="left:24px;top:352px;width:5px;height:20px;border-radius:2px;background:#f5d90a"></div></div>
+<div class="p" style="top:400px">둘 중 하나는 수면내시경 직후였어요. 행복해<br>보여서 그냥 쳐줬어요.</div>`],
+[466,HD(2)+`<div class="h" style="top:90px">민석만 모르고 본 시험</div><div class="a" style="left:24px;top:138px;width:312px;height:62px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;font-size:16px;font-weight:700;line-height:60px;padding-left:15px;letter-spacing:-.4px;white-space:nowrap">“나 뭐 달라진 거 없어?”</div><div class="a" id="F1" style="left:281px;top:139px;font-size:54px;line-height:60px;font-weight:900;color:#e2162f;transform-origin:50% 50%">F</div><div class="a" style="left:24px;top:212px;width:312px;height:62px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;font-size:16px;font-weight:700;line-height:60px;padding-left:15px;letter-spacing:-.4px;white-space:nowrap">“마음대로 해”</div><div class="a" id="F2" style="left:281px;top:213px;font-size:54px;line-height:60px;font-weight:900;color:#e2162f;transform-origin:50% 50%">F</div><div class="a" style="left:24px;top:286px;width:312px;height:62px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;font-size:16px;font-weight:700;line-height:60px;padding-left:15px;letter-spacing:-.4px;white-space:nowrap">“선물 진짜 필요 없어”</div><div class="a" id="F3" style="left:281px;top:287px;font-size:54px;line-height:60px;font-weight:900;color:#e2162f;transform-origin:50% 50%">F</div>
+<div class="p" style="top:368px">필요 없대서 안 샀대요. 카톡에 증거까지 있는데<br>졌어요. 지금도 할부로 혼나는 중이에요.</div>`],
+[513,HD(4)+`<div class="h" style="top:90px">민석의 91번째 사과</div>
+<div class="a" id="b1" style="left:24px;top:137px;width:300px;height:106px;border-radius:14px;background:#e9e4da;font-size:30px;line-height:41px;padding:12px 22px;letter-spacing:-.5px;color:#2a2621;transform-origin:0 0;white-space:nowrap">꿈에서 바람피워서<br>미안해...</div>
+<div class="a y" id="co" style="left:24px;top:250px;width:251px;height:50px;transform-origin:30% 50%"><div class="h" style="left:9px;top:7px;font-size:31px;line-height:36px;letter-spacing:.6px">이틀 더 화냈어요.</div></div>
+<div class="p" style="top:318px">민석은 뭘 잘못했는지도 몰랐어요. 유진은 “그걸<br>몰라?”라고 했고요. 모르죠. 유진 꿈인데. 그래도<br>꽃은 사 왔어요.</div>`],
+[560,HD(6)+`<div class="a" style="left:21px;top:91px;width:318px;height:272px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(1.500deg)"><div class="a" style="left:7px;top:7px;right:7px;bottom:7px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover"></div>
+<svg class="a" style="left:0;top:0" width="318" height="272"><ellipse id="tc" cx="92" cy="120" rx="50" ry="64" stroke="#e2162f" stroke-width="4.200" fill="none" transform="rotate(6 92 120)"/></svg></div>
+<div class="a y" id="y1" style="left:24px;top:388px;height:44px"></div>
+<div class="h" style="top:389px;left:29px;font-size:34px;line-height:42px;letter-spacing:0">네, 유진 님이에요.</div>
+<div class="p" style="top:479px;color:#9b9388">유진 변호사로 읽기 시작했는데요. 중간에 민석<br>쪽으로 이직했어요.</div>`]];
+let CUR=-1;
+function dash(el,t){const n=el.getTotalLength();el.style.strokeDasharray=n;el.style.strokeDashoffset=n*(1-cl(t,0,1))}
+const ez=t=>1-Math.pow(1-cl(t,0,1),2.8);
+function rp(f){let k=0;PG.forEach((p,i)=>{if(f>=p[0])k=i});if(k!=CUR){$('rp').innerHTML=PG[k][1];CUR=k}
+ const d=f-PG[k][0];$('rp').style.top=([14,7,3][d]??0)+'px';
+ if(k==0){const t=ez((f-419)/17);$('n61').textContent=Math.round(412*t);$('bb').style.width=312*t+'px';$('yn').style.display=f>=436?'block':'none'}
+ if(k==1){[[1,476],[2,485],[3,493]].forEach(([i,a])=>{const e=$('F'+i);e.style.display=f>=a?'block':'none';e.style.transform=`rotate(-9deg) scale(${kf(f,[[a,1.7],[a+3,.95],[a+5,1]])})`})}
+ if(k==2){$('b1').style.transform=`scale(${kf(f,[[513,.6],[518,1.03],[521,1]])})`;const n=$('co');n.style.display=f>=528?'block':'none';n.style.transform=`rotate(-1.500deg) scale(${kf(f,[[528,1.16],[531,1.03],[533,1]])})`}
+ if(k==3){dash($('tc'),(f-565)/8);$('y1').style.width=260*cl((f-577)/8,0,1)+'px'}}
+/* KakaoTalk-achtig slot */
+const KR=['ㅂㅈㄷㄱㅅㅛㅕㅑㅐㅔ','ㅁㄴㅇㄹㅎㅗㅓㅏㅣ','ㅋㅌㅊㅍㅠㅜㅡ'];
+function kbd(){let h='<div class="a" style="left:121px;top:13px;width:1px;height:14px;background:#b6b8bf"></div><div class="a" style="left:240px;top:13px;width:1px;height:14px;background:#b6b8bf"></div>';
+ KR.forEach((r,ri)=>{const n=r.length,w=32,g=4,x0=(360-(n*w+(n-1)*g))/2;[...r].forEach((c,i)=>{h+=`<div class="ky" style="left:${x0+i*(w+g)}px;top:${40+ri*49}px;width:${w}px">${c}</div>`})});
+ h+=`<div class="ky g" style="left:4px;top:138px;width:42px"><svg width="42" height="41"><path d="M21 12l-8 9h4.500v7h7v-7H29z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/></svg></div><div class="ky g" style="left:314px;top:138px;width:42px"><svg width="42" height="41"><path d="M15 13h14a2.500 2.500 0 0 1 2.500 2.500v10A2.500 2.500 0 0 1 29 28H15l-6.500-7.500z" fill="none" stroke="#111" stroke-width="1.500" stroke-linejoin="round"/><path d="M18.500 17.500l6 6M24.500 17.500l-6 6" stroke="#111" stroke-width="1.500" stroke-linecap="round"/></svg></div><div class="ky g" style="left:4px;top:187px;width:42px">123</div><div class="ky g" style="left:54px;top:187px;width:36px"><svg width="36" height="41"><circle cx="18" cy="20.500" r="8.500" fill="none" stroke="#111" stroke-width="1.400"/><circle cx="15" cy="18.500" r="1.100" fill="#111"/><circle cx="21" cy="18.500" r="1.100" fill="#111"/><path d="M14 22.500a4.600 4.600 0 0 0 8 0" fill="none" stroke="#111" stroke-width="1.400" stroke-linecap="round"/></svg></div><div class="ky" style="left:98px;top:187px;width:168px;font-size:13.5px">스페이스</div><div class="ky g" style="left:272px;top:187px;width:84px"><svg width="84" height="41"><path d="M50 14v8.500H35M39.500 18l-4.500 4.500 4.500 4.500" fill="none" stroke="#111" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;return h}
+const TY=[[616, "ㄴ"], [620, "나"], [627, "나 ㅎ"], [633, "나 화"], [643, "나 화 ㅇ"], [650, "나 화 안"], [658, "나 화 안 ㄴ"], [662, "나 화 안 나"], [666, "나 화 안 났"], [669, "나 화 안 났ㅇ"], [673, "나 화 안 났어"]],SENDF=687;
+let KU=null;
+function im(f){let s='';for(const[a,t]of TY)if(f>=a)s=t;const sent=f>=SENDF;if(sent)s='';
+ $('itx').textContent=s;$('isd').style.display=s?'block':'none';$('imc').style.display=s?'none':'block';
+ $('icr').style.left=(58+$('itx').offsetWidth+1)+'px';
+ if(!KU){$('ikb').innerHTML=kbd();KU=1}
+ $('ith').style.transform=`translateY(${sent?kf(f,[[SENDF,0],[SENDF+1,-24],[SENDF+3,-35],[SENDF+5,-38]]):0}px)`;
+ const b=$('isn');b.style.display=sent?'block':'none';b.style.opacity=kf(f,[[SENDF,.3],[SENDF+2,1]]);$('idl').style.display=sent?'block':'none'}
+function place(im,W,x,y){im.style.width=W+'px';im.style.left=x+'px';im.style.top=y+'px'}
+window.render=f=>{
+ $('hook').style.display=f<419?'block':'none';
+ if(f<130){show('sA');place($('iA'),360,0,0)}
+ else if(f<269){show('sU');up(f)}
+ else if(f<312){show('sB');place($('iB'),360,0,0)}
+ else if(f<419){show('sL');ld(f)}
+ else if(f<607){show('sR');rp(f)}
+ else if(f<732){show('sI');im(f)}
+ else{show('sE');$('e2').style.opacity=kf(f,[[777,0],[781,1]]);$('e3').style.opacity=kf(f,[[808,0],[812,1]])}
+};
+</script></body></html>

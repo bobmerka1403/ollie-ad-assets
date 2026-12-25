@@ -22,13 +22,13 @@ html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'
 #file{width:160px;height:120px;transform-origin:50% 40%}
 #file .pg{position:absolute;left:48px;top:0;width:62px;height:78px;border-radius:6px 14px 6px 6px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.22)}
 #file .pg i{position:absolute;left:11px;height:3.2px;border-radius:2px;background:#c9c2b6}
-#file .lb{position:absolute;left:0;top:80px;width:160px;background:#2f6fdc;color:#fff;font-size:10.5px;line-height:17px;font-weight:600;text-align:center;border-radius:3px;white-space:nowrap;transform:rotate(-3deg)}
+#file .lb{position:absolute;left:79px;top:80px;padding:0 7px;background:#2f6fdc;color:#fff;font-size:10.5px;line-height:17px;font-weight:600;text-align:center;border-radius:3px;white-space:nowrap;transform:translateX(-50%) rotate(-3deg)}
 .cur{width:17px;height:24px;z-index:9}
 /* loader */
 #ld{position:absolute;left:0;top:216px;width:360px;height:271px;background:#15120f;overflow:hidden}
 #win{left:0;top:0;width:360px;height:186px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 86%,transparent 100%)}
 .m{position:absolute;border-radius:9px;background:#221e1a;color:#e9e5de;font-size:13.2px;line-height:15px;letter-spacing:-.3px;white-space:nowrap;padding:4.5px 9px 5px}
-.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#5fc7c9}
+.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#ee6fae}
 .m.r{right:37px;border-radius:11px}.m.l{left:30px}
 .m.hi{background:#ffe033;color:#1d1a17}.m.hi small{color:#1d1a17}
 #scan{left:22px;width:316px;height:2px;background:#ffe033;border-radius:2px;box-shadow:0 0 14px 5px rgba(255,224,51,.33)}
@@ -142,8 +142,8 @@ const PG=[
 <div class="lab" id="ty1" style="left:24px;top:357px">삭제된 메시지입니다.</div><div class="lab" id="ty2" style="left:24px;top:388px">하영: 아 ㅋㅋ</div>
 <div class="p" style="top:428px">해석 맡긴 “ㅋㅋ”가 이거죠? 웃는 거 아니에요.<br>제가 읽은 “ㅋㅋ” 중에 제일 슬퍼요.</div>`],
 [513,HD(4)+`<div class="h" style="top:90px">8개월 치 신호 정산</div><div class="lab" style="left:24px;top:137px">하영이 보낸 신호</div>
-<div class="a" id="n61" style="left:22px;top:152px;font-size:66px;line-height:72px;font-weight:900;letter-spacing:-3px;color:#111">0</div><div class="a" id="bb" style="left:24px;top:228px;height:18px;border-radius:3px;background:#111"></div>
-<div id="yn"><div class="lab" style="left:24px;top:264px">경민이 알아챈 신호</div><div class="a" style="left:22px;top:277px;font-size:66px;line-height:72px;font-weight:900;letter-spacing:-3px;color:#111">0</div><div class="a" style="left:24px;top:352px;width:5px;height:20px;border-radius:2px;background:#f5d90a"></div></div>
+<div class="a" id="n61" style="left:22px;top:157px;font-size:66px;line-height:72px;font-weight:900;letter-spacing:.5px;color:#111">0</div><div class="a" id="bb" style="left:24px;top:228px;height:18px;border-radius:3px;background:#111"></div>
+<div id="yn"><div class="lab" style="left:24px;top:264px">경민이 알아챈 신호</div><div class="a" style="left:22px;top:285px;font-size:66px;line-height:72px;font-weight:900;letter-spacing:.5px;color:#111">0</div><div class="a" style="left:24px;top:352px;width:5px;height:20px;border-radius:2px;background:#f5d90a"></div></div>
 <div class="p" style="top:400px">하영이 “너 같은 남친 있으면 좋겠다”고 했더니<br>경민은 “소개팅해 줄까?”라고 했어요. 저 여기서<br>잠깐 바람 쐬고 왔어요.</div>`],
 [560,HD(6)+`<div class="a" style="left:21px;top:91px;width:318px;height:272px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(1.500deg)"><div class="a" style="left:7px;top:7px;right:7px;bottom:7px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover"></div>
 <svg class="a" style="left:0;top:0" width="318" height="272"><ellipse id="tc" cx="268" cy="190" rx="40" ry="62" stroke="#e2162f" stroke-width="4.200" fill="none" transform="rotate(8 217 204)"/></svg></div>
@@ -152,7 +152,7 @@ const PG=[
 <div class="p" style="top:479px;color:#9b9388">밀가루 끊었다면서 편의점에선 먹었네요. 아직 안<br>늦었어요. 이번엔 라면 사 들고 가요.</div>`]];
 let CUR=-1;
 function dash(el,t){const n=el.getTotalLength();el.style.strokeDasharray=n;el.style.strokeDashoffset=n*(1-cl(t,0,1))}
-const ez=t=>1-Math.pow(1-cl(t,0,1),2.2);
+const ez=t=>1-Math.pow(1-cl(t,0,1),2.8);
 function rp(f){let k=0;PG.forEach((p,i)=>{if(f>=p[0])k=i});if(k!=CUR){$('rp').innerHTML=PG[k][1];CUR=k}
  const d=f-PG[k][0];$('rp').style.top=([14,7,3][d]??0)+'px';
  if(k==0){$('b1').style.transform=`scale(${kf(f,[[419,.6],[424,1.03],[427,1]])})`;const n=$('co');n.style.display=f>=433?'block':'none';n.style.transform=`rotate(-1deg) scale(${kf(f,[[433,1.16],[436,1.03],[438,1]])})`;$('c1').style.display=f>=445?'block':'none';$('c2').style.display=f>=449?'block':'none';$('c2').style.opacity=kf(f,[[449,.35],[454,1]])}

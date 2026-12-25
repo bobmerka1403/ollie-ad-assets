@@ -53,8 +53,9 @@ rep("kf(f,[[175,203],[185,300],","kf(f,[[171,210],[175,203],[185,300],");rep("kf
 rep("$('cur').style.display=f>=133?","$('cur').style.display=f>=134?")
 rep("$('bx2').style.display=f>=176&&f<197?'block':'none'","$('bx2').style.display=f>=172&&f<197?'block':'none'")
 sub(r"\$\('num'\)\.style\.fontSize=\(big\?\d+:\d+\)\+'px';\$\('num'\)\.style\.top=\(big\?38:48\)\+'px'","$('num').style.fontSize=NUMF+'px';$('num').style.top='35px'")
-rep("const fmt=","const NUMF=%s;const fmt="%(60 if "[200,468]" in src else 52))
+rep("const fmt=","const NUMF=60;const fmt=")
 rep('<svg width="${big?38:31}" height="${big?38:31}" viewBox="0 0 24 24" style="vertical-align:${big?-5:-4}px">','<svg width="41" height="41" viewBox="0 0 24 24" style="vertical-align:-5px">')
 
 # scroll van de lader zoals gemeten op Brandons KR-versies (nr 5 en 6 gelijk): 3,67 px per frame tot 340, daarna 16,56
 rep("const o=PER-6+(f<=340?(f-313)*4:27*4-32+(f-340)*17);","const o=PER+(f<=340?-5+(f-313)*3.67:101.5+(f-341)*16.556);")
+if "const ez=t=>1-Math.pow(1-cl(t,0,1),2.2);" in src: rep("const ez=t=>1-Math.pow(1-cl(t,0,1),2.2);","const ez=t=>1-Math.pow(1-cl(t,0,1),2.8);")

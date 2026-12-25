@@ -25,3 +25,6 @@ rep('<div class="p" style="top:479px;color:#9b9388">She made this her wallpaper.
 rep("$('y1').style.width=258*","$('y1').style.width=233*");rep("$('y2').style.width=206*","$('y2').style.width=206*")
 rep('<ellipse id="tc" cx="217" cy="204" rx="50" ry="54"','<ellipse id="tc" cx="268" cy="190" rx="40" ry="62"')
 endscreen()
+rep('id="n61" style="left:22px;top:152px;font-size:66px;line-height:72px;','id="n61" style="left:22px;top:157px;font-size:66px;line-height:72px;')
+rep('<div class="a" style="left:22px;top:277px;font-size:66px;line-height:72px;','<div class="a" style="left:22px;top:285px;font-size:66px;line-height:72px;')
+src=src.replace('font-weight:900;letter-spacing:-3px','font-weight:900;letter-spacing:.5px')
