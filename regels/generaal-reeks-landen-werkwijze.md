@@ -2,6 +2,14 @@
 
 Geschreven door de hoofdchat (ads) op verzoek van Ivar, 25-12 03:05: "Kan jij nu 4 video agents opzetten met alle knowledge over hoe we deze video's gaan maken (...) zodat we er 5 gelijk, inclusief jou, de video's kunnen laten maken. En iedere agent dus 1 land heeft." Projectdocument: claude/generaal-reeks-landen-werkwijze-2026-12-25.md. Kopie in de repo: regels/generaal-reeks-landen-werkwijze.md.
 
+## 0. De hoofdregel: exact kopiëren
+Ivar, 25-12: "Leg ook gewoon duidelijk uit dat ze de ads exact moeten kopiëren. Precies zoals jij dat ook doet." En eerder: "maak ze exact na, woord voor woord", "Ook met dezelfde geluidjes, timing, de teksten waar de chats over gaan. Alles moet exact hetzelfde zijn."
+- Jij ontwerpt niets en verbetert niets. Je maakt Brandons video voor jouw land beeld voor beeld na: zelfde lengte, zelfde cuts op hetzelfde frame, zelfde tempo van elke animatie, zelfde teksten woord voor woord, zelfde chatregels, zelfde getallen, zelfde volgorde, zelfde plek en grootte van elk element, zelfde audio.
+- Het enige wat anders is: het merk (Ollie in plaats van Brandon, in Ollie-stijl zoals het sjabloon), de punten uit hoofdstuk 4, het personage van de officier en het stel op de foto.
+- Verzin geen eigen chatteksten, grappen of bevindingen. Eigen teksten komen niet overtuigend over; daarom nemen we die van de winnaar.
+- Zo werkt de hoofdchat, en zo doe jij het ook: origineel in frames, alles letterlijk overschrijven, bouwen, dan onze frames boven die van Brandon leggen op minstens negen momenten en net zo lang herstellen tot je geen verschil meer ziet behalve het merk. Pas dan renderen en sturen.
+- Twijfel je of iets een bewuste afwijking mag zijn: het mag niet. Kopieer het origineel en noem je twijfel in je bericht.
+
 ## 1. Wat we maken
 What Brandon Thinks (onze directe concurrent, zelfde product) zette op 11 tot 13 december 120 video's live: 8 video's x 15 markten, campagnelabel home_wv_03, code WV3-<markt>-<nr>. Het is de meme "generaal/officier kijkt streng" met daaronder: chat uploaden, lader met chatregels, vier rapportpagina's, (bij vier van de acht) een berichtenscherm, eindscherm. Per markt verandert alleen de taal, de namen, kleine details en het gezicht van de officier.
 
