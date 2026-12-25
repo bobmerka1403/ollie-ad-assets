@@ -1,0 +1,137 @@
+{
+ "UK1_SIT_when_thinking": {
+  "land": "UK",
+  "persoon": "situationship",
+  "vorm": "getekend tweepaneel \"Ollie checked when\"",
+  "bron": "eigen winnaar SIT2_split_missyou_UK_2026-12-09",
+  "lines": [
+   "He texted “thinking of you” 31 times. Ollie checked when.",
+   "When you went quiet: 29",
+   "When you were around: 2",
+   "You only saw the 31.",
+   "Upload your chat. Ollie reads all of it.",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "ai": true
+ },
+ "UK2_SIT_when_plans": {
+  "land": "UK",
+  "persoon": "situationship",
+  "vorm": "getekend tweepaneel \"Ollie checked when\"",
+  "bron": "eigen winnaar SIT2_split_missyou_UK_2026-12-09",
+  "lines": [
+   "He said “we should do something” 19 times. Ollie checked when.",
+   "Same night, after 9pm: 17",
+   "More than a day ahead: 0",
+   "You only saw the 19.",
+   "Upload your chat. Ollie reads all of it.",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "ai": true
+ },
+ "UK3_SIT_when_busy": {
+  "land": "UK",
+  "persoon": "situationship",
+  "vorm": "getekend tweepaneel \"Ollie checked when\"",
+  "bron": "eigen winnaar SIT2_split_missyou_UK_2026-12-09",
+  "lines": [
+   "He texted “sorry, crazy week” 14 times. Ollie checked when.",
+   "Weeks you asked what you are: 12",
+   "Every other week: 2",
+   "You only saw the 14.",
+   "Upload your chat. Ollie reads all of it.",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "ai": true
+ },
+ "UK4_SIT_when_notready": {
+  "land": "UK",
+  "persoon": "situationship",
+  "vorm": "getekend tweepaneel \"Ollie checked when\"",
+  "bron": "eigen winnaar SIT2_split_missyou_UK_2026-12-09",
+  "lines": [
+   "He said “i’m not ready for a relationship” 6 times. Ollie checked when.",
+   "Right after a weekend together: 6",
+   "Any other time: 0",
+   "You only saw the 6.",
+   "Upload your chat. Ollie reads all of it.",
+   "Free preview · ⭐ 4.7 stars"
+  ],
+  "ai": true
+ },
+ "NL1_BF_wanneer_myperson": {
+  "land": "NL",
+  "persoon": "beste vriend",
+  "vorm": "getekend tweepaneel \"Ollie keek wanneer\"",
+  "bron": "vorm SIT2_split_missyou_UK; bevinding van de NL-winnaar (41× my person, berichten halveerden als zij datete)",
+  "lines": [
+   "Je beste vriend noemde je 41 keer “my person”. Ollie keek wanneer.",
+   "Toen jij single was: 38",
+   "Toen jij iemand datete: 3",
+   "Jij zag alleen de 41.",
+   "Upload je chat. Ollie leest alles.",
+   "Gratis preview · ⭐ 4,7 sterren"
+  ],
+  "ai": true
+ },
+ "NL2_BF_kaart_secondopinion": {
+  "land": "NL",
+  "persoon": "beste vriend",
+  "vorm": "tekstkaart op kleurverloop",
+  "bron": "2026-11-25_USM_friends (US, 1,15 op €107), woord voor woord vertaald",
+  "lines": [
+   "hij zei “we zijn gewoon vrienden” dus gaf ik een AI al onze 9.000 berichten voor een second opinion.",
+   "de AI zei: meid."
+  ],
+  "ai": false
+ },
+ "DE1_SIT_wann_vermissdich": {
+  "land": "DE",
+  "persoon": "situationship",
+  "vorm": "getekend tweepaneel",
+  "bron": "SIT2_split_missyou_UK_2026-12-09, zin voor zin vertaald, zelfde beeld",
+  "lines": [
+   "Er schrieb 27 mal „vermiss dich“. Ollie hat geschaut, wann.",
+   "Sonntagabend: 24",
+   "Samstagabend: 0",
+   "Du hast nur die 27 gesehen.",
+   "Lade deinen Chat hoch. Ollie liest alles.",
+   "Kostenlose Vorschau · ⭐ 4,7 Sterne"
+  ],
+  "ai": true
+ },
+ "DE2_SIT_chat_wir": {
+  "land": "DE",
+  "persoon": "situationship",
+  "vorm": "WhatsApp-chat met Ollie-kaart (vorm van de DE-winnaar)",
+  "bron": "vorm 2026-11-27_SIT_DE_1_sweetest; nieuwe timing-bewering",
+  "lines": [
+   "8 monate und er wechselt jedes mal das thema. immer noch nur ne situationship 💀",
+   "Jonas",
+   "ok ich hab unseren ganzen chat in ne ki gepackt",
+   "Das Wort, dem er ausweicht",
+   "Du hast 23 mal „wir“ geschrieben. 21 mal kam innerhalb von zwei Nachrichten ein Witz von ihm.",
+   "Er ist nicht verwirrt. Er hört es jedes Mal.",
+   "21 von 23?? erklär",
+   "ok… war mir nicht klar, dass ich das mach. sorry"
+  ],
+  "ai": false
+ },
+ "DE3_SIT_chat_keinstress": {
+  "land": "DE",
+  "persoon": "situationship",
+  "vorm": "WhatsApp-chat met Ollie-kaart (vorm van de DE-winnaar)",
+  "bron": "vorm 2026-11-27_SIT_DE_1_sweetest; nieuwe timing-bewering",
+  "lines": [
+   "ich schreib meiner situationship ständig „kein stress!“ 🙃",
+   "Finn",
+   "hab ne ki unseren ganzen chat lesen lassen",
+   "Was „kein Stress“ bewirkt",
+   "Du hast 19 mal „kein Stress!“ geschrieben. Sein nächster Plan dauerte danach jedes Mal doppelt so lange.",
+   "Er liest das nicht als entspannt. Er liest es als Erlaubnis.",
+   "erlaubnis??",
+   "ok fair. dachte, für dich passt das"
+  ],
+  "ai": false
+ }
+}
