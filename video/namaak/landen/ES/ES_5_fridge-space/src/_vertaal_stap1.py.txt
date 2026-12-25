@@ -1,0 +1,47 @@
+import sys
+p=sys.argv[1];s=open(p,encoding='utf-8').read()
+def R(a,b,n=1):
+    global s
+    assert s.count(a)==n,(a,s.count(a)); s=s.replace(a,b)
+R('Me trading my privacy,<br>my dignity, and my situationship’s<br>trust for a translation of<br>8 months of mixed signals.','Yo cambiando mi privacidad,<br>mi dignidad y la confianza<br>de mi casi algo por la traducción<br>de 8 meses de señales confusas')
+R('Drop your conversation here','Suelta tu chat aquí')
+R('or click to upload','o haz clic para elegirlo')
+R('Strong signal','Señal fuerte')
+R('Continue →','Continuar →')
+R('<div class="lb">Tess 🚩 chat.txt</div>','<div class="lb" style="left:-10px;width:180px">Chat de WhatsApp con Paula.txt</div>')
+R('Your report is ready','Tu informe está listo')
+R('Read the report →','Leer el informe →')
+R('Every chat<br>hides a story.','Cada chat esconde<br>una historia.')
+R('Investigate yours.','Investiga el tuyo.')
+R("const L=[['T','my roommate’s gone all weekend 👀'],['','nice, more fridge space 😂'],['T','…yeah'],['T','i had a dream about you'],['','was i a dog again'],['T','no noah'],['T','it’s cold in here'],['','check the thermostat'],['T','you’d make a great boyfriend'],['','haha thanks, for who?'],['T','goodnight noah.']];",
+  "const L=[['T','estoy sola todo el fin de semana 👀'],['','qué suerte, todo el wifi para ti 😂'],['T','…sí'],['T','soñé contigo'],['','¿otra vez era un perro?'],['T','no iván'],['T','qué frío hace aquí'],['','cierra la ventana'],['T','serías un gran novio'],['','jaja gracias, ¿de quién?'],['T','buenas noches iván.']];")
+R("const HI=['i had a dream about you','you’d make a great boyfriend','goodnight noah.','my roommate’s gone all weekend 👀','it’s cold in here'];","const HI=['soñé contigo','serías un gran novio','buenas noches iván.','estoy sola todo el fin de semana 👀','qué frío hace aquí'];")
+R('<small>Tess</small>','<small>Paula</small>')
+st_old=s[s.index('const ST=['):s.index('const SC=[')]
+s=s.replace(st_old,"const ST=[[313,'Leyendo 41,206 mensajes…'],[341,'Conociendo a Paula…'],[345,'Marcando los mensajes de las 11…'],[349,'Traduciendo el 👀…'],[353,'Significa “ven”…'],[357,'Leyendo qué contestó Iván…'],[361,'¿El wifi?…'],[365,'Conociendo a Iván…'],[368,'Ay no, Iván…'],[372,'Traduciendo “qué frío hace”…'],[376,'Le dijo que cerrara la ventana…'],[380,'Contando las señales…'],[384,'Contando las que él vio…'],[388,'Siguen en cero…'],[392,'Viendo si Iván está bien…'],[396,'Revisando, es grave…'],[400,'Perdón, Iván…']];\n")
+R("f<183?'Uploading…':'Checking messages…'","f<183?'Enviando…':'Comprobando los mensajes…'")
+R('<em>Page ${n} of 6</em>','<em>Página ${n} de 6</em>')
+# page 1
+R('Tess, translated','Paula, traducida'); R('11:48 PM','11:48 p. m.')
+R('my roommate’s<br>gone all weekend 👀','estoy sola todo el<br>fin de semana 👀')
+R('width:308px;height:50px;transform-origin:30% 50%','width:262px;height:50px;transform-origin:30% 50%')
+R('“Come over, Noah.”','“Ven, Iván”')
+R('<div class="chip" style="top:321px">it’s cold in here</div><div class="yc y" style="left:150px;top:322px">“Hold me.”</div>','<div class="chip" style="top:321px">qué frío hace aquí</div><div class="yc y" style="left:171px;top:322px">“Abrázame”</div>')
+R('<div class="chip" style="top:360px">had a dream about u</div><div class="yc y" style="left:189px;top:361px">“Ask me.”</div>','<div class="chip" style="top:360px">soñé contigo</div><div class="yc y" style="left:138px;top:361px">“Pregúntame”</div>')
+R('<div class="p" style="top:409px">Noah, nobody has ever sent 👀 about a<br>floor plan. She was not telling you about<br>her roommate.</div>','<div class="p" style="top:425px">Iván, nadie manda 👀 para hablar del fin de<br>semana. No te estaba contando sus planes.</div>')
+# page 2
+R('Your reply, Noah','Tu respuesta, Iván')
+R('background:#2f8bf5;font-size:33px;line-height:45px;padding:14px 24px;letter-spacing:-.5px;color:#fff;','background:#d9fdd3;font-size:33px;line-height:45px;padding:14px 24px;letter-spacing:-.5px;color:#1d1a17;')
+R('nice, more<br>fridge space 😂','qué suerte, todo<br>el wifi para ti 😂')
+R('left:52px;top:281px;width:258px;','left:100px;top:281px;width:186px;')
+R('SIGNAL MISSED','SIN SEÑAL')
+R('Tess is typing…','Paula está escribiendo…'); R('Tess stopped typing.','Paula dejó de escribir.')
+R('<div class="p" style="top:430px">She typed for four minutes and sent “…<br>yeah”. I have read divorces with more hope<br>in them.</div>','<div class="p" style="top:425px">Escribió cuatro minutos y mandó “…sí”.<br>Conozco divorcios con más esperanza.</div>')
+# page 4
+R('8 months of signals','8 meses de señales'); R('>Tess sent<','>Paula mandó<'); R('>You noticed<','>Tú viste<')
+R('She said you would make a great boyfriend.<br>You asked “for who?”. I had to take a break<br>here.','Te dijo que serías un gran novio.<br>Preguntaste “¿de quién?”. Aquí tuve que<br>salir a tomar aire.')
+# page 6
+R('She’s not confusing.<br>You’re just slow.','Ella no es confusa.<br>Tú eres lento.')
+R('She made this her wallpaper. You gave it a<br>thumbs up.','Puso esta foto de fondo de pantalla. Tú le<br>mandaste un pulgar arriba.')
+R("$('y2').style.width=206*","$('y2').style.width=187*")
+open(p,'w',encoding='utf-8').write(s)
