@@ -42,3 +42,9 @@ Ivar wil per land een adset: de 8 generaal-video's plus 3 statics, ingepland op 
 - BLOKKADE website (gemeten 25-12 04:40): Shopify heeft alleen de talen en, de, nl gepubliceerd. Korea, Brazilië, Italië en Spanje hebben wel een markt (/en-kr/, /en-br/, /en-eu/) maar de pagina is Engels. Singapore (/en-sg/) en VS (/en-us/) zijn in orde.
 - Starttijden bij 07:00 lokaal: Italië/Spanje 07:00 NL, Brazilië 11:00 NL, VS 12:00 NL (vaste afspraak), Korea 23:00 NL, Singapore 00:00 NL.
 - Open: dagbedrag per set, welk land bij "Spaans", Singapore-video's (2 van 8 af).
+
+## Live gezet op go van Ivar (25-12 04:36: "alleen Italië, Singapore en Israël, €50 per adset, op de juiste tijden")
+- ITALIË gepubliceerd 25-12 ±04:50: campagne 120253024273290354 "OLLIE IT 25-12 generaal + statics", adset 120253024275510354, €50/dag, start 25-12 07:00, Italië 18-65, alle plaatsingen, aankoop, 7 dagen klik + 1 dag weergave. 11 ads: 8 video's (120253024320820354, …321100354, …321130354, …321190354, …321480354, …321510354, …321530354, …321550354), carrousel 9 kaarten (…321590354), carrousel 8 kaarten (…321680354), los beeld (…321700354). Link https://whatolliethinks.com/en-eu/ (Engelse pagina, Italiaans bestaat nog niet op de site). Stand bij controle: in beoordeling.
+- SINGAPORE gebouwd maar NIET gepubliceerd: campagne 120253024332340354, adset 120253024334600354 (€50/dag, start 26-12 00:00 NL = 07:00 Singapore), 5 ads (video 5 en 6, 3 statics). Meta weigert publicatie: fout 3858548, er is geen geverifieerde adverteerder voor Singapore op het account. Dat moet Ivar in Meta regelen; een poging om de toegestane ID's op te vragen is door de automatische controle geblokkeerd en niet omzeild.
+- ISRAËL niet gebouwd: er zijn geen Hebreeuwse video's en geen statics-map voor Israël.
+- Media gaan via een directe link naar de repo (raw.githubusercontent.com); de uploadtool met eigen bestand is nog niet beschikbaar.
