@@ -32,7 +32,8 @@ def common(s, hook, hook_top, bandA, bandB, filelabel, name, L, HI, ST, total='4
     s = rep(s, ' Strong signal', ' Sinal forte')
     s = rep(s, '>Continue →<', '>Continuar →<')
     s = resub(s, r'<div class="lb">.*?</div>', '<div class="lb">' + filelabel + '</div>')
-    s = rep(s, '#file .lb{position:absolute;left:0;top:80px;width:160px', '#file .lb{position:absolute;left:23px;top:80px;width:206px')
+    old = '#file .lb{position:absolute;left:0;top:80px;width:160px'
+    if old in s: s = s.replace(old, '#file .lb{position:absolute;left:23px;top:80px;width:206px')  # nieuwere sjablonen centreren het label zelf
     s = rep(s, "f<183?'Uploading…':'Checking messages…'", "f<183?'Enviando…':'Conferindo as mensagens…'")
     s = rep(s, "toLocaleString('en-US')", "toLocaleString('en-US').replace(/,/g,'.')")
     # ready
