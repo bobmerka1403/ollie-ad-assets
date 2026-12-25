@@ -75,3 +75,11 @@ Volgorde voor jou: 5, 6, 4, 1, 2, 3, 8, 7. Stuur de eerste video zodra hij af is
 - Een kapotte-afbeelding-icoon in de officier-band: de `img` in `.band` verbergen (staat al in het sjabloon).
 - Golven, stempels en tellers: tel op het origineel op welk frame iets verschijnt en hoe lang het duurt.
 - Zeg in je bericht eerlijk wat je niet hebt kunnen nakijken.
+
+## 8. De eerste scène (de officier): wat de hoofdchat eerst fout deed en hoe het wel moet
+Ivar keurde op 25-12 twee keer een reeks officieren af. Dit mag bij jou niet opnieuw gebeuren.
+- **Fout 1: een eigen stijl.** De hoofdchat schreef nieuwe prompts en kreeg realistische portretten in plaats van de meme-look. Ivar: "Waarom maak je nu ineens een hele eigen stijl?" De stijl is die van onze eerder goedgekeurde clips: bijna zwarte achtergrond, donker en koel licht, filmstill-gevoel, zacht en korrelig beeld.
+- **Fout 2: hoofd niet in het midden en een andere houding.** Ivar: "De plaatsing van het hoofd en hoe ze kijken moet gewoon hetzelfde zijn. Alleen de karakters moeten verschillen." Het hoofd staat op dezelfde plek in de band als bij Brandon, de officier zit rechtop, mond dicht, kijkt koud en streng recht in de camera, beweegt nauwelijks en knippert.
+- **Wat wel mag verschillen:** het personage. Opvallend en een beetje raar, maar in stijl: raar kapsel, grote snor, monocle, een stevige vrouw, een oma-admiraal. Man of vrouw gelijk aan Brandons versie van die video.
+- **Hoe je het goed doet:** hergebruik de bestaande clips (stap 7). Maak je na Ivars ja toch een nieuwe, gebruik dan altijd het goedgekeurde stilbeeld als referentie en de vaste prompt uit stap 7, eerst het stilbeeld (1 credit) en pas als dat klopt de clip (35 credits). Nooit een eigen prompt zonder referentiebeeld.
+- **Controle vóór je rendert, bij elke video:** leg frame 60 (band A) en frame 290 (band B) van jouw versie naast dezelfde frames van Brandon. Staat het hoofd even hoog en even breed in de band, is de uitsnede even strak, is het beeld even donker en zacht? Wijkt het af, pas dan de uitsnede in comp_officer.py aan (x, y, breedte) tot het klopt. Stuur geen video waarin het hoofd is afgesneden of uit het midden staat.
