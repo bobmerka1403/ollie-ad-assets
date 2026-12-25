@@ -103,3 +103,6 @@ Ivar keurde op 25-12 twee keer een reeks officieren af. Dit mag bij jou niet opn
 - **Bestandslabel bij het uploaden:** het blauwe labeltje ("… chat.txt") is zo breed als zijn tekst, niet meer vast 160 px.
 - **De generaal met ooglap (`v2-traded-privacy/out/grim_clip.mp4`, voor nr 3 en nr 7):** in die clip staat het hoofd links. Gebruik `python3 comp_officer.py <clip> <fr> 110,10,1180 250,180,900 <yA> <hA> <yB> <hB> 300` (het laatste getal verbreedt het beeld links zodat het hoofd in het midden komt). Controleer daarna frame 60 en 290 naast Brandon.
 - Nieuw Engels sjabloon voor nr 7: `video/namaak/v29-fights-man` (zelfde rapport als v28, chat gespiegeld, pagina 4 gespiegeld, naam en profielfoto in het berichtenscherm van haar).
+- **Chatregel van twee regels in de lader** (komt voor bij nr 3): zie `video/namaak/v30-toxic-man/src/ad.html`. Een derde waarde `2` in de `L`-regel maakt het bericht 15 px hoger en schuift de volgende 15 px op; `PER` telt dat mee. Schrijf de afbreking met `<br>` precies zoals het origineel.
+- **Naamlabel:** niet altijd blauw of roze. In de VS-versie van nr 3 is "Emma" groenblauw (`#5fc7c9`). Neem de kleur van je eigen origineel over.
+- **Pagina's kunnen andere nummers hebben** (nr 3 toont pagina 1, 3, 4 en 6): neem het paginanummer van het origineel over.
