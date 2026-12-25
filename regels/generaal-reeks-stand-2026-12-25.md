@@ -114,3 +114,5 @@ Open punt: de namen, cijfers en verhalen in de play-ads zijn verzonnen maar staa
 Fout van deze sessie: gezegd dat VS-sets normaal om 07:00 startten zonder het na te kijken; in Meta startten de meeste om 12:00 Nederlandse tijd. Eerst opzoeken, dan antwoorden.
 
 **Geluid (25-12, 13:30):** gemeten dat het geluid van de 8 generaal-video's (VS) en de 4 play-ads gelijk is aan dat van Brandon (overeenkomst 0,999 of hoger). Op verzoek van Ivar 2 play-ads ook met het muziekje uit zijn eigen video gemaakt: `2026-12-25-us/US_play_hiding-something_muziek2.mp4` en `US_play_carrying_muziek2.mp4`. Wacht op zijn oordeel; niet in Meta. Rechten op dat nummer onbekend.
+
+**13:58:** Ivar keurt de 2 versies met zijn muziekje af (stemmen in het geluid); uit de repo gehaald. Hij kreeg `US_play_hiding-something_zonder-geluid.mp4` en `US_play_carrying_zonder-geluid.mp4` en plakt zelf de muziek eronder. Wachten op zijn versies.
