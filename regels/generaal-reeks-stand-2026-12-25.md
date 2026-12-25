@@ -23,3 +23,9 @@ Vergelijkingen (links Brandon, rechts Ollie) in video/namaak/uit/. Op 25-12 04:0
 **Landen:** vier agents gestart op 25-12 03:26 tot 03:30 (Korea, Brazilië, Italië, Spaans), elk alle 8 video's; handboek claude/generaal-reeks-landen-werkwijze-2026-12-25.md; originelen in de repo onder concurrenten/brandon-generaal-wv03-2026-12-25/. Korea leverde om ±04:00 de eerste video (nr 5) in de repo. De landkeuze is het advies uit de spendschatting; Ivar heeft hem nog niet zelf bevestigd.
 
 **Credits:** 25-12 03:30 ±446 (foto video 28: 1,5 credit). Niets in Meta gebouwd of gewijzigd.
+
+## Singapore (hoofdchat), gestart 25-12 ±06:15
+Map: video/namaak/landen/SG/ (bouwscript bouw.sh). Volgorde 5, 6, 4, 1, 2, 3, 8, 7.
+| Brandon nr | Bestand | Stand | Opmerking |
+|---|---|---|---|
+| 5 | SG_5_fridge-space_Ollie.mp4 | klaar, naar Ivar | hook op 5 regels, bestand "WhatsApp Chat - Rachel 🎸.zip", groene WhatsApp-bubbel, JB/aircon-tekst, officier man met snor (officer_nr5) |
