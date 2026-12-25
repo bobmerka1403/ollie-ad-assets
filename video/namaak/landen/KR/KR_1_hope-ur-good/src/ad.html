@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Hook;src:url(fonts/hook.woff2)}
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#1d1a17}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.a{position:absolute}
+#hook{position:absolute;left:0;right:0;top:98.6px;text-align:center;color:#fff;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif;font-weight:700;font-size:21px;letter-spacing:-.95px;line-height:26.4px;white-space:nowrap;z-index:5}
+.band{position:absolute;left:0;width:360px;overflow:hidden;background:#000}
+.band img{display:none}
+/* upload */
+#up{position:absolute;left:0;top:216px;width:360px;height:271px;background:#f7f2ea;overflow:hidden}
+#up h3{position:absolute;left:0;right:0;top:13px;text-align:center;font-size:23.4px;font-weight:700;letter-spacing:-1px;white-space:nowrap}
+#box{left:34px;top:54px;width:292px;height:155px;border-radius:10px;border:1.2px dashed #b9ae9d;background:#fbf8f3;overflow:hidden;text-align:center;transform-origin:50% 50%}
+#box .t{position:absolute;left:0;right:0}
+#wave{position:absolute;left:0;right:0;bottom:0;background:#ffe08a}
+#wave:before{content:'';position:absolute;left:-10px;right:-10px;top:-5px;height:10px;border-radius:50%;background:#ffe08a}
+.fl{position:absolute;width:13px;height:10px;border-radius:3px;background:rgba(255,255,255,.55)}
+#btn{left:34px;top:224px;width:292px;height:38px;border-radius:8px;font-size:14.5px;font-weight:600;line-height:38px;text-align:center}
+#file{width:160px;height:120px;transform-origin:50% 40%}
+#file .pg{position:absolute;left:48px;top:0;width:62px;height:78px;border-radius:6px 14px 6px 6px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+#file .pg i{position:absolute;left:11px;height:3.2px;border-radius:2px;background:#c9c2b6}
+#file .lb{position:absolute;left:79px;top:80px;padding:0 7px;background:#2f6fdc;color:#fff;font-size:10.5px;line-height:17px;font-weight:600;text-align:center;border-radius:3px;white-space:nowrap;transform:translateX(-50%) rotate(-3deg)}
+.cur{width:17px;height:24px;z-index:9}
+/* loader */
+#ld{position:absolute;left:0;top:216px;width:360px;height:271px;background:#15120f;overflow:hidden}
+#win{left:0;top:0;width:360px;height:186px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 86%,transparent 100%)}
+.m{position:absolute;border-radius:9px;background:#221e1a;color:#e9e5de;font-size:13.2px;line-height:15px;letter-spacing:-.3px;white-space:nowrap;padding:4.5px 9px 5px}
+.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#ee6fae}
+.m.r{right:37px;border-radius:11px}.m.l{left:30px}
+.m.hi{background:#ffe033;color:#1d1a17}.m.hi small{color:#1d1a17}
+#scan{left:22px;width:316px;height:2px;background:#ffe033;border-radius:2px;box-shadow:0 0 14px 5px rgba(255,224,51,.33)}
+#st{left:0;right:0;top:213px;text-align:center;color:#fff;font-size:15.6px;line-height:22px;font-weight:700;letter-spacing:-.6px}
+#bar{left:113px;top:247px;width:133px;height:3px;border-radius:2px;background:#322d27;overflow:hidden}
+#bar i{position:absolute;left:0;top:0;bottom:0;background:#ffe033;border-radius:2px}
+#ready{inset:0;background:radial-gradient(circle 95px at 180px 68px,rgba(255,216,77,.2),rgba(21,18,15,0) 70%),#15120f}
+/* report */
+#rp{position:absolute;inset:0;background:#f7f2ea}
+.hd{position:absolute;left:24px;right:24px;top:49px;height:33px;border-bottom:1px solid #e6dfd3}
+.hd span{position:absolute;left:31px;top:5px;font-size:11.6px;font-weight:600;letter-spacing:-.1px}
+.hd em{position:absolute;right:0;top:6px;font-size:11px;font-style:normal;color:#8c8377}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.h{position:absolute;left:24px;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif;font-weight:900;white-space:nowrap;letter-spacing:.4px;font-size:30px;line-height:33px;color:#111}
+.p{position:absolute;left:24px;font-size:15px;line-height:23.4px;letter-spacing:.15px;white-space:nowrap;color:#3a352e}
+.lab{position:absolute;font-size:15px;font-weight:500;letter-spacing:0;color:#8c8377;white-space:nowrap}
+.cal{position:absolute;top:163px;width:150px;height:186px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;box-shadow:0 1px 3px rgba(0,0,0,.12);overflow:hidden}
+.cal u{position:absolute;left:0;right:0;top:0;height:43px;background:#e2162f;color:#fff;font-size:25px;font-weight:700;line-height:43px;text-align:center;text-decoration:none;letter-spacing:.3px}
+.cal s{position:absolute;left:0;right:0;top:52px;text-align:center;font-size:104px;line-height:122px;font-weight:900;letter-spacing:-5px;text-decoration:none;color:#111}
+.bar{position:absolute;width:33px;bottom:276px;background:#111;border-radius:4px 4px 0 0}
+.bv{position:absolute;width:33px;text-align:center;font-size:13.2px;font-weight:700}
+.bm{position:absolute;width:33px;text-align:center;font-size:11.8px;color:#8c8377;top:369px}
+.y{background:#ffe033;border-radius:3px 6px 4px 7px}
+.chip{position:absolute;left:24px;height:30px;border-radius:6px;background:#e9e4da;font-size:14.8px;line-height:29px;padding:0 10px;letter-spacing:-.4px;white-space:nowrap;color:#3a352e}
+.yc{position:absolute;height:28px;font-size:18px;font-weight:900;line-height:27px;padding:0 5px;white-space:nowrap;letter-spacing:-.2px;color:#111}
+#end{position:absolute;inset:0;background:#000;color:#fff;text-align:center;font-family:'Inter','Noto Sans CJK KR','Noto Color Emoji',sans-serif;font-weight:700}
+</style></head><body>
+<div id="hook">내 사생활, 내 존엄성,<br>전남친 잊은 척한 2년을<br>헤어진 이유 분석 6장이랑<br>맞바꾼 나</div>
+<div class="sc" id="sA"><div class="band" style="top:218px;height:203px"><img id="iA" src="officer.jpg"></div></div>
+<div class="sc" id="sB"><div class="band" style="top:245px;height:150px"><img id="iB" src="officer.jpg"></div></div>
+
+<div class="sc" id="sU"><div id="up">
+ <h3>여기에 카톡을 올려 주세요</h3>
+ <div class="a" id="box"><div id="wave"></div><div id="fls"></div>
+  <div id="bx1"><svg style="position:absolute;left:128px;top:39px" width="36" height="48" viewBox="0 0 36 48"><path d="M5 1.500h17l12 12v28a5 5 0 0 1-5 5H5a3.500 3.500 0 0 1-3.500-3.500V5A3.500 3.500 0 0 1 5 1.500z M22 1.500v12h12" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 19v13M12.500 27l5.500 5.500 5.500-5.500" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div class="t" style="top:96px;font-size:13px;font-weight:500;color:#6d655a">또는 눌러서 올리기</div></div>
+  <div id="bx2"><div class="t" id="um" style="top:67px;font-size:15.5px;font-weight:600"></div></div>
+  <div id="bx3"><div id="num" style="position:absolute;left:0;right:0;font-weight:800;letter-spacing:-1.5px;white-space:nowrap"></div>
+   <div class="t" id="sig" style="top:112px;font-size:14px;color:#6d655a"><svg width="19" height="14" viewBox="0 0 19 14" style="vertical-align:-1px"><rect y="9" width="3.500" height="5" fill="#2fbf5b"/><rect x="5" y="6" width="3.500" height="8" fill="#2fbf5b"/><rect x="10" y="3" width="3.500" height="11" fill="#2fbf5b"/><rect x="15" width="3.500" height="14" fill="#2fbf5b"/></svg> 신호 강함</div></div>
+ </div>
+ <div class="a" id="btn">계속 →</div>
+ <div class="a" id="file"><div class="pg"><i style="top:22px;width:36px"></i><i style="top:33px;width:40px"></i><i style="top:44px;width:34px"></i><i style="top:55px;width:28px"></i></div><div class="lb">Kakaotalk_Chat_태현 🚫.txt</div></div>
+ <svg class="a cur" id="cur" viewBox="0 0 17 24"><path d="M1 1v19.500l5-4.600 3.400 7.400 3.300-1.500-3.300-7.200h6.800z" stroke="#fff" stroke-width="1.400"/></svg>
+</div></div>
+
+<div class="sc" id="sL"><div id="ld"><div class="a" id="win"><div class="a" id="ch" style="left:0;right:0;top:0"></div></div><div class="a" id="scan"></div><div class="a" id="st"></div><div class="a" id="bar"><i id="bi"></i></div>
+ <div class="a" id="ready"><div class="a" id="chk" style="left:155px;top:43px;width:50px;height:50px;border-radius:50%;background:#ffe033"><svg width="50" height="50" viewBox="0 0 24 24"><path d="M7.300 12.400l3.300 3.300L17 9" fill="none" stroke="#1d1a17" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="a" style="left:0;right:0;top:112px;text-align:center;color:#fff;font-size:28px;font-weight:700;letter-spacing:-1.1px">리포트가 완성됐어요</div><div class="a" style="left:108px;top:164px;width:144px;height:42px;border-radius:21px;background:#ffe033;font-size:15px;font-weight:700;line-height:42px;text-align:center;color:#1d1a17">리포트 읽기 →</div></div>
+</div></div>
+
+<div class="sc" id="sR"><div id="rp"></div></div>
+<div class="sc" id="sE"><div id="end">
+ <div class="a" style="left:0;right:0;top:201px;font-size:33.5px;line-height:39px;letter-spacing:-1.2px">사연 없는<br>카톡방은 없다.</div>
+ <div class="a" id="e2" style="left:0;right:0;top:298px;font-size:33.5px;line-height:39px;color:#ffe033;letter-spacing:-1.1px">내 카톡 수사 의뢰하기</div>
+ <div class="a" id="e3" style="inset:0">
+  <svg class="a" style="left:145px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#fbe300"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#3a2a25"/></svg>
+  <svg class="a" style="left:186px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#2f9bf4"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <div class="a" style="left:0;right:0;top:411px;font-weight:400;font-size:15.6px;color:#e4e4e4;letter-spacing:.1px">whatolliethinks.com</div></div>
+</div></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const last=(f,a)=>{let r=a[0][1];for(const[x,v]of a)if(f>=x)r=v;return r};
+const S=['sA','sB','sU','sL','sR','sE'];const show=i=>S.forEach(s=>$(s).style.display=s==i?'block':'none');
+/* loader chat */
+const L=[["T", "자니?"], ["", "우리 헤어졌어 태현아"], ["T", "아 맞다 ㅋㅋ"], ["", "우리 왜 헤어진 거야?"], ["T", "넌 진짜 좋은 사람이야"], ["", "근데 왜 헤어졌냐고"], ["T", "ㅋㅋ"], ["", "나 이제 진짜 괜찮아"], ["T", "생일 축하해 🎂"], ["", "내 생일 지난주야"], ["T", "아 미안 ㅋㅋ"], ["", "밥은 먹고 다녀?"], ["T", "ㅇ"], ["", "나 진짜 다 잊었어"]];
+const HI=["자니?", "아 맞다 ㅋㅋ", "넌 진짜 좋은 사람이야", "ㅋㅋ", "생일 축하해 🎂", "아 미안 ㅋㅋ", "ㅇ"];
+const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>태현</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,n&&HI.includes(t)]);Y+=n?46:35}
+const PER=L.reduce((a,[n])=>a+(n?46:35),0);
+const ST=[[313, "메시지 96,214개 읽는 중..."], [341, "태현 파악 중..."], [345, "헤어진 날 찾는 중..."], [349, "3월 다시 읽는 중..."], [353, "3월이 아닌데...?"], [357, "11월 읽는 중..."], [361, "11월이었네..."], [365, "‘ㅋㅋ’ 세는 중..."], [368, "‘ㅋㅋ’ 또 세는 중..."], [372, "예지 파악 중..."], [376, "“다 잊었어” 41번..."], [380, "안 잊었네..."], [384, "“자니?” 발견..."], [388, "“자니?” 또 발견..."], [392, "“자니?” 그만..."], [396, "한 번 더 확인..."], [400, "예지 님, 미안해요..."]];
+const SC=[[312,393],[313,382],[314,369],[315,354],[316,338],[317,321],[318,304],[319,288],[320,272],[321,258],[322,247],[323,238],[324,232],[325,230],[326,232],[327,238],[328,247],[329,259],[330,273],[331,288],[332,305],[333,322],[334,338],[335,354],[336,369],[337,382],[338,393],[339,401],[340,406],[341,231],[342,244],[343,269],[344,300],[345,334],[346,365],[347,390],[348,405],[349,404],[350,389],[351,363],[352,331],[353,297],[354,266],[355,243],[356,231],[357,234],[358,252],[359,279],[360,312],[361,345],[362,375],[363,397],[364,407],[365,400],[366,381],[367,352],[368,320],[369,286],[370,257],[371,237],[372,230],[373,239],[374,260],[375,290],[376,323],[377,356],[378,384],[379,402],[380,406],[381,395],[382,372],[383,341],[384,308],[385,275],[386,249],[387,233],[388,231],[389,245],[390,270],[391,301],[392,335],[393,366],[394,391],[395,405],[396,404],[397,388],[398,362],[399,329],[400,296],[401,265],[402,242],[403,231]];
+function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
+ const o=PER+(f<=340?-5+(f-313)*3.67:101.5+(f-341)*16.556);$('ch').style.transform=`translateY(${-o}px)`;
+ const sy=kf(f,SC)-216;$('scan').style.top=sy+'px';
+ const oo=F=>PER+(F<=340?-5+(F-313)*3.67:101.5+(F-341)*16.556);for(const[d,y,h,k]of MS){const hit=F=>{const c=y-oo(F)+h/2,s=kf(F,SC)-216;return c>-30&&c<220&&Math.abs(s-c)<h/2+15};d.classList.toggle('hi',!!k&&hit(f))}
+ $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';
+ const s=kf(f,[[404,.72],[408,1.06],[411,1]]);$('chk').style.transform=`scale(${s})`}
+/* upload */
+for(let i=0;i<9;i++){const d=document.createElement('div');d.className='fl';$('fls').appendChild(d)}
+const NUMF=60;const fmt=n=>Math.round(n).toLocaleString('en-US');
+function up(f){
+ const fx=kf(f,[[134,346],[138,313],[142,281],[146,245],[150,222],[155,206],[160,201],[168,200],[170,197]]),fy=kf(f,[[134,446],[138,417],[142,391],[146,371],[150,358],[155,350],[160,346],[168,345],[170,345]])-216;
+ const fs=kf(f,[[168,1],[169,.9],[170,.73],[171,.3]]),fo=kf(f,[[169,1],[170,.8],[171,0]]);const dr=f<171;
+ const F=$('file');F.style.display=dr&&f>=134?'block':'none';F.style.left=(fx-80)+'px';F.style.top=(fy-48)+'px';F.style.transform=`scale(${fs})`;F.style.opacity=fo;
+ const over=f>=155;const bx=$('box');bx.style.background=over?'#f1e9d8':'#fbf8f3';bx.style.borderColor=over?'#e2ad12':'#b9ae9d';bx.style.borderStyle=over?'solid':'dashed';
+ bx.style.transform=`scale(${kf(f,[[243,1],[245,1.03],[249,1]])})`;
+ $('bx1').style.display=f<155?'block':'none';$('bx1').style.opacity=1;if(f>=155&&f<166){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[155,1],[166,0]])}
+ $('bx2').style.display=f>=172&&f<197?'block':'none';$('um').textContent=f<183?'올리는 중...':'메시지 확인 중...';
+ $('bx3').style.display=f>=197?'block':'none';const big=f>=245;
+ $('num').innerHTML=fmt(kf(f,[[197,0],[200,1092],[204,18736],[205,22840],[210,41551],[215,57304],[220,70190],[225,80313],[230,87794],[235,92783],[240,95480],[243,96121],[244,96196],[245,96214]]))+` <svg width="41" height="41" viewBox="0 0 24 24" style="vertical-align:-5px"><path d="M12 3.500c4.900 0 8.500 3.400 8.500 7.700s-3.600 7.700-8.500 7.700c-1.200 0-2.400-.2-3.400-.6L4 20l1.300-3.800C4.200 14.800 3.500 13.100 3.500 11.200 3.500 6.900 7.100 3.500 12 3.500z" fill="none" stroke="#1d1a17" stroke-width="2"/></svg>`;
+ $('num').style.fontSize=NUMF+'px';$('num').style.top='35px';$('sig').style.display=big?'block':'none';
+ const wh=kf(f,[[176,0],[185,40],[200,120],[212,160]]);$('wave').style.height=wh+'px';$('wave').style.display=f>=176?'block':'none';
+ [...$('fls').children].forEach((d,i)=>{const p=((f*1.3+i*37)%170);d.style.left=(18+i*31+Math.sin(f/9+i)*6)+'px';d.style.bottom=p+'px';d.style.display=f>=178&&p<wh-8?'block':'none';d.style.opacity=.75-p/260});
+ const on=f>=245;$('btn').style.background=on?'#111':'#d8d2c8';$('btn').style.color=on?'#fff':'#9a9287';
+ const cx=dr?fx+13:kf(f,[[171,210],[175,203],[185,300],[200,302],[246,295],[252,265],[264,240]]),cy=dr?fy+8:kf(f,[[171,353],[175,372],[185,407],[200,408],[246,417],[252,447],[264,462]])-216;$('cur').style.left=cx+'px';$('cur').style.top=cy+'px';$('cur').style.display=f>=134?'block':'none';
+ $('cur').querySelector('path').setAttribute('fill',f>=250?'#fff':'#111');$('cur').querySelector('path').setAttribute('stroke',f>=250?'#111':'#fff')}
+/* report pages */
+const ol=(x,y,s)=>`<div class="ol" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>`;
+const HD=n=>`<div class="hd">${ol(0,0,24)}<span>What Ollie Thinks</span><em>${n} / 6</em></div>`;
+const PG=[
+[419,HD(1)+`<div class="h" style="top:90px">헤어진 날부터 틀렸어요</div><div class="lab" style="left:24px;top:137px;font-size:13.5px">예지: 화이트데이</div><div class="lab" style="left:186px;top:137px;font-size:13.5px">실제: 빼빼로데이</div>
+<div class="cal" style="left:24px"><u>3월</u><s>14</s></div><div class="cal" style="left:186px"><u>11월</u><s>11</s></div>
+<svg class="a" style="left:24px;top:163px" width="150" height="186"><path id="x1" d="M9 30L143 158" stroke="#e2162f" stroke-width="5.500" stroke-linecap="round" fill="none"/><path id="x2" d="M141 28L9 158" stroke="#e2162f" stroke-width="5.500" stroke-linecap="round" fill="none"/></svg>
+<svg class="a" style="left:186px;top:163px" width="150" height="186"><ellipse id="cc" cx="75" cy="113" rx="66" ry="52" stroke="#f5d90a" stroke-width="4.500" fill="none" transform="rotate(-8 75 113)"/></svg>
+<div class="p" style="top:369px">몸은 3월에 떠났지만, 마음은 11월에 먼저<br>퇴근했어요. “보고 싶어”에 “ㅋㅋ 고마워”라고<br>답한 날이에요.</div>`],
+[466,HD(2)+`<div class="h" style="top:90px">태현의 조용한 퇴사</div><div class="lab" style="left:24px;top:137px;font-size:13.5px">카톡 한 개당 평균 글자 수</div><div class="bar" id="b0" style="left:24.0px;bottom:310px;"></div><div class="bv" style="left:24.0px;top:178.79999999999998px">62</div><div class="bm" style="left:24.0px;top:337px">8월</div><div class="bar" id="b1" style="left:63.7px;bottom:310px;"></div><div class="bv" style="left:63.7px;top:187.2px">58</div><div class="bm" style="left:63.7px;top:337px">9월</div><div class="bar" id="b2" style="left:103.4px;bottom:310px;"></div><div class="bv" style="left:103.4px;top:206.1px">49</div><div class="bm" style="left:103.4px;top:337px">10월</div><div class="bar" id="b3" style="left:143.10000000000002px;bottom:310px;"></div><div class="bv" style="left:143.10000000000002px;top:283.8px">12</div><div class="bm" style="left:143.10000000000002px;top:337px">11월</div><div class="bar" id="b4" style="left:182.8px;bottom:310px;"></div><div class="bv" style="left:182.8px;top:294.3px">7</div><div class="bm" style="left:182.8px;top:337px">12월</div><div class="bar" id="b5" style="left:222.5px;bottom:310px;"></div><div class="bv" style="left:222.5px;top:300.6px">4</div><div class="bm" style="left:222.5px;top:337px">1월</div><div class="bar" id="b6" style="left:262.20000000000005px;bottom:310px;"></div><div class="bv" style="left:262.20000000000005px;top:304.8px">2</div><div class="bm" style="left:262.20000000000005px;top:337px">2월</div><div class="bar" id="b7" style="left:301.90000000000003px;bottom:310px;background:#f5d90a;"></div><div class="bv" style="left:301.90000000000003px;top:306.9px">1</div><div class="bm" style="left:301.90000000000003px;top:337px">3월</div><div class="chip" id="hh" style="left:296px;top:264px;width:42px;height:38px;line-height:37px;font-size:16px;border-radius:8px;padding:0;text-align:center">ㅇ</div>
+<div class="p" style="top:372px">갑자기 떠난 게 아니에요. 다달이 글자를<br>반납했어요. 2월에는 “ㅇㅇ”, 3월에는 그것도<br>길었나 봐요.</div>`],
+[513,HD(4)+`<div class="h" style="top:90px">태현 말 번역해 봤어요</div><div class="a" id="b1" style="left:24px;top:137px;width:298px;height:56px;border-radius:13px;background:#e9e4da;font-size:28px;line-height:36px;padding:10px 18px;letter-spacing:-.6px;color:#2a2621;white-space:nowrap;transform-origin:0 0">넌 진짜 좋은 사람이야</div>
+<div class="a y" id="nw" style="left:24px;top:208px;width:259px;height:77px;transform-origin:30% 50%"><div class="h" style="left:12px;top:14px;font-size:52px;line-height:50px;letter-spacing:0">“불합격.”</div></div>
+<div id="t1"><div class="chip" style="top:295px">더 좋은 사람 만나</div><div class="yc y" style="left:157px;top:296px">“나 말고.”</div></div>
+<div id="t2"><div class="chip" style="top:334px">자니?</div><div class="yc y" style="left:86px;top:335px">“난 심심해.”</div></div>
+<div class="p" style="top:379px">헤어지고 나서 “자니?”만 아홉 번 왔어요. 예지가<br>잘 자는지 궁금한 게 아니에요.</div>`],
+[560,HD(6)+`<div class="a" style="left:21px;top:91px;width:318px;height:272px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(-1.800deg)"><div class="a" style="left:7px;top:7px;right:7px;bottom:7px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover"></div></div>
+<div class="a y" id="y1" style="left:24px;top:382px;height:31px"></div><div class="a y" id="y2" style="left:24px;top:416px;height:31px"></div>
+<div class="h" style="top:380px;left:27px;font-size:29px;line-height:34.5px;letter-spacing:-.4px">전남친 완전히<br>잊은 지 D+0</div>
+<div class="p" style="top:475px;color:#9b9388">“나 진짜 다 잊었어”를 41번 보내고, 혹시 몰라서<br>저한테 또 확인받으러 왔어요. 그래도 2년이면<br>연기 잘한 거예요.</div>`]];
+let CUR=-1;
+function dash(el,t){const n=el.getTotalLength();el.style.strokeDasharray=n;el.style.strokeDashoffset=n*(1-cl(t,0,1))}
+const ez=t=>1-Math.pow(1-cl(t,0,1),2.8);
+function rp(f){let k=0;PG.forEach((p,i)=>{if(f>=p[0])k=i});if(k!=CUR){$('rp').innerHTML=PG[k][1];CUR=k}
+ const d=f-PG[k][0];$('rp').style.top=([14,7,3][d]??0)+'px';
+const BV=[62,58,49,12,7,4,2,1];
+ if(k==0){dash($('x1'),(f-431)/5);dash($('x2'),(f-435)/4);dash($('cc'),(f-444)/8)}
+ if(k==1){BV.forEach((v,i)=>{$('b'+i).style.height=v*2.1*cl((f-468-i*2.9)/3,0,1)+'px'});const h=$('hh');h.style.display=f>=493?'block':'none';h.style.transform=`scale(${kf(f,[[493,.7],[496,1.05],[498,1]])})`}
+ if(k==2){$('b1').style.display=f>=514?'block':'none';$('b1').style.transform=`scale(${kf(f,[[514,.6],[517,1.03],[519,1]])})`;const n=$('nw');n.style.display=f>=526?'block':'none';n.style.transform=`rotate(-1.5deg) scale(${kf(f,[[526,1.16],[529,1.03],[531,1]])})`;$('t1').style.display=f>=537?'block':'none';$('t1').style.opacity=kf(f,[[537,.35],[539,1]]);$('t2').style.display=f>=542?'block':'none'}
+ if(k==3){$('y1').style.width=168*cl((f-576)/6,0,1)+'px';$('y2').style.width=154*cl((f-584)/6,0,1)+'px'}}
+function place(im,W,x,y){im.style.width=W+'px';im.style.left=x+'px';im.style.top=y+'px'}
+window.render=f=>{
+ $('hook').style.display=f<419?'block':'none';
+ if(f<130){show('sA');place($('iA'),360,0,0)}
+ else if(f<269){show('sU');up(f)}
+ else if(f<312){show('sB');place($('iB'),360,0,0)}
+ else if(f<419){show('sL');ld(f)}
+ else if(f<607){show('sR');rp(f)}
+ else{show('sE');$('e2').style.opacity=kf(f,[[653,0],[657,1]]);$('e3').style.opacity=kf(f,[[684,0],[688,1]])}
+};
+</script></body></html>
