@@ -1,0 +1,41 @@
+# ES video 1 (en 2 met andere hook/officier): sjabloon v4-over-him -> Spaanse tekst (letterlijk van Brandons ES-origineel). python3 _bouw.py.txt ad.html <map met es_common.py> [hook-html]
+import sys;sys.path.insert(0,sys.argv[2]);from es_common import *
+d=Doc(sys.argv[1]);R=d.R
+HOOK=sys.argv[3] if len(sys.argv)>3 else 'Yo cambiando mi privacidad,<br>mi dignidad y 2 años fingiendo<br>que ya lo superé<br>por 6 páginas de análisis<br>de por qué se acabó'
+R('Me trading my privacy,<br>my dignity, and 2 years of<br>pretending I’m over him<br>for a 6-page breakdown<br>of why it ended',HOOK)
+R('.band img{position:absolute}','.band img{display:none}')
+R('<div class="band" style="top:216px;height:187px">','<div class="band" style="top:218px;height:193px">');R('<div class="band" style="top:225px;height:156px">','<div class="band" style="top:244px;height:153px">')
+common(d,'Chat de WhatsApp con Andrés.txt')
+block(d,"const L=[","const HI=","const L=[['A','vi esto y pensé en ti'],['','andrés terminamos'],['A','jaja cierto'],['','¿por qué se acabó?'],['A','necesito trabajar en mí'],['','ok'],['A','mereces algo mejor'],['','¿mejor que qué?'],['A','jaja'],['','estoy bien eh'],['A','hola perdida'],['A','feliz cumple 🎂'],['','mi cumple fue el martes'],['A','jaja perdón'],['','ya te superé']];\n")
+block(d,"const HI=","const MS=","const HI=['necesito trabajar en mí','vi esto y pensé en ti','jaja','feliz cumple 🎂','jaja perdón','hola perdida','mereces algo mejor'];\n")
+R('<small>Kabir</small>','<small>Andrés</small>')
+R("Y+=n?42:31}","Y+=n?46.500:34}")
+R("const PER=7*73;","const PER=L.reduce((a,[n])=>a+(n?46.500:34),0);")
+R("const o=PER+2+(f<=340?(f-313)*4:27*4+(f-340)*17);","const o=PER-5+(f<=340?(f-313)*3.700:107+(f-341)*16.500);")
+block(d,"const ST=[","const SC=[","const ST=[[313,'Leyendo 96,214 mensajes…'],[341,'Conociendo a Andrés…'],[345,'Buscando el día que acabó…'],[349,'Releyendo marzo…'],[353,'No fue en marzo…'],[357,'Revisando noviembre…'],[361,'Fue en noviembre…'],[365,'Traduciendo “jaja”…'],[368,'Contando los “jaja”…'],[372,'Conociendo a Lucía…'],[376,'Buscando el cierre…'],[380,'Sigo buscando el cierre…'],[384,'Leyendo los borradores de las 3…'],[388,'Abriendo el “feliz cumple”…'],[392,'Viendo quién dejó en visto…'],[396,'Revisando todo otra vez…'],[400,'Perdón, Lucía…']];\n")
+R("BM=['Aug','Sep','Oct','Nov','Dec','Jan','Feb','Mar']","BM=['ago','sep','oct','nov','dic','ene','feb','mar']")
+# pagina 1
+R('The day it ended','El día que se acabó');R('>What you think<','>Según tú<');R('>What happened<','>Según el chat<')
+R('<div class="p" style="top:369px">Ananya, you think it ended in March, at<br>Marine Drive. It ended in November, the<br>night he started answering your paragraphs<br>with “haha”. He just forgot to tell you.</div>','<div class="p" style="top:369px">Crees que acabó en marzo, Lucía. Acabó el<br>Día de Muertos, cuando empezó a<br>contestarte solo “jaja”. Se le olvidó avisarte.</div>')
+R("dash($('x1'),(f-427)/8);dash($('x2'),(f-436)/7);dash($('cc'),(f-445)/9)","dash($('x1'),(f-430)/5);dash($('x2'),(f-435)/5);dash($('cc'),(f-446)/6)")
+# pagina 2
+R('He left slowly.<br>And politely.','Se fue despacio.<br>Y con educación.');R('Words per text from Kabir','Palabras por mensaje de Andrés')
+R('style="left:266px;top:296px;height:31px;line-height:31px;font-size:15px;border-radius:8px;padding:0 11px">haha</div>','style="left:284px;top:294px;height:39px;line-height:39px;font-size:19px;border-radius:9px;padding:0 12px">jaja</div>')
+R('Nobody slams a door one word at a time.<br>He did. By February you were in a<br>relationship with a man’s thumb.','Nadie da un portazo palabra por palabra. Él<br>sí. En febrero tu relación ya era con un<br>pulgar.')
+R("(f-468-i*2.900)/3","(f-467-i*3.200)/3.500")
+R('d="M9 30L143 158"','d="M9 13L143 158"');R('d="M141 28L9 158"','d="M141 11L9 158"')
+# pagina 4
+R('Kabir, translated','Andrés, traducido')
+R('left:24px;top:137px;width:299px;height:95px;border-radius:13px;background:#e9e4da;font-size:28px;line-height:36px;padding:12px 18px;letter-spacing:-.4px;color:#2a2621">i just need to<br>work on myself</div>','left:24px;top:137px;width:282px;height:52px;border-radius:13px;background:#e9e4da;font-size:23.500px;line-height:30px;padding:10px 16px;letter-spacing:-.4px;color:#2a2621;white-space:nowrap">necesito trabajar en mí</div>')
+R('style="left:24px;top:236px;width:308px;height:62px;transform-origin:30% 50%"><div class="h" style="left:9px;top:11px;font-size:41px;line-height:40px;','style="left:24px;top:193px;width:301px;height:68px;transform-origin:30% 50%"><div class="h" style="left:11px;top:9px;font-size:50px;line-height:50px;')
+R('“Not with you.”','“No contigo”')
+R('<div class="chip" style="top:310px">u deserve better</div><div class="yc y" style="left:160px;top:311px">“I found better.”</div>','<div class="chip" style="top:273px">mereces algo mejor</div><div class="yc y" style="left:181px;top:274px">“Lo encontré”</div>')
+R('<div class="chip" style="top:346px">hope ur good</div><div class="yc y" style="left:137px;top:347px">“I’m bored.”</div>','<div class="chip" style="top:312px">hola perdida</div><div class="yc y" style="left:134px;top:313px">“Me aburro”</div>')
+R('<div class="p" style="top:397px">He has sent you “this reminded me of u”<br>nine times since the breakup. He is not<br>working on himself, Ananya.</div>','<div class="p" style="top:361px">Desde que se acabó te mandó nueve veces<br>“vi esto y pensé en ti”. No trabaja en sí<br>mismo, Lucía.</div>')
+R("$('t2').style.display=f>=542?'block':'none'","$('t2').style.display=f>=543?'block':'none'")
+# pagina 6
+R('<svg class="a" style="left:0;top:0" width="318" height="272"><ellipse id="tc" cx="262" cy="138" rx="32" ry="43" stroke="#e2162f" stroke-width="4.200" fill="none" transform="rotate(8 262 138)"/></svg>','<svg class="a" style="left:0;top:0" width="318" height="272"><path d="M146 7l-3 22 5 19-6 24 4 21-5 26 6 23-4 25 5 22-6 27 4 22-3 27" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="3.400" stroke-linejoin="round" transform="translate(1.200 0)"/><path d="M146 7l-3 22 5 19-6 24 4 21-5 26 6 23-4 25 5 22-6 27 4 22-3 27" fill="none" stroke="#f4f1ea" stroke-width="2.200" stroke-linejoin="round"/><ellipse id="tc" cx="198" cy="85" rx="58" ry="76" stroke="#e2162f" stroke-width="4.800" fill="none" transform="rotate(8 198 85)"/></svg>')
+R('Days you’ve been<br>over him: 0.','Días desde que<br>lo superaste: 0.')
+R('You typed “i’m over it” 41 times. Then you<br>uploaded him to me at 1 am to be sure.','Escribiste “ya lo superé” 41 veces. Luego<br>me mandaste el chat a la una de la<br>mañana, para estar segura.')
+R("dash($('tc'),(f-565)/7);$('y1').style.width=235*cl((f-577)/7,0,1)+'px';$('y2').style.width=160*cl((f-585)/6,0,1)+'px'","dash($('tc'),(f-564)/10);$('y1').style.width=218*cl((f-576)/6,0,1)+'px';$('y2').style.width=220*cl((f-589)/5,0,1)+'px'")
+d.save()
