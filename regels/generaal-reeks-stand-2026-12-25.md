@@ -30,3 +30,7 @@ Map: video/namaak/landen/SG/ (bouwscript bouw.sh). Volgorde 5, 6, 4, 1, 2, 3, 8,
 |---|---|---|---|
 | 5 | SG_5_fridge-space_Ollie.mp4 | klaar, naar Ivar | hook op 5 regels, bestand "WhatsApp Chat - Rachel 🎸.zip", groene WhatsApp-bubbel, JB/aircon-tekst, officier man met snor (officer_nr5) |
 | 6 | SG_6_soon_Ollie.mp4 | klaar, naar Ivar | Shawn/Amy, Japan/NRT, "see how", bestand "WhatsApp Chat - Shawn 🙃.zip", officier vrouw met wit bloempotkapsel (officer_nr6) |
+
+## Verzameld per land (25-12 ±07:00, op verzoek van Ivar 04:15)
+Alle vier de land-agents zijn klaar (8 van 8). Per land staan de 8 losse Ollie-video's plus een submap `vergelijking` op Ivars pc in `Brandon generaal-reeks 2026-12-25\per land\<Korea|Brazilie|Italie|Spaans|Engels VS>\` en zijn ze in de hoofdchat gestuurd. Singapore volgt zodra de 8 af zijn (nu 2: nr 5 en 6).
+Bij het nakijken op stilbeelden (7 momenten per video) gezien: tekst en opbouw overal gelijk aan Brandon; kleine timingverschillen van een paar beelden (labelregels op pagina 1 van nr 5, teller op pagina 1 van nr 3, stempel op pagina 4 van nr 7/8 bij Spaans). Niet op snelheid afgespeeld. Ivar heeft nog niets beoordeeld; niets in Meta.
