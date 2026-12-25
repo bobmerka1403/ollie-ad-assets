@@ -1,0 +1,46 @@
+# ES video 4: sjabloon v27 -> Spaanse tekst (letterlijk van Brandons ES-origineel) + WhatsApp-slot. python3 _bouw.py.txt ad.html <map met es_common.py>
+import sys;sys.path.insert(0,sys.argv[2]);from es_common import *;import wa_es
+d=Doc(sys.argv[1]);R=d.R
+R('Me exporting 187,412<br>private messages with<br>my boyfriend just to hear<br>an AI say I’m the toxic one.','Yo exportando 187,412<br>mensajes privados con mi novio<br>solo para que una IA me diga<br>que la tóxica soy yo')
+R("$('num').style.fontSize=(big?50:40)+'px';$('num').style.top=(big?38:48)+'px'","$('num').style.fontSize=(big?55:43)+'px';$('num').style.top=(big?38:48)+'px'")
+common(d,'Chat de WhatsApp con Nico.txt')
+R('font-weight:800;letter-spacing:-.6px;white-space:nowrap','font-weight:800;letter-spacing:-1.800px;white-space:nowrap')
+block(d,"const L=[","const HI=","const L=[['N','¿estamos bien?'],['','estoy bien'],['N','ah perfecto 😊'],['','¿perfecto?'],['N','¿puedo salir el viernes con mis<br>amigos?'],['','haz lo que quieras'],['N','gracias amor 🥰'],['','increíble.'],['N','¿qué hice?'],['','si no lo sabes no te lo voy a decir'],['N','perdón 😔'],['','¿quién es andrea?'],['N','mi hermana']];\n")
+block(d,"const HI=","const MS=","const HI=['¿perfecto?','si no lo sabes no te lo voy a decir','¿quién es andrea?','increíble.','estoy bien'];const MH=(n,t)=>(n?46.500:34)+(t.includes('<br>')?16:0);\n")
+R('<small>Ben</small>','<small>Nico</small>')
+R("MS.push([d,Y,n?35.5:24.5,HI.includes(t)]);Y+=n?46:35}","MS.push([d,Y,MH(n,t)-10,HI.includes(t)]);Y+=MH(n,t)}")
+R("const PER=L.reduce((a,[n])=>a+(n?46:35),0);","const PER=L.reduce((a,[n,t])=>a+MH(n,t),0);")
+R("const o=PER-6+(f<=340?(f-313)*4:27*4-32+(f-340)*17);","const o=PER-5+(f<=340?(f-313)*3.700:107+(f-341)*16.500);")
+block(d,"const ST=[","const SC=[","const ST=[[313,'Leyendo 187,412 mensajes…'],[341,'Conociendo a Nico…'],[345,'Traduciendo “estoy bien”…'],[349,'No estaba bien…'],[353,'Traduciendo “haz lo que quieras”…'],[357,'Nico, no lo hagas…'],[361,'Corrigiendo exámenes secretos…'],[365,'Buscando a Andrea…'],[368,'Es su hermana…'],[372,'Conociendo a Elena…'],[376,'Leyendo los perdones de Nico…'],[380,'Los 91…'],[384,'Buscando qué hizo…'],[388,'No fue él…'],[392,'Buscando a la tóxica…'],[396,'Revisando otra vez…'],[400,'Perdón, Elena…']];\n")
+# pagina 1
+R('>“i’m fine”</div>','>“estoy bien”</div>');R('>Times you said it<','>Veces que lo dijiste<');R('>Times you were fine<','>Veces que era cierto<')
+R('letter-spacing:-3px;color:#111">2</div>','letter-spacing:-3px;color:#111" id="n2">1</div>')
+R('One of the two was on anesthesia, Lauren.<br>I’m counting it because you seemed happy.','Una de las dos fue con anestesia, Elena. La<br>cuento porque sonabas feliz.')
+R("if(k==0){const t=ez((f-419)/17);$('n61').textContent=Math.round(412*t);$('bb').style.width=312*t+'px';$('yn').style.display=f>=436?'block':'none'}","if(k==0){const t=[0,0,91,130,164,193,218,239,257,272,283,292,299,304,307,309,310,311][cl(f,419,436)-419]/311;$('n61').textContent=Math.round(412*t);$('bb').style.width=312*t+'px';$('yn').style.display=f>=434?'block':'none';$('n2').textContent=f>=440?'2':'1'}")
+# pagina 2
+R('Tests Ben didn’t<br>know he was taking','Exámenes que<br>Nico no sabía que<br>estaba haciendo')
+for a,b in (('top:169px','top:202px'),('top:243px','top:276px'),('top:317px','top:350px'),('top:171px','top:204px'),('top:245px','top:278px'),('top:319px','top:352px')): R(a,b)
+R('“do whatever you want”','“haz lo que quieras”');R('“i’m not hungry”','“no tengo hambre”');R('“no gifts this year”','“no quiero regalo”')
+R('transform-origin:50% 50%">F</div>','transform-origin:50% 50%">0</div>',3)
+R('<div class="p" style="top:404px">He got you no gift. You had told him, in<br>writing, with a smiley. He has been paying<br>for that smiley since December.</div>','<div class="p" style="top:434px">No te dio regalo. Se lo dijiste por escrito,<br>con carita feliz. Lleva pagando esa carita<br>desde diciembre.</div>')
+R("[[1,476],[2,485],[3,493]]","[[1,474],[2,484],[3,494]]");R("kf(f,[[a,1.7],[a+3,.95],[a+5,1]])","kf(f,[[a,1.900],[a+2,1]])")
+# pagina 4
+R('Ben’s latest apology','La última<br>disculpa de Nico')
+R('left:24px;top:137px;width:300px;height:160px;border-radius:16px;background:#e9e4da;font-size:36px;line-height:44px;padding:14px 23px;','left:24px;top:171px;width:300px;height:104px;border-radius:16px;background:#e9e4da;font-size:30.500px;line-height:40px;padding:12px 22px;')
+R('sorry for<br>what i did in<br>your dream','perdón por lo que<br>hice en tu sueño')
+R('style="left:24px;top:300px;width:314px;height:45px;transform-origin:30% 50%"><div class="h" style="left:7px;top:5px;font-size:31px;line-height:36px;','style="left:24px;top:283px;width:262px;height:33px;transform-origin:30% 50%"><div class="h" style="left:6px;top:2px;font-size:26px;line-height:30px;')
+R('You stayed mad 2 days.','2 días de ley del hielo.')
+R('<div class="p" style="top:366px">He asked what he did. You said “you know<br>what you did.” He didn’t. It was a dream,<br>and he still brought flowers.</div>','<div class="p" style="top:343px">Preguntó qué hizo. Le dijiste “tú sabrás”. No<br>sabía. Era un sueño, y aun así te llevó<br>flores.</div>')
+R("n.style.display=f>=528?'block':'none';n.style.transform=`rotate(-1.500deg) scale(${kf(f,[[528,1.16],[531,1.03],[533,1]])})`","n.style.display=f>=529?'block':'none';n.style.transform=`rotate(-2deg) scale(${kf(f,[[529,1.160],[531,1.030],[533,1]])})`")
+# pagina 6
+R('transform:rotate(1.500deg)','transform:rotate(-1.500deg)')
+R('cx="91" cy="139" rx="54" ry="70" stroke="#e2162f" stroke-width="4.200" fill="none" transform="rotate(6 91 139)"','cx="89" cy="101" rx="46" ry="56" stroke="#e2162f" stroke-width="4.800" fill="none" transform="rotate(6 89 101)"')
+R('It’s you, Lauren.','Eres tú, Elena.')
+R('I read all of it as your lawyer. I’d like to<br>change sides.','Lo leí todo como tu abogado. Me gustaría<br>cambiar de bando.')
+R("dash($('tc'),(f-565)/8);$('y1').style.width=296*cl((f-577)/8,0,1)+'px'","dash($('tc'),(f-563)/12);$('y1').style.width=270*cl((f-577)/8,0,1)+'px'")
+# WhatsApp-slot
+wa_es.install(d,'Nico 🐻','Elena y Nico: 187,412 mensajes y una<br>persona tóxica','Informe de Ollie','estoy bien.',
+ [[616,'e'],[619,'es'],[621,'est'],[626,'esto'],[631,'estoy'],[635,'estoy '],[639,'estoy b'],[643,'estoy bi'],[646,'estoy bie'],[650,'estoy bien'],[654,'estoy bien.']],
+ {'':['Hola','Te','Yo'],'e':['“e”','estoy','este'],'es':['“es”','estoy','este'],'est':['“est”','estoy','este'],'esto':['“esto”','estoy',''],'estoy':['“estoy”','estoy',''],' ':['que','no','pero'],'b':['“b”','bien','bien'],'bi':['“bi”','bien','bien'],'bie':['“bie”','bien','bien'],'bien':['“bien”','bien',''],'bien.':['“bien.”','bien','']},pos='50% 35%')
+d.save()
+d=Doc(sys.argv[1]);d.R("$('e2').style.opacity=kf(f,[[777,0],[781,1]]);$('e3').style.opacity=kf(f,[[808,0],[812,1]])","$('e2').style.opacity=kf(f,[[778,0],[780,1]]);$('e3').style.opacity=kf(f,[[809,0],[812,1]])");d.save()
