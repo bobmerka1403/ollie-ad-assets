@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Heebo;font-weight:400;src:url(fonts/heebo-hebrew-400-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:500;src:url(fonts/heebo-hebrew-500-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:600;src:url(fonts/heebo-hebrew-600-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:700;src:url(fonts/heebo-hebrew-700-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:800;src:url(fonts/heebo-hebrew-800-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:900;src:url(fonts/heebo-hebrew-900-normal.woff2)}
+@font-face{font-family:Frank;font-weight:700;src:url(fonts/frank-ruhl-libre-hebrew-700-normal.woff2)}
+@font-face{font-family:Frank;font-weight:900;src:url(fonts/frank-ruhl-libre-hebrew-900-normal.woff2)}
+@font-face{font-family:Hook;src:url(fonts/hook.woff2)}
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'Inter','Heebo','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#1d1a17}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.a{position:absolute}
+#hook{position:absolute;left:0;right:0;top:100.5px;text-align:center;color:#fff;font-family:Inter,Heebo;font-weight:700;font-size:20.8px;letter-spacing:-.2px;line-height:26.3px;white-space:nowrap;z-index:5}
+.band{position:absolute;left:0;width:360px;overflow:hidden;background:#000}
+.band img{display:none}
+/* upload */
+#up{position:absolute;left:0;top:216px;width:360px;height:271px;background:#f7f2ea;overflow:hidden}
+#up h3{position:absolute;left:0;right:0;top:13px;text-align:center;font-size:23.5px;font-weight:700;letter-spacing:-.45px;white-space:nowrap}
+#box{left:34px;top:54px;width:292px;height:155px;border-radius:10px;border:1.2px dashed #b9ae9d;background:#fbf8f3;overflow:hidden;text-align:center;transform-origin:50% 50%}
+#box .t{position:absolute;left:0;right:0}
+#wave{position:absolute;left:0;right:0;bottom:0;background:#ffe08a}
+#wave:before{content:'';position:absolute;left:-10px;right:-10px;top:-5px;height:10px;border-radius:50%;background:#ffe08a}
+.fl{position:absolute;width:13px;height:10px;border-radius:3px;background:rgba(255,255,255,.55)}
+#btn{left:34px;top:224px;width:292px;height:38px;border-radius:8px;font-size:14.5px;font-weight:600;line-height:38px;text-align:center}
+#file{width:160px;height:120px;transform-origin:50% 40%}
+#file .pg{position:absolute;left:48px;top:0;width:62px;height:78px;border-radius:6px 14px 6px 6px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+#file .pg i{position:absolute;left:11px;height:3.2px;border-radius:2px;background:#c9c2b6}
+#file .lb{position:absolute;left:0;top:80px;width:160px;background:#2f6fdc;color:#fff;font-size:10.5px;line-height:17px;font-weight:600;text-align:center;border-radius:3px;white-space:nowrap;transform:rotate(-3deg)}
+.cur{width:17px;height:24px;z-index:9}
+/* loader */
+#ld{position:absolute;left:0;top:216px;width:360px;height:271px;background:#15120f;overflow:hidden}
+#win{left:0;top:0;width:360px;height:186px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 92%,transparent 100%)}
+.m{position:absolute;border-radius:9px;background:#221e1a;color:#e9e5de;font-size:13.05px;line-height:15px;white-space:nowrap;padding:4.5px 9px 5px}
+.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#6ea4ee}
+.m.r{left:33px;border-radius:11px}.m.l{right:33px}
+.m.hi{background:#ffe033;color:#1d1a17}.m.hi small{color:#1d1a17}
+#scan{left:22px;width:316px;height:2px;background:#ffe033;border-radius:2px;box-shadow:0 0 14px 5px rgba(255,224,51,.33)}
+#st{left:0;right:0;top:213px;text-align:center;color:#fff;font-size:16.2px;line-height:22px;font-weight:600;letter-spacing:-.1px}
+#bar{left:113px;top:247px;width:133px;height:3px;border-radius:2px;background:#322d27;overflow:hidden}
+#bar i{position:absolute;right:0;top:0;bottom:0;background:#ffe033;border-radius:2px}
+#ready{inset:0;background:radial-gradient(circle 95px at 180px 68px,rgba(255,216,77,.2),rgba(21,18,15,0) 70%),#15120f}
+/* report */
+#rp{position:absolute;inset:0;background:#f7f2ea}
+.hd{position:absolute;left:24px;right:24px;top:49px;height:33px;border-bottom:1px solid #e6dfd3}
+.hd span{position:absolute;right:31px;top:5px;font-size:11.6px;font-weight:600;letter-spacing:-.1px}
+.hd em{position:absolute;left:0;top:5px;font-size:12.4px;font-style:normal;color:#8c8377}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.h{position:absolute;right:24px;font-family:Gara,Frank;font-weight:900;white-space:nowrap;letter-spacing:-.2px;font-size:36.3px;line-height:33px}
+.p{position:absolute;right:24px;font-size:15.35px;line-height:23.6px;letter-spacing:0;white-space:nowrap;color:#3a352e}
+.lab{position:absolute;font-size:15.5px;font-weight:500;color:#8c8377;white-space:nowrap}
+.cal{position:absolute;top:163px;width:150px;height:186px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;box-shadow:0 1px 3px rgba(0,0,0,.12);overflow:hidden}
+.cal u{position:absolute;left:0;right:0;top:0;height:43px;background:#e2162f;color:#fff;font-size:25px;font-weight:700;line-height:43px;text-align:center;text-decoration:none;letter-spacing:.3px}
+.cal s{position:absolute;left:0;right:0;top:52px;text-align:center;font-size:104px;line-height:122px;font-weight:900;letter-spacing:-5px;text-decoration:none;color:#111}
+.bar{position:absolute;width:33px;bottom:276px;background:#111;border-radius:4px 4px 0 0}
+.bv{position:absolute;width:33px;text-align:center;font-size:13.2px;font-weight:700}
+.bm{position:absolute;width:33px;text-align:center;font-size:11.8px;color:#8c8377;top:369px}
+.y{background:#ffe033;border-radius:3px 6px 4px 7px}
+.chip{position:absolute;left:24px;height:27px;border-radius:5px;background:#e9e4da;font-size:13.6px;line-height:27px;padding:0 9px;white-space:nowrap;color:#3a352e}
+.yc{position:absolute;height:25px;font-size:17.5px;font-weight:800;line-height:25px;padding:0 5px;white-space:nowrap;letter-spacing:-.4px}
+#end{position:absolute;inset:0;background:#000;color:#fff;text-align:center;font-family:Inter,Heebo;font-weight:700}
+#sI{background:#fff}#ikbw{position:absolute;left:0;right:0;top:340px;bottom:0;background:#d3d5dc;border-radius:22px 22px 0 0}
+.ky{position:absolute;height:40px;border-radius:5.500px;background:#fff;box-shadow:0 1px 0 #898a8d;font-size:22px;line-height:38px;text-align:center;color:#111}.ky.g{background:#abb0bc;font-size:18px}
+.ipill{position:absolute;border-radius:19px;background:#fff;box-shadow:0 1px 9px rgba(0,0,0,.14)}
+.wk{position:absolute;height:40px;border-radius:5.5px;background:#fff;box-shadow:0 1px 0 #8b8d92;font-size:21px;line-height:38px;text-align:center;color:#111}
+.wk.g{background:#a9afb9;font-size:15px;line-height:40px}
+.wpill{position:absolute;border-radius:21px;background:#f9f4ef;box-shadow:0 1px 5px rgba(0,0,0,.13)}
+#wsug{position:absolute;left:0;right:0;top:340px;height:28px;font-size:14.3px;color:#111}
+#wsug div{position:absolute;top:0;width:120px;text-align:center;line-height:28px;white-space:nowrap}
+#wsug i{position:absolute;top:3px;width:1px;height:22px;background:#bfc2c9}
+#wpop{position:absolute;width:38px;height:47px;border-radius:8px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.28);font-size:29px;line-height:40px;text-align:center;color:#111;z-index:6}
+</style></head><body>
+<div id="hook">אני מייצאת 187,412 הודעות<br>פרטיות עם החבר שלי<br>רק כדי ש-AI יגיד לי<br>שאני הטוקסית</div>
+<div class="sc" id="sA"><div class="band" style="top:218px;height:203px"><img id="iA" src="officer.jpg"></div></div>
+<div class="sc" id="sB"><div class="band" style="top:244px;height:152px"><img id="iB" src="officer.jpg"></div></div>
+
+<div class="sc" id="sU"><div id="up">
+ <h3>גררו את הצ'אט לכאן</h3>
+ <div class="a" id="box"><div id="wave"></div><div id="fls"></div>
+  <div id="bx1"><svg style="position:absolute;left:128px;top:39px" width="36" height="48" viewBox="0 0 36 48"><path d="M5 1.500h17l12 12v28a5 5 0 0 1-5 5H5a3.500 3.500 0 0 1-3.500-3.500V5A3.500 3.500 0 0 1 5 1.500z M22 1.500v12h12" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 19v13M12.500 27l5.500 5.500 5.500-5.500" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div class="t" style="top:96px;font-size:13px;font-weight:500;color:#6d655a">או לחצו כדי להעלות</div></div>
+  <div id="bx2"><div class="t" id="um" style="top:65px;font-size:17px;font-weight:600"></div></div>
+  <div id="bx3"><div id="num" style="position:absolute;left:0;right:0;font-weight:800;letter-spacing:-1.5px;white-space:nowrap"></div>
+   <div class="t" id="sig" style="top:112px;font-size:14px;color:#6d655a"><svg width="19" height="14" viewBox="0 0 19 14" style="vertical-align:-1px"><rect y="9" width="3.500" height="5" fill="#2fbf5b"/><rect x="5" y="6" width="3.500" height="8" fill="#2fbf5b"/><rect x="10" y="3" width="3.500" height="11" fill="#2fbf5b"/><rect x="15" width="3.500" height="14" fill="#2fbf5b"/></svg> אות חזק</div></div>
+ </div>
+ <div class="a" id="btn">המשך ←</div>
+ <div class="a" id="file"><div class="pg"><i style="top:22px;width:36px"></i><i style="top:33px;width:40px"></i><i style="top:44px;width:34px"></i><i style="top:55px;width:28px"></i></div><div class="lb">צ'אט WhatsApp עם רועי.txt</div></div>
+ <svg class="a cur" id="cur" viewBox="0 0 17 24"><path d="M1 1v19.500l5-4.600 3.400 7.400 3.300-1.500-3.300-7.200h6.800z" stroke="#fff" stroke-width="1.400"/></svg>
+</div></div>
+
+<div class="sc" id="sL"><div id="ld"><div class="a" id="win"><div class="a" id="ch" style="left:0;right:0;top:0"></div></div><div class="a" id="scan"></div><div class="a" id="st"></div><div class="a" id="bar"><i id="bi"></i></div>
+ <div class="a" id="ready"><div class="a" id="chk" style="left:155px;top:43px;width:50px;height:50px;border-radius:50%;background:#ffe033"><svg width="50" height="50" viewBox="0 0 24 24"><path d="M7.300 12.400l3.300 3.300L17 9" fill="none" stroke="#1d1a17" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="a" style="left:0;right:0;top:115px;text-align:center;color:#fff;font-size:28.4px;font-weight:700;letter-spacing:-.3px">הדוח שלכם מוכן</div><div class="a" style="left:100px;top:164px;width:160px;height:42px;border-radius:21px;background:#ffe033;font-size:15.5px;font-weight:700;line-height:42px;text-align:center;color:#1d1a17">לקריאת הדוח ←</div></div>
+</div></div>
+
+<div class="sc" id="sR"><div id="rp"></div></div>
+<div class="sc" id="sI" style="background:#f1ece7">
+ <div class="a" id="wall" style="left:0;top:0;width:360px;height:640px;opacity:.085"></div>
+ <div class="a" id="ith" style="left:0;right:0;top:0">
+  <div class="a" style="left:13px;top:8px;width:265px;height:257px;border-radius:13px;background:#d8fcd2;box-shadow:0 1px 1px rgba(0,0,0,.1)">
+   <div class="a" style="left:5px;top:3px;width:257px;height:232px;border-radius:10px;background:#caeec7;overflow:hidden"><div style="position:absolute;left:0;top:0;width:257px;height:168px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:-45px;top:1px;width:320px"></div>
+    <div class="a" style="right:8.500px;top:175px;font-size:13.7px;font-weight:700;line-height:17px;letter-spacing:-.1px;white-space:nowrap;color:#111">יעל ורועי: 187,412 הודעות ובן אדם<br>טוקסי אחד</div>
+    <div class="a" style="right:8.500px;top:212px;font-size:10.300px;font-weight:500;line-height:14px;color:#6f9a76">הדוח של Ollie</div></div>
+   <div class="a" style="left:10px;top:240px;font-size:10.300px;line-height:13px;color:#70857a;white-space:nowrap">22:14 <svg width="15" height="9" viewBox="0 0 15 9" style="vertical-align:0"><path d="M1 5l2.6 3L9.2 1M6.6 6.6L7.8 8l5.600-7" fill="none" stroke="#3b8fd0" stroke-width="1.150" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  </div>
+  <div class="a" id="isn" style="left:14px;top:270px;height:35px;border-radius:14px;background:#d8fbd4;box-shadow:0 1px 1px rgba(0,0,0,.1);font-size:15.500px;line-height:33px;padding:0 11px 0 11px;white-space:nowrap;color:#111;transform-origin:0 100%">אני בסדר.<span style="font-size:10.300px;color:#70857a;margin-right:11px;position:relative;top:3px">22:14 <span id="tk0"><svg width="10" height="10" viewBox="0 0 10 10" style="vertical-align:-1px"><circle cx="5" cy="5" r="4" fill="none" stroke="#7c8a80" stroke-width="1"/><path d="M5 2.800V5.200h1.800" fill="none" stroke="#7c8a80" stroke-width="1" stroke-linecap="round"/></svg></span><span id="tk1"><svg width="11" height="9" viewBox="0 0 11 9" style="vertical-align:0"><path d="M1.500 5l2.600 3L9.700 1" fill="none" stroke="#7c8a80" stroke-width="1.150" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span id="tk2"><svg width="15" height="9" viewBox="0 0 15 9" style="vertical-align:0"><path d="M1 5l2.6 3L9.2 1M6.6 6.6L7.8 8l5.600-7" fill="none" stroke="#3b8fd0" stroke-width="1.150" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
+ </div>
+ <div class="a" style="left:0;right:0;top:0;height:100px;background:rgba(236,231,224,.58);backdrop-filter:blur(7px);-webkit-mask-image:linear-gradient(#000 68%,transparent 100%)"></div>
+ <div class="a" style="left:0;top:0;width:13px;height:100px;background:linear-gradient(#f1ece7 70%,rgba(241,236,231,0))"></div>
+ <div class="a" style="left:278px;top:0;width:82px;height:100px;background:linear-gradient(#f1ece7 70%,rgba(241,236,231,0))"></div>
+ <div class="a" style="right:29px;top:14px;font-size:15.500px;font-weight:700;color:#111;letter-spacing:-.2px">22:14</div>
+ <svg class="a" style="left:17px;top:18px" width="64" height="13" viewBox="0 0 64 13"><rect x="0" y="1" width="21" height="11" rx="3.600" fill="#b9b5b0"/><rect x="0" y="1" width="13" height="11" rx="3.600" fill="#111"/><rect x="22" y="4.500" width="1.500" height="4" rx=".7" fill="#b9b5b0"/><path d="M28 4.500a9 9 0 0 1 12 0M30.500 7.300a5.400 5.400 0 0 1 7 0M33 10a1.600 1.600 0 0 1 2 0" fill="none" stroke="#111" stroke-width="1.900" stroke-linecap="round"/><rect x="47" y="8" width="3" height="4" rx="1" fill="#111"/><rect x="51.500" y="6" width="3" height="6" rx="1" fill="#111"/><rect x="56" y="3.500" width="3" height="8.500" rx="1" fill="#111"/><rect x="60.500" y="1" width="3" height="11" rx="1" fill="#b9b5b0"/></svg>
+ <div class="wpill" style="left:303px;top:43px;width:42px;height:41px"><svg width="42" height="41"><path d="M25 12.500l7.500 8-7.500 8" fill="none" stroke="#111" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round"/><text x="13.500" y="26" font-size="15" fill="#111" text-anchor="middle" font-family="Inter">2</text></svg></div>
+ <div class="a" style="left:257px;top:45px;width:37px;height:37px;border-radius:50%;background:url(him.jpg) center/cover"></div>
+ <div class="a" style="right:110px;top:47.500px;font-size:15px;font-weight:600;line-height:19px;white-space:nowrap;color:#111;letter-spacing:-.1px">רועי 🐻</div>
+ <div class="a" style="right:110px;top:65px;font-size:10.500px;line-height:13px;color:#857e79">מחובר/ת</div>
+ <div class="wpill" style="left:15px;top:43px;width:94px;height:41px;background:#e0d9d1"><svg width="94" height="41" viewBox="0 0 94 41"><g transform="translate(44 0)"><rect x="14" y="14" width="16" height="13" rx="3.500" fill="none" stroke="#111" stroke-width="1.700"/><path d="M30 18.500l6-3.500v11l-6-3.500z" fill="none" stroke="#111" stroke-width="1.700" stroke-linejoin="round"/></g><g transform="translate(-49 0)"><path d="M65 13.500c.6 4.700 3.800 9 8.600 10.700l2.300-2.300c.9-.6 2.100 0 3 1l-.9 3.200c-6.700 0-13.300-6.600-14.200-13.300l3.300-.9c1 .9 1.500 2.100.9 3.100z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/></g></svg></div>
+ <div class="wpill" style="left:308px;top:285px;width:37px;height:37px;border-radius:50%"><svg width="37" height="37"><path d="M18.500 10.500v16M10.500 18.500h16" stroke="#111" stroke-width="1.900" stroke-linecap="round"/></svg></div>
+ <div class="wpill" id="wfld" style="top:286px;height:36px;border-radius:18px"></div>
+ <div class="a" id="itx" style="right:71px;top:294px;font-size:15.500px;line-height:20px;white-space:pre;color:#111"></div>
+ <div class="a" id="wcar" style="top:294.500px;width:1.600px;height:19px;border-radius:1px;background:#1fa37c"></div>
+ <svg class="a" id="wstk" style="top:295px" width="19" height="19" viewBox="0 0 19 19"><path d="M6.500 1.500h6a5 5 0 0 1 5 5v3.500l-7.500 7.500H6.500a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5z M17.300 10.500h-3a4 4 0 0 0-4 4v2.800" fill="none" stroke="#111" stroke-width="1.700" stroke-linejoin="round"/></svg>
+ <div class="wpill" id="wcam" style="left:58px;top:285px;width:37px;height:37px;border-radius:50%"><svg width="37" height="37" viewBox="0 0 37 37"><path d="M9 13.500h4.300l1.800-2.700h6.800l1.800 2.700H28a1 1 0 0 1 1 1V25a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V14.500a1 1 0 0 1 1-1z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/><circle cx="18.500" cy="19.500" r="3.700" fill="none" stroke="#111" stroke-width="1.600"/></svg></div>
+ <div class="a" id="wsnd" style="left:15px;top:285px;width:37px;height:37px;border-radius:50%;background:#22a760"><svg id="wmic" viewBox="0 0 37 37" width="37" height="37" style="position:absolute;left:0;top:0"><rect x="15.500" y="9.500" width="6" height="12" rx="3" fill="#dff5e6"/><path d="M12.500 18.500a6 6 0 0 0 12 0M18.500 24.500v3.500" fill="none" stroke="#dff5e6" stroke-width="1.700" stroke-linecap="round"/></svg><svg id="warw" viewBox="0 0 37 37" width="37" height="37" style="position:absolute;left:0;top:0;transform:scaleX(-1)"><path d="M9.500 17.800L27.500 9.800l-7 18-3.200-7.300z M17.300 20.500l4-4.500" fill="#fff" stroke="#fff" stroke-width="1.200" stroke-linejoin="round"/><path d="M17 20.300l5-5.300" stroke="#22a760" stroke-width="1.500" stroke-linecap="round"/></svg></div>
+ <div class="a" style="left:0;right:0;top:331px;bottom:0;background:#dcdde0;border-radius:20px 20px 0 0"></div>
+ <div id="wsug"></div><div id="wkeys"></div><div id="wpop"></div>
+ <svg class="a" style="left:26px;top:590px" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.500" fill="none" stroke="#50535a" stroke-width="1.500"/><circle cx="8.500" cy="9.800" r="1.300" fill="#50535a"/><circle cx="15.500" cy="9.800" r="1.300" fill="#50535a"/><path d="M7.500 14.500a5.500 5.500 0 0 0 9 0" fill="none" stroke="#50535a" stroke-width="1.500" stroke-linecap="round"/></svg>
+ <svg class="a" style="left:315px;top:589px" width="18" height="26" viewBox="0 0 14 20"><rect x="4" y="1" width="6" height="11" rx="3" fill="none" stroke="#50535a" stroke-width="1.200"/><path d="M1 9a6 6 0 0 0 12 0M7 15v4M4 19h6" fill="none" stroke="#50535a" stroke-width="1.200"/></svg>
+</div>
+<div class="sc" id="sE"><div id="end">
+ <div class="a" id="e1" style="left:0;right:0;top:201px;font-size:37.2px;line-height:39.6px;letter-spacing:-1px;transform-origin:50% 40px">בכל צ'אט<br>מסתתר סיפור.</div>
+ <div class="a" id="e2" style="left:0;right:0;top:295px;font-size:36.4px;line-height:38px;color:#ffe033;letter-spacing:-.9px">תחקרו את שלכם.</div>
+ <div class="a" id="e3" style="inset:0">
+  <svg class="a" style="left:145px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#35d366"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <svg class="a" style="left:186px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#2f9bf4"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <div class="a" style="left:0;right:0;top:413px;font-weight:400;font-size:13.4px;color:#e4e4e4;letter-spacing:.1px">whatolliethinks.com</div></div>
+</div></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const last=(f,a)=>{let r=a[0][1];for(const[x,v]of a)if(f>=x)r=v;return r};
+const S=['sA','sB','sU','sL','sR','sI','sE'];const show=i=>S.forEach(s=>$(s).style.display=s==i?'block':'none');
+/* loader chat */
+const L=[['B','אנחנו בסדר?'],['','אני בסדר'],['B','יופי!'],['','יופי???'],['B',"אפשר לצאת עם החבר'ה בשישי?"],['','תעשה מה שאתה רוצה'],['B','תודה מאמי!!'],['','וואו'],['B','מה עשיתי'],['','אם אתה לא יודע אני לא אגיד לך'],['B','סורי 😭'],['','מי זאת נוי'],['B','אחותי']];
+const HI=['אני בסדר','יופי???','תעשה מה שאתה רוצה','וואו','אם אתה לא יודע אני לא אגיד לך','מי זאת נוי'];
+const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>רועי</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,HI.includes(t)]);Y+=n?46:35}
+const PER=L.reduce((a,[n])=>a+(n?46:35),0);
+const ST=[[313,'עובר על 187,412 הודעות...'],[341,'מכיר את רועי...'],[345,'מפענח "אני בסדר"...'],[349,'היא לא הייתה בסדר...'],[353,'מפענח "תעשה מה שאתה רוצה"...'],[357,'רועי, אל תעשה מה שאתה רוצה...'],[361,'בודק את המבחנים הסודיים...'],[365,'מחפש את נוי...'],[368,'זו אחותו...'],[372,'מכיר את יעל...'],[376,'קורא את ההתנצלויות של רועי...'],[380,'את כל ה-91...'],[384,'מחפש מה הוא עשה...'],[388,'הוא לא עשה את זה...'],[392,'מחפש את הטוקסית...'],[396,'בודק שוב...'],[400,'סורי, יעל...']];
+const SCY=[393,382,369,354,338,321,304,288,272,259,247,238,232,230,232,238,247,259,273,288,305,321,338,354,369,382,393,401,0,231,244,269,300,334,365,390,0,404,389,363,331,297,266,243,0,234,252,279,312,345,375,397,0,400,381,352,319,286,257,237,230,239,260,290,323,356,384,402,0,395,372,341,308,275,249,233,0,245,270,301,335,366,391,0,404,388,362,330,296,265,242,231];
+function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
+ const o=PER+-6+(f<=340?(f-313)*3.61:106+(f-341)*16.58);$('ch').style.transform=`translateY(${-o}px)`;
+ const sy=(SCY[f-312]||403)-216;$('scan').style.top=sy+'px';
+ for(const[d,y,h,k]of MS){const c=y-o+h/2;d.classList.toggle('hi',k&&c>-30&&c<220&&Math.abs(sy-c)<h/2+11.5)}
+ $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';
+ const s=kf(f,[[404,.72],[408,1.06],[411,1]]);$('chk').style.transform=`scale(${s})`}
+/* upload */
+for(let i=0;i<9;i++){const d=document.createElement('div');d.className='fl';$('fls').appendChild(d)}
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+function up(f){
+ const fx=kf(f,[[133,400],[135,349],[137,323],[139,300],[141,273],[143,251],[146,226],[149,205],[152,196],[156,184],[160,180],[168,180],[170,181],[172,184]]),fy=kf(f,[[133,470],[135,443],[137,420],[139,408],[141,397],[143,391],[146,379],[149,362],[152,356],[156,357],[160,349],[168,352],[170,356],[172,364]])-216;
+ const fs=kf(f,[[133,1],[168,1],[170,.7],[172,.3]]),fo=kf(f,[[170,1],[172,.5]]);const dr=f<173;
+ const F=$('file');F.style.display=dr&&f>=133?'block':'none';F.style.left=(fx-80)+'px';F.style.top=(fy-48)+'px';F.style.transform=`scale(${fs})`;F.style.opacity=fo;
+ const over=f>=155;const bx=$('box');bx.style.background=over?'#f1e9d8':'#fbf8f3';bx.style.borderColor=over?'#e2ad12':'#b9ae9d';bx.style.borderStyle=over?'solid':'dashed';
+ bx.style.transform=`scale(${kf(f,[[243,1],[245,1.03],[249,1]])})`;
+ $('bx1').style.display=f<152?'block':'none';$('bx1').style.opacity=1;if(f>=152&&f<168){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[155,1],[168,0]])}
+ $('bx2').style.display=f>=173&&f<200?'block':'none';$('um').textContent=f<185?'מעלים...':'בודקים את ההודעות...';
+ $('bx3').style.display=f>=200?'block':'none';const big=f>=245;
+ $('num').innerHTML=fmt(kf(f,[[200,2126],[201,11079],[202,19791],[204,36495],[206,52247],[208,67057],[210,80935],[212,93891],[215,111620],[220,136700],[225,156438],[230,171010],[235,180728],[240,185980],[243,187231],[244,187376],[245,187412]]))+` <svg width="48" height="48" viewBox="0 0 24 24" style="vertical-align:-7px"><path d="M12 3.500c4.900 0 8.500 3.400 8.500 7.700s-3.600 7.700-8.500 7.700c-1.200 0-2.400-.2-3.400-.6L4 20l1.300-3.800C4.200 14.800 3.500 13.100 3.500 11.200 3.500 6.900 7.100 3.500 12 3.500z" fill="none" stroke="#1d1a17" stroke-width="2"/></svg>`;
+ $('num').style.fontSize=kf(f,[[200,54],[215,64]])+'px';$('num').style.transform=`scale(${kf(f,[[240,1],[244,1.12],[245,1.12],[250,1]])})`;$('num').style.top='36px';$('num').style.letterSpacing='-2.5px';$('sig').style.display=f>=243?'block':'none';$('sig').style.opacity=kf(f,[[243,.3],[246,1]]);
+ const wh=kf(f,[[176,0],[185,40],[200,120],[212,160]]);$('wave').style.height=wh+'px';$('wave').style.display=f>=176?'block':'none';
+ [...$('fls').children].forEach((d,i)=>{const p=((f*1.3+i*37)%170);d.style.left=(18+i*31+Math.sin(f/9+i)*6)+'px';d.style.bottom=p+'px';d.style.display=f>=178&&p<wh-8?'block':'none';d.style.opacity=.75-p/260});
+ const on=f>=245;$('btn').style.background=on?'#111':'#d8d2c8';$('btn').style.color=on?'#fff':'#9a9287';
+ const cx=dr?fx+13:kf(f,[[173,203],[185,300],[200,302],[246,295],[252,265],[264,240]]),cy=dr?fy+8:kf(f,[[173,372],[185,407],[200,408],[246,417],[252,447],[264,462]])-216;$('cur').style.left=cx+'px';$('cur').style.top=cy+'px';$('cur').style.display=f>=133?'block':'none';
+ $('cur').querySelector('path').setAttribute('fill',f>=250?'#fff':'#111');$('cur').querySelector('path').setAttribute('stroke',f>=250?'#111':'#fff')}
+/* report pages */
+const ol=(x,y,s)=>`<div class="ol" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>`;
+const HD=n=>`<div class="hd">${ol(288,0,24)}<span>What Ollie Thinks</span><em>עמוד ${n} מתוך 6</em></div>`;
+const PG=[
+[419,HD(1)+`<div class="h" style="top:92px">"אני בסדר"</div><div class="lab" style="right:24px;top:137px">כמה פעמים אמרת את זה</div>
+<div class="a" id="n61" style="right:24px;top:156px;font-size:76px;line-height:72px;font-weight:900;letter-spacing:-3px;color:#111;direction:ltr">0</div><div class="a" id="bb" style="right:24px;top:228px;height:19px;border-radius:4px;background:#111"></div>
+<div id="yn"><div class="lab" style="right:24px;top:263px">כמה פעמים היית בסדר</div><div class="a" id="n2" style="right:24px;top:281px;font-size:76px;line-height:72px;font-weight:900;letter-spacing:-3px;color:#111">2</div><div class="a" id="yt" style="right:24px;top:354px;width:5px;height:20px;border-radius:2px;background:#f5d90a"></div></div>
+<div class="p" style="top:398px">אחת מהשתיים הייתה בהרדמה, יעל. אני סופר<br>אותה כי נראית מאושרת.</div>`],
+[466,HD(2)+`<div class="h" style="top:92px">מבחנים שרועי לא<br>ידע שהוא עושה</div><div class="a" style="left:24px;top:169px;width:312px;height:64px;border-radius:10px;background:#fff;border:1px solid #ddd5c8;font-size:19px;font-weight:700;line-height:62px;padding-right:15px;letter-spacing:-.2px;text-align:right">"תעשה מה שאתה רוצה"</div><div class="a" id="F1" style="left:49px;top:171px;width:34px;text-align:center;font-size:52px;line-height:60px;font-weight:900;color:#e2162f;transform-origin:50% 50%">0</div><div class="a" style="left:24px;top:243px;width:312px;height:64px;border-radius:10px;background:#fff;border:1px solid #ddd5c8;font-size:19px;font-weight:700;line-height:62px;padding-right:15px;letter-spacing:-.2px;text-align:right">"אני לא רעבה"</div><div class="a" id="F2" style="left:49px;top:245px;width:34px;text-align:center;font-size:52px;line-height:60px;font-weight:900;color:#e2162f;transform-origin:50% 50%">0</div><div class="a" style="left:24px;top:317px;width:312px;height:64px;border-radius:10px;background:#fff;border:1px solid #ddd5c8;font-size:19px;font-weight:700;line-height:62px;padding-right:15px;letter-spacing:-.2px;text-align:right">"לא צריך מתנה"</div><div class="a" id="F3" style="left:49px;top:319px;width:34px;text-align:center;font-size:52px;line-height:60px;font-weight:900;color:#e2162f;transform-origin:50% 50%">0</div>
+<div class="p" style="top:402px">הוא לא קנה לך מתנה. אמרת לו, בכתב, עם<br>סמיילי. הוא משלם על הסמיילי הזה מאז יום<br>ההולדת שלך.</div>`],
+[513,HD(4)+`<div class="h" style="top:92px">ההתנצלות<br>האחרונה של רועי</div>
+<div class="a" id="b1" style="right:24px;top:169px;width:300px;height:104px;border-radius:16px 16px 5px 16px;background:#e9e4da;font-size:32px;line-height:38.6px;padding:13px 21px;letter-spacing:-.2px;color:#2a2621;transform-origin:100% 0;white-space:nowrap">סליחה על מה<br>שעשיתי לך בחלום</div>
+<div class="a y" id="co" style="right:24px;top:284px;width:206px;height:48px;transform-origin:70% 50%"><div class="h" style="right:8px;top:7px;font-size:41px;line-height:36px">כעסת יומיים.</div></div>
+<div class="p" style="top:349px">הוא שאל מה הוא עשה. ענית "אתה יודע מה<br>עשית". הוא לא ידע. זה היה חלום, והוא עדיין הביא<br>פרחים.</div>`],
+[560,HD(6)+`<div class="a" style="left:21px;top:91px;width:318px;height:272px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(1.500deg)"><div class="a" style="left:7px;top:7px;right:7px;bottom:7px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%"></div>
+<svg class="a" style="left:0;top:0" width="318" height="272"><ellipse id="tc" cx="191" cy="108" rx="38" ry="52" stroke="#e2162f" stroke-width="4.200" fill="none" transform="rotate(6 191 108)"/></svg></div>
+<div class="a y" id="y1" style="right:24px;top:386px;height:46px"></div>
+<div class="h" style="top:392px;right:29px;font-size:45px;line-height:36px">זאת את, יעל.</div>
+<div class="p" style="top:480px;color:#9b9388">קראתי הכל בתור עורך הדין שלך. הייתי רוצה<br>להחליף צד.</div>`]];
+let CUR=-1;
+function dash(el,t){const n=el.getTotalLength();el.style.strokeDasharray=n;el.style.strokeDashoffset=n*(1-cl(t,0,1))}
+const ez=t=>1-Math.pow(1-cl(t,0,1),2.2);
+function rp(f){let k=0;PG.forEach((p,i)=>{if(f>=p[0])k=i});if(k!=CUR){$('rp').innerHTML=PG[k][1];CUR=k}
+ const d=f-PG[k][0];$('rp').style.top=([14,7,3][d]??0)+'px';
+ if(k==0){const t=1-Math.pow(1-cl((f-419)/17,0,1),2.7);$('n61').textContent=Math.round(412*t);$('bb').style.width=312*t+'px';$('yn').style.display=f>=434?'block':'none';$('n2').textContent=f<435?0:f<440?1:2;$('yt').style.height=(f<440?10:20)+'px'}
+ if(k==1){[[1,474],[2,484],[3,493]].forEach(([i,a])=>{const e=$('F'+i);e.style.display=f>=a?'block':'none';e.style.transform=`rotate(-9deg) scale(${kf(f,[[a,1.7],[a+3,.95],[a+5,1]])})`})}
+ if(k==2){$('b1').style.display=f>=515?'block':'none';$('b1').style.transform=`scale(${kf(f,[[515,.55],[517,1.02],[519,1]])})`;const n=$('co');n.style.display=f>=529?'block':'none';n.style.transform=`rotate(-1deg) scale(${kf(f,[[529,1.3],[531,1.05],[533,1]])})`}
+ if(k==3){dash($('tc'),(f-565)/7);$('y1').style.width=233*cl((f-575)/5,0,1)+'px'}}
+/* WhatsApp-scherm (IT) */
+{let r=11;const rnd=()=>{r=(r*1103515245+12345)%2147483648;return r/2147483648};let w='<svg width="360" height="640" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#8a6f4a" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round">';const S=['M0 6a6 6 0 1 0 12 0a6 6 0 1 0-12 0','M6 0l1.800 4 4.200.500-3 3 .800 4.500L6 10l-3.800 2 .800-4.500-3-3 4.200-.500z','M0 3c2-4 5-4 6 0c1-4 4-4 6 0c0 4-4 7-6 9c-2-2-6-5-6-9','M0 10c3-9 6 4 9-5s5 4 7-3','M1 1h10v8H6l-3 3V9H1z','M0 8l5-8 5 8zM2 8v5h6V8','M2 0v12M0 3l2-3 2 3M8 2a4 4 0 1 0 0 8','M0 2h12M2 2v9h8V2M4 5v4M8 5v4','M6 0v12M0 6h12M2 2l8 8M10 2l-8 8','M0 9a6 6 0 0 1 12 0zM6 3V0'];for(let y=0;y<17;y++)for(let x=0;x<9;x++){const p=S[Math.floor(rnd()*S.length)],rot=Math.round(rnd()*70-35);w+=`<path transform="translate(${x*41+(y%2?20:1)+rnd()*8} ${y*39+4+rnd()*8}) rotate(${rot} 6 6) scale(${1.15+rnd()*.35})" d="${p}"/>`}w+='</g></svg>';$('wall').innerHTML=w}
+const KP={};
+{let h='';const rows=[['קראטוןםפ',37.3,30.5,36.4,377.7],['שדגכעיחלךף',5.7,30,35.4,428],['זסבהנמצתץ',65.7,19.8,26.03,478]];
+ for(const[r,x0,w,p,y]of rows)[...r].forEach((c,i)=>{KP[c]=[x0+i*p,w,y];h+=`<div class="wk" style="left:${x0+i*p}px;top:${y}px;width:${w}px">${c}</div>`});
+ h+=`<div class="wk g" style="left:5.700px;top:478px;width:41px"><svg width="41" height="40" viewBox="0 0 41 40"><path d="M20.500 11.500l8 8.500h-4.300v7h-7.400v-7h-4.300z" fill="none" stroke="#111" stroke-width="1.600" stroke-linejoin="round"/></svg></div><div class="wk g" style="left:313px;top:478px;width:41px"><svg width="41" height="40" viewBox="0 0 41 40"><path d="M16.500 13h11.500a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H16.500l-6-7z M19.500 17l5 6M24.500 17l-5 6" fill="none" stroke="#111" stroke-width="1.500" stroke-linejoin="round" stroke-linecap="round"/></svg></div><div class="wk g" style="left:5.700px;top:529px;width:85.300px">123</div><div class="wk" id="wsp" style="left:97px;top:529px;width:166px;font-size:15px;line-height:40px">רווח</div><div class="wk g" style="left:269px;top:529px;width:85px">חזרה</div>`;$('wkeys').innerHTML=h}
+const q=w=>`“${w}”`;
+const SG0=['אני','מה','היי'];
+const TY=[[616,'א','א',[q('א'),'אני','אנחנו']],[619,'אנ','נ',[q('אנ'),'אני','אנחנו']],[621,'אני','י',[q('אני'),'אני','']],[626,'אני ',' ',['לא','בסדר','את']],[632,'אני ב','ב',[q('ב'),'בסדר','בסדר']],[636,'אני בס','ס',[q('בס'),'בסדר','בסדר']],[639,'אני בסד','ד',[q('בסד'),'בסדר','בסדר']],[643,'אני בסדר','ר',[q('בסדר'),'בסדר','']],[646,'אני בסדר.','',[q('בסדר.'),'בסדר','']]];
+const PD={'א':3,'נ':2,'י':3,'ב':2,'ס':2,'ד':3,'ר':2};
+const SENT=666;let SG='';
+function im(f){let s='',k='',kf0=0,sg=SG0;for(const[a,t,c,g]of TY)if(f>=a){s=t;k=c;kf0=a;sg=g}const sent=f>=SENT;if(sent){s='';k='';sg=SG0}
+ $('itx').textContent=s;const ty=!!s;
+ $('wfld').style.left=(ty?60:105)+'px';$('wfld').style.width=(ty?240:195)+'px';$('wstk').style.left=(ty?69:113.500)+'px';$('wcam').style.display=ty?'none':'block';
+ $('wmic').style.display=ty?'none':'block';$('warw').style.display=ty?'block':'none';$('wsnd').style.opacity=(f>=SENT-2&&f<SENT)?.8:1;
+ const car=$('wcar');car.style.display=f>=609&&!(f>=683&&f<698)&&!(f>=714&&f<729)?'block':'none';car.style.left=(s?$('itx').getBoundingClientRect().left-2:287.500)+'px';
+ const key=sg.join('|');if(key!==SG){SG=key;$('wsug').innerHTML=sg.map((w,i)=>`<div style="left:${i*120}px;direction:ltr">${w}</div>`).join('')+'<i style="left:119.500px"></i>'+(sg[2]?'<i style="left:239.500px"></i>':'')}
+ const pp=$('wpop'),on=k&&k!=' '&&f<kf0+(PD[k]||2);pp.style.display=on?'block':'none';if(on){const[x,w,y]=KP[k];pp.style.left=(x+w/2-19)+'px';pp.style.top=(y-41)+'px';pp.textContent=k}
+ $('wsp').style.background=(k==' '&&f<kf0+3)?'#b4b8c1':'#fff';
+ $('ith').style.transform=`translateY(${sent?-40*ez((f-SENT)/11):0}px)`;
+ const b=$('isn');b.style.display=sent?'block':'none';b.style.opacity=kf(f,[[SENT,.0],[SENT+1,1]]);
+ $('tk0').style.display=f<672?'inline':'none';$('tk1').style.display=f>=672&&f<693?'inline':'none';$('tk2').style.display=f>=693?'inline':'none'}
+function place(im,W,x,y){im.style.width=W+'px';im.style.left=x+'px';im.style.top=y+'px'}
+window.render=f=>{
+ $('hook').style.display=f<419?'block':'none';
+ if(f<130){show('sA');place($('iA'),360,0,0)}
+ else if(f<269){show('sU');up(f)}
+ else if(f<312){show('sB');place($('iB'),360,0,0)}
+ else if(f<419){show('sL');ld(f)}
+ else if(f<607){show('sR');rp(f)}
+ else if(f<732){show('sI');im(f)}
+ else{show('sE');$('e1').style.transform=`scale(${kf(f,[[732,1.115],[736,1]])})`;$('e2').style.opacity=kf(f,[[778,0],[779,.9],[780,1]]);$('e3').style.opacity=kf(f,[[809,0],[810,.9],[811,1]])}
+};
+</script></body></html>
