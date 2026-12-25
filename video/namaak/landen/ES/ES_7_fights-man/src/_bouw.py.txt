@@ -1,0 +1,60 @@
+# ES video 8 (vrouw vertelt) en 7 (man vertelt): sjabloon v28 / v29 -> Spaanse tekst (letterlijk van Brandons ES-origineel) + WhatsApp-slot.
+# python3 _bouw.py.txt ad.html <map met es_common.py> <8|7>
+import sys;sys.path.insert(0,sys.argv[2]);from es_common import *;import wa_es
+d=Doc(sys.argv[1]);R=d.R;V=sys.argv[3];W8=V=='8'
+other,lab='Sergio' if W8 else 'Laura','S' if W8 else 'L'
+R('Me trading my privacy,<br>my dignity, and my '+('boyfriend' if W8 else 'girlfriend')+'’s<br>trust for a 6-page breakdown<br>of our relationship','Yo cambiando mi privacidad,<br>mi dignidad y la confianza<br>de mi '+('novio' if W8 else 'novia')+' por 6 páginas<br>de análisis de nuestra relación')
+R('<div class="band" style="top:218px;height:203px">','<div class="band" style="top:218px;height:188px">');R('<div class="band" style="top:244px;height:151px">','<div class="band" style="top:244px;height:152px">')
+R("$('num').style.fontSize=(big?50:40)+'px';$('num').style.top=(big?38:48)+'px'","$('num').style.fontSize=(big?55:43)+'px';$('num').style.top=(big?38:48)+'px'")
+common(d,'Chat de WhatsApp con '+other+'.txt')
+R("$('num').style.fontSize=(big?60:47)+'px';$('num').style.top=(big?33:44)+'px'","$('num').style.fontSize=(big?53:42)+'px';$('num').style.top=(big?37:47)+'px'")
+R('font-weight:800;letter-spacing:-.6px;white-space:nowrap','font-weight:800;letter-spacing:-1.800px;white-space:nowrap')
+CH=[('a','dijiste 5 minutos'),('b','pasaron 4'),('a','yo SENTÍ 5'),('b','ok'),('a','ok.'),('b','¿eso es un punto?'),('a','sabes muy bien qué es'),('b','lavé los platos'),('a','lavaste UN plato'),('b','pensando en ti con ese vestido 🔥'),('a','…'),('b','¿sacaste el pollo del congelador?')]  # a = Laura, b = Sergio
+left='b' if W8 else 'a'
+block(d,"const L=[","const HI=","const L=["+",".join("['%s','%s']"%(lab if w==left else '',t) for w,t in CH)+"];\n")
+block(d,"const HI=","const MS=","const HI=['ok.','pensando en ti con ese vestido 🔥','¿sacaste el pollo del congelador?'];\n")
+R('<small>'+('Eli' if W8 else 'Sloane')+'</small>','<small>'+other+'</small>')
+R("Y+=n?46:35}","Y+=n?46.500:34}")
+R("const PER=486;","const PER=L.reduce((a,[n])=>a+(n?46.500:34),0);")
+block(d," const o=PER","$('ch').style.transform"," const o=PER+OFS+(f<=340?(f-313)*3.700:107+(f-341)*16.500);".replace('OFS','5' if W8 else '-5'))
+block(d,"const ST=[","const SC=[","const ST=[[313,'Leyendo 118,340 mensajes…'],[341,'Conociendo a Laura…'],[345,'Conociendo a Sergio…'],[349,'Abriendo el caso 1 de 1,581…'],[353,'Caso 2, los platos…'],[357,'Caso 3, también los platos…'],[361,'Entrevistando a la esponja…'],[365,'Leyendo la parte del 🔥…'],[368,'¿Por qué hay un pollo?…'],[372,'Leyendo lo del pollo…'],[376,'Buscando quién ganó…'],[380,'Nadie ganó…'],[384,'Llamando a la testigo…'],[388,'Analizando “ok”…'],[392,'Analizando “ok.”…'],[396,'Llegando al veredicto…'],[400,'Todos de pie…']];\n")
+# pagina 1
+R('⚖️ Eli vs. Sloane','⚖️ Sergio vs. Laura');R('>Fights on record<','>Peleas registradas<');R('>Fights anyone won<','>Peleas que alguien ganó<')
+R('This is the most heavily litigated<br>relationship I have ever read. One fight<br>about a fork ran for nine days and ended in<br>a tie.','Es la relación con más juicios que leí en mi<br>vida. Una pelea por un tenedor duró nueve<br>días y acabó en empate.')
+R("$('yn').style.display=f>=433?'block':'none'","$('yn').style.display=f>=434?'block':'none'")
+# pagina 2
+R('Sloane, on Sloane','Laura, según Laura')
+R('i’m literally so<br>low maintenance','yo soy súper<br>tranquila')
+R('style="left:24px;top:248px;width:312px;height:52px;transform-origin:30% 50%"','style="left:24px;top:243px;width:262px;height:66px;transform-origin:30% 50%"')
+R('style="left:9px;top:8px;font-size:37px;line-height:38px;-webkit-text-stroke:1px #1d1a17">214 complaints.','style="left:11px;top:9px;font-size:48px;line-height:48px;-webkit-text-stroke:1.200px #1d1a17">214 quejas.')
+R('left:24px;top:314px;width:130px;height:28px;border-radius:7px;background:#e9e4da;font-size:14.500px;line-height:28px;text-align:center;color:#2a2621;white-space:nowrap">you breathe loud','left:24px;top:319px;width:147px;height:28px;border-radius:7px;background:#e9e4da;font-size:14.500px;line-height:28px;text-align:center;color:#2a2621;white-space:nowrap">respiras muy fuerte')
+R('left:162px;top:314px;width:104px;','left:180px;top:319px;width:112px;');R('>Filed 3 AM<','>A las 3 a. m.<')
+R('left:24px;top:354px;width:98px;height:28px;border-radius:7px;background:#e9e4da;font-size:14.500px;line-height:28px;text-align:center;color:#2a2621;white-space:nowrap">you said “k”','left:24px;top:359px;width:115px;height:28px;border-radius:7px;background:#e9e4da;font-size:14.500px;line-height:28px;text-align:center;color:#2a2621;white-space:nowrap">mandaste “ok”')
+R('left:130px;top:354px;width:100px;','left:148px;top:359px;width:124px;');R('>On appeal<','>En apelación<')
+R('<div class="p" style="top:405px">She has said it 31 times, usually right<br>before filing something.</div>','<div class="p" style="top:408px">Lo dijo 31 veces, casi siempre justo antes<br>de quejarse de algo.</div>')
+R("n.style.display=f>=480?'block':'none';n.style.transform=`rotate(-1.800deg) scale(${kf(f,[[480,1.16],[483,1.03],[485,1]])})`","n.style.display=f>=479?'block':'none';n.style.transform=`rotate(-1.800deg) scale(${kf(f,[[479,1.160],[481,1.030],[483,1]])})`")
+# pagina 4
+R('>Eli, Saturday 11:02 PM<','>Sergio, sábado, 11:02 p. m.<')
+for i,t,top in (('g1','pensando en ti con ese vestido 🔥',121),('g2','¿sacaste el pollo del congelador?',163)):
+    a=d.s.index('<div class="a" id="%s"'%i);b=d.s.index('</div>',a)
+    side='left' if W8 else 'right';col='background:#e9e4da;color:#2a2621' if W8 else 'background:#d9fdd3;color:#1d1a17'
+    d.s=d.s[:a]+'<div class="a" id="%s" style="%s:24px;top:%dpx;height:32px;border-radius:9px;%s;font-size:15.300px;line-height:32px;padding:0 10px;white-space:nowrap;transform-origin:%s 50%%">%s'%(i,side,top,col,'0' if W8 else '100%',t)+d.s[b:]
+R(('right' if W8 else 'left')+':24px;top:219px;font-size:14.500px">Sloane<',('right' if W8 else 'left')+':24px;top:206px;font-size:14.500px">Laura<')
+a=d.s.index('<div class="a" id="b1" style="left:'+('36' if W8 else '24')+'px;top:246px');b=d.s.index('</div>',a)
+d.s=d.s[:a]+'<div class="a" id="b1" style="left:%dpx;top:233px;width:300px;height:183px;border-radius:17px;%s;font-size:30.500px;line-height:39.500px;padding:13px 21px;letter-spacing:-.5px;transform-origin:%s 0;white-space:nowrap">NO puedes<br>mandarme 🔥<br>y preguntar<br>por el pollo'%((36,'background:#d9fdd3;color:#1d1a17','100%') if W8 else (24,'background:#e9e4da;color:#2a2621','0'))+d.s[b:]
+R('id="gu" style="left:'+('186' if W8 else '188')+'px;top:375px;width:132px;','id="gu" style="left:%dpx;top:402px;width:182px;'%(150 if W8 else 148));R('>GUILTY<','>CULPABLE<')
+R('<div class="p" style="top:437px">The chicken was not defrosted. The dress<br>stayed in the closet. There were no<br>survivors.</div>','<div class="p" style="top:506px;color:#9b9388">El pollo no se descongeló. El vestido se<br>quedó colgado. No quedó nadie vivo.</div>')
+R("[['g1',516],['g2',524]]","[['g1',514],['g2',518]]")
+R("$('bl').style.display=f>=531?'block':'none';$('b1').style.transform=`scale(${kf(f,[[531,.6],[535,1.03],[538,1]])})`","$('bl').style.display=f>=526?'block':'none';$('b1').style.transform=`scale(${kf(f,[[526,.600],[530,1.030],[533,1]])})`")
+R("g.style.display=f>=544?'block':'none';g.style.transform=`rotate(-8deg) scale(${kf(f,[[544,1.8],[547,.95],[549,1]])})`","g.style.display=f>=532?'block':'none';g.style.transform=`rotate(-8deg) scale(${kf(f,[[532,1.800],[534,.950],[536,1]])})`")
+# pagina 6
+R('transform:rotate(1.500deg)','transform:rotate(-1.500deg)')
+block(d,'<ellipse id="tc"','/>','<ellipse id="tc" cx="69" cy="122" rx="50" ry="68" stroke="#e2162f" stroke-width="4.800" fill="none" transform="rotate(6 69 122)"')
+R('font-size:35px;line-height:37px;-webkit-text-stroke:1px #1d1a17">Nobody else would<br>take either of you.','font-size:33.500px;line-height:37px;-webkit-text-stroke:1px #1d1a17">Nadie más aguantaría<br>a ninguno de los dos.')
+R('Exhibit A, circled. He’s proud of it. She’s<br>planning the appeal.','Prueba A, en el círculo. Sergio está<br>orgulloso. Laura prepara la apelación.')
+R("dash($('tc'),(f-564)/11);$('y1').style.width=276*cl((f-577)/7,0,1)+'px';$('y2').style.width=270*cl((f-585)/7,0,1)+'px'","dash($('tc'),(f-564)/10);$('y1').style.width=302*cl((f-576)/5,0,1)+'px';$('y2').style.width=288*cl((f-589)/5,0,1)+'px'")
+wa_es.install(d,other+' ❤️','Sergio y Laura: la relación con más<br>juicios de la historia','Informe de Ollie','no te lo tomes a mal',
+ [[616,'n'],[620,'no'],[622,'no '],[628,'no t'],[632,'no te'],[636,'no te '],[640,'no te l'],[644,'no te lo'],[648,'no te lo '],[652,'no te lo t'],[656,'no te lo to'],[660,'no te lo tom'],[662,'no te lo tome'],[668,'no te lo tomes'],[670,'no te lo tomes '],[674,'no te lo tomes a'],[678,'no te lo tomes a '],[682,'no te lo tomes a m'],[686,'no te lo tomes a ma'],[688,'no te lo tomes a mal']],
+ {'':['Hola','Te','Yo'],'n':['“n”','no','nada'],'no':['“no”','no',''],' ':['que','no','pero'],'t':['“t”','te','tengo'],'te':['“te”','te','tengo'],'l':['“l”','lo','la'],'lo':['“lo”','lo',''],'to':['“to”','tomes',''],'tom':['“tom”','tomes','tomar'],'tome':['“tome”','tomes',''],'tomes':['“tomes”','tomes',''],'a':['“a”','a','amo'],'m':['“m”','mal','más'],'ma':['“ma”','mal','más'],'mal':['“mal”','mal','']},pos='50% 30%',t_send=708,t_tick1=716,t_tick2=9999)
+R("$('e2').style.opacity=kf(f,[[777,0],[781,1]]);$('e3').style.opacity=kf(f,[[808,0],[812,1]])","$('e2').style.opacity=kf(f,[[778,0],[780,1]]);$('e3').style.opacity=kf(f,[[809,0],[812,1]])")
+d.save()
