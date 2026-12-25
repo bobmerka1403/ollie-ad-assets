@@ -13,9 +13,9 @@ rng=np.random.default_rng(7)
 def at(t):
     t=min(max(t,0),len(v)-1);i=int(t);a=t-i;j=min(i+1,len(v)-1);return v[i] if a<.05 else cv2.addWeighted(v[i],1-a,v[j],a,0)
 def soft(im,h):
-    w=432;hh=round(w*h/360)
-    s=cv2.resize(im,(w,hh),interpolation=cv2.INTER_AREA); s=cv2.GaussianBlur(s,(0,0),.9)
-    s=cv2.convertScaleAbs(s,alpha=.94,beta=5)
+    w=540;hh=round(w*h/360)
+    s=cv2.resize(im,(w,hh),interpolation=cv2.INTER_AREA); s=cv2.GaussianBlur(s,(0,0),.6)
+    s=cv2.convertScaleAbs(s,alpha=.97,beta=2)
     n=rng.normal(0,3.2,(hh,w,1)).astype(np.float32); s=np.clip(s.astype(np.float32)+n,0,255).astype(np.uint8)
     return cv2.resize(s,(1080,h*3),interpolation=cv2.INTER_CUBIC)
 def put(f,im,y0,h):
