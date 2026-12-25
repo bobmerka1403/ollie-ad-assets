@@ -1,0 +1,47 @@
+# Stap 1 van ES video 6: sjabloon v26 -> Spaanse tekst (letterlijk van Brandons ES-origineel). python3 _bouw.py.txt ad.html
+import sys,math;sys.path.insert(0,sys.argv[2]);from es_common import *
+d=Doc(sys.argv[1]);R=d.R
+R('Me trading my privacy,<br>my dignity, and my situationship’s<br>trust for a translation of<br>8 months of mixed signals.','Yo cambiando mi privacidad,<br>mi dignidad y la confianza<br>de mi casi algo por la traducción<br>de 8 meses de señales confusas')
+common(d,'Chat de WhatsApp con Leo.txt')
+block(d,"const L=[","const HI=","const L=[['L','pienso en ti'],['','son las 2:14 leo'],['L','lo sé'],['','¿entonces vamos a la playa?'],['L','hay que ir a la playa 😍'],['','¿cuándo?'],['L','¡pronto!'],['','creo que necesito espacio'],['L','espera ¿te veo hoy?'],['','ok'],['L','uf, semana complicada ¿la próxima?'],['','claro'],['L','eres diferente ¿sabes?'],['','¿diferente cómo?'],['L','jaja']];\n")
+block(d,"const HI=","const MS=","const HI=['hay que ir a la playa 😍','uf, semana complicada ¿la próxima?','pienso en ti','¡pronto!','espera ¿te veo hoy?','jaja','eres diferente ¿sabes?'];\n")
+R('<small>Luca</small>','<small>Leo</small>')
+block(d,"const ST=[","const SC=[","const ST=[[313,'Leyendo 41,206 mensajes…'],[341,'Conociendo a Leo…'],[345,'Marcando los mensajes de las 2…'],[349,'Traduciendo “hay que”…'],[353,'Contando los “quizá”…'],[357,'Conociendo a Sara…'],[361,'Leyendo entre líneas…'],[365,'Buscando la playa…'],[368,'Sigo buscando la playa…'],[372,'Encontrando el patrón…'],[376,'Siguiendo la telenovela…'],[380,'Viendo quién dejó en visto…'],[384,'Juzgando los emojis…'],[388,'Traduciendo “jaja”…'],[392,'Traduciendo “pronto”…'],[396,'Revisando todo otra vez…'],[400,'Perdón, Sara…']];\n")
+# pagina 1
+R('Luca, translated','Leo, traducido');R('>2:14 AM<','>2:14 a. m.<')
+R('width:211px;height:72px;border-radius:16px;background:#e9e4da;font-size:38px;','width:239px;height:73px;border-radius:16px;background:#e9e4da;font-size:38px;')
+R('>i miss you</div>','>pienso en ti</div>')
+R('left:24px;top:237px;width:306px;height:70px;','left:24px;top:238px;width:320px;height:72px;')
+R('“I’m awake.”','“No duermo”')
+R('>sorry just saw this<','>perdón, no lo vi<');R('>“I saw it.”<','>“Lo vi”<')
+R('>we should hang soon<','>hay que vernos<');R('>“We shouldn’t.”<','>“No hay que”<')
+R('<div class="p" style="top:445px">Maya, I read all 41,206 messages so you<br>don’t have to read them again tonight. You<br>have a favorite word and it’s “maybe”. He<br>has one too and it’s “soon”.</div>','<div class="p" style="top:443px">Sara, leí los 41,206 mensajes para que hoy<br>no los leas otra vez. Tu palabra favorita es<br>“quizá”. La suya es “pronto”.</div>')
+# pagina 3
+R('He said “we<br>should go to<br>Lisbon” 63 times.','Dijo “hay que ir a<br>la playa” 63 veces.')
+R('BOARDING PASS','EMBARQUE')
+R('letter-spacing:-1px;color:#111;white-space:nowrap">YOU <span','letter-spacing:-1px;color:#111;white-space:nowrap;transform:scaleX(.86);transform-origin:0 50%">TÚ <span')
+R('</span> LIS</div>','</span> PLAYA</div>')
+R('>PASSENGERS<','>PASAJEROS<');R('>DATE<','>FECHA<');R('>SEAT<','>ASIENTO<')
+R('>Maya + Luca<','>Sara + Leo<');R('font-weight:700">soon!!<','font-weight:700;white-space:nowrap">¡pronto!<');R('>we’ll see<','>ya veremos<')
+R('left:34px;top:105px;width:250px;','left:38px;top:105px;width:194px;');R('NEVER BOOKED','NUNCA FUE')
+R('<div class="p" style="top:453px">You looked up flights in March. You sent<br>him three hotels in April. In May he sent you<br>a song about Portugal and you counted it<br>as progress.</div>','<div class="p" style="top:456px">En marzo buscaste vuelos. En abril, hoteles.<br>En mayo él te mandó una canción de playa<br>y lo contaste como avance.</div>')
+# pagina 4
+R('You pull away.<br>He shows up.','Cuando te alejas,<br>él aparece.')
+R('You come back.<br>He’s gone.','Vuelves y él se va.')
+def wave(sign):
+    pts=[]
+    x=24.0
+    while x<=329.01:
+        y=75-sign*62*math.cos(math.pi*(x-24)/77);pts.append(f"{'M' if x==24 else 'L'}{x:.1f} {y:.1f}");x+=3
+    return ' '.join(pts)
+block(d,'<path id="w1" d="','" stroke="#111"','<path id="w1" d="'+wave(1))
+block(d,'<path id="w2" d="','" stroke="#f5d90a"','<path id="w2" d="'+wave(-1))
+R('<div class="p" style="top:440px">Four times in eight months, always in that<br>order. You think it’s timing. It isn’t timing,<br>it’s a system, and he isn’t the one it’s<br>hurting.</div>','<div class="p" style="top:443px">Cuatro veces en ocho meses, siempre en<br>ese orden. Tú crees que es mala suerte. Es<br>un sistema, y no le duele a él.</div>')
+# pagina 6
+R('left:21px;top:91px;width:318px;height:272px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(1.500deg)','left:17px;top:88px;width:326px;height:279px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(-1.500deg)')
+R('<svg class="a" style="left:0;top:0" width="318" height="272">','<svg class="a" style="left:0;top:0;overflow:visible" width="326" height="279">')
+R('He likes you at<br>exactly this distance.','Le gustas justo<br>a esta distancia.')
+R('Close enough to lean on, far enough to<br>keep scrolling. He isn’t confused about you,<br>Maya. He’s comfortable.','Tan cerca que te apoyas en él. Tan lejos<br>que él mira su teléfono. No está<br>confundido, Sara. Está cómodo.')
+R("$('y1').style.width=206*","$('y1').style.width=216*");R("$('y2').style.width=292*","$('y2').style.width=252*")
+R('stroke-width="4.200"','stroke-width="4.800"')
+d.save()
