@@ -60,3 +60,25 @@ Ivar wil per land een adset: de 8 generaal-video's plus 3 statics, ingepland op 
 **Bron ophalen:** de tekst zit niet in de Meta-zoektool. In Chrome (profiel lghunter1403) de pagina `https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&id=<ad-id>&media_type=all&search_type=page&view_all_page_id=1173578719177352` ophalen met fetch en in de HTML na het ad-id zoeken naar `"body":{"text":"..."`. Ad-id's staan in `/home/claude/gen2/wv/meta.json` (WV3-HE-1 t/m 8 voor Israël: 2262760450974104, 1169448642718424, 1464450749187064, 1730082125355044, 3202525959951654, 1003203509103843, 1573690664650748, 3640039979497892). Uitlezen in stukken van 900 tekens (langere strings worden afgekapt).
 
 **Gedaan:** Italië: 11 nieuwe creatives (naam eindigt op `_v2`) met de nieuwe link; de 8 video's met de lange Italiaanse tekst; op de 11 bestaande ads gezet en gepubliceerd om 05:29; ads staan opnieuw in beoordeling. Singapore: 5 nieuwe creatives met de nieuwe link (video 5 en 6 met lange tekst) op de 5 concept-ads gezet; niet gepubliceerd (adverteerder ontbreekt nog). De 8 creatives met `_linkIT` in de naam zijn een tussenstap en worden niet gebruikt. AI-label bij de video's: aan gezet (officier en eindfoto zijn AI); wat er op de eerste versie stond kon ik niet teruglezen. Israël: bij het bouwen de link hierboven en de Hebreeuwse tekst van Brandon met dezelfde aanpassingen gebruiken.
+
+## Israël live (25-12, 06:17)
+
+Campagne `OLLIE IL 25-12 generaal + statics` (120253025298540354), adset `IL_generaal+statics_breed_18+_2026-12-25` (120253025298740354): €50 per dag, aankopen, 7 dagen klik + 1 dag weergave, Israël 18+, breed, alle plaatsingen. Gepubliceerd om 06:17, gestart 06:16:59. Link op alle ads: `https://whatolliethinks.com/en-il?country=IL`. Kop bij de video's: "סוף סוף תדעו את האמת", beschrijving "⭐ 4.7 כוכבים. התשובה הכנה שחיפשתם". Alle Advantage+ creative-opties uit.
+
+| Ad | Ad-ID | Creative | AI-label |
+|---|---|---|---|
+| EX_generaal_1_hope-ur-good | 120253025317700354 | 1516657100416383 | aan |
+| EX_generaal_2_over-him | 120253025319190354 | 1485887853675455 | aan |
+| REL_generaal_3_toxic-man | 120253025319220354 | 1824634725493595 | aan |
+| REL_generaal_4_im-fine | 120253025319330354 | 2378366539643205 | aan |
+| SIT_generaal_5_fridge-space | 120253025319360354 | 1710007607454031 | aan |
+| SIT_generaal_6_soon | 120253025319560354 | 1181932724235661 | aan |
+| REL_generaal_7_fights-man | 120253025319580354 | 1107113242382440 | aan |
+| REL_generaal_8_fights-woman | 120253025319610354 | 2300315114248344 | aan |
+| GRP_static_1_mishpacha | 120253025319640354 | 1171027462309827 | aan |
+| EX_static_2_prida_carrousel (7 kaarten) | 120253025319650354 | 1989172172445783 | uit |
+| REL_static_3_lisbon_carrousel (10 kaarten) | 120253025319710354 | 1192387206755596 | aan |
+
+Teruggelezen om 06:20: adset actief (levering "voorbereiden"), 10 ads in beoordeling, static 1 al goedgekeurd en actief; geen concepten meer over, geen foutmeldingen. Video-ID's: IL1 4521259631463573, IL2 1444182377913239, IL3 1514639430604156, IL4 1846077003270946, IL5 1215285204186295, IL6 2318276282050396, IL7 1718946306429315, IL8 2275017923370085.
+
+Niet gecontroleerd: het Hebreeuws is niet door een moedertaalspreker gelezen (tekst is die van Brandon met de vaste Ollie-aanpassingen); de site-taal op de Israël-link is niet in een browser bekeken.
