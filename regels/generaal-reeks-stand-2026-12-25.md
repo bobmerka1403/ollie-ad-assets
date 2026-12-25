@@ -12,11 +12,13 @@ Let op de nummering: de tabel hierboven gebruikt eigen scriptnummers. Vanaf nu g
 | 8 | 28 6-page breakdown, vrouw | 28_fights_woman_Ollie.mp4 | v2 | oma-admiraal (officer_nr8) |
 | 7 | 29 6-page breakdown, man | 29_fights_man_Ollie.mp4 | v1 | generaal met ooglap (grim_clip, hoofd gecentreerd) |
 | 3 | 30 toxic one, man (VS-versie: wasbeer, "are you mad at me?") | 30_toxic_man_Ollie.mp4 | v1 | generaal met ooglap (zelfde als 29; Brandon gebruikt in de VS ook dezelfde voor nr 3 en 7) |
+| 2 | 32 over him | 32_over_him_Ollie.mp4 | v1 | vrouw in paars uniform (v4 off_clip) |
+| 1 | 31 hope ur good (zelfde video als nr 2, andere officier) | 31_hope_ur_good_Ollie.mp4 | v1 | man met snor (officer_nr5, zelfde als video 25) |
 Vergelijkingen (links Brandon, rechts Ollie) in video/namaak/uit/. Op 25-12 04:00 is de lader in alle vier gelijkgetrokken met Brandon (berichtafstand 46/35 en startbericht); 25 tot 27 zijn daarvoor opnieuw gerenderd.
 
 **Stand 05:00:** naamlabel-kleur en bestandslabel gelijkgetrokken met Brandon; 25 tot 28 opnieuw gerenderd.
 
-**Nog te doen in het Engels:** nr 1 en 2 in het nieuwe sjabloon (oude versies bestaan: v4-over-him, v1-generaal, v2-traded-privacy), daarna de Singapore-versie.
+**Engels compleet (25-12 ±06:00): alle 8.** In de VS-versie zijn nr 1 en nr 2 dezelfde video; alleen de officier verschilt (nr 1 man met snor, nr 2 vrouw). Hierna: Singapore-versie. Oude versies in het nieuwe sjabloon (oude versies bestaan: v4-over-him, v1-generaal, v2-traded-privacy), daarna de Singapore-versie.
 
 **Landen:** vier agents gestart op 25-12 03:26 tot 03:30 (Korea, Brazilië, Italië, Spaans), elk alle 8 video's; handboek claude/generaal-reeks-landen-werkwijze-2026-12-25.md; originelen in de repo onder concurrenten/brandon-generaal-wv03-2026-12-25/. Korea leverde om ±04:00 de eerste video (nr 5) in de repo. De landkeuze is het advies uit de spendschatting; Ivar heeft hem nog niet zelf bevestigd.
 
