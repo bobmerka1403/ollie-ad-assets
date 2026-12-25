@@ -30,6 +30,7 @@ Map: video/namaak/landen/SG/ (bouwscript bouw.sh). Volgorde 5, 6, 4, 1, 2, 3, 8,
 |---|---|---|---|
 | 5 | SG_5_fridge-space_Ollie.mp4 | klaar, naar Ivar | hook op 5 regels, bestand "WhatsApp Chat - Rachel 🎸.zip", groene WhatsApp-bubbel, JB/aircon-tekst, officier man met snor (officer_nr5) |
 | 6 | SG_6_soon_Ollie.mp4 | klaar, naar Ivar | Shawn/Amy, Japan/NRT, "see how", bestand "WhatsApp Chat - Shawn 🙃.zip", officier vrouw met wit bloempotkapsel (officer_nr6) |
+| 4 | SG_4_im-fine_Ollie.mp4 | klaar (25-12 ±07:55), naar Ivar | Bryan/Joanne, "boys fri", "do whatever u want", Vanessa, cijfer F9, "You were angry 2 days.", "under anaesthesia", bestand "WhatsApp Chat - Bryan 🐻.zip", WhatsApp-slot (10:14 pm) zonder link, officier vrouw met monocle (officer_nr4), koppelfoto van KR_4. Bouw: `SG_4_im-fine/patch4.py` op v27 (afgeleid van IT_4), scanlijn en scrolsnelheid gemeten op het SG-origineel. |
 
 ## Verzameld per land (25-12 ±07:00, op verzoek van Ivar 04:15)
 Alle vier de land-agents zijn klaar (8 van 8). Per land staan de 8 losse Ollie-video's plus een submap `vergelijking` op Ivars pc in `Brandon generaal-reeks 2026-12-25\per land\<Korea|Brazilie|Italie|Spaans|Engels VS>\` en zijn ze in de hoofdchat gestuurd. Singapore volgt zodra de 8 af zijn (nu 2: nr 5 en 6).
@@ -82,3 +83,7 @@ Campagne `OLLIE IL 25-12 generaal + statics` (120253025298540354), adset `IL_gen
 Teruggelezen om 06:20: adset actief (levering "voorbereiden"), 10 ads in beoordeling, static 1 al goedgekeurd en actief; geen concepten meer over, geen foutmeldingen. Video-ID's: IL1 4521259631463573, IL2 1444182377913239, IL3 1514639430604156, IL4 1846077003270946, IL5 1215285204186295, IL6 2318276282050396, IL7 1718946306429315, IL8 2275017923370085.
 
 Niet gecontroleerd: het Hebreeuws is niet door een moedertaalspreker gelezen (tekst is die van Brandon met de vaste Ollie-aanpassingen); de site-taal op de Israël-link is niet in een browser bekeken.
+
+
+## Controle 07:20 (25-12)
+Italië: adset actief, in leerfase, alle 11 ads goedgekeurd en actief; €0,60 uitgegeven, 80 vertoningen. Israël: adset actief, in leerfase, alle 11 ads goedgekeurd en actief; €5,05 uitgegeven, 292 vertoningen, 4 linkklikken, nog geen aankoop. Niets gewijzigd. Singapore: 3 van 8 video's af (5, 6, 4); volgorde hierna 1, 2, 3, 8, 7.
