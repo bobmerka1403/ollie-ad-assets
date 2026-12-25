@@ -54,3 +54,24 @@ rep("left:86px;top:164px;width:188px;height:42px","left:108px;top:164px;width:14
 
 rep("top:413px;font-weight:400;font-size:13.4px;color:#e4e4e4;letter-spacing:.1px","top:411px;font-weight:400;font-size:15.6px;color:#e4e4e4;letter-spacing:.1px")
 rep("[[197,0],[200,468],[210,17800],[220,30060],[230,37600],[240,40890],[245,41206]]","[[197,0],[200,468],[205,9782],[210,17795],[220,30061],[225,34396],[230,37600],[235,39736],[240,40892],[243,41166],[244,41198],[245,41206]]")
+
+import re
+def sub(pat,new,flags=re.S):
+    global src
+    assert re.search(pat,src,flags),pat[:50]
+    src=re.sub(pat,lambda m:new,src,count=1,flags=flags)
+# bestand valt in het vak: baan en tijden gemeten op Brandons KR-versie (gelijk in nr 5 en 6)
+sub(r"const fx=kf\(f,\[\[133,372\].*?\]\]\),fy=kf\(f,\[\[133,395\].*?\]\]\)-216;","const fx=kf(f,[[134,346],[138,313],[142,281],[146,245],[150,222],[155,206],[160,201],[168,200],[170,197]]),fy=kf(f,[[134,446],[138,417],[142,391],[146,371],[150,358],[155,350],[160,346],[168,345],[170,345]])-216;")
+sub(r"const fs=kf\(f,\[\[133,1\],\[160,1\],\[166,\.6\],\[172,\.18\]\]\),fo=kf\(f,\[\[166,1\],\[173,\.25\],\[175,0\]\]\);const dr=f<175;","const fs=kf(f,[[168,1],[169,.9],[170,.73],[171,.3]]),fo=kf(f,[[169,1],[170,.8],[171,0]]);const dr=f<171;")
+rep("F.style.display=dr&&f>=133?'block':'none'","F.style.display=dr&&f>=134?'block':'none'")
+rep("const over=f>=152;","const over=f>=155;")
+rep("if(f>=152&&f<164){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[152,1],[164,0]])}","if(f>=155&&f<166){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[155,1],[166,0]])}")
+rep("$('bx1').style.display=f<152?'block':'none'","$('bx1').style.display=f<155?'block':'none'")
+rep("kf(f,[[175,203],[185,300],","kf(f,[[171,210],[175,203],[185,300],");rep("kf(f,[[175,372],[185,407],","kf(f,[[171,353],[175,372],[185,407],")
+rep("[[197,0],[200,468],[205,9782]","[[197,0],[200,468],[204,8024],[205,9782]")
+rep("$('cur').style.display=f>=133?","$('cur').style.display=f>=134?")
+rep("$('bx2').style.display=f>=176&&f<197?'block':'none'","$('bx2').style.display=f>=172&&f<197?'block':'none'")
+rep("$('num').style.fontSize=(big?55:43)+'px';$('num').style.top=(big?38:48)+'px'","$('num').style.fontSize=(big?55:49)+'px';$('num').style.top=(big?38:43)+'px'")
+rep("$('num').style.fontSize=(big?55:49)+'px';$('num').style.top=(big?38:43)+'px'","$('num').style.fontSize='60px';$('num').style.top='35px'")
+rep("[210,17795],[220,30061]","[210,17795],[215,24542],[220,30061]")
+rep('<svg width="${big?38:31}" height="${big?38:31}" viewBox="0 0 24 24" style="vertical-align:${big?-5:-4}px">','<svg width="41" height="41" viewBox="0 0 24 24" style="vertical-align:-5px">')

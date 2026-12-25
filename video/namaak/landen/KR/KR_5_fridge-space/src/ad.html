@@ -111,20 +111,20 @@ function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
 for(let i=0;i<9;i++){const d=document.createElement('div');d.className='fl';$('fls').appendChild(d)}
 const fmt=n=>Math.round(n).toLocaleString('en-US');
 function up(f){
- const fx=kf(f,[[133,372],[137,300],[141,255],[146,222],[152,196],[160,180],[166,182],[172,190]]),fy=kf(f,[[133,395],[137,380],[141,366],[146,357],[152,342],[160,330],[166,340],[172,362]])-216;
- const fs=kf(f,[[133,1],[160,1],[166,.6],[172,.18]]),fo=kf(f,[[166,1],[173,.25],[175,0]]);const dr=f<175;
- const F=$('file');F.style.display=dr&&f>=133?'block':'none';F.style.left=(fx-80)+'px';F.style.top=(fy-48)+'px';F.style.transform=`scale(${fs})`;F.style.opacity=fo;
- const over=f>=152;const bx=$('box');bx.style.background=over?'#f1e9d8':'#fbf8f3';bx.style.borderColor=over?'#e2ad12':'#b9ae9d';bx.style.borderStyle=over?'solid':'dashed';
+ const fx=kf(f,[[134,346],[138,313],[142,281],[146,245],[150,222],[155,206],[160,201],[168,200],[170,197]]),fy=kf(f,[[134,446],[138,417],[142,391],[146,371],[150,358],[155,350],[160,346],[168,345],[170,345]])-216;
+ const fs=kf(f,[[168,1],[169,.9],[170,.73],[171,.3]]),fo=kf(f,[[169,1],[170,.8],[171,0]]);const dr=f<171;
+ const F=$('file');F.style.display=dr&&f>=134?'block':'none';F.style.left=(fx-80)+'px';F.style.top=(fy-48)+'px';F.style.transform=`scale(${fs})`;F.style.opacity=fo;
+ const over=f>=155;const bx=$('box');bx.style.background=over?'#f1e9d8':'#fbf8f3';bx.style.borderColor=over?'#e2ad12':'#b9ae9d';bx.style.borderStyle=over?'solid':'dashed';
  bx.style.transform=`scale(${kf(f,[[243,1],[245,1.03],[249,1]])})`;
- $('bx1').style.display=f<152?'block':'none';$('bx1').style.opacity=1;if(f>=152&&f<164){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[152,1],[164,0]])}
- $('bx2').style.display=f>=176&&f<197?'block':'none';$('um').textContent=f<183?'올리는 중...':'메시지 확인 중...';
+ $('bx1').style.display=f<155?'block':'none';$('bx1').style.opacity=1;if(f>=155&&f<166){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[155,1],[166,0]])}
+ $('bx2').style.display=f>=172&&f<197?'block':'none';$('um').textContent=f<183?'올리는 중...':'메시지 확인 중...';
  $('bx3').style.display=f>=197?'block':'none';const big=f>=245;
- $('num').innerHTML=fmt(kf(f,[[197,0],[200,468],[205,9782],[210,17795],[220,30061],[225,34396],[230,37600],[235,39736],[240,40892],[243,41166],[244,41198],[245,41206]]))+` <svg width="${big?38:31}" height="${big?38:31}" viewBox="0 0 24 24" style="vertical-align:${big?-5:-4}px"><path d="M12 3.500c4.900 0 8.500 3.400 8.500 7.700s-3.600 7.700-8.500 7.700c-1.200 0-2.400-.2-3.400-.6L4 20l1.300-3.800C4.200 14.800 3.500 13.100 3.500 11.200 3.500 6.900 7.100 3.500 12 3.500z" fill="none" stroke="#1d1a17" stroke-width="2"/></svg>`;
- $('num').style.fontSize=(big?55:43)+'px';$('num').style.top=(big?38:48)+'px';$('sig').style.display=big?'block':'none';
+ $('num').innerHTML=fmt(kf(f,[[197,0],[200,468],[204,8024],[205,9782],[210,17795],[215,24542],[220,30061],[225,34396],[230,37600],[235,39736],[240,40892],[243,41166],[244,41198],[245,41206]]))+` <svg width="41" height="41" viewBox="0 0 24 24" style="vertical-align:-5px"><path d="M12 3.500c4.900 0 8.500 3.400 8.500 7.700s-3.600 7.700-8.500 7.700c-1.200 0-2.400-.2-3.400-.6L4 20l1.300-3.800C4.200 14.800 3.500 13.100 3.500 11.200 3.500 6.900 7.100 3.500 12 3.500z" fill="none" stroke="#1d1a17" stroke-width="2"/></svg>`;
+ $('num').style.fontSize='60px';$('num').style.top='35px';$('sig').style.display=big?'block':'none';
  const wh=kf(f,[[176,0],[185,40],[200,120],[212,160]]);$('wave').style.height=wh+'px';$('wave').style.display=f>=176?'block':'none';
  [...$('fls').children].forEach((d,i)=>{const p=((f*1.3+i*37)%170);d.style.left=(18+i*31+Math.sin(f/9+i)*6)+'px';d.style.bottom=p+'px';d.style.display=f>=178&&p<wh-8?'block':'none';d.style.opacity=.75-p/260});
  const on=f>=245;$('btn').style.background=on?'#111':'#d8d2c8';$('btn').style.color=on?'#fff':'#9a9287';
- const cx=dr?fx+13:kf(f,[[175,203],[185,300],[200,302],[246,295],[252,265],[264,240]]),cy=dr?fy+8:kf(f,[[175,372],[185,407],[200,408],[246,417],[252,447],[264,462]])-216;$('cur').style.left=cx+'px';$('cur').style.top=cy+'px';$('cur').style.display=f>=133?'block':'none';
+ const cx=dr?fx+13:kf(f,[[171,210],[175,203],[185,300],[200,302],[246,295],[252,265],[264,240]]),cy=dr?fy+8:kf(f,[[171,353],[175,372],[185,407],[200,408],[246,417],[252,447],[264,462]])-216;$('cur').style.left=cx+'px';$('cur').style.top=cy+'px';$('cur').style.display=f>=134?'block':'none';
  $('cur').querySelector('path').setAttribute('fill',f>=250?'#fff':'#111');$('cur').querySelector('path').setAttribute('stroke',f>=250?'#111':'#fff')}
 /* report pages */
 const ol=(x,y,s)=>`<div class="ol" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>`;
