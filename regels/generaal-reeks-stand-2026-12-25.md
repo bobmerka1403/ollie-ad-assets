@@ -116,3 +116,5 @@ Fout van deze sessie: gezegd dat VS-sets normaal om 07:00 startten zonder het na
 **Geluid (25-12, 13:30):** gemeten dat het geluid van de 8 generaal-video's (VS) en de 4 play-ads gelijk is aan dat van Brandon (overeenkomst 0,999 of hoger). Op verzoek van Ivar 2 play-ads ook met het muziekje uit zijn eigen video gemaakt: `2026-12-25-us/US_play_hiding-something_muziek2.mp4` en `US_play_carrying_muziek2.mp4`. Wacht op zijn oordeel; niet in Meta. Rechten op dat nummer onbekend.
 
 **13:58:** Ivar keurt de 2 versies met zijn muziekje af (stemmen in het geluid); uit de repo gehaald. Hij kreeg `US_play_hiding-something_zonder-geluid.mp4` en `US_play_carrying_zonder-geluid.mp4` en plakt zelf de muziek eronder. Wachten op zijn versies.
+
+**14:56:** Ivar: "Houd het officiële geluid maar en zet ze live. Laat me eerst even alle ads zien". Geluid blijft dat van Brandon. De 4 play-ads hebben nieuwe advertentietekst ("Imagine… / Say Ava…" in plaats van als echte klant), nieuwe creatives: 1721950119664713, 1171745255823871, 2488706784997948, 1863374017934655. Alle 12 ads aan hem getoond; publiceren na zijn akkoord.
