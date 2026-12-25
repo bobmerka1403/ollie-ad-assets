@@ -6,13 +6,16 @@ Let op de nummering: de tabel hierboven gebruikt eigen scriptnummers. Vanaf nu g
 **Engels (VS-versie), nieuw sjabloon, klaar en naar Ivar gestuurd; nog geen oordeel van Ivar:**
 | Brandon nr | Onze video | Bestand (repo video/namaak/definitief-2026-12-25) | Versie | Officier |
 |---|---|---|---|---|
-| 5 | 25 fridge space | 25_fridge_space_Ollie.mp4 | v3 | man (officer_nr5) |
-| 6 | 26 soon | 26_soon_Ollie.mp4 | v2 | vrouw met wit bloempotkapsel (officer_nr6) |
-| 4 | 27 i'm fine | 27_im_fine_Ollie.mp4 | v2 | vrouw met suikerspin en monocle (officer_nr4) |
-| 8 | 28 6-page breakdown, vrouw | 28_fights_woman_Ollie.mp4 | v1 | oma-admiraal (officer_nr8) |
+| 5 | 25 fridge space | 25_fridge_space_Ollie.mp4 | v4 | man (officer_nr5) |
+| 6 | 26 soon | 26_soon_Ollie.mp4 | v3 | vrouw met wit bloempotkapsel (officer_nr6) |
+| 4 | 27 i'm fine | 27_im_fine_Ollie.mp4 | v3 | vrouw met suikerspin en monocle (officer_nr4) |
+| 8 | 28 6-page breakdown, vrouw | 28_fights_woman_Ollie.mp4 | v2 | oma-admiraal (officer_nr8) |
+| 7 | 29 6-page breakdown, man | 29_fights_man_Ollie.mp4 | v1 | generaal met ooglap (grim_clip, hoofd gecentreerd) |
 Vergelijkingen (links Brandon, rechts Ollie) in video/namaak/uit/. Op 25-12 04:00 is de lader in alle vier gelijkgetrokken met Brandon (berichtafstand 46/35 en startbericht); 25 tot 27 zijn daarvoor opnieuw gerenderd.
 
-**Nog te doen in het Engels:** nr 1, 2, 3 en 7 in het nieuwe sjabloon (oude versies bestaan: v4-over-him, v1-generaal, v2-traded-privacy), daarna de Singapore-versie.
+**Stand 05:00:** naamlabel-kleur en bestandslabel gelijkgetrokken met Brandon; 25 tot 28 opnieuw gerenderd.
+
+**Nog te doen in het Engels:** nr 1, 2 en 3 in het nieuwe sjabloon (oude versies bestaan: v4-over-him, v1-generaal, v2-traded-privacy), daarna de Singapore-versie.
 
 **Landen:** vier agents gestart op 25-12 03:26 tot 03:30 (Korea, Brazilië, Italië, Spaans), elk alle 8 video's; handboek claude/generaal-reeks-landen-werkwijze-2026-12-25.md; originelen in de repo onder concurrenten/brandon-generaal-wv03-2026-12-25/. Korea leverde om ±04:00 de eerste video (nr 5) in de repo. De landkeuze is het advies uit de spendschatting; Ivar heeft hem nog niet zelf bevestigd.
 

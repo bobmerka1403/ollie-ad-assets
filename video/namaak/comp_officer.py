@@ -1,13 +1,15 @@
-# python3 comp_officer.py <clip.mp4> <frdir> ax,ay,aw  bx,by,bw  [yA hA yB hB]
+# python3 comp_officer.py <clip.mp4> <frdir> ax,ay,aw  bx,by,bw  [yA hA yB hB [padL]]
 # Zet de officier-clip in de gerenderde frames: scene A (frame 0-129) en scene B (269-311).
 # Zachte telefooncamera-look: verkleinen, lichte blur, bewegingsonscherpte, korrel (regel Ivar 22/23-12).
 import cv2,numpy as np,sys
 clip,fr=sys.argv[1],sys.argv[2]; A=[int(x) for x in sys.argv[3].split(',')]; B=[int(x) for x in sys.argv[4].split(',')]
 yA,hA,yB,hB=[int(x) for x in sys.argv[5:9]] if len(sys.argv)>8 else (218,203,245,150)
+PADL=int(sys.argv[9]) if len(sys.argv)>9 else 0  # optioneel: beeld links spiegelend verbreden (px) als het hoofd te ver links staat
 c=cv2.VideoCapture(clip);v=[]
 while 1:
     k,f=c.read()
     if not k:break
+    if PADL:f=cv2.copyMakeBorder(f,0,0,PADL,0,cv2.BORDER_REFLECT_101)
     v.append(f)
 rng=np.random.default_rng(7)
 def at(t):

@@ -97,3 +97,9 @@ Ivar keurde op 25-12 twee keer een reeks officieren af. Dit mag bij jou niet opn
 - De lijst `L` moet beginnen met het bericht dat bij Brandon op frame 315 bovenaan staat; anders loopt de chat de hele lader uit de pas.
 - Vaste controle: render frame 315, 330, 351, 366, 382 en 395 en leg de uitsnede y 216 tot 487 boven die van Brandon. Dezelfde berichten moeten op dezelfde hoogte staan en hetzelfde bericht moet geel oplichten.
 - De 17e statusregel staat maar vier frames in beeld (400 tot 403); kijk dus ook naar frame 401.
+
+## 10. Aanvulling 25-12 05:00 (sjablonen en comp_officer.py bijgewerkt, doe `git pull`)
+- **Naamlabel in de lader:** bij Brandon is het naampje boven een linker bericht blauw bij een mannennaam en roze bij een vrouwennaam. In de sjablonen staat dat nu in `.m small{…color:…}`: blauw `#6ea4ee`, roze `#ee6fae`. Kies de kleur die je origineel heeft.
+- **Bestandslabel bij het uploaden:** het blauwe labeltje ("… chat.txt") is zo breed als zijn tekst, niet meer vast 160 px.
+- **De generaal met ooglap (`v2-traded-privacy/out/grim_clip.mp4`, voor nr 3 en nr 7):** in die clip staat het hoofd links. Gebruik `python3 comp_officer.py <clip> <fr> 110,10,1180 250,180,900 <yA> <hA> <yB> <hB> 300` (het laatste getal verbreedt het beeld links zodat het hoofd in het midden komt). Controleer daarna frame 60 en 290 naast Brandon.
+- Nieuw Engels sjabloon voor nr 7: `video/namaak/v29-fights-man` (zelfde rapport als v28, chat gespiegeld, pagina 4 gespiegeld, naam en profielfoto in het berichtenscherm van haar).
