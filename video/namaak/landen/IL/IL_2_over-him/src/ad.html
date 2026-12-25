@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Heebo;font-weight:400;src:url(fonts/heebo-hebrew-400-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:500;src:url(fonts/heebo-hebrew-500-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:600;src:url(fonts/heebo-hebrew-600-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:700;src:url(fonts/heebo-hebrew-700-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:800;src:url(fonts/heebo-hebrew-800-normal.woff2)}
+@font-face{font-family:Heebo;font-weight:900;src:url(fonts/heebo-hebrew-900-normal.woff2)}
+@font-face{font-family:Frank;font-weight:700;src:url(fonts/frank-ruhl-libre-hebrew-700-normal.woff2)}
+@font-face{font-family:Frank;font-weight:900;src:url(fonts/frank-ruhl-libre-hebrew-900-normal.woff2)}
+@font-face{font-family:Hook;src:url(fonts/hook.woff2)}
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'Inter','Heebo','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#1d1a17}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.a{position:absolute}
+#hook{position:absolute;left:0;right:0;top:72.6px;text-align:center;color:#fff;font-family:Inter,Heebo;font-weight:700;font-size:21px;letter-spacing:-.2px;line-height:26.25px;white-space:nowrap;z-index:5}
+.band{position:absolute;left:0;width:360px;overflow:hidden;background:#000}
+.band img{display:none}
+/* upload */
+#up{position:absolute;left:0;top:216px;width:360px;height:271px;background:#f7f2ea;overflow:hidden}
+#up h3{position:absolute;left:0;right:0;top:13px;text-align:center;font-size:23.5px;font-weight:700;letter-spacing:-.45px;white-space:nowrap}
+#box{left:34px;top:54px;width:292px;height:155px;border-radius:10px;border:1.2px dashed #b9ae9d;background:#fbf8f3;overflow:hidden;text-align:center;transform-origin:50% 50%}
+#box .t{position:absolute;left:0;right:0}
+#wave{position:absolute;left:0;right:0;bottom:0;background:#ffe08a}
+#wave:before{content:'';position:absolute;left:-10px;right:-10px;top:-5px;height:10px;border-radius:50%;background:#ffe08a}
+.fl{position:absolute;width:13px;height:10px;border-radius:3px;background:rgba(255,255,255,.55)}
+#btn{left:34px;top:224px;width:292px;height:38px;border-radius:8px;font-size:14.5px;font-weight:600;line-height:38px;text-align:center}
+#file{width:160px;height:120px;transform-origin:50% 40%}
+#file .pg{position:absolute;left:48px;top:0;width:62px;height:78px;border-radius:6px 14px 6px 6px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+#file .pg i{position:absolute;left:11px;height:3.2px;border-radius:2px;background:#c9c2b6}
+#file .lb{position:absolute;left:0;top:80px;width:160px;background:#2f6fdc;color:#fff;font-size:10.3px;line-height:17px;font-weight:600;text-align:center;border-radius:3px;white-space:nowrap;transform:rotate(-3deg)}
+.cur{width:17px;height:24px;z-index:9}
+/* loader */
+#ld{position:absolute;left:0;top:216px;width:360px;height:271px;background:#15120f;overflow:hidden}
+#win{left:0;top:0;width:360px;height:192px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 4%,#000 13%,#000 93%,transparent 100%)}
+.m{position:absolute;border-radius:9px;background:#221e1a;color:#e9e5de;font-size:13.05px;line-height:15px;white-space:nowrap;padding:5.7px 9px 6.3px;margin-top:-1.2px}
+.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#6ea4ee}
+.m.r{left:33px;border-radius:11px}.m.l{right:33px}
+.m.hi{background:#ffe033;color:#1d1a17}.m.hi small{color:#1d1a17}
+#scan{left:22px;width:316px;height:2px;background:#ffe033;border-radius:2px;box-shadow:0 0 14px 5px rgba(255,224,51,.33)}
+#st{left:0;right:0;top:213px;text-align:center;color:#fff;font-size:16.2px;line-height:22px;font-weight:600;letter-spacing:-.1px}
+#bar{left:113px;top:247px;width:133px;height:3px;border-radius:2px;background:#322d27;overflow:hidden}
+#bar i{position:absolute;right:0;top:0;bottom:0;background:#ffe033;border-radius:2px}
+#ready{inset:0;background:radial-gradient(circle 95px at 180px 68px,rgba(255,216,77,.2),rgba(21,18,15,0) 70%),#15120f}
+/* report */
+#rp{position:absolute;inset:0;background:#f7f2ea}
+.hd{position:absolute;left:24px;right:24px;top:49px;height:33px;border-bottom:1px solid #e6dfd3}
+.hd span{position:absolute;right:31px;top:5px;font-size:11.6px;font-weight:600;letter-spacing:-.1px}
+.hd em{position:absolute;left:0;top:5px;font-size:12.2px;font-style:normal;color:#8c8377}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.h{position:absolute;right:24px;font-family:Gara,Frank;font-weight:900;white-space:nowrap;letter-spacing:-.2px;font-size:35.7px;line-height:33px}
+.p{position:absolute;right:24px;font-size:15.2px;line-height:23.8px;letter-spacing:0;word-spacing:.3px;white-space:nowrap;color:#3a352e}
+.lab{position:absolute;font-size:15.5px;font-weight:500;color:#8c8377;white-space:nowrap}
+.cal{position:absolute;top:163px;width:150px;height:186px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;box-shadow:0 1px 3px rgba(0,0,0,.12);overflow:hidden}
+.cal u{position:absolute;left:0;right:0;top:0;height:43px;background:#e2162f;color:#fff;font-size:28px;font-weight:700;line-height:43px;text-align:center;text-decoration:none;letter-spacing:.3px}
+.cal s{position:absolute;left:0;right:0;top:52px;text-align:center;font-size:104px;line-height:122px;font-weight:900;letter-spacing:-5px;text-decoration:none;color:#111}
+.bar{position:absolute;width:33px;bottom:276px;background:#111;border-radius:4px 4px 0 0}
+.bv{position:absolute;width:33px;text-align:center;font-size:13.2px;font-weight:700}
+.bm{position:absolute;width:33px;text-align:center;font-size:11.8px;color:#8c8377;top:369px}
+.y{background:#ffe033;border-radius:3px 6px 4px 7px}
+.chip{position:absolute;right:24px;height:29px;border-radius:5px;background:#e9e4da;font-size:15px;line-height:29px;padding:0 9px;white-space:nowrap;color:#3a352e}
+.yc{position:absolute;height:28px;font-size:19px;font-weight:800;line-height:28px;padding:0 5px;white-space:nowrap;letter-spacing:-.4px}
+#end{position:absolute;inset:0;background:#000;color:#fff;text-align:center;font-family:Inter,Heebo;font-weight:700}
+</style></head><body>
+<div id="hook">אני מחליפה את הפרטיות שלי,<br>את הכבוד העצמי שלי ושנתיים<br>של העמדת פנים שעברתי אותו<br>בניתוח של 6 עמודים<br>למה זה נגמר</div>
+<div class="sc" id="sA"><div class="band" style="top:218px;height:204px"><img id="iA" src="officer.jpg"></div></div>
+<div class="sc" id="sB"><div class="band" style="top:244px;height:152px"><img id="iB" src="officer.jpg"></div></div>
+
+<div class="sc" id="sU"><div id="up">
+ <h3>גררו את הצ'אט לכאן</h3>
+ <div class="a" id="box"><div id="wave"></div><div id="fls"></div>
+  <div id="bx1"><svg style="position:absolute;left:128px;top:39px" width="36" height="48" viewBox="0 0 36 48"><path d="M5 1.500h17l12 12v28a5 5 0 0 1-5 5H5a3.500 3.500 0 0 1-3.500-3.500V5A3.500 3.500 0 0 1 5 1.500z M22 1.500v12h12" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 19v13M12.500 27l5.500 5.500 5.500-5.500" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div class="t" style="top:96px;font-size:13px;font-weight:500;color:#6d655a">או לחצו כדי להעלות</div></div>
+  <div id="bx2"><div class="t" id="um" style="top:65px;font-size:17px;font-weight:600"></div></div>
+  <div id="bx3"><div id="num" style="position:absolute;left:0;right:0;font-weight:800;letter-spacing:-1.5px;white-space:nowrap"></div>
+   <div class="t" id="sig" style="top:112px;font-size:14px;color:#6d655a"><svg width="19" height="14" viewBox="0 0 19 14" style="vertical-align:-1px"><rect y="9" width="3.500" height="5" fill="#2fbf5b"/><rect x="5" y="6" width="3.500" height="8" fill="#2fbf5b"/><rect x="10" y="3" width="3.500" height="11" fill="#2fbf5b"/><rect x="15" width="3.500" height="14" fill="#2fbf5b"/></svg> אות חזק</div></div>
+ </div>
+ <div class="a" id="btn">המשך ←</div>
+ <div class="a" id="file"><div class="pg"><i style="top:22px;width:36px"></i><i style="top:33px;width:40px"></i><i style="top:44px;width:34px"></i><i style="top:55px;width:28px"></i></div><div class="lb">צ'אט WhatsApp עם עומר.txt</div></div>
+ <svg class="a cur" id="cur" viewBox="0 0 17 24"><path d="M1 1v19.500l5-4.600 3.400 7.400 3.300-1.500-3.300-7.200h6.800z" stroke="#fff" stroke-width="1.400"/></svg>
+</div></div>
+
+<div class="sc" id="sL"><div id="ld"><div class="a" id="win"><div class="a" id="ch" style="left:0;right:0;top:0"></div></div><div class="a" id="scan"></div><div class="a" id="st"></div><div class="a" id="bar"><i id="bi"></i></div>
+ <div class="a" id="ready"><div class="a" id="chk" style="left:155px;top:43px;width:50px;height:50px;border-radius:50%;background:#ffe033"><svg width="50" height="50" viewBox="0 0 24 24"><path d="M7.300 12.400l3.300 3.300L17 9" fill="none" stroke="#1d1a17" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="a" style="left:0;right:0;top:115px;text-align:center;color:#fff;font-size:28.4px;font-weight:700;letter-spacing:-.3px">הדוח שלכם מוכן</div><div class="a" style="left:100px;top:164px;width:160px;height:42px;border-radius:21px;background:#ffe033;font-size:15.5px;font-weight:700;line-height:42px;text-align:center;color:#1d1a17">לקריאת הדוח ←</div></div>
+</div></div>
+
+<div class="sc" id="sR"><div id="rp"></div></div>
+<div class="sc" id="sE"><div id="end">
+ <div class="a" style="left:0;right:0;top:203px;font-size:36.6px;line-height:39.6px;letter-spacing:-1px">בכל צ'אט<br>מסתתר סיפור.</div>
+ <div class="a" id="e2" style="left:0;right:0;top:298.5px;font-size:36.4px;line-height:38px;color:#ffe033;letter-spacing:-.9px">תחקרו את שלכם.</div>
+ <div class="a" id="e3" style="inset:0">
+  <svg class="a" style="left:145px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#35d366"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <svg class="a" style="left:186px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#2f9bf4"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <div class="a" style="left:0;right:0;top:415px;font-weight:400;font-size:13.4px;color:#e4e4e4;letter-spacing:.1px">whatolliethinks.com</div></div>
+</div></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const last=(f,a)=>{let r=a[0][1];for(const[x,v]of a)if(f>=x)r=v;return r};
+const S=['sA','sB','sU','sL','sR','sE'];const show=i=>S.forEach(s=>$(s).style.display=s==i?'block':'none');
+/* loader chat */
+const L=[['O','זה הזכיר לי אותך'],['','נפרדנו עומר'],['O','חחח נכון'],['','למה זה נגמר'],['O','אני פשוט צריך לעבוד על עצמי'],['','אוקיי'],['O','מגיע לך יותר'],['','יותר ממה'],['O','חחח'],['','אגב אני בסדר'],['O','מזל טוב 🎂'],['','היומולדת שלי היה ביום שלישי'],['O','חחח סורי'],['','עברתי את זה']];
+const HI=['זה הזכיר לי אותך','אני פשוט צריך לעבוד על עצמי','מגיע לך יותר','חחח','מזל טוב 🎂','חחח סורי'];
+const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>עומר</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,n&&HI.includes(t)]);Y+=n?46.5:35.5}
+const OFF=-11;
+const HIF={332:116,333:112,334:108,337:179,338:175,339:171,340:168,343:45,344:110,345:93,346:157,350:172,351:155,352:139,354:24,358:38,360:87,361:152,362:135,375:81,377:130,379:177,380:161,382:128,383:110,384:94,385:78,386:60,387:44,388:27,390:74,391:59,392:124,394:172,399:88,400:72,401:55,402:38,403:21};
+const PER=L.reduce((a,[n])=>a+(n?46.5:35.5),0);
+/* scanlijn-y per frame 312..403, gemeten op het Italiaanse origineel (0 = niet in beeld) */
+const SCY=[393,382,369,354,338,321,304,288,272,259,247,238,232,230,232,238,247,259,273,288,305,321,338,354,369,382,393,401,0,231,244,269,300,334,365,390,0,404,389,363,331,297,266,243,231,234,252,279,312,345,375,397,0,400,381,352,319,286,257,237,230,239,260,290,323,356,384,402,0,395,372,341,308,275,249,233,231,245,270,301,335,366,391,0,404,388,362,330,296,265,242,231];
+const ST=[[313,'עובר על 96,214 הודעות...'],[341,'מכיר את עומר...'],[345,'מחפש את היום שזה נגמר...'],[349,'קורא שוב את מרץ...'],[353,'זה לא היה מרץ...'],[357,'בודק את נובמבר...'],[361,'זה היה נובמבר...'],[365,'מתרגם "חחח"...'],[368,'סופר את כל ה"חחח"...'],[372,'מכיר את נועה...'],[376,'מחפש סגירת מעגל...'],[380,'עדיין מחפש סגירת מעגל...'],[384,'קורא טיוטות מ-3 בלילה...'],[388,'פותח את ה"מזל טוב"...'],[392,'סופר מי השאיר את מי על וי...'],[396,'בודק שוב את ההוכחות...'],[400,'סורי, נועה...']];
+const SC=[[312,393],[326,232],[338,393],[342,245],[347,391],[350,389],[356,230],[361,345],[362,393],[367,353],[372,230],[378,383],[381,396],[388,232],[394,392],[397,388],[403,231]];
+function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
+ const o=PER+OFF+(f<=340?(f-313)*4:27*4-10+(f-340)*16.8);$('ch').style.transform=`translateY(${-o}px)`;
+ const s0=SCY[f-312]||0,sy=s0?s0-216:190;$('scan').style.top=sy+'px';$('scan').style.opacity=s0?1:.75;
+ for(const[d,y,h,k]of MS){const c=y-o+h/2;d.classList.toggle('hi',!!k&&HIF[f]!=null&&Math.abs(HIF[f]-c)<15)}
+ $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';
+ const s=kf(f,[[404,.72],[408,1.06],[411,1]]);$('chk').style.transform=`scale(${s})`}
+/* upload */
+for(let i=0;i<9;i++){const d=document.createElement('div');d.className='fl';$('fls').appendChild(d)}
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+const OVER=155;
+function up(f){
+ const fx=kf(f,[[133,372],[135,345],[137,328],[139,287],[141,274],[143,248],[145,233],[147,220],[152,192],[156,180],[168,177],[172,170]]),fy=kf(f,[[133,432],[135,424],[137,420],[139,414],[141,392],[143,385],[145,375],[147,366],[152,355],[156,349],[168,349],[170,353],[172,366]])-216;
+ const fs=kf(f,[[133,1],[168,1],[170,.62],[172,.22]]),fo=kf(f,[[170,1],[172,.5]]);const dr=f<173;
+ const F=$('file');F.style.display=dr&&f>=133?'block':'none';F.style.left=(fx-80)+'px';F.style.top=(fy-48)+'px';F.style.transform=`scale(${fs})`;F.style.opacity=fo;
+ const over=f>=OVER;const bx=$('box');bx.style.background=over?'#f1e9d8':'#fbf8f3';bx.style.borderColor=over?'#e2ad12':'#b9ae9d';bx.style.borderStyle=over?'solid':'dashed';
+ bx.style.transform=`scale(${kf(f,[[243,1],[245,1.03],[249,1]])})`;
+ $('bx1').style.display=f<OVER?'block':'none';$('bx1').style.opacity=1;if(f>=OVER&&f<166){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[OVER,1],[166,0]])}
+ $('bx2').style.display=f>=173&&f<200?'block':'none';$('um').textContent=f<185?'מעלים...':'בודקים את ההודעות...';
+ $('bx3').style.display=f>=200?'block':'none';const big=f>=245;
+ $('num').innerHTML=fmt(kf(f,[[199,0],[200,1092],[202,10160],[205,22840],[210,41551],[215,57304],[220,70190],[225,80313],[230,87794],[235,92783],[240,95480],[243,96121],[244,96196],[245,96214]]))+` <svg width="${big?43:42}" height="${big?43:42}" viewBox="0 0 24 24" style="vertical-align:${big?-5:-4}px"><path d="M12 3.500c4.900 0 8.500 3.400 8.500 7.700s-3.600 7.700-8.500 7.700c-1.200 0-2.400-.2-3.400-.6L4 20l1.300-3.800C4.200 14.800 3.500 13.100 3.500 11.200 3.500 6.900 7.100 3.500 12 3.500z" fill="none" stroke="#1d1a17" stroke-width="2"/></svg>`;
+ $('num').style.fontSize=(big?62:60)+'px';$('num').style.top=(big?32:34)+'px';$('sig').style.display=f>=243?'block':'none';$('sig').style.opacity=kf(f,[[243,.3],[247,1]]);
+ const wh=kf(f,[[176,0],[185,40],[200,120],[212,160]]);$('wave').style.height=wh+'px';$('wave').style.display=f>=176?'block':'none';
+ [...$('fls').children].forEach((d,i)=>{const p=((f*1.3+i*37)%170);d.style.left=(18+i*31+Math.sin(f/9+i)*6)+'px';d.style.bottom=p+'px';d.style.display=f>=178&&p<wh-8?'block':'none';d.style.opacity=.75-p/260});
+ const on=f>=245;$('btn').style.background=on?'#111':'#d8d2c8';$('btn').style.color=on?'#fff':'#9a9287';
+ const cx=dr?fx+13:kf(f,[[172,183],[185,300],[200,302],[246,295],[252,265],[264,240]]),cy=dr?fy+8:kf(f,[[172,374],[185,407],[200,408],[246,417],[252,447],[264,462]])-216;$('cur').style.left=cx+'px';$('cur').style.top=cy+'px';$('cur').style.display=f>=133?'block':'none';
+ $('cur').querySelector('path').setAttribute('fill',f>=250?'#fff':'#111');$('cur').querySelector('path').setAttribute('stroke',f>=250?'#111':'#fff')}
+/* report pages */
+const ol=(x,y,s)=>`<div class="ol" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>`;
+const HD=n=>`<div class="hd">${ol(288,0,24)}<span>What Ollie Thinks</span><em>עמוד ${n} מתוך 6</em></div>`;
+const BV=[62,58,49,12,7,4,2,1],BM=["אוג'","ספט'","אוק'","נוב'","דצמ'","ינו'","פבר'",'מרץ'],BX=i=>24+(7-i)*39.7,BB=332;
+const PG=[
+[419,HD(1)+`<div class="h" style="top:92px">היום שבו זה נגמר</div><div class="lab" style="right:24px;top:137px">מה שאת חושבת</div><div class="lab" style="right:186px;top:137px">מה שקרה</div>
+<div class="cal" style="left:186px"><u>מרץ</u><s>14</s></div><div class="cal" style="left:24px"><u>נובמבר</u><s>2</s></div>
+<svg class="a" style="left:186px;top:163px" width="150" height="186"><path id="x1" d="M9 30L143 158" stroke="#e2162f" stroke-width="5.500" stroke-linecap="round" fill="none"/><path id="x2" d="M141 28L9 158" stroke="#e2162f" stroke-width="5.500" stroke-linecap="round" fill="none"/></svg>
+<svg class="a" style="left:24px;top:163px" width="150" height="186"><ellipse id="cc" cx="76" cy="111" rx="54" ry="70" stroke="#f5d90a" stroke-width="4.500" fill="none" transform="rotate(-96 76 111)"/></svg>
+<div class="p" style="top:369px">נועה, את חושבת שזה נגמר במרץ, באוטו שלו. זה<br>נגמר בנובמבר, בלילה שהוא התחיל לענות על<br>המגילות שלך ב"חחח". הוא פשוט שכח לספר לך.</div>`],
+[466,HD(2)+`<div class="h" style="top:92px">הוא עזב לאט. ובנימוס.</div><div class="lab" style="right:24px;top:137px">מילים בהודעה של עומר</div>`+BV.map((v,i)=>`<div class="bar" id="b${i}" style="left:${BX(i)}px;bottom:${640-BB}px;${i==7?'background:#f5d90a;':''}"></div><div class="bv" style="left:${BX(i)}px;top:${BB-v*2.145-21}px">${v}</div><div class="bm" style="left:${BX(i)}px;top:${BB+5}px">${BM[i]}</div>`).join('')+`<div class="chip" id="hh" style="right:auto;left:21px;top:262px;height:41px;line-height:41px;font-size:20px;border-radius:8px;padding:0 13px">חח</div>
+<div class="p" style="top:372px">אף אחד לא טורק דלת מילה אחת בכל פעם. הוא<br>כן. עד פברואר כבר היית במערכת יחסים עם<br>אגודל.</div>`],
+[513,HD(4)+`<div class="h" style="top:92px">עומר, בתרגום</div><div class="a" id="b4" style="right:24px;top:137px;width:300px;height:91px;border-radius:13px 13px 4px 13px;background:#e9e4da;font-size:27.5px;line-height:35px;padding:10px 18px;letter-spacing:-.2px;color:#2a2621;transform-origin:100% 0;white-space:nowrap">אני פשוט צריך<br>לעבוד על עצמי</div>
+<div class="a y" id="nw" style="right:24px;top:237px;width:216px;height:61px;transform-origin:70% 50%"><div class="h" style="right:9px;top:13px;font-size:48px;line-height:38px">"לא איתך."</div></div>
+<div id="t1"><div class="chip" style="top:305px">מגיע לך יותר</div><div class="yc y" style="right:129px;top:306px">"מצאתי יותר."</div></div>
+<div id="t2"><div class="chip" style="top:344px">מקווה שאת בטוב</div><div class="yc y" style="right:159px;top:345px">"משעמם לי."</div></div>
+<div class="p" style="top:393px">מאז הפרידה הוא שלח לך "זה הזכיר לי אותך"<br>תשע פעמים. הוא לא עובד על עצמו, נועה.</div>`],
+[560,HD(6)+`<div class="a" style="left:19px;top:87px;width:322px;height:277px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(-1.600deg)"><div class="a" style="left:7px;top:7px;right:7px;bottom:7px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:0% 50%"></div>
+<svg class="a" style="left:0;top:0" width="322" height="277"><ellipse id="tc" cx="225" cy="198" rx="40" ry="54" stroke="#e2162f" stroke-width="4.200" fill="none" transform="rotate(-6 225 198)"/></svg></div>
+<div class="a y" id="y1" style="right:24px;top:380.5px;height:33.5px;border-radius:1px"></div><div class="a y" id="y2" style="right:24px;top:415px;height:33px;border-radius:1px"></div>
+<div class="h" style="top:381px;right:27px;font-size:34.3px;line-height:34px">ימים שאת אחריו:<br>0.</div>
+<div class="p" style="top:480px;color:#9b9388">כתבת "עברתי את זה" 41 פעמים. ואז העלית אותו<br>אליי ב-1 בלילה, ליתר ביטחון.</div>`]];
+let CUR=-1;
+function dash(el,t){const n=el.getTotalLength();el.style.strokeDasharray=n;el.style.strokeDashoffset=n*(1-cl(t,0,1))}
+function rp(f){let k=0;PG.forEach((p,i)=>{if(f>=p[0])k=i});if(k!=CUR){$('rp').innerHTML=PG[k][1];CUR=k}
+ const d=f-PG[k][0];$('rp').style.top=([14,7,3][d]??0)+'px';
+ if(k==0){dash($('x1'),(f-428)/7);dash($('x2'),(f-436)/7);dash($('cc'),(f-446)/8)}
+ if(k==1){BV.forEach((v,i)=>{$('b'+i).style.height=v*2.145*cl((f-467-i*2.900)/4,0,1)+'px'});const h=$('hh');h.style.display=f>=493?'block':'none';h.style.transform=`scale(${kf(f,[[493,.7],[496,1.05],[498,1]])})`}
+ if(k==2){$('b4').style.display=f>=515?'block':'none';$('b4').style.transform=`scale(${kf(f,[[515,.6],[517,1.03],[520,1]])})`;const n=$('nw');n.style.display=f>=526?'block':'none';n.style.transform=`rotate(-1deg) scale(${kf(f,[[526,1.3],[528,1.04],[530,1]])})`;$('t1').style.display=f>=537?'block':'none';$('t1').style.opacity=kf(f,[[537,.35],[539,1]]);$('t2').style.display=f>=542?'block':'none';$('t2').style.opacity=kf(f,[[542,.35],[543,1]])}
+ if(k==3){dash($('tc'),(f-564)/8);$('y1').style.width=226*cl((f-575)/5.5,0,1)+'px';$('y2').style.width=33*cl((f-587)/6,0,1)+'px'}}
+function place(im,W,x,y){im.style.width=W+'px';im.style.left=x+'px';im.style.top=y+'px'}
+window.render=f=>{
+ $('hook').style.display=f<419?'block':'none';
+ if(f<130){show('sA');place($('iA'),360,0,0)}
+ else if(f<269){show('sU');up(f)}
+ else if(f<312){show('sB');place($('iB'),360,0,0)}
+ else if(f<419){show('sL');ld(f)}
+ else if(f<607){show('sR');rp(f)}
+ else{show('sE');$('e2').style.opacity=kf(f,[[653,0],[654,1]]);$('e3').style.opacity=kf(f,[[684,0],[685,1]])}
+};
+</script></body></html>
