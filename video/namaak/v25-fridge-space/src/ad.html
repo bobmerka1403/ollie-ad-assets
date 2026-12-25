@@ -97,12 +97,12 @@ const S=['sA','sB','sU','sL','sR','sE'];const show=i=>S.forEach(s=>$(s).style.di
 /* loader chat */
 const L=[['T','my roommate’s gone all weekend 👀'],['','nice, more fridge space 😂'],['T','…yeah'],['T','i had a dream about you'],['','was i a dog again'],['T','no noah'],['T','it’s cold in here'],['','check the thermostat'],['T','you’d make a great boyfriend'],['','haha thanks, for who?'],['T','goodnight noah.']];
 const HI=['i had a dream about you','you’d make a great boyfriend','goodnight noah.','my roommate’s gone all weekend 👀','it’s cold in here'];
-const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>Tess</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,n&&HI.includes(t)]);Y+=n?42:31}
-const PER=418;
+const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>Tess</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,n&&HI.includes(t)]);Y+=n?46:35}
+const PER=L.reduce((a,[n])=>a+(n?46:35),0);
 const ST=[[313,'Catching up on 41,206 messages…'],[341,'Getting to know Tess…'],[345,'Flagging the 11 PM messages…'],[349,'Decoding the 👀…'],[353,'It means come over…'],[357,'Reading Noah’s reply…'],[361,'Fridge space?…'],[365,'Getting to know Noah…'],[368,'Oh no, Noah…'],[372,'Decoding “it’s cold in here”…'],[376,'He sent a thermostat…'],[380,'Counting the signals…'],[384,'Counting the ones he saw…'],[388,'Still zero…'],[392,'Checking if Noah is ok…'],[396,'Double-checking, it’s bad…'],[400,'Sorry, Noah…']];
 const SC=[[312,393],[326,232],[338,393],[342,245],[347,391],[350,389],[356,230],[361,345],[362,393],[367,353],[372,230],[378,383],[381,396],[388,232],[394,392],[397,388],[403,231]];
 function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
- const o=PER+2+(f<=340?(f-313)*4:27*4+(f-340)*17);$('ch').style.transform=`translateY(${-o}px)`;
+ const o=PER-6+(f<=340?(f-313)*4:27*4-32+(f-340)*17);$('ch').style.transform=`translateY(${-o}px)`;
  const sy=kf(f,SC)-216;$('scan').style.top=sy+'px';
  for(const[d,y,h,k]of MS){const c=y-o+h/2;d.classList.toggle('hi',k&&c>-30&&c<220&&Math.abs(sy-c)<h/2+7)}
  $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';

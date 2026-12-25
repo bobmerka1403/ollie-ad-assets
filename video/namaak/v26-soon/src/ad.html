@@ -95,14 +95,14 @@ function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k
 const last=(f,a)=>{let r=a[0][1];for(const[x,v]of a)if(f>=x)r=v;return r};
 const S=['sA','sB','sU','sL','sR','sE'];const show=i=>S.forEach(s=>$(s).style.display=s==i?'block':'none');
 /* loader chat */
-const L=[['L','we should totally do lisbon 😍'],['','when'],['L','soon!!'],['','i think i need some space'],['L','wait can i see you tonight'],['','ok'],['L','actually crazy week, next week?'],['','sure'],['L','you’re different you know'],['','different how'],['L','haha'],['L','i miss you'],['','it’s 2:14 am luca'],['L','i know'],['','so are we doing lisbon?']];
+const L=[['L','i miss you'],['','it’s 2:14 am luca'],['L','i know'],['','so are we doing lisbon?'],['L','we should totally do lisbon 😍'],['','when'],['L','soon!!'],['','i think i need some space'],['L','wait can i see you tonight'],['','ok'],['L','actually crazy week, next week?'],['','sure'],['L','you’re different you know'],['','different how'],['L','haha']];
 const HI=['we should totally do lisbon 😍','actually crazy week, next week?','i miss you','soon!!','wait can i see you tonight','haha'];
-const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>Luca</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,n&&HI.includes(t)]);Y+=n?42:31}
-const PER=553;
+const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>Luca</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,n&&HI.includes(t)]);Y+=n?46:35}
+const PER=L.reduce((a,[n])=>a+(n?46:35),0);
 const ST=[[313,'Catching up on 41,206 messages…'],[341,'Getting to know Luca…'],[345,'Flagging the 2am messages…'],[349,'Decoding “we should”…'],[353,'Counting the maybes…'],[357,'Getting to know Maya…'],[361,'Reading between the lines…'],[365,'Looking for Lisbon…'],[368,'Still looking for Lisbon…'],[372,'Spotting the pattern…'],[376,'Following the plot twists…'],[380,'Noticing who left who on read…'],[384,'Judging the emojis…'],[388,'Translating “haha”…'],[392,'Translating “soon”…'],[396,'Double-checking the receipts…'],[400,'Sorry, Maya…']];
 const SC=[[312,393],[326,232],[338,393],[342,245],[347,391],[350,389],[356,230],[361,345],[362,393],[367,353],[372,230],[378,383],[381,396],[388,232],[394,392],[397,388],[403,231]];
 function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
- const o=PER+2+(f<=340?(f-313)*4:27*4+(f-340)*17);$('ch').style.transform=`translateY(${-o}px)`;
+ const o=PER-6+(f<=340?(f-313)*4:27*4-32+(f-340)*17);$('ch').style.transform=`translateY(${-o}px)`;
  const sy=kf(f,SC)-216;$('scan').style.top=sy+'px';
  for(const[d,y,h,k]of MS){const c=y-o+h/2;d.classList.toggle('hi',k&&c>-30&&c<220&&Math.abs(sy-c)<h/2+7)}
  $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';

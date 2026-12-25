@@ -121,12 +121,12 @@ const S=['sA','sB','sU','sL','sR','sI','sE'];const show=i=>S.forEach(s=>$(s).sty
 /* loader chat */
 const L=[['B','are we ok?'],['','i’m fine'],['B','ok good!'],['','ok good???'],['B','can i go out with the guys friday'],['','do whatever you want'],['B','thanks babe!!'],['','wow'],['B','what did i do'],['','if you don’t know i’m not telling you'],['B','sorry 😔'],['','who is sarah'],['B','my sister']];
 const HI=['ok good???','if you don’t know i’m not telling you','who is sarah'];
-const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>Ben</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,HI.includes(t)]);Y+=n?42:31}
-const PER=480;
+const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>Ben</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?35.5:24.5,HI.includes(t)]);Y+=n?46:35}
+const PER=L.reduce((a,[n])=>a+(n?46:35),0);
 const ST=[[313,'Catching up on 187,412 messages…'],[341,'Getting to know Ben…'],[345,'Decoding “i’m fine”…'],[349,'She wasn’t fine…'],[353,'Decoding “do whatever”…'],[357,'Ben, don’t do whatever…'],[361,'Grading the secret tests…'],[365,'Finding Sarah…'],[368,'It’s his sister…'],[372,'Getting to know Lauren…'],[376,'Reading Ben’s apologies…'],[380,'All 91 of them…'],[384,'Finding what he did…'],[388,'He didn’t do it…'],[392,'Finding the toxic one…'],[396,'Double-checking…'],[400,'Sorry, Lauren…']];
 const SC=[[312,393],[326,232],[338,393],[342,245],[347,391],[350,389],[356,230],[361,345],[362,393],[367,353],[372,230],[378,383],[381,396],[388,232],[394,392],[397,388],[403,231]];
 function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
- const o=PER+2+(f<=340?(f-313)*4:27*4+(f-340)*17);$('ch').style.transform=`translateY(${-o}px)`;
+ const o=PER-6+(f<=340?(f-313)*4:27*4-32+(f-340)*17);$('ch').style.transform=`translateY(${-o}px)`;
  const sy=kf(f,SC)-216;$('scan').style.top=sy+'px';
  for(const[d,y,h,k]of MS){const c=y-o+h/2;d.classList.toggle('hi',k&&c>-30&&c<220&&Math.abs(sy-c)<h/2+7)}
  $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';
