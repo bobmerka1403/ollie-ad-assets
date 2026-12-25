@@ -1,0 +1,47 @@
+# ES video 3 (toxic, man): sjabloon v27 -> Spaanse tekst (letterlijk van Brandons ES-origineel), eigen pagina's, WhatsApp-slot. python3 _bouw.py.txt ad.html <map met es_common.py>
+import sys;sys.path.insert(0,sys.argv[2]);from es_common import *;import wa_es
+d=Doc(sys.argv[1]);R=d.R
+R('Me exporting 187,412<br>private messages with<br>my boyfriend just to hear<br>an AI say I’m the toxic one.','Yo exportando 187,412<br>mensajes privados con mi novia<br>solo para que una IA me diga<br>que el tóxico soy yo')
+R('<div class="band" style="top:226px;height:195px">','<div class="band" style="top:218px;height:188px">');R('<div class="band" style="top:244px;height:150px">','<div class="band" style="top:244px;height:152px">')
+R("$('num').style.fontSize=(big?50:40)+'px';$('num').style.top=(big?38:48)+'px'","$('num').style.fontSize=(big?55:43)+'px';$('num').style.top=(big?38:48)+'px'")
+common(d,'Chat de WhatsApp con Sofía.txt')
+R("$('num').style.fontSize=(big?60:47)+'px';$('num').style.top=(big?33:44)+'px'","$('num').style.fontSize=(big?53:42)+'px';$('num').style.top=(big?37:47)+'px'")
+R('font-weight:800;letter-spacing:-.6px;white-space:nowrap','font-weight:800;letter-spacing:-1.800px;white-space:nowrap')
+R('.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#6ea4ee}','.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#5fc7c9}')
+block(d,"const L=[","const HI=","const L=[['S','¿te hice algo?'],['','no'],['S','¿seguro?'],['','sí'],['S','no tienes que hablar, solo dime que<br>llegaste bien'],['','mira este mapache jaja'],['S','un mapache, diego.'],['S','te dejé comida en la puerta'],['','ok gracias'],['S','buenas noches ❤️'],['S','buenas noches ❤️'],['S','¿te hice algo?']];\n")
+block(d,"const HI=","const MS=","const HI=['¿seguro?','buenas noches ❤️','no tienes que hablar, solo dime que<br>llegaste bien'];const MH=(n,t)=>(n?46.500:34)+(t.includes('<br>')?16:0);\n")
+R('<small>Ben</small>','<small>Sofía</small>')
+R("MS.push([d,Y,n?35.5:24.5,HI.includes(t)]);Y+=n?46:35}","MS.push([d,Y,MH(n,t)-10,HI.includes(t)]);Y+=MH(n,t)}")
+R("const PER=L.reduce((a,[n])=>a+(n?46:35),0);","const PER=L.reduce((a,[n,t])=>a+MH(n,t),0);")
+R("const o=PER-6+(f<=340?(f-313)*4:27*4-32+(f-340)*17);","const o=PER-5+(f<=340?(f-313)*3.700:107+(f-341)*16.500);")
+block(d,"const ST=[","const SC=[","const ST=[[313,'Leyendo 187,412 mensajes…'],[341,'Conociendo a Sofía…'],[345,'Contando los “¿te hice algo?”…'],[349,'Sigo contando…'],[353,'Conociendo a Diego…'],[357,'Leyendo el testamento de las 2…'],[361,'Leyendo qué contestó Diego…'],[365,'Eso fue todo…'],[368,'Viendo el mapache…'],[372,'Encontrando la comida…'],[376,'Contando las buenas noches…'],[380,'Contando las de Diego…'],[384,'Buscando al tóxico…'],[388,'Viendo quién dejó en visto…'],[392,'Revisando otra vez…'],[396,'Y otra vez…'],[400,'Perdón, Diego…']];\n")
+BN=lambda i,t:f'<div class="a" id="bn{i}" style="left:24px;top:{t}px;width:228px;height:50px;border-radius:13px;background:#e9e4da;font-size:24px;line-height:48px;padding-left:16px;letter-spacing:-.4px;color:#2a2621;transform-origin:0 0;white-space:nowrap">buenas noches ❤️</div>'
+block(d,"const PG=[","let CUR=-1;",'''const PG=[
+[419,HD(1)+`<div class="h" style="top:90px">“¿te hice algo?”</div><div class="lab" style="left:24px;top:137px">Veces que Sofía preguntó</div>
+<div class="a" id="n61" style="left:22px;top:152px;font-size:66px;line-height:72px;font-weight:900;letter-spacing:-3px;color:#111">0</div><div class="a" id="bb" style="left:24px;top:228px;height:18px;border-radius:3px;background:#111"></div>
+<div id="yn"><div class="lab" style="left:24px;top:262px">Veces que preguntaste tú</div><div class="a" id="n2" style="left:22px;top:277px;font-size:66px;line-height:72px;font-weight:900;letter-spacing:-3px;color:#111">1</div><div class="a" style="left:24px;top:352px;width:5px;height:20px;border-radius:2px;background:#f5d90a"></div></div>
+<div class="p" style="top:398px">Preguntó en el dentista, Diego. Preguntó<br>dos veces en el cine, contigo al lado. Tú<br>dijiste “no” 388 veces.</div>`],
+[466,HD(3)+`<div class="h" style="top:90px">Dejaste de<br>decir buenas<br>noches. Ella no.</div>'''+BN(1,201)+BN(2,261)+BN(3,320)+'''
+<div class="a y" id="co" style="left:24px;top:372px;width:314px;height:45px;transform-origin:30% 50%"><div class="h" style="left:7px;top:5px;font-size:31px;line-height:36px;-webkit-text-stroke:.9px #1d1a17">47 noches seguidas.</div></div>
+<div class="p" style="top:447px">La noche 31 le puso signos de<br>interrogación. Estabas en línea.</div>`],
+[513,HD(4)+`<div class="h" style="top:90px">Te mandó un<br>testamento<br>a las 2 a. m.</div>
+<div class="a" id="b1" style="left:24px;top:201px;width:299px;height:122px;border-radius:5px;background:#e9e4da;font-size:12.300px;line-height:16.100px;padding:10px 8px;letter-spacing:-.300px;color:#2a2621;transform-origin:0 0;white-space:nowrap">hola, sé que es tarde y no quiero pelear, es que<br>siento que solo yo me doy cuenta cuando no<br>estamos bien. hoy te pregunté por el domingo y<br>me mandaste un mapache. me encantó el<br>mapache. pero yo quería hablar del domingo, y<br>no tienes que arreglar nada, solo quiero saber<br>que estás conmigo en esto…</div>
+<div id="rp2"><div class="lab" style="right:24px;top:334px;font-size:14px">Tú, 11:40 a. m.</div><div class="a" style="left:43px;top:362px;width:293px;height:46px;border-radius:9px;background:#d9fdd3;font-size:21.500px;line-height:45px;padding-left:15px;letter-spacing:-.4px;color:#1d1a17;white-space:nowrap">perdón, me dormí. ¿luego?</div></div>
+<div class="p" style="top:432px">No te dormiste. Le mandaste el mapache a<br>otras cuatro personas.</div>`],
+[560,HD(6)+`<div class="a" style="left:21px;top:91px;width:318px;height:272px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(-1.500deg)"><div class="a" style="left:7px;top:7px;right:7px;bottom:7px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover"></div>
+<svg class="a" style="left:0;top:0" width="318" height="272"><ellipse id="tc" cx="204" cy="120" rx="52" ry="64" stroke="#e2162f" stroke-width="4.800" fill="none" transform="rotate(6 204 120)"/></svg></div>
+<div class="a y" id="y1" style="left:24px;top:388px;height:44px"></div>
+<div class="h" style="top:390px;left:29px;font-size:41px;line-height:42px;-webkit-text-stroke:1px #1d1a17">Eres tú, Diego.</div>
+<div class="p" style="top:479px;color:#9b9388">Lo revisé dos veces, porque ella me lo pidió.<br>Cree que es ella. Lo creyó 388 veces.</div>`]];
+''')
+block(d," if(k==0){","/* iMessage-slot */",''' const pop=(e,a)=>{e.style.display=f>=a?'block':'none';e.style.transform=`scale(${kf(f,[[a,.600],[a+5,1.030],[a+8,1]])})`};
+ if(k==0){const t=[0,0,91,130,164,193,218,239,257,272,283,292,299,304,307,309,310,311][cl(f,419,436)-419]/311;$('n61').textContent=Math.round(388*t);$('bb').style.width=312*t+'px';$('yn').style.display=f>=434?'block':'none';$('n2').textContent=f>=450?'4':f>=443?'3':f>=436?'2':'1'}
+ if(k==1){pop($('bn1'),466);pop($('bn2'),476);pop($('bn3'),484);const n=$('co');n.style.display=f>=492?'block':'none';n.style.transform=`rotate(-2deg) scale(${kf(f,[[492,1.160],[494,1.030],[496,1]])})`}
+ if(k==2){pop($('b1'),514);$('rp2').style.display=f>=517?'block':'none';$('rp2').style.opacity=kf(f,[[517,.300],[521,1]])}
+ if(k==3){dash($('tc'),(f-564)/10);$('y1').style.width=268*cl((f-576)/5,0,1)+'px'}}
+''')
+wa_es.install(d,'Sofía ❤️','Diego y Sofía: 187,412 mensajes y<br>una persona tóxica','Informe de Ollie','tenías razón',
+ [[616,'t'],[619,'te'],[621,'ten'],[626,'tení'],[631,'tenía'],[635,'tenías'],[638,'tenías '],[643,'tenías r'],[646,'tenías ra'],[650,'tenías raz'],[654,'tenías razó'],[656,'tenías razón']],
+ {'':['Hola','Te','Yo'],'t':['“t”','tenías','tengo'],'te':['“te”','tenías','tengo'],'ten':['“ten”','tenías','tengo'],'tení':['“tení”','tenías','tenía'],'tenía':['“tenía”','tenías',''],'tenías':['“tenías”','tenías',''],' ':['que','no','pero'],'r':['“r”','razón','razones'],'ra':['“ra”','razón','razones'],'raz':['“raz”','razón','razones'],'razó':['“razó”','razón',''],'razón':['“razón”','razón','']},pos='50% 40%',t_send=675,t_tick1=684,t_tick2=702)
+R("$('e2').style.opacity=kf(f,[[777,0],[781,1]]);$('e3').style.opacity=kf(f,[[808,0],[812,1]])","$('e2').style.opacity=kf(f,[[778,0],[780,1]]);$('e3').style.opacity=kf(f,[[809,0],[812,1]])")
+d.save()
