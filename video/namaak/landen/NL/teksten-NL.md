@@ -108,7 +108,7 @@ Je typte 41 keer "ik ben over je heen". Daarna uploadde je hem om 1 uur 's nacht
 **Pagina 1:** ⚖️ Max tegen Roos / Ruzies in het dossier: 1.581 / Ruzies die iemand won: 0
 Ik heb nog nooit een relatie met zoveel rechtszaken gelezen. Eén ruzie over een vork duurde negen dagen en eindigde in gelijkspel.
 
-**Pagina 2:** Roos over Roos: "ik ben echt zó makkelijk" / 214 klachten.
+**Pagina 2:** Roos, volgens Roos: "ik ben echt zó makkelijk" / 214 klachten.
 - je ademt zo hard (ingediend om 03:00)
 - je zei "oke." (in hoger beroep)
 
@@ -149,7 +149,7 @@ Bewijsstuk A, omcirkeld. Hij is er trots op. Zij werkt aan het hoger beroep.
 **Laadregels:** 41.206 berichten lezen… / Sem leren kennen… / De appjes van 02:00 markeren… / "we moeten echt een keer" ontcijferen… / Elke "misschien" tellen… / Lotte leren kennen… / Tussen de regels lezen… / Lissabon zoeken… / Nog steeds Lissabon zoeken… / Een patroon gevonden… / De plottwists volgen… / Kijken wie wie op gelezen laat… / De emoji's beoordelen… / "haha" vertalen… / "snel" vertalen… / Het bewijs nog een keer checken… / Sorry, Lotte…
 
 **Pagina 1:** Sem, vertaald (02:14)
-- mis je = "Ik kan niet slapen."
+- mis je = "Ik ben wakker."
 - sorry zie dit nu pas = "Ik zag het wel."
 - snel weer afspreken! = "Liever niet."
 
