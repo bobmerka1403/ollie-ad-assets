@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Hook;src:url(fonts/hook.woff2)}
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'Inter','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#1d1a17}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.a{position:absolute}
+#hook{position:absolute;left:0;right:0;top:73.6px;text-align:center;color:#fff;font-family:Inter;font-weight:700;font-size:20.15px;letter-spacing:-.55px;line-height:26.3px;white-space:nowrap;z-index:5}
+.band{position:absolute;left:0;width:360px;overflow:hidden;background:#000}
+.band img{display:none}
+/* upload */
+#up{position:absolute;left:0;top:216px;width:360px;height:271px;background:#f7f2ea;overflow:hidden}
+#up h3{position:absolute;left:0;right:0;top:17px;text-align:center;font-size:19.6px;font-weight:700;letter-spacing:-.45px;white-space:nowrap}
+#box{left:34px;top:54px;width:292px;height:155px;border-radius:10px;border:1.2px dashed #b9ae9d;background:#fbf8f3;overflow:hidden;text-align:center;transform-origin:50% 50%}
+#box .t{position:absolute;left:0;right:0}
+#wave{position:absolute;left:0;right:0;bottom:0;background:#ffe08a}
+#wave:before{content:'';position:absolute;left:-10px;right:-10px;top:-5px;height:10px;border-radius:50%;background:#ffe08a}
+.fl{position:absolute;width:13px;height:10px;border-radius:3px;background:rgba(255,255,255,.55)}
+#btn{left:34px;top:224px;width:292px;height:38px;border-radius:8px;font-size:14.5px;font-weight:600;line-height:38px;text-align:center}
+#file{width:160px;height:120px;transform-origin:50% 40%}
+#file .pg{position:absolute;left:48px;top:0;width:62px;height:78px;border-radius:6px 14px 6px 6px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+#file .pg i{position:absolute;left:11px;height:3.2px;border-radius:2px;background:#c9c2b6}
+#file .lb{position:absolute;left:79px;top:80px;padding:0 7px;background:#2f6fdc;color:#fff;font-size:10.5px;line-height:17px;font-weight:600;text-align:center;border-radius:3px;white-space:nowrap;transform:translateX(-50%) rotate(-3deg)}
+.cur{width:17px;height:24px;z-index:9}
+/* loader */
+#ld{position:absolute;left:0;top:216px;width:360px;height:271px;background:#15120f;overflow:hidden}
+#win{left:0;top:0;width:360px;height:196px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 4px,#000 34px,#000 172px,transparent 195px)}
+.m{position:absolute;border-radius:9px;background:#221e1a;color:#e9e5de;font-size:13.05px;line-height:15px;white-space:nowrap;padding:4.5px 9px 5px}
+.m small{display:block;font-size:8.6px;line-height:11px;font-weight:700;color:#a394ea}
+.m.r{right:37px;border-radius:11px}.m.l{left:30px}
+.m.hi{background:#ffe033;color:#1d1a17}.m.hi small{color:#1d1a17}
+#scan{left:22px;width:316px;height:2px;background:#ffe033;border-radius:2px;box-shadow:0 0 14px 5px rgba(255,224,51,.33)}
+#st{left:0;right:0;top:214px;text-align:center;color:#fff;font-size:15.3px;line-height:22px;font-weight:600;letter-spacing:-.1px}
+#bar{left:113px;top:247px;width:133px;height:3px;border-radius:2px;background:#322d27;overflow:hidden}
+#bar i{position:absolute;left:0;top:0;bottom:0;background:#ffe033;border-radius:2px}
+#ready{inset:0;background:radial-gradient(circle 95px at 180px 68px,rgba(255,216,77,.2),rgba(21,18,15,0) 70%),#15120f}
+/* report */
+#rp{position:absolute;inset:0;background:#f7f2ea}
+.hd{position:absolute;left:24px;right:24px;top:49px;height:33px;border-bottom:1px solid #e6dfd3}
+.hd span{position:absolute;left:31px;top:5px;font-size:11.6px;font-weight:600;letter-spacing:-.1px}
+.hd em{position:absolute;right:0;top:6px;font-size:11px;font-style:normal;color:#8c8377}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.h{position:absolute;left:24px;font-family:Gara;font-weight:500;white-space:nowrap;-webkit-text-stroke:.6px #1d1a17;letter-spacing:-.4px;font-size:35px;line-height:33px}
+.p{position:absolute;left:24px;font-size:14.9px;line-height:23.4px;letter-spacing:-.05px;white-space:nowrap;color:#3a352e}
+.lab{position:absolute;font-size:14px;font-weight:600;color:#8c8377;white-space:nowrap}
+.cal{position:absolute;top:163px;width:150px;height:186px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;box-shadow:0 1px 3px rgba(0,0,0,.12);overflow:hidden}
+.cal u{position:absolute;left:0;right:0;top:0;height:43px;background:#e2162f;color:#fff;font-size:25px;font-weight:700;line-height:43px;text-align:center;text-decoration:none;letter-spacing:.3px}
+.cal s{position:absolute;left:0;right:0;top:52px;text-align:center;font-size:104px;line-height:122px;font-weight:900;letter-spacing:-5px;text-decoration:none;color:#111}
+.bar{position:absolute;width:33px;bottom:276px;background:#111;border-radius:4px 4px 0 0}
+.bv{position:absolute;width:33px;text-align:center;font-size:13.2px;font-weight:700}
+.bm{position:absolute;width:33px;text-align:center;font-size:11.8px;color:#8c8377;top:369px}
+.y{background:#ffe033;border-radius:3px 6px 4px 7px}
+.chip{position:absolute;left:24px;height:27px;border-radius:5px;background:#e9e4da;font-size:13.6px;line-height:27px;padding:0 9px;white-space:nowrap;color:#3a352e}
+.yc{position:absolute;height:25px;font-size:17.5px;font-weight:800;line-height:25px;padding:0 5px;white-space:nowrap;letter-spacing:-.4px}
+#end{position:absolute;inset:0;background:#000;color:#fff;text-align:center;font-family:Inter;font-weight:700}
+
+.m{padding:6px 10.5px 6px;margin-top:-1.5px;font-size:13.25px}.m:has(br){padding-bottom:8.5px}.m.l{left:33px}.m.r{right:33px}
+.fade{position:absolute;left:0;right:0;top:425px;height:140px;background:linear-gradient(rgba(247,242,234,0) 0,rgba(247,242,234,.42) 45%,rgba(247,242,234,.68) 78%,rgba(247,242,234,.75) 100%);pointer-events:none}
+.st{border:3.5px solid #d8232f;border-radius:7px;color:#d8232f;font-weight:900;text-align:center;white-space:nowrap;letter-spacing:.2px;box-shadow:0 2px 6px rgba(0,0,0,.14)}
+.chip{font-size:14.1px}#y1,#y2,#y1~.h{z-index:2}.ek{position:absolute;left:24px;width:312px;height:65px;border-radius:10px;background:#fff;border:1.3px solid #ddd5c8}.ek b{position:absolute;left:15px;font-size:18.6px;font-weight:700;letter-spacing:-.3px;white-space:nowrap}.ek i{position:absolute;right:19px;top:1px;font-style:normal;font-size:56px;line-height:62px;font-weight:900;color:#e2162f;letter-spacing:-3px}
+</style></head><body>
+<div id="hook">Ich, wie ich meine Privatsphäre,<br>meine Würde und das Vertrauen<br>meiner Situationship gegen<br>die Übersetzung von 8 Monaten<br>gemischter Signale eintausche</div>
+<div class="sc" id="sA"><div class="band" style="top:218px;height:203px"><img id="iA" src="officer.jpg"></div></div>
+<div class="sc" id="sB"><div class="band" style="top:244px;height:151px"><img id="iB" src="officer.jpg"></div></div>
+
+<div class="sc" id="sU"><div id="up">
+ <h3>Zieh deinen Chat hier rein</h3>
+ <div class="a" id="box"><div id="wave"></div><div id="fls"></div>
+  <div id="bx1"><svg style="position:absolute;left:128px;top:39px" width="36" height="48" viewBox="0 0 36 48"><path d="M5 1.500h17l12 12v28a5 5 0 0 1-5 5H5a3.500 3.500 0 0 1-3.500-3.500V5A3.500 3.500 0 0 1 5 1.500z M22 1.500v12h12" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 19v13M12.500 27l5.500 5.500 5.500-5.500" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div class="t" style="top:96px;font-size:13px;font-weight:500;color:#6d655a">oder klick, um ihn auszuwählen</div></div>
+  <div id="bx2"><div class="t" id="um" style="top:67px;font-size:15.5px;font-weight:600"></div></div>
+  <div id="bx3"><div id="num" style="position:absolute;left:0;right:0;font-weight:800;letter-spacing:-1.5px;white-space:nowrap"></div>
+   <div class="t" id="sig" style="top:112px;font-size:14px;color:#6d655a"><svg width="19" height="14" viewBox="0 0 19 14" style="vertical-align:-1px"><rect y="9" width="3.500" height="5" fill="#2fbf5b"/><rect x="5" y="6" width="3.500" height="8" fill="#2fbf5b"/><rect x="10" y="3" width="3.500" height="11" fill="#2fbf5b"/><rect x="15" width="3.500" height="14" fill="#2fbf5b"/></svg> Starkes Signal</div></div>
+ </div>
+ <div class="a" id="btn">Weiter →</div>
+ <div class="a" id="file"><div class="pg"><i style="top:22px;width:36px"></i><i style="top:33px;width:40px"></i><i style="top:44px;width:34px"></i><i style="top:55px;width:28px"></i></div><div class="lb">WhatsApp-Chat mit Ben.txt</div></div>
+ <svg class="a cur" id="cur" viewBox="0 0 17 24"><path d="M1 1v19.500l5-4.600 3.400 7.400 3.300-1.500-3.300-7.200h6.800z" stroke="#fff" stroke-width="1.400"/></svg>
+</div></div>
+
+<div class="sc" id="sL"><div id="ld"><div class="a" id="win"><div class="a" id="ch" style="left:0;right:0;top:0"></div></div><div class="a" id="scan"></div><div class="a" id="st"></div><div class="a" id="bar"><i id="bi"></i></div>
+ <div class="a" id="ready"><div class="a" id="chk" style="left:155px;top:43px;width:50px;height:50px;border-radius:50%;background:#ffe033"><svg width="50" height="50" viewBox="0 0 24 24"><path d="M7.300 12.400l3.300 3.300L17 9" fill="none" stroke="#1d1a17" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="a" style="left:0;right:0;top:115px;text-align:center;color:#fff;font-size:25px;font-weight:700;letter-spacing:-.5px">Dein Report ist fertig</div><div class="a" style="left:86px;top:164px;width:188px;height:42px;border-radius:21px;background:#ffe033;font-size:15px;font-weight:700;line-height:42px;text-align:center;color:#1d1a17">Report lesen →</div></div>
+</div></div>
+
+<div class="sc" id="sR"><div id="rp"></div></div>
+
+<div class="sc" id="sE"><div id="end">
+ <div class="a" style="left:0;right:0;top:202px;font-size:33.1px;line-height:39.5px;letter-spacing:-1px">In jedem Chat<br>steckt eine Story.</div>
+ <div class="a" id="e2" style="left:0;right:0;top:297px;font-size:32.6px;line-height:38px;color:#ffe033;letter-spacing:-.9px">Ermittle in deinem.</div>
+ <div class="a" id="e3" style="inset:0">
+  <svg class="a" style="left:145px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#35d366"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <svg class="a" style="left:186px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#2f9bf4"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <div class="a" style="left:0;right:0;top:413px;font-weight:400;font-size:13.4px;color:#e4e4e4;letter-spacing:.1px">whatolliethinks.com</div></div>
+</div></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const last=(f,a)=>{let r=a[0][1];for(const[x,v]of a)if(f>=x)r=v;return r};
+const S=['sA','sB','sU','sL','sR','sE'];const show=i=>S.forEach(s=>$(s).style.display=s==i?'block':'none');
+/* loader chat */
+const L=[["B", "vermiss dich"], ["", "es ist 2:14 uhr ben"], ["B", "ich weiß"], ["", "machen wir jetzt lissabon?"], ["B", "lass mal lissabon machen 😍"], ["", "wann"], ["B", "bald!!"], ["", "glaub ich brauch bisschen abstand"], ["B", "warte, kann ich dich heute sehen"], ["", "ok"], ["B", "doch mega stressig, nächste woche?"], ["", "klar"], ["B", "du bist irgendwie anders"], ["", "anders wie"], ["B", "haha"]];
+const HI=["vermiss dich", "bald!!", "warte, kann ich dich heute sehen", "doch mega stressig, nächste woche?", "haha", "du bist irgendwie anders", "lass mal lissabon machen 😍"];const XL=15.8,xl=t=>(t.split('<br>').length-1)*XL;
+const MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>Ben</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,(n?35.5:24.5)+xl(t),HI.includes(t)]);Y+=(n?46:35)+xl(t)}
+const LB=-6;const PER=L.reduce((a,[n,t])=>a+(n?46:35)+xl(t),0);
+const ST=[[313, "Lese 41.206 Nachrichten…"], [341, "Lerne Ben kennen…"], [345, "Markiere die 2-Uhr-Nachrichten…"], [349, "Übersetze „lass mal“…"], [353, "Zähle die Vielleichts…"], [357, "Lerne Aylin kennen…"], [361, "Lese zwischen den Zeilen…"], [365, "Suche Lissabon…"], [368, "Suche immer noch Lissabon…"], [372, "Erkenne das Muster…"], [376, "Verfolge die Plot-Twists…"], [380, "Wer lässt hier wen auf gelesen?…"], [384, "Bewerte die Emojis…"], [388, "Übersetze „haha“…"], [392, "Übersetze „bald“…"], [396, "Prüfe die Beweise noch mal…"], [400, "Tut mir leid, Aylin…"]];
+const SC=[[312,393],[313,382],[314,369],[315,354],[316,338],[317,321],[318,304],[319,287],[320,272],[321,258],[322,247],[323,238],[324,232],[325,230],[326,232],[327,238],[328,247],[329,259],[330,273],[331,288],[332,305],[333,322],[334,338],[335,354],[336,369],[337,382],[338,393],[339,402],[340,406],[341,231],[342,244],[343,269],[344,300],[345,333],[346,365],[347,391],[348,405],[349,404],[350,389],[351,363],[352,331],[353,297],[354,267],[355,243],[356,231],[357,234],[358,252],[359,279],[360,312],[361,345],[362,375],[363,397],[364,407],[365,400],[366,381],[367,352],[368,320],[369,286],[370,258],[371,237],[372,230],[373,239],[374,260],[375,290],[376,323],[377,356],[378,383],[379,402],[380,406],[381,395],[382,372],[383,341],[384,308],[385,276],[386,249],[387,233],[388,231],[389,245],[390,270],[391,302],[392,335],[393,367],[394,391],[395,405],[396,404],[397,388],[398,362],[399,330],[400,296],[401,265],[402,242],[403,231]];
+function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
+ const o=PER+LB+(f<=340?(f-313)*3.667:107.5+(f-341)*16.58);$('ch').style.transform=`translateY(${-o}px)`;
+ const sy=kf(f,SC)-216;$('scan').style.top=sy+'px';
+ for(const[d,y,h,k]of MS){const c=y-o+h/2;d.classList.toggle('hi',k&&c>-30&&c<220&&sy>y-o-1.5-9.4&&sy<y-o-1.5+(d._h||(d._h=d.offsetHeight))+12.2)}
+ $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';
+ const s=kf(f,[[404,.72],[408,1.06],[411,1]]);$('chk').style.transform=`scale(${s})`}
+/* upload */
+for(let i=0;i<9;i++){const d=document.createElement('div');d.className='fl';$('fls').appendChild(d)}
+const fmt=n=>Math.round(n).toLocaleString('de-DE');
+function up(f){
+ const fx=kf(f,[[133,372],[137,300],[141,255],[146,222],[152,196],[160,180],[166,182],[172,190]]),fy=kf(f,[[133,395],[137,380],[141,366],[146,357],[152,342],[160,330],[166,340],[172,362]])-216;
+ const fs=kf(f,[[133,1],[160,1],[166,.6],[172,.18]]),fo=kf(f,[[166,1],[173,.25],[175,0]]);const dr=f<175;
+ const F=$('file');F.style.display=dr&&f>=133?'block':'none';F.style.left=(fx-80)+'px';F.style.top=(fy-48)+'px';F.style.transform=`scale(${fs})`;F.style.opacity=fo;
+ const over=f>=152;const bx=$('box');bx.style.background=over?'#f1e9d8':'#fbf8f3';bx.style.borderColor=over?'#e2ad12':'#b9ae9d';bx.style.borderStyle=over?'solid':'dashed';
+ bx.style.transform=`scale(${kf(f,[[243,1],[245,1.03],[249,1]])})`;
+ $('bx1').style.display=f<152?'block':'none';$('bx1').style.opacity=1;if(f>=152&&f<164){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[152,1],[164,0]])}
+ $('bx2').style.display=f>=176&&f<200?'block':'none';$('um').textContent=f<183?'Wird gesendet…':'Nachrichten werden geprüft …';
+ $('bx3').style.display=f>=200?'block':'none';const big=f>=245;
+ $('num').innerHTML=fmt(kf(f,[[197, 0], [200, 468], [201, 2436], [202, 4352], [204, 8024], [206, 11488], [208, 14744], [210, 17795], [212, 20644], [215, 24542], [220, 30056], [230, 37600], [235, 39737], [240, 40891], [244, 41198], [245, 41206]]))+` <svg width="45" height="45" viewBox="0 0 24 24" style="vertical-align:-3px;margin-left:-4px"><path d="M12 3.500c4.900 0 8.500 3.400 8.500 7.700s-3.600 7.700-8.500 7.700c-1.200 0-2.400-.2-3.400-.6L4 20l1.300-3.800C4.200 14.800 3.500 13.100 3.500 11.200 3.500 6.900 7.100 3.500 12 3.500z" fill="none" stroke="#1d1a17" stroke-width="2"/></svg>`;
+ $('num').style.cssText+=';font-size:61px;line-height:62px;top:43px;letter-spacing:-2.6px;transform:scale('+kf(f,[[200,.86],[201,.93],[204,1],[241,1],[244,1.1],[245,1.11],[247,1.06],[250,1]])+')';$('sig').style.display=f>=243?'block':'none';$('sig').style.opacity=kf(f,[[243,.25],[245,.55],[250,1]]);
+ const wh=kf(f,[[176,0],[185,40],[200,120],[212,160]]);$('wave').style.height=wh+'px';$('wave').style.display=f>=176?'block':'none';
+ [...$('fls').children].forEach((d,i)=>{const p=((f*1.3+i*37)%170);d.style.left=(18+i*31+Math.sin(f/9+i)*6)+'px';d.style.bottom=p+'px';d.style.display=f>=178&&p<wh-8?'block':'none';d.style.opacity=.75-p/260});
+ const on=f>=245;$('btn').style.background=on?'#111':'#d8d2c8';$('btn').style.color=on?'#fff':'#9a9287';
+ const cx=dr?fx+13:kf(f,[[175,203],[185,300],[200,302],[246,295],[252,265],[264,240]]),cy=dr?fy+8:kf(f,[[175,372],[185,407],[200,408],[246,417],[252,447],[264,462]])-216;$('cur').style.left=cx+'px';$('cur').style.top=cy+'px';$('cur').style.display=f>=133?'block':'none';
+ $('cur').querySelector('path').setAttribute('fill',f>=250?'#fff':'#111');$('cur').querySelector('path').setAttribute('stroke',f>=250?'#111':'#fff')}
+/* report pages */
+const ol=(x,y,s)=>`<div class="ol" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>`;
+const HD=n=>`<div class="hd">${ol(0,0,24)}<span>What Ollie Thinks</span><em>Seite ${n} von 6</em></div>`;
+const PG=[
+[419,`${HD(1)}<div class="h" style="top:90px;">Ben, übersetzt</div><div class="lab" style="left:27px;top:142px;font-size:11.5px">2:14 Uhr</div><div class="a" id="b1" style="left:24px;top:161px;height:74px;border-radius:14px;background:#e9e4da;color:#2a2621;transform-origin:0 0;font-size:37.8px;line-height:74px;padding:0.0px 21px;letter-spacing:-0.8px;white-space:nowrap">vermiss dich</div><div class="a y nt" id="co" data-w="287" style="left:24px;top:241px;height:69px;transform-origin:30% 50%"><div class="h" style="left:9px;top:0;line-height:67px;-webkit-text-stroke:1px #1d1a17">„Bin wach.“</div></div><div id="c1"><div class="chip" style="top:337px;height:32px;line-height:32px;border-radius:10px;padding:0 12px">grad erst gesehen</div><div class="yc y" style="left:200px;top:338px;height:29px;line-height:29px">„Gestern.“</div></div><div id="c2"><div class="chip" style="top:385px;height:32px;line-height:32px;border-radius:10px;padding:0 12px">lass mal treffen</div><div class="yc y" style="left:200px;top:386px;height:29px;line-height:29px">„Lass mal.“</div></div><div class="p" style="top:443px">Aylin, ich hab alle 41.206 Nachrichten<br>gelesen, damit du sie heute Nacht nicht<br>noch mal liest. Dein Lieblingswort ist<br>„vielleicht“. Seins ist „bald“.</div><div class="fade"></div>`],
+[466,`${HD(3)}<div class="h" style="top:90px;">Er schrieb 63-mal<br>„lass mal lissabon“.</div><div class="a" id="b2" style="left:18px;top:210px;width:322px;height:216px;border-radius:13px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.2);overflow:hidden;transform-origin:50% 50%">
+<div class="a" style="left:0;right:0;top:0;height:37px;background:#2f6fdc;color:#fff;font-size:12.500px;font-weight:700;line-height:37px;padding-left:16px;letter-spacing:.3px">BORDKARTE<svg style="position:absolute;right:16px;top:12px" width="14" height="14" viewBox="0 0 24 24"><path fill="#fff" d="M21 16v-2l-8-5V3.500a1.500 1.500 0 0 0-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z" transform="rotate(90 12 12)"/></svg></div>
+<div class="a" style="left:20px;top:50px;font-size:54px;line-height:60px;font-weight:900;letter-spacing:-1px;color:#111;white-space:nowrap">DU</div><div class="a" style="left:128px;top:52px;font-size:40px;line-height:60px;font-weight:700;color:#2f6fdc">→</div><div class="a" style="right:20px;top:50px;font-size:54px;line-height:60px;font-weight:900;letter-spacing:-1px;color:#111">LIS</div>
+<div class="a" style="left:18px;right:18px;top:160px;border-top:1.5px dashed #d5cfc4"></div>
+<div class="a" style="left:22px;top:176px;font-size:8.500px;color:#8c8377;letter-spacing:.4px">PASSAGIERE</div><div class="a" style="left:128px;top:176px;font-size:8.500px;color:#8c8377;letter-spacing:.4px">DATUM</div><div class="a" style="left:218px;top:176px;font-size:8.500px;color:#8c8377;letter-spacing:.4px">SITZ</div>
+<div class="a" style="left:22px;top:190px;font-size:15px;font-weight:700;white-space:nowrap">Aylin + Ben</div><div class="a" style="left:128px;top:190px;font-size:15px;font-weight:700">bald!!</div><div class="a" style="left:218px;top:190px;font-size:15px;font-weight:700;white-space:nowrap">mal schauen</div>
+<div class="a" id="sm" style="left:34px;top:105px;width:184px;height:50px;border:3.5px solid #e2162f;border-radius:7px;color:#e2162f;font-size:23.5px;font-weight:800;line-height:43px;text-align:center;letter-spacing:.2px;background:rgba(255,255,255,.6);box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 3.5px #e2162f">NIE GEBUCHT</div></div>
+<div class="p" style="top:457px">Im März hast du Flüge gesucht. Im April<br>hast du drei Hotels geschickt. Im Mai kam<br>von ihm ein Lied über Portugal, und du hast<br>es als Fortschritt gezählt.</div><div class="fade"></div>`],
+[513,`${HD(4)}<div class="h" style="top:90px;">Du nimmst Abstand.<br>Er ist da.</div><div id="g2"><div class="h" style="top:160px;color:#b98a00;-webkit-text-stroke:.6px #b98a00">Du kommst zurück.<br>Er ist weg.</div></div><div class="a" style="left:24px;right:24px;top:259px;height:132px;border-top:1px solid #ece5d9;border-bottom:1px solid #ece5d9"><div class="a" style="left:0;right:0;top:43px;height:44px;border-top:1px solid #ece5d9;border-bottom:1px solid #ece5d9"></div></div><svg class="a" style="left:0;top:250px" width="360" height="150"><path id="w1" d="M24.0 13.0 L26.0 13.2 L28.0 13.8 L30.0 14.8 L32.0 16.1 L34.0 17.9 L36.0 20.0 L38.0 22.4 L40.0 25.2 L42.0 28.3 L44.0 31.7 L46.0 35.4 L48.0 39.3 L50.0 43.5 L52.0 47.8 L54.0 52.3 L56.0 56.9 L58.0 61.6 L60.0 66.4 L62.0 71.3 L64.0 76.1 L66.0 81.0 L68.0 85.7 L70.0 90.4 L72.0 95.0 L74.0 99.4 L76.0 103.6 L78.0 107.7 L80.0 111.5 L82.0 115.0 L84.0 118.3 L86.0 121.2 L88.0 123.8 L90.0 126.1 L92.0 128.0 L94.0 129.6 L96.0 130.8 L98.0 131.6 L100.0 132.0 L102.0 132.0 L104.0 131.6 L106.0 130.8 L108.0 129.6 L110.0 128.0 L112.0 126.1 L114.0 123.8 L116.0 121.2 L118.0 118.3 L120.0 115.0 L122.0 111.5 L124.0 107.7 L126.0 103.6 L128.0 99.4 L130.0 95.0 L132.0 90.4 L134.0 85.7 L136.0 81.0 L138.0 76.1 L140.0 71.3 L142.0 66.4 L144.0 61.6 L146.0 56.9 L148.0 52.3 L150.0 47.8 L152.0 43.5 L154.0 39.3 L156.0 35.4 L158.0 31.7 L160.0 28.3 L162.0 25.2 L164.0 22.4 L166.0 20.0 L168.0 17.9 L170.0 16.1 L172.0 14.8 L174.0 13.8 L176.0 13.2 L178.0 13.0 L180.0 13.2 L182.0 13.8 L184.0 14.8 L186.0 16.1 L188.0 17.9 L190.0 20.0 L192.0 22.4 L194.0 25.2 L196.0 28.3 L198.0 31.7 L200.0 35.4 L202.0 39.3 L204.0 43.5 L206.0 47.8 L208.0 52.3 L210.0 56.9 L212.0 61.6 L214.0 66.4 L216.0 71.3 L218.0 76.1 L220.0 81.0 L222.0 85.7 L224.0 90.4 L226.0 95.0 L228.0 99.4 L230.0 103.6 L232.0 107.7 L234.0 111.5 L236.0 115.0 L238.0 118.3 L240.0 121.2 L242.0 123.8 L244.0 126.1 L246.0 128.0 L248.0 129.6 L250.0 130.8 L252.0 131.6 L254.0 132.0 L256.0 132.0 L258.0 131.6 L260.0 130.8 L262.0 129.6 L264.0 128.0 L266.0 126.1 L268.0 123.8 L270.0 121.2 L272.0 118.3 L274.0 115.0 L276.0 111.5 L278.0 107.7 L280.0 103.6 L282.0 99.4 L284.0 95.0 L286.0 90.4 L288.0 85.7 L290.0 81.0 L292.0 76.1 L294.0 71.3 L296.0 66.4 L298.0 61.6 L300.0 56.9 L302.0 52.3 L304.0 47.8 L306.0 43.5 L308.0 39.3 L310.0 35.4 L312.0 31.7 L314.0 28.3 L316.0 25.2 L318.0 22.4 L320.0 20.0 L322.0 17.9 L324.0 16.1 L326.0 14.8 L328.0 13.8" stroke="#111" stroke-width="5" fill="none" stroke-linecap="round"/><path id="w2" d="M24.0 132.0 L26.0 131.8 L28.0 131.2 L30.0 130.2 L32.0 128.9 L34.0 127.1 L36.0 125.0 L38.0 122.6 L40.0 119.8 L42.0 116.7 L44.0 113.3 L46.0 109.6 L48.0 105.7 L50.0 101.5 L52.0 97.2 L54.0 92.7 L56.0 88.1 L58.0 83.4 L60.0 78.6 L62.0 73.7 L64.0 68.9 L66.0 64.0 L68.0 59.3 L70.0 54.6 L72.0 50.0 L74.0 45.6 L76.0 41.4 L78.0 37.3 L80.0 33.5 L82.0 30.0 L84.0 26.7 L86.0 23.8 L88.0 21.2 L90.0 18.9 L92.0 17.0 L94.0 15.4 L96.0 14.2 L98.0 13.4 L100.0 13.0 L102.0 13.0 L104.0 13.4 L106.0 14.2 L108.0 15.4 L110.0 17.0 L112.0 18.9 L114.0 21.2 L116.0 23.8 L118.0 26.7 L120.0 30.0 L122.0 33.5 L124.0 37.3 L126.0 41.4 L128.0 45.6 L130.0 50.0 L132.0 54.6 L134.0 59.3 L136.0 64.0 L138.0 68.9 L140.0 73.7 L142.0 78.6 L144.0 83.4 L146.0 88.1 L148.0 92.7 L150.0 97.2 L152.0 101.5 L154.0 105.7 L156.0 109.6 L158.0 113.3 L160.0 116.7 L162.0 119.8 L164.0 122.6 L166.0 125.0 L168.0 127.1 L170.0 128.9 L172.0 130.2 L174.0 131.2 L176.0 131.8 L178.0 132.0 L180.0 131.8 L182.0 131.2 L184.0 130.2 L186.0 128.9 L188.0 127.1 L190.0 125.0 L192.0 122.6 L194.0 119.8 L196.0 116.7 L198.0 113.3 L200.0 109.6 L202.0 105.7 L204.0 101.5 L206.0 97.2 L208.0 92.7 L210.0 88.1 L212.0 83.4 L214.0 78.6 L216.0 73.7 L218.0 68.9 L220.0 64.0 L222.0 59.3 L224.0 54.6 L226.0 50.0 L228.0 45.6 L230.0 41.4 L232.0 37.3 L234.0 33.5 L236.0 30.0 L238.0 26.7 L240.0 23.8 L242.0 21.2 L244.0 18.9 L246.0 17.0 L248.0 15.4 L250.0 14.2 L252.0 13.4 L254.0 13.0 L256.0 13.0 L258.0 13.4 L260.0 14.2 L262.0 15.4 L264.0 17.0 L266.0 18.9 L268.0 21.2 L270.0 23.8 L272.0 26.7 L274.0 30.0 L276.0 33.5 L278.0 37.3 L280.0 41.4 L282.0 45.6 L284.0 50.0 L286.0 54.6 L288.0 59.3 L290.0 64.0 L292.0 68.9 L294.0 73.7 L296.0 78.6 L298.0 83.4 L300.0 88.1 L302.0 92.7 L304.0 97.2 L306.0 101.5 L308.0 105.7 L310.0 109.6 L312.0 113.3 L314.0 116.7 L316.0 119.8 L318.0 122.6 L320.0 125.0 L322.0 127.1 L324.0 128.9 L326.0 130.2 L328.0 131.2" stroke="#f5d90a" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+<div id="av"><div class="a" id="a1" style="left:303px;top:243px;width:44px;height:44px;border-radius:50%;border:2.5px solid #111;background:url(her.jpg) center/cover"></div><div class="a" id="a2" style="left:303px;top:362px;width:44px;height:44px;border-radius:50%;border:2.5px solid #f5d90a;background:url(him.jpg) center/cover"></div></div>
+<div class="p" style="top:444px">Viermal in acht Monaten, immer in dieser<br>Reihenfolge. Du denkst, es ist Timing. Es ist<br>ein System, und wehtun tut es nicht ihm.</div><div class="fade"></div>`],
+[560,`${HD(6)}<div class="a" style="left:21px;top:91px;width:318px;height:272px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(-1.6deg)"><div class="a" style="left:7px;top:7px;right:7px;bottom:7px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%"></div><svg class="a" style="left:0;top:0;overflow:visible" width="318" height="272"><ellipse id="tc" cx="80" cy="226" rx="42" ry="35" stroke="#e2162f" stroke-width="4.6" fill="none" transform="rotate(-102 80 226)"/></svg></div><div class="a y" id="y1" style="left:24px;top:381px;height:33px"></div><div class="a y" id="y2" style="left:24px;top:415px;height:33px"></div><div class="h" style="top:381px;left:28px;font-size:35px;line-height:33.7px;-webkit-text-stroke:.9px #1d1a17"><span id="h1">Er mag dich genau</span><br><span id="h2">auf diese Entfernung.</span></div><div class="p" style="top:480px">Nah genug zum Anlehnen, weit genug zum<br>Weiterscrollen. Er ist nicht verwirrt, Aylin. Er<br>hat’s bequem.</div><div class="fade"></div>`]];
+let CUR=-1;
+function dash(el,t){const n=el.getTotalLength();el.style.strokeDasharray=n;el.style.strokeDashoffset=n*(1-cl(t,0,1))}
+const ez=t=>1-Math.pow(1-cl(t,0,1),2.8);
+let W1=0,W2=0;function fit(){document.querySelectorAll('#rp .yc.na').forEach(e=>{const c=e.previousElementSibling;e.style.left=(c.offsetLeft+c.offsetWidth+9)+'px'});
+ document.querySelectorAll('.nt').forEach(n=>{const h=n.firstElementChild,w=+n.dataset.w-18,mx=n.offsetHeight*.98;let s=20;h.style.fontSize=s+'px';s=Math.min(mx,s*w/h.offsetWidth);h.style.fontSize=s+'px';n.style.width=(h.offsetWidth+18)+'px'});
+ W1=$('h1')?$('h1').offsetWidth+9:0;W2=$('h2')?$('h2').offsetWidth+9:0}
+const pop=(e,f,a,z=.6,r="")=>{e.style.display=f>=a?"block":"none";e.style.transform=r+` scale(${kf(f,[[a,z],[a+3,1.03],[a+6,1]])})`};const slam=(e,f,a,r,z=1.32)=>{const u=[1,.62,.32,.1,0][Math.min(4,Math.max(0,f-a))];e.style.display=f>=a?"block":"none";e.style.transform=`rotate(${r}deg) scale(${1+(z-1)*u})`};const aan=(e,f,a)=>{e.style.display=f>=a?"block":"none";e.style.opacity=kf(f,[[a,.2],[a+4,1]])};const SW=t=>[0,.15,.5,.73,.88,.955,.99,1][Math.min(7,Math.max(0,t+1))];const slot=f=>{$("y1").style.width=W1*SW(f-576)+"px";if($("y2"))$("y2").style.width=W2*SW(f-589)+"px"};
+function rp(f){let k=0;PG.forEach((p,i)=>{if(f>=p[0])k=i});if(k!=CUR){$('rp').innerHTML=PG[k][1];CUR=k;fit()}
+ const d=f-PG[k][0];$('rp').style.top=([14,7,3][d]??0)+'px';
+if(k==0){pop($('b1'),f,419);slam($('co'),f,431,-1.8);aan($('c1'),f,445);aan($('c2'),f,450)}
+ if(k==1){pop($('b2'),f,466,.7,'rotate(-2.5deg)');slam($('sm'),f,482,-7)}
+ if(k==2){const t=cl((f-514)/40.3,0,1),x=24+304*t,c=59.5*Math.cos(Math.PI*(x-24)/77);for(const[w,a,sg]of[['w1','a1',1],['w2','a2',-1]]){const el=$(w),n=el.getTotalLength();el.style.strokeDasharray=n;el.style.strokeDashoffset=n*(1-t);$(a).style.left=(x-22)+'px';$(a).style.top=(322.5-sg*c-22)+'px'}$('g2').style.display=f>=529?'block':'none';$('g2').style.opacity=kf(f,[[529,.2],[533,1]])}
+ if(k==3){dash($('tc'),(f-565)/8);slot(f)}}
+
+function place(im,W,x,y){im.style.width=W+'px';im.style.left=x+'px';im.style.top=y+'px'}
+window.render=f=>{
+ $('hook').style.display=f<419?'block':'none';
+ if(f<130){show('sA');place($('iA'),360,0,0)}
+ else if(f<269){show('sU');up(f)}
+ else if(f<312){show('sB');place($('iB'),360,0,0)}
+ else if(f<419){show('sL');ld(f)}
+ else if(f<607){show('sR');rp(f)}
+ else{show('sE');$('e2').style.opacity=kf(f,[[653,0],[654,1]]);$('e3').style.opacity=kf(f,[[684,0],[685,1]])}
+};
+</script></body></html>
