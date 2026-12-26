@@ -1,0 +1,24 @@
+/* LINE-achtig berichtenscherm (neutraal, zonder merklogo), 360x640. Font komt van de pagina (font-family erft). */
+.lj{position:absolute;inset:0;background:#90acd4;overflow:hidden;color:#111}
+.lj *{box-sizing:border-box}
+.lj .a{position:absolute}
+.lj .kaart{left:123.5px;top:92px;width:225.5px;height:183px;border-radius:0 0 11px 11px;background:#fff;overflow:hidden}
+.lj .kaart .fo{position:absolute;left:0;top:0;width:100%;height:111.5px;background-size:cover}
+.lj .kaart .ti{position:absolute;left:11.5px;top:120.5px;font-size:13.1px;line-height:18px;font-weight:700;white-space:nowrap}
+.lj .kaart .on{position:absolute;left:11.5px;top:159px;font-size:11.2px;line-height:16px;color:#9d9d9f;white-space:nowrap}
+.lj .kl{font-size:10px;line-height:13px;color:#54688a;white-space:nowrap}
+.lj .bub{right:10.8px;height:34px;border-radius:13px;background:#78f47c;font-size:14.2px;line-height:33px;padding:0 11px;white-space:nowrap}
+.lj .kop{left:0;right:0;top:0;height:97px;background:#90acd4}
+.lj .bal{left:0;right:0;top:284px;height:48.5px;background:#fff}
+.lj .pil{left:37.5px;top:291.5px;height:33.5px;border-radius:17px;background:#f5f5f5;border:1px solid #e3e3e3}
+.lj .tx{left:51px;top:298.7px;height:20px;line-height:20px;font-size:14.4px;white-space:pre}
+.lj .tx.sel{background:#d3e3ff;border-bottom:1px solid #8db4ee}
+.lj .cr{top:299.6px;width:1.6px;height:17.7px;border-radius:1px;background:#3c69c6}
+.lj .kb{left:0;right:0;top:332.5px;bottom:0;background:#e4e5e9}
+.lj .ks{left:0;top:340px;height:24px;display:flex;font-size:15px;line-height:24px;white-space:nowrap}
+.lj .ks span{padding:0 15px;position:relative}
+.lj .ks span:after{content:'';position:absolute;right:0;top:1.5px;width:1px;height:21.5px;background:#b9babf}
+.lj .t{position:absolute;border-radius:6px;background:#fff;box-shadow:0 1px 0 #a4a6ab;text-align:center;color:#0c0c0c;white-space:nowrap}
+.lj .t.g{background:#c5c8cd}.lj .t.in{background:#b4b6c0}
+.lj .pop{position:absolute;width:50px;height:52px;border-radius:9px;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.16);text-align:center;font-size:25px;line-height:51px}
+.lj .nek{position:absolute;background:#fff;border-radius:0 0 6px 6px}
