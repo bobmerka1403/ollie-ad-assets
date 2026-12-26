@@ -1,0 +1,15 @@
+/* Thais iPhone-toetsenbord (Kedmanee) voor lijn.js, gewone laag en shiftlaag. Lijn_TH() is de omhulling: letters uit de shiftlaag tonen 2 frames lang die laag met de opspringende toets. */
+const TH_LAAG=shift=>{const t=[],teken=c=>/[\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]/.test(c)?`<span style="position:relative;top:${/[\u0e38\u0e39\u0e3a]/.test(c)?-7:6}px">\u00a0${c}</span>`:c;
+ const rij=(s,x0,p,w,y)=>s.split(' ').forEach((c,i)=>t.push({k:c,id:'k'+c,c:teken(c),x:x0+i*p,y,w,h:36.3,fs:17.4}));
+ const R=shift?['+ ๑ ๒ ๓ ๔ ู ฿ ๕ ๖ ๗ ๘ ๙','๐ " ฎ ฑ ธ ํ ๊ ณ ฯ ญ ฐ ,','ฤ ฆ ฏ โ ฌ ็ ๋ ษ ศ ซ .','( ) ฉ ฮ ฺ ์ ? ฒ ฬ ฦ']:['ๅ / - ภ ถ ุ ึ ค ต จ ข ช','ๆ ไ ำ พ ะ ั ี ร น ย บ ล','ฟ ห ก ด เ ้ ่ า ส ว ง','ผ ป แ อ ิ ื ท ม ใ ฝ'];
+ rij(R[0],2.8,29.75,26.6,375.7);rij(R[1],2.8,29.75,26.6,420.6);rij(R[2],18,29.75,26.6,465.4);rij(R[3],42.3,27.95,25,510.3);
+ t.push({id:'shift'+(shift?1:0),g:!shift,x:2.8,y:510.3,w:36.4,h:36.3,svg:`<path d="M0-7.600l-7.600 8h4v7h7.200v-7h4z" fill="${shift?'#0c0c0c':'none'}" stroke="#0c0c0c" stroke-width="1.500" stroke-linejoin="round"/>`},
+  {id:'wis'+(shift?1:0),g:1,x:321.2,y:510.3,w:36,h:36.3,svg:'<path d="M-4-7.200h12a2.200 2.200 0 0 1 2.200 2.200v10a2.200 2.200 0 0 1-2.200 2.200h-12l-6.200-7.200z" fill="none" stroke="#0c0c0c" stroke-width="1.500" stroke-linejoin="round"/><path d="M-.8-3.200l6.400 6.400M5.600-3.200l-6.400 6.400" stroke="#0c0c0c" stroke-width="1.500" stroke-linecap="round"/>'});
+ if(!shift)t.push({c:'123',g:1,x:2.8,y:555.1,w:41.2,h:36.3,fs:14.2},{g:1,x:46.6,y:555.1,w:39.2,h:36.3,svg:'smile'},{c:'<span style="position:relative;top:-1px">เว้นวรรค</span>',x:88.800,y:555.1,w:183.2,h:36.3,fs:13.3},{g:1,x:275,y:555.1,w:82.2,h:36.3,svg:'<path d="M9-5.500v6h-17M-3.500-4l-4.500 4.500 4.500 4.500" fill="none" stroke="#0c0c0c" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"/>'});
+ return t};
+function Lijn_TH(el,C){const S=TH_LAAG(1),typ=C.typ.map(([f,s,k])=>[f,s,[],S.some(t=>t.k==k)?null:'k'+k,1]);
+ const im=Lijn(el,Object.assign({},C,{typ,toetsen:{t:TH_LAAG(0)}}));el.querySelector('.lj').style.fontFamily="Inter,NSL,'Noto Color Emoji'";
+ const box=t=>`<div class="t${t.g?' g':''}" style="left:${t.x}px;top:${t.y}px;width:${t.w}px;height:${t.h}px;line-height:${t.h}px;font-size:${t.fs||17.4}px">${t.svg?`<svg width="${t.w}" height="${t.h}" viewBox="${-t.w/2} ${-t.h/2} ${t.w} ${t.h}">${t.svg}</svg>`:t.c}</div>`;
+ const kt=[...el.querySelectorAll('.kl')].find(e=>e.style.right=='241px'); // tijd naast de foto verdwijnt zodra het bericht eronder staat, zoals in LINE
+ return f=>{im(f);kt.style.display=f>=(C.zend||687)?'none':'block';if(f>=(C.zend||687))return;for(const[a,,k]of C.typ)if(f>=a&&f<a+2){const t=S.find(t=>t.k==k);if(!t)continue;const m=t.x+t.w/2;
+  document.getElementById('lj-o').innerHTML='<div class="a" style="left:0;right:0;top:372px;height:178px;background:#e4e5e9"></div>'+S.map(box).join('')+`<div class="pop" style="left:${m-25}px;top:${t.y-56.7}px">${t.c}</div><div class="nek" style="left:${t.x}px;top:${t.y-6}px;width:${t.w}px;height:${t.h+6}px"></div>`}}}
