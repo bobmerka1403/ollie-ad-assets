@@ -110,7 +110,7 @@ Ik heb nog nooit een relatie met zoveel rechtszaken gelezen. Eén ruzie over een
 
 **Pagina 2:** Roos, volgens Roos: "ik ben echt zó makkelijk" / 214 klachten.
 - je ademt zo hard (ingediend om 03:00)
-- je zei "oke." (in hoger beroep)
+- je zei "oke" (in hoger beroep)
 
 Ze zei het 31 keer, meestal vlak voordat ze een klacht indiende.
 
