@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-Hant-HK"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Hook;src:url(fonts/hook.woff2)}
+@font-face{font-family:Gara;font-weight:500;src:url(fonts/eb-garamond-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:360px;height:640px;overflow:hidden;background:#000;font-family:'Inter','Noto Sans CJK HK','Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased;color:#1d1a17}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.a{position:absolute}
+#hook{position:absolute;left:0;right:0;top:98.6px;text-align:center;color:#fff;font-family:'Inter','Noto Sans CJK HK','Noto Color Emoji',sans-serif;font-weight:700;font-size:21.3px;letter-spacing:0;line-height:26.4px;white-space:nowrap;z-index:5}
+.band{position:absolute;left:0;width:360px;overflow:hidden;background:#000}
+.band img{display:none}
+/* upload */
+#up{position:absolute;left:0;top:216px;width:360px;height:271px;background:#f7f2ea;overflow:hidden}
+#up h3{position:absolute;left:0;right:0;top:16px;text-align:center;font-size:22.4px;line-height:33px;font-weight:700;letter-spacing:0;white-space:nowrap}
+#box{left:34px;top:54px;width:292px;height:155px;border-radius:10px;border:1.2px dashed #b9ae9d;background:#fbf8f3;overflow:hidden;text-align:center;transform-origin:50% 50%}
+#box .t{position:absolute;left:0;right:0}
+#wave{position:absolute;left:0;right:0;bottom:0;background:#ffe08a}
+#wave:before{content:'';position:absolute;left:-10px;right:-10px;top:-5px;height:10px;border-radius:50%;background:#ffe08a}
+.fl{position:absolute;width:13px;height:10px;border-radius:3px;background:rgba(255,255,255,.55)}
+#btn{left:34px;top:224px;width:292px;height:38px;border-radius:8px;font-size:14.5px;font-weight:600;line-height:38px;text-align:center}
+#file{width:160px;height:120px;transform-origin:50% 40%}
+#file .pg{position:absolute;left:44px;top:-6px;width:62px;height:78px;border-radius:6px 14px 6px 6px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+#file .pg i{position:absolute;left:11px;height:3.2px;border-radius:2px;background:#c9c2b6}
+#file .lb{position:absolute;left:18px;top:81px;padding:0 6px;background:#2f6fdc;color:#fff;font-size:10.15px;line-height:18.5px;font-weight:600;border-radius:3px;white-space:nowrap;transform:rotate(1deg);transform-origin:0 0}
+.cur{width:20px;height:28px;z-index:9}
+/* loader */
+#ld{position:absolute;left:0;top:216px;width:360px;height:271px;background:#15120f;overflow:hidden}
+#win{left:0;top:0;width:360px;height:199px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 11%,#000 87%,transparent 100%)}
+.m{position:absolute;border-radius:9px;background:#221e1a;color:#e9e5de;font-size:13.2px;line-height:16px;letter-spacing:0;white-space:nowrap;padding:5.8px 10.7px 5.8px}
+.m small{display:block;font-size:9.1px;line-height:12px;font-weight:700;color:#74c7ea}
+.m.r{right:33.5px;border-radius:11px}.m.l{left:33.5px}
+.m.hi{background:#ffe033;color:#1d1a17}.m.hi small{color:#1d1a17}
+#scan{left:22px;width:316px;height:2px;background:#ffe033;border-radius:2px;box-shadow:0 0 14px 5px rgba(255,224,51,.33)}
+#st{left:0;right:0;top:215.6px;text-align:center;color:#fff;font-size:16px;line-height:22px;font-weight:700;letter-spacing:0}
+#bar{left:113px;top:247px;width:133px;height:3px;border-radius:2px;background:#322d27;overflow:hidden}
+#bar i{position:absolute;left:0;top:0;bottom:0;background:#ffe033;border-radius:2px}
+#ready{inset:0;background:radial-gradient(circle 95px at 180px 68px,rgba(255,216,77,.2),rgba(21,18,15,0) 70%),#15120f}
+/* report */
+#rp{position:absolute;inset:0;background:#f7f2ea}
+.hd{position:absolute;left:24px;right:24px;top:49px;height:33px;border-bottom:1px solid #e6dfd3}
+.hd span{position:absolute;left:31px;top:5px;font-size:11.6px;font-weight:600;letter-spacing:-.1px}
+.hd em{position:absolute;right:0;top:3.2px;font-size:11.7px;font-style:normal;color:#8c8377}
+.ol{position:absolute;border-radius:50%;background:#fff;border:1px solid #d9d2c6}
+.ol i{position:absolute;top:33%;width:11%;height:27%;border-radius:50%;background:#1d1a17}
+.ol b{position:absolute;top:60%;width:15%;height:9%;border-radius:50%;background:#f6a9b4}
+.h{position:absolute;left:24px;font-family:'Inter','Noto Sans CJK HK','Noto Color Emoji',sans-serif;font-weight:900;white-space:nowrap;letter-spacing:0;font-size:30px;line-height:33px;color:#111}
+.p{position:absolute;left:24px;font-size:15.5px;line-height:23.4px;letter-spacing:0;white-space:nowrap;color:#3a352e}
+.lab{position:absolute;font-size:15px;font-weight:500;letter-spacing:0;color:#8c8377;white-space:nowrap}
+.cal{position:absolute;top:163px;width:150px;height:186px;border-radius:9px;background:#fff;border:1px solid #ddd5c8;box-shadow:0 1px 3px rgba(0,0,0,.12);overflow:hidden}
+.cal u{position:absolute;left:0;right:0;top:0;height:43px;background:#e2162f;color:#fff;font-size:25px;font-weight:700;line-height:43px;text-align:center;text-decoration:none;letter-spacing:.3px}
+.cal s{position:absolute;left:0;right:0;top:52px;text-align:center;font-size:104px;line-height:122px;font-weight:900;letter-spacing:-5px;text-decoration:none;color:#111}
+.bar{position:absolute;width:33px;bottom:276px;background:#111;border-radius:4px 4px 0 0}
+.bv{position:absolute;width:33px;text-align:center;font-size:13.2px;font-weight:700}
+.bm{position:absolute;width:33px;text-align:center;font-size:11.8px;color:#8c8377;top:369px}
+.y{background:#ffe033;border-radius:4px}
+.chip{position:absolute;left:24px;height:30px;border-radius:6px;background:#e9e4da;font-size:14.8px;line-height:29px;padding:0 10px;letter-spacing:-.4px;white-space:nowrap;color:#3a352e}
+.yc{position:absolute;height:28px;font-size:18px;font-weight:900;line-height:27px;padding:0 5px;white-space:nowrap;letter-spacing:-.2px;color:#111}
+#end{position:absolute;inset:0;background:#000;color:#fff;text-align:center;font-family:'Inter','Noto Sans CJK HK','Noto Color Emoji',sans-serif;font-weight:700}
+
+.ky{position:absolute;height:41px;border-radius:5px;background:#fff;box-shadow:0 1px 0 #9a9ca3;font-size:19px;line-height:40px;text-align:center;color:#111;font-family:'Inter','Noto Sans CJK HK','Noto Color Emoji',sans-serif}.ky.g{background:#cecfd4;font-size:14px}
+.ipill{position:absolute;border-radius:19px;background:#fff;box-shadow:0 1px 9px rgba(0,0,0,.14)}
+/* WA-BEGIN css: WhatsApp-berichtenscherm (video 7 kan dit blok, het html-blok en het js-blok overnemen) */
+#sI{background:#f0ebe6}
+#wwall{position:absolute;left:0;top:0;width:360px;height:640px;opacity:.085}
+.wgl{position:absolute;background:rgba(250,247,243,.82);box-shadow:0 1px 6px rgba(0,0,0,.10)}
+.wbb{position:absolute;background:#d8fcd2;border-radius:13px;box-shadow:0 1px 1px rgba(0,0,0,.07)}
+.wtm{position:absolute;font-size:10.8px;line-height:12px;color:#6f7d72;white-space:nowrap}
+#wkbw{position:absolute;left:0;right:0;top:330px;bottom:0;background:#dcdde0;border-radius:22px 22px 0 0}
+.wk{position:absolute;height:40px;border-radius:7px;background:#fff;box-shadow:0 1px 0 #a5a7ad;font-size:22.5px;line-height:37px;text-align:center;color:#111}
+.wk.g{background:#aeb2bc}.wk.dn{background:#e3e4e8}.wk.gd{background:#c9ccd3}
+.wpop{position:absolute;width:47px;height:52px;border-radius:9px;background:#fff;box-shadow:0 2px 9px rgba(0,0,0,.22);font-size:31px;line-height:50px;text-align:center;color:#111;z-index:3}
+.wsg{position:absolute;top:13px;width:118px;text-align:center;font-size:14.6px;line-height:20px;color:#111;white-space:nowrap}
+.el{letter-spacing:-.085em;margin-right:.085em}</style></head><body>
+<div id="hook">拎自己嘅私隱、尊嚴，<br>仲有扮咗2年已經放低咗佢，<br>去換一份6頁報告，<br>拆解我哋點解會散</div>
+<div class="sc" id="sA"><div class="band" style="top:226px;height:195px"><img id="iA" src="officer.jpg"></div></div>
+<div class="sc" id="sB"><div class="band" style="top:244px;height:150px"><img id="iB" src="officer.jpg"></div></div>
+
+<div class="sc" id="sU"><div id="up">
+ <h3>上載你嘅 WhatsApp 對話</h3>
+ <div class="a" id="box"><div id="wave"></div><div id="fls"></div>
+  <div id="bx1"><svg style="position:absolute;left:128px;top:39px" width="36" height="48" viewBox="0 0 36 48"><path d="M5 1.500h17l12 12v28a5 5 0 0 1-5 5H5a3.500 3.500 0 0 1-3.500-3.500V5A3.500 3.500 0 0 1 5 1.500z M22 1.500v12h12" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 19v13M12.500 27l5.500 5.500 5.500-5.500" fill="none" stroke="#6d655a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div class="t" style="top:96px;font-size:13px;font-weight:500;color:#6d655a">或者拖個檔案入嚟</div></div>
+  <div id="bx2"><div class="t" id="um" style="top:67px;font-size:15.5px;font-weight:600"></div></div>
+  <div id="bx3"><div id="num" style="position:absolute;left:0;right:0;font-weight:800;letter-spacing:.2px;white-space:nowrap"></div>
+   <div class="t" id="sig" style="top:112px;font-size:14px;color:#6d655a"><svg width="19" height="14" viewBox="0 0 19 14" style="vertical-align:-1px"><rect y="9" width="3.500" height="5" fill="#2fbf5b"/><rect x="5" y="6" width="3.500" height="8" fill="#2fbf5b"/><rect x="10" y="3" width="3.500" height="11" fill="#2fbf5b"/><rect x="15" width="3.500" height="14" fill="#2fbf5b"/></svg> 夠晒料</div></div>
+ </div>
+ <div class="a" id="btn">繼續 →</div>
+ <div class="a" id="file"><div class="pg"><i style="top:22px;width:36px"></i><i style="top:33px;width:40px"></i><i style="top:44px;width:34px"></i><i style="top:55px;width:28px"></i></div><div class="lb">WhatsApp Chat - Kelvin 🚫.zip</div></div>
+ <svg class="a cur" id="cur" viewBox="0 0 17 24"><path d="M1 1v19.500l5-4.600 3.400 7.400 3.300-1.500-3.300-7.200h6.800z" stroke="#fff" stroke-width="1.400"/></svg>
+</div></div>
+
+<div class="sc" id="sL"><div id="ld"><div class="a" id="win"><div class="a" id="ch" style="left:0;right:0;top:0"></div></div><div class="a" id="scan"></div><div class="a" id="st"></div><div class="a" id="bar"><i id="bi"></i></div>
+ <div class="a" id="ready"><div class="a" id="chk" style="left:155px;top:43px;width:50px;height:50px;border-radius:50%;background:#ffe033"><svg width="50" height="50" viewBox="0 0 24 24"><path d="M7.300 12.400l3.300 3.300L17 9" fill="none" stroke="#1d1a17" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="a" style="left:0;right:0;top:115px;line-height:40px;text-align:center;color:#fff;font-size:27.4px;font-weight:700">你份報告準備好喇</div><div class="a" style="left:123.4px;top:164px;width:113.2px;height:42px;border-radius:21px;background:#ffe033;font-size:15px;font-weight:700;line-height:42px;text-align:center;color:#1d1a17">睇報告 →</div></div>
+</div></div>
+
+<div class="sc" id="sR"><div id="rp"></div></div>
+<div class="sc" id="sI"></div>
+<div class="sc" id="sE"><div id="end">
+ <div class="a" style="left:0;right:0;top:203.5px;font-size:33.6px;line-height:38.6px">每個對話，<br>都藏住一個故事。</div>
+ <div class="a" id="e2" style="left:0;right:0;top:299.3px;font-size:33.8px;line-height:39px;color:#ffe033">查吓你嗰個。</div>
+ <div class="a" id="e3" style="inset:0">
+  <svg class="a" style="left:145px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#22c65b"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <svg class="a" style="left:186px;top:368px" width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="7" fill="#2f9bf4"/><path d="M15 7.500c4.400 0 7.800 3 7.800 6.900s-3.400 6.900-7.800 6.900c-1 0-2-.2-2.900-.5L8 22.500l1.100-3.300c-1.200-1.300-1.900-2.900-1.900-4.800 0-3.900 3.400-6.900 7.800-6.900z" fill="#fff"/></svg>
+  <div class="a" style="left:0;right:0;top:411px;font-weight:400;font-size:15.6px;color:#e4e4e4;letter-spacing:.1px">whatolliethinks.com</div></div>
+</div></div>
+<script>
+const $=i=>document.getElementById(i),lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function kf(f,k){if(f<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(f<=k[i][0])return lerp(k[i-1][1],k[i][1],(f-k[i-1][0])/(k[i][0]-k[i-1][0]));return k[k.length-1][1]}
+const last=(f,a)=>{let r=a[0][1];for(const[x,v]of a)if(f>=x)r=v;return r};
+const S=['sA','sB','sU','sL','sR','sI','sE'];const show=i=>S.forEach(s=>$(s).style.display=s==i?'block':'none');
+/* loader chat */
+const L=[["T", "見到呢個諗起你"], ["", "我哋分咗手㗎 Kelvin"], ["T", "哈哈 都係"], ["", "點解會散"], ["T", "我想專心搞好自己先"], ["", "ok"], ["T", "你值得更好嘅"], ["", "好過乜嘢"], ["T", "哈哈"], ["", "我好好呀 btw"], ["T", "生日快樂 🎂"], ["", "我生日係星期二"], ["T", "哈哈 sor"], ["", "我已經放低咗"]];
+const HI=["見到呢個諗起你", "我想專心搞好自己先", "你值得更好嘅", "哈哈", "生日快樂 🎂", "哈哈 sor"];
+const MARGE=9.7,MS=[];let Y=0;for(let r=0;r<40;r++)for(const[n,t]of L){const d=document.createElement('div');d.className='m '+(n?'l':'r');d.style.top=Y+'px';d.innerHTML=(n?'<small>Kelvin</small>':'')+t;$('ch').appendChild(d);MS.push([d,Y,n?39.6:27.6,HI.includes(t)]);Y+=n?46.5:35}
+const PER=L.reduce((a,[n])=>a+(n?46.5:35),0);
+const ST=[[313, "睇緊 96,214 條訊息<span class=el>...</span>"], [341, "認識吓 Kelvin<span class=el>...</span>"], [345, "搵你哋散嗰日<span class=el>...</span>"], [349, "重睇3月<span class=el>...</span>"], [353, "唔係3月<span class=el>...</span>"], [357, "睇吓11月<span class=el>...</span>"], [361, "係11月<span class=el>...</span>"], [365, "翻譯「哈哈」<span class=el>...</span>"], [368, "數「哈哈」<span class=el>...</span>"], [372, "認識吓 Tiffany<span class=el>...</span>"], [376, "搵個了斷<span class=el>...</span>"], [380, "仲搵緊個了斷<span class=el>...</span>"], [384, "睇凌晨3點嘅草稿<span class=el>...</span>"], [388, "打開生日訊息<span class=el>...</span>"], [392, "數邊個已讀不回邊個<span class=el>...</span>"], [396, "再核對證據<span class=el>...</span>"], [400, "Sorry 呀，Tiffany<span class=el>...</span>"]];
+const SC=[[312,393],[313,382],[314,369],[315,354],[316,338],[317,321],[318,304],[319,288],[320,272],[321,258],[322,247],[323,238],[324,232],[325,230],[326,232],[327,238],[328,247],[329,259],[330,273],[331,288],[332,305],[333,322],[334,338],[335,354],[336,369],[337,382],[338,393],[339,401],[340,406],[341,231],[342,244],[343,269],[344,300],[345,334],[346,365],[347,390],[348,405],[349,404],[350,389],[351,363],[352,331],[353,297],[354,266],[355,243],[356,231],[357,234],[358,252],[359,279],[360,312],[361,345],[362,375],[363,397],[364,407],[365,400],[366,381],[367,352],[368,320],[369,286],[370,257],[371,237],[372,230],[373,239],[374,260],[375,290],[376,323],[377,356],[378,384],[379,402],[380,406],[381,395],[382,372],[383,341],[384,308],[385,275],[386,249],[387,233],[388,231],[389,245],[390,270],[391,301],[392,335],[393,366],[394,391],[395,405],[396,404],[397,388],[398,362],[399,329],[400,296],[401,265],[402,242],[403,231]];
+function ld(f){const rd=f>=404;$('ready').style.display=rd?'block':'none';
+ const o=PER+(f<=340?-3+(f-313)*3.65:104.05+(f-341)*16.675);$('ch').style.transform=`translateY(${-o}px)`;
+ const sy=kf(f,SC)-216;$('scan').style.top=sy+'px';
+ const oo=F=>PER+(F<=340?-3+(F-313)*3.65:104.05+(F-341)*16.675);for(const[d,y,h,k]of MS){const hit=F=>{const c=y-oo(F)+h/2,s=kf(F,SC)-216;return c>-30&&c<220&&Math.abs(s-c)<h/2+MARGE};d.classList.toggle('hi',!!k&&hit(f))}
+ $('st').innerHTML=last(f,ST);$('bi').style.width=cl((f-313)*1.48,0,133)+'px';
+ const s=kf(f,[[404,.72],[408,1.06],[411,1]]);$('chk').style.transform=`scale(${s})`}
+/* upload */
+for(let i=0;i<9;i++){const d=document.createElement('div');d.className='fl';$('fls').appendChild(d)}
+const NUMF=60.5;const fmt=n=>Math.round(n).toLocaleString('en-US');
+function up(f){
+ const fx=kf(f,[[134,366],[138,322],[142,281],[146,245],[150,222],[155,206],[160,201],[168,200],[170,197]]),fy=kf(f,[[134,455],[138,420],[142,391],[146,371],[150,358],[155,350],[160,346],[168,345],[170,345]])-216;
+ const fs=kf(f,[[168,1],[169,.92],[170,.8],[171,.6],[173,.3]]),fo=kf(f,[[169,1],[170,.85],[172,.35],[174,0]]);const dr=f<174;
+ const F=$('file');F.style.display=dr&&f>=134?'block':'none';F.style.left=(fx-95)+'px';F.style.top=(fy-48)+'px';F.style.transform=`rotate(${kf(f,[[134,3],[138,1.5],[142,-.5],[146,-2.5],[150,-4],[156,-5]])}deg) scale(${fs})`;F.style.opacity=fo;
+ const over=f>=155;const bx=$('box');bx.style.background=over?'#f1e9d8':'#fbf8f3';bx.style.borderColor=over?'#e2ad12':'#b9ae9d';bx.style.borderStyle=over?'solid':'dashed';
+ bx.style.transform=`scale(${kf(f,[[243,1],[245,1.03],[249,1]])})`;
+ $('bx1').style.display=f<155?'block':'none';$('bx1').style.opacity=1;if(f>=155&&f<166){$('bx1').style.display='block';$('bx1').style.opacity=kf(f,[[155,1],[166,0]])}
+ $('bx2').style.display=f>=173&&f<200?'block':'none';$('um').innerHTML=f<185?'上載緊<span class=el>...</span>':'檢查緊訊息<span class=el>...</span>';
+ $('bx3').style.display=f>=200?'block':'none';const big=f>=245;
+ $('num').innerHTML=fmt(kf(f,[[197, 0], [200, 1092], [204, 18736], [205, 22840], [210, 41551], [215, 57304], [220, 70191], [225, 80313], [230, 87794], [235, 92783], [240, 95480], [243, 96122], [244, 96196], [245, 96214]]))+` <svg width="47" height="47" viewBox="0 0 24 24" style="vertical-align:-7px;margin-left:-7px"><path d="M12 3.500c4.900 0 8.500 3.400 8.500 7.700s-3.600 7.700-8.500 7.700c-1.200 0-2.400-.2-3.400-.6L4 20l1.300-3.800C4.200 14.800 3.500 13.100 3.500 11.200 3.500 6.900 7.100 3.500 12 3.500z" fill="none" stroke="#1d1a17" stroke-width="2"/></svg>`;
+ $('num').style.fontSize=NUMF+'px';$('num').style.top='35px';$('num').style.transform=`scale(${kf(f,[[200,.86],[201,.92],[204,1],[242,1],[244.5,1.08],[249,1]])})`;$('sig').style.display=f>=244?'block':'none';$('sig').style.opacity=kf(f,[[243,.2],[249,1]]);
+ const wh=kf(f,[[176,0],[185,40],[200,120],[212,160]]);$('wave').style.height=wh+'px';$('wave').style.display=f>=176?'block':'none';
+ [...$('fls').children].forEach((d,i)=>{const p=((f*1.3+i*37)%170);d.style.left=(18+i*31+Math.sin(f/9+i)*6)+'px';d.style.bottom=p+'px';d.style.display=f>=178&&p<wh-8?'block':'none';d.style.opacity=.75-p/260});
+ const on=f>=245;$('btn').style.background=on?'#111':'#d8d2c8';$('btn').style.color=on?'#fff':'#9a9287';
+ const cx=dr?fx-11:kf(f,[[171,204],[175,203],[185,293],[200,295],[242,298],[246,287],[249,274],[252,255],[258,230],[264,231]]),cy=dr?fy-3:kf(f,[[171,342],[175,354],[185,390],[200,391],[242,393],[246,402],[249,415],[252,429],[258,451],[264,453]])-216;$('cur').style.left=cx+'px';$('cur').style.top=cy+'px';$('cur').style.display=f>=134?'block':'none';
+ $('cur').querySelector('path').setAttribute('fill','#111');$('cur').querySelector('path').setAttribute('stroke','#fff')}
+/* report pages */
+const ol=(x,y,s)=>`<div class="ol" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px"><i style="left:33%"></i><i style="right:33%"></i><b style="left:16%"></b><b style="right:16%"></b></div>`;
+const HD=n=>`<div class="hd">${ol(0,0,24)}<span>What Ollie Thinks</span><em>第 ${n} 頁，共 6 頁</em></div>`;
+const PG=[[419,HD(1)+`<div class="h" style="top:91.3px;left:24px;font-size:30.3px;line-height:32.6px;">你哋散嗰日</div><div class="lab" style="left:24px;top:138.6px;font-size:15.1px;line-height:20px;">你以為</div><div class="lab" style="left:186.3px;top:138.6px;font-size:15.1px;line-height:20px;">其實係</div><div class="cal" style="left:24px;top:165.700px;width:149.500px"><u>3月</u><s>14</s></div><div class="cal" style="left:186.3px;top:165.700px;width:149.500px"><u>11月</u><s>2</s></div><svg class="a" style="left:24px;top:165.700px" width="150" height="186"><path id="x1" d="M13 27L139 151" stroke="#e2162f" stroke-width="7.500" stroke-linecap="round" fill="none"/><path id="x2" d="M139 27L13 151" stroke="#e2162f" stroke-width="7.500" stroke-linecap="round" fill="none"/></svg><svg class="a" style="left:186.300px;top:165.700px;overflow:visible" width="150" height="186"><path id="cc" d="M74.500 57a69.500 53 0 1 1 -.1 0" stroke-linecap="round" stroke="#f5d90a" stroke-width="5" fill="none" transform="rotate(-4 74.500 110)"/></svg><div class="p" style="top:371.0px;">Tiffany，你以為係3月喺佢架車度散。其實係<br>11月，嗰晚佢開始用「哈哈」覆你啲長文。佢<br>只係唔記得話你知。</div>`],
+[466,HD(2)+`<div class="h" style="top:92px;left:24px;font-size:30.3px;line-height:32.6px;">佢走得好慢。<br>仲好有禮貌。</div><div class="lab" style="left:24px;top:170.7px;font-size:15.1px;line-height:20px;">Kelvin 每條訊息幾多個字</div><div class="bar" id="b0" style="left:24.0px;bottom:275px;width:33.6px;"></div><div class="bv" style="left:24.0px;width:33.6px;top:209.4px;font-size:14.6px;line-height:20px">62</div><div class="bm" style="left:20.0px;width:41.6px;top:369px;font-size:13px;line-height:19px">8月</div><div class="bar" id="b1" style="left:63.6px;bottom:275px;width:33.6px;"></div><div class="bv" style="left:63.6px;width:33.6px;top:218.0px;font-size:14.6px;line-height:20px">58</div><div class="bm" style="left:59.6px;width:41.6px;top:369px;font-size:13px;line-height:19px">9月</div><div class="bar" id="b2" style="left:103.2px;bottom:275px;width:33.6px;"></div><div class="bv" style="left:103.2px;width:33.6px;top:237.4px;font-size:14.6px;line-height:20px">49</div><div class="bm" style="left:99.2px;width:41.6px;top:369px;font-size:13px;line-height:19px">10月</div><div class="bar" id="b3" style="left:142.8px;bottom:275px;width:33.6px;"></div><div class="bv" style="left:142.8px;width:33.6px;top:317.1px;font-size:14.6px;line-height:20px">12</div><div class="bm" style="left:138.8px;width:41.6px;top:369px;font-size:13px;line-height:19px">11月</div><div class="bar" id="b4" style="left:182.4px;bottom:275px;width:33.6px;"></div><div class="bv" style="left:182.4px;width:33.6px;top:327.9px;font-size:14.6px;line-height:20px">7</div><div class="bm" style="left:178.4px;width:41.6px;top:369px;font-size:13px;line-height:19px">12月</div><div class="bar" id="b5" style="left:222.0px;bottom:275px;width:33.6px;"></div><div class="bv" style="left:222.0px;width:33.6px;top:334.4px;font-size:14.6px;line-height:20px">4</div><div class="bm" style="left:218.0px;width:41.6px;top:369px;font-size:13px;line-height:19px">1月</div><div class="bar" id="b6" style="left:261.6px;bottom:275px;width:33.6px;"></div><div class="bv" style="left:261.6px;width:33.6px;top:338.7px;font-size:14.6px;line-height:20px">2</div><div class="bm" style="left:257.6px;width:41.6px;top:369px;font-size:13px;line-height:19px">2月</div><div class="bar" id="b7" style="left:301.2px;bottom:275px;width:33.6px;background:#f5d90a"></div><div class="bv" style="left:301.2px;width:33.6px;top:339.0px;font-size:14.6px;line-height:20px">1</div><div class="bm" style="left:297.2px;width:41.6px;top:369px;font-size:13px;line-height:19px">3月</div><div class="chip" id="hh" style="left:287px;top:296.500px;width:51px;height:40px;line-height:44px;font-size:12.5px;border-radius:9px 9px 9px 3px;padding:0;text-align:center;letter-spacing:0;color:#8c8377">哈哈</div><div class="p" style="top:406.0px;">冇人會一個字一個字咁閂門。佢就係。到<br>2月，你已經係同佢隻手指公拍緊拖。</div>`],
+[513,HD(4)+`<div class="h" style="top:91.3px;left:24px;font-size:30.3px;line-height:32.6px;">Kelvin，翻譯</div><div class="a" id="b1" style="left:24px;top:137px;width:285px;height:54px;border-radius:13px 13px 13px 3px;background:#e9e4da;font-size:27.8px;line-height:54px;padding:0.00px 0 0 17.5px;color:#111;transform-origin:0 50%;white-space:nowrap;">我想專心搞好自己先</div><div class="a y" id="nw" style="left:24px;top:196px;width:265px;height:59px;transform-origin:36% 50%"><div class="h" style="left:11px;top:0;font-size:40px;line-height:59px;letter-spacing:0">「冇你份。」</div></div><div id="t1"><div class="chip" style="top:266.3px;height:30px;line-height:30px;font-size:15.4px;padding:0 9.5px;letter-spacing:0;border-radius:6px 6px 6px 2px">你值得更好嘅</div><div class="yc y" style="top:267.3px;height:27px;line-height:27px;font-size:19.2px;letter-spacing:0">「我搵到更好嘅。」</div></div><div id="t2"><div class="chip" style="top:305.7px;height:30px;line-height:30px;font-size:15.4px;padding:0 9.5px;letter-spacing:0;border-radius:6px 6px 6px 2px">你最近 ok 嘛</div><div class="yc y" style="top:306.7px;height:27px;line-height:27px;font-size:19.2px;letter-spacing:0">「我好悶。」</div></div><div class="p" style="top:355.6px;">分手之後，佢 send 咗9次「見到呢個諗起你」<br>俾你。Tiffany，佢冇專注自己。</div>`],
+[560,HD(6)+`<div class="a" style="left:20.500px;top:90px;width:319px;height:274px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.28);transform:rotate(-1.400deg)"><div class="a" style="left:7.500px;top:7.500px;right:7.500px;bottom:7.500px;overflow:hidden"><img src="couple.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%"></div><svg class="a" style="left:0;top:0;overflow:visible" width="319" height="274"><path id="tc" d="M245 126a43 54 0 1 1 -.1 0" stroke-linecap="round" stroke="#e2162f" stroke-width="4.200" fill="none" transform="rotate(-6 245 180)"/></svg></div><div class="a y" id="y1" style="left:24px;top:380.700px;height:33px;border-radius:2px"></div><div class="a y" id="y2" style="left:24px;top:414.700px;height:33px;border-radius:2px"></div><div class="h" style="top:380.200px;left:26.500px;font-size:29px;line-height:34px;letter-spacing:0"><span id="h1">你放低咗佢：</span><br><span id="h2">0日。</span></div><div class="p" style="top:478.8px;color:#9b9388">「我已經放低咗」你打咗41次。然後凌晨1點<br>將佢上載俾我，確認吓。</div>`]];
+let CUR=-1;
+let W1=0,W2=0;function fit(){document.querySelectorAll('#rp .yc').forEach(e=>{const c=e.previousElementSibling;if(c&&!e.dataset.vast)e.style.left=(c.offsetLeft+c.offsetWidth+9)+'px'});const g=(i,z)=>$(i)?$(i).getBoundingClientRect().width+z:0;W1=g('h1',$('h2')?5:10);W2=g('h2',5)}
+function dash(el,t){const n=el.getTotalLength();el.style.strokeDasharray=n;el.style.strokeDashoffset=n*(1-cl(t,0,1));el.style.opacity=t>0?1:0}
+const ez=t=>1-Math.pow(1-cl(t,0,1),2.8);
+function rp(f){let k=0;PG.forEach((p,i)=>{if(f>=p[0])k=i});if(k!=CUR){$('rp').innerHTML=PG[k][1];CUR=k;fit()}
+ const d=f-PG[k][0];$('rp').style.top=([18,8,3,1][d]??0)+'px';
+ if(k==0){dash($('x1'),(f-429.2)/6);dash($('x2'),(f-434.2)/5);dash($('cc'),(f-446)/6.6)}
+ if(k==1){[62,58,49,12,7,4,2,1].forEach((v,i)=>{$('b'+i).style.height=Math.max(4,v*2.155)*cl((f-468-i*2.9)/3,0,1)+'px'});{const e=$('hh');e.style.display=f>=493?'block':'none';e.style.transform=`rotate(0deg) scale(${kf(f,[[493,0.7],[493+1,.86],[493+2,.97],[493+3,1.02],[493+5,1]])})`}}
+ if(k==2){{const e=$('b1');e.style.display=f>=515?'block':'none';e.style.transform=`rotate(0deg) scale(${kf(f,[[515,0.66],[515+1,.86],[515+2,.97],[515+3,1.02],[515+5,1]])})`}{const e=$('nw');e.style.display=f>=526?'block':'none';e.style.transform=`rotate(-1.7deg) scale(${kf(f,[[526,1.4],[526+1,1.17],[526+2,1.05],[526+3,1]])})`}$('t1').style.opacity=kf(f,[[537-1,0],[537,.35],[537+1,.85],[537+2,1]]);$('t2').style.opacity=kf(f,[[542-1,0],[542,.35],[542+1,.85],[542+2,1]]);}
+ if(k==3){{const u=(a,d)=>{const t=cl((f-a)/d,0,1);return 1-(1-t)*(1-t)};dash($('tc'),(f-563.3)/10.5);$('y1').style.width=W1*u(575.4,6)+'px';if($('y2'))$('y2').style.width=W2*u(588.7,7)+'px'}}}
+function place(im,W,x,y){im.style.width=W+'px';im.style.left=x+'px';im.style.top=y+'px'}
+window.render=f=>{
+ $('hook').style.display=f<419?'block':'none';
+ if(f<130){show('sA');place($('iA'),360,0,0)}
+ else if(f<269){show('sU');up(f)}
+ else if(f<312){show('sB');place($('iB'),360,0,0)}
+ else if(f<419){show('sL');ld(f)}
+ else if(f<607){show('sR');rp(f)}
+ else{show('sE');$('e2').style.opacity=kf(f,[[653,0],[657,1]]);$('e3').style.opacity=kf(f,[[684,0],[688,1]])}
+};
+</script></body></html>
