@@ -11,6 +11,7 @@ rng=np.random.default_rng(7);out=[]
 for n,src,clip,(x,y,w),yA,hA,pad,hook in V:
     s=open(f'{N}/landen/IT/{src}/src/ad.html').read()
     s=re.sub(r'(id="hook">).*?(</div>)',lambda m:m[1]+hook+m[2],s,count=1,flags=re.S)
+    if hook.count('<br>')==4 and n[0]!='2': s=s.replace('</style>','#hook{margin-top:-26.3px}</style>',1)
     p=f'{N}/landen/IT/{src}/src/_nl_tmp.html';open(p,'w').write(s)
     subprocess.run(['node',f'{N}/render.js',p,f'{W}/{n}','60,61'],check=True);os.remove(p)
     c=cv2.VideoCapture(f'{N}/{clip}');v=[]
