@@ -1,0 +1,3 @@
+const{chromium}=require('playwright');(async()=>{const S=process.argv[2];const b=await chromium.launch();const p=await b.newPage({viewport:{width:360,height:640},deviceScaleFactor:2});
+for(const s of[1,2,3]){await p.goto(`file://${S}/tm/nieuw.html?s=${s}`);await p.waitForTimeout(300);await p.screenshot({path:`${S}/sb/a${s}.png`})}
+await p.goto(`file://${S}/tm/ad.html`);await p.waitForTimeout(600);let i=4;for(const f of[372,455,505,545,595,820]){await p.evaluate(f=>{render(f);const h=document.getElementById('hook');h.innerHTML='so I gave the whole chat<br>to an AI';if(f>=419)h.style.display='none'},f);await p.waitForTimeout(80);await p.screenshot({path:`${S}/sb/a${i++}.png`})}await b.close()})()
