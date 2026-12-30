@@ -8,7 +8,7 @@ def img(k,cls=''):
 key={'V07 kopie':'V07k'}
 def kaart(a,n):
     k=key.get(a['code'],a['code']); wide=k in('S07','S46')
-    bron=f'<a href="{a["link"]}">Bekijk het origineel van Brandon</a>' if a['link'] else '<span>Eigen ad, geen Brandon-origineel</span>'
+    bron=f'<a href="{a["link"]}">{"Bekijk de Brandon-ad die als voorbeeld diende" if a["code"][0] in "O0" or a["code"].startswith("Video") else "Bekijk het origineel van Brandon"}</a>'
     us=' '.join(f'“{e(x)}” wordt “{e(y)}”.' for x,y in a['us'])
     return f'''<article class="{'breed' if wide else ''}" id="{k.lower()}">
 <div class="beeld">{img(k)}</div>

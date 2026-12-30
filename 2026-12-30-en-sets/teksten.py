@@ -284,133 +284,304 @@ The dad who "never listens".
 The start of the report is free. I'd sit down first.
 
 Every chat has a Jake in it. Do you know who yours is?''','Finally Know Where You Stand','⭐ 4.7 stars. The honest answer you\'ve been waiting for',us=[('my defence','my defense'),('The flatmate','The roommate')],nota='Draait al in Engeland (26-12) en Amerika (25-12), met precies deze tekst. Hij staat erbij omdat je alles wilt.')
-ad('Video1-1','Creator: 7 years of blaming my ex','V','1851562026187801','Zelfde haak als Brandon: jaren de ex de schuld geven, en dan lees je dit.','''For 7 years I told all my friends the same story: he ruined it.
-Then an AI read our whole chat, and the line it picked out was one of mine…
+ad('Video1-1','Creator: 7 years of blaming my ex','V','1851562026187801','Zeven jaar de ex de schuld geven, en dan lezen dat hij meer van haar hield dan zij dacht.','''For 7 years I told everyone the same story: he never cared as much as I did.
+Then an AI read our whole chat, and one number shut me up…
 
 7 years of blaming my ex.
 To my friends. My sister. My mum.
-Always the same version: I did everything, he never tried.
+Same version every time: I did everything, he just sat there.
 
-So I uploaded our chat. To prove it.
+So I opened our old WhatsApp, exported the chat and uploaded it to Ollie. To finally prove it.
 
-Ollie read every single message, from the first "hi" to the last "ok".
+Ollie is an AI. He reads every message in a chat, from the first "hi" to the last "ok", and writes you a report about what was really going on.
 
-Then he wrote me a report.
-The first part made me laugh.
-The next part didn't.
+The first page made me laugh.
+Me: "lineup is out. we're going."
+Leo: "dont book anything yet."
+Me again, months later: "we're going."
+Leo again: "dont book anything yet."
+He called it one of the funniest running jokes he'd ever read. I'd forgotten all about it.
 
-He found where it turned. He quoted my own words back to me.
-And for the first time I read them from his side.
+Then I scrolled down.
 
-I went over that bit three times.
+"Who's still more in love?"
 
-But he didn't leave me sitting there. The end was kind: what was real, what broke it, and whether to go back or let go.
+Leo, 64%. Me, 36%.
 
-How it works:
-Ollie is an AI on a website.
-You export the chat and upload it.
-He reads all of it, first message to last.
-He shows you the messages that prove it.
+I put my hand over my mouth and I left it there.
 
-WhatsApp on iPhone: open the chat → tap the name at the top → Export Chat → Without Media.
-Android: open the chat → ⋮ → More → Export chat → Without media.
+He'd found the messages I never told anyone about. "miss u today again." "ur my favourite person to do nothing with." I'd left those out of the story. For seven years.
 
-The preview is free. You only pay if you want the full report.
+And then he explained what really broke us. Leo never said what he actually wanted. So I filled the silence with plans and questions and checking up on him. And the more I filled it, the quieter he got.
 
-Go and find out who it really was.''','7 years of blaming him. Then I read this','An AI reads your whole chat. ⭐ 4.7 stars',us=[('My mum','My mom')],nota='Haak van David, tekstidee van Brandons ad met dezelfde haak. CapCut-logo aan het eind is eraf.')
-ad('Video1-2','Creator: thinking it would be on my side','V','1475478904691061','Chat geüpload om gelijk te krijgen, en zelf de schuldige blijken.','''Every friend I have knows my version.
-He was cold. He was selfish. He wasted my time.
-So I gave our old WhatsApp chat to an AI, to have it in writing. I was sure it would be on my side.
+Not a villain. Not a victim. Two people making the same mistake from opposite ends.
 
-It was not on my side.
+The last page is called "Back together, or let go?"
+I'm not telling you which one it said.
 
-The AI is called Ollie. He reads every message in a chat, start to finish, and says what he honestly thinks. Ollie wasn't mean about it, just thorough.
+You've got a story like that too. One you've told so often you've stopped checking it.
 
-He found every time my ex asked to talk, and every time I changed the subject.
-He found who said sorry, and who got left on read.
-He found when it really ended. That wasn't the day we broke up.
+The ex who "never cared".
+The friend who "just disappeared".
+The one you swear you're over.
 
-I had to put my hand over my mouth.
+Your friends only ever heard your version. Ollie reads both.
 
-The thing about blaming someone is that it's comfortable.
-It means none of it was ever yours to fix.
+The start of your report is free. Go and find out what you've been leaving out.
 
-But the last page wasn't a punishment. Take what's true. Say it once. Then put it down.
+P.S. Don't read it on the bus.''','7 years of blaming him. Then I read this','He read our whole chat. I wasn\'t ready. ⭐ 4.7 stars',us=[('My mum','My mom'),('on the bus','at work')],nota='Bekeken en kloppend gemaakt: Leo 64% en zij 36%, "dont book anything yet", "ur my favourite person to do nothing with" en de pagina "Back together, or let go?" staan allemaal in de video. CapCut-logo is eraf.')
+ad('Video1-2','Creator: thinking it would be on my side','V','1475478904691061','Chat geüpload om gelijk te krijgen, en zelf op haar plek gezet.','''I had my chats with my ex analysed so I could finally say "told you so".
 
-Chats people are brave enough to read again:
-• the old WhatsApp with the ex you still blame
-• the messages with the friend you "fell out with"
-• the chat with your dad from the year you stopped talking
+I'd already picked who I was going to send it to.
 
-Sometimes closure isn't hearing sorry.
-Sometimes it's saying it.
+Every friend I have knows my side. He was distant. He was vague. He was always "in his head". I was the one who tried.
 
-The start of your report is free.''','I thought it would be on my side','Ready for the other half of the story? ⭐ 4.7 stars',us=[],nota='Haak van David. Brandon heeft geen ad met precies deze zin; dit is zijn ad met hetzelfde verhaal. CapCut-logo is eraf.')
-ad('Ollie-Hey','Animatie: twintig minuten voor "hey"','V','2696257490890872','Vroeger praatten jullie over alles, nu durf je amper "hey" te sturen.','''Rule one of texting your ex: "hey" is never just "hey".
+So I exported our whole WhatsApp chat and uploaded it to Ollie, an AI that reads every single message and says what he honestly thinks. I made a cup of tea. I got comfortable. I was sure it would be totally on my side.
 
-You used to talk about everything.
-Now it takes you twenty minutes to type three letters. And then you delete them.
+It was not totally on my side. 💀
 
-Before you send it, do this first.
+He wasn't mean about it. He was just thorough.
 
-Step 1. Export the chat with your ex.
-Step 2. Upload it to Ollie, the AI that reads a whole chat and tells you what he honestly thinks.
-Step 3. Read it alone. With a drink.
+He agreed that Leo was vague. "im just in my head rn." I asked, "in your head about what?" He never answered. I felt great about that page.
 
-He can't tell you what your ex is thinking.
-He can show you what changed between you. And when.
+Then Ollie got to me.
 
-Works for:
-• the ex you haven't spoken to since summer
-• the chat that stopped halfway through a fight
-• the one you both left on "seen"
+Who's chasing who? Me. By a mile.
+Who's still more in love? Not me. Him.
+Messages typed, sent and then deleted? Him 9. Me 11.
+
+Eleven. I'd have sworn it was two.
+
+And our chances of getting back together: 12 out of 100.
+
+But the bit that really got me was why it ended. He never told me what he wanted, and I never stopped asking. Plans, questions, checking in. I thought that was love. On the page it looked a lot like pressure.
+
+I sat there with my hand over my mouth for a good five minutes.
+
+The thing about being right is that it's comfortable. It means there's nothing for you to look at.
+
+Ollie doesn't take sides. He'll tell you where they messed up. Then he'll turn the page.
+
+Chats people upload when they're sure they'll win:
+• the ex who was "impossible"
+• the friend who "changed"
+• the sister who "always starts it"
+• the group chat where everyone agrees with you
+
+The start of your report is free. I'd sit down first.
+
+P.S. I didn't send it to anyone.''','I was sure it would be on my side','He read both sides. Then he got to me. ⭐ 4.7 stars',us=[('analysed','analyzed'),('a cup of tea','a coffee')],nota='Bekeken en kloppend gemaakt: 12 op 100, verwijderde berichten 11 en 9, "im just in my head rn" en wie wie achternaloopt staan in de video. Andere punten dan bij Video1-1, zodat de twee ads niet hetzelfde vertellen. CapCut-logo is eraf.')
+ad('Ollie-Hey','Animatie: twintig minuten voor "hey"','V','2696257490890872','Vroeger praatten jullie over alles, nu kost één "hey" je twintig minuten.','''You know what hurts?
+
+Not the big fight. Not even the goodbye.
+
+It's that you two used to talk about everything. What you had for lunch. What you were scared of. Which of your friends was going to get divorced first.
+
+And now it's late, you're lying in bed, and you've been typing for twenty minutes.
+
+"I miss you."
+
+Delete.
+
+"I m"
+
+Delete.
+
+"hey"
+
+Send.
+
+Twenty minutes. Three letters. And everything you actually wanted to say is still sitting in your chest.
+
+I get it. You want to know if your ex still loves you. And there's nobody you can ask. Your friends are tired of the subject. Your ex is the last person you'd ask. And you've read that last conversation so often you could recite it.
+
+So ask someone who's never read it.
+
+Ollie is an AI. A small, round, very patient one. You upload your chat, and he reads all of it. Not only the ending. The beginning too, when you were still sending each other forty messages before breakfast.
+
+Then he writes you a report about what he sees.
+
+Sometimes what he sees is this:
+
+"You love each other SO much. And you're SO bad at saying it."
+
+He can't tell you what they're thinking. Nobody can, and be careful with anyone who says they do.
+
+But he can show you what's changed. When the long messages got short. Who stopped asking questions first. The week "good night ❤️" turned into "night".
+
+Maybe you'll read it and finally let it go. Maybe you'll read it and know exactly what to send instead of "hey".
+
+It works for the ex you still think about. The one you never really finished with. The friend you drifted away from without a single argument.
+
+There are a lot of people floating around out there, all waiting for the other one to say something first.
 
 The start of your report is free.
 
-Some exes don't need a "hey". You need to read it first.''','Before You Text Your Ex "Hey"','See what changed first. ⭐ 4.7 stars',nota='Eigen video van David, zonder tekst van hem. Dit is de Brandon-ad met hetzelfde idee.')
-ad('Ollie-What-Day','Animatie: 14 keer "I miss you", 0 plannen','V','1699043411681733','Hij zegt het 14 keer, maar er komt nooit een plan.','''14 "I miss you" texts. One very simple question back. 📅
+Before you spend another twenty minutes on three letters, upload the chat.
 
-Fourteen times he told her he missed her.
-Zero times he made a plan.
+P.S. Whatever you do, don't send the "hey" yet.''','Twenty minutes to type "hey"','He can\'t read their mind. He can show you what changed. ⭐ 4.7 stars',nota='Volgt de video van begin tot eind: alles bespreken, "I miss you" typen en weer wissen, "hey" sturen, en Ollies zin "You love each other SO much". Het slot over ronddrijvende mensen verwijst naar de zee vol zwembanden.')
+ad('Ollie-What-Day','Animatie: 14 keer "I miss you", 0 plannen','V','1699043411681733','Hij zegt het 14 keer, zij vraagt steeds "what day?", en daar komt nooit antwoord op.','''Fourteen times he texted me "I miss you".
+
+Fourteen. I know, because I smiled at every single one of them. Lying on my bed, feet in the air, like I was fifteen.
+
+And every time I thought: this is it. Now he's going to ask me out.
+
+My friends said he sounded sweet. My friends also said that about the last one.
+
+So I uploaded our chat to Ollie.
+
+Ollie is an AI. You give him a whole chat, he reads every message in it, and he tells you what he honestly thinks. I thought he'd say something about the hearts.
+
+He put all of them on a calendar.
+
+A heart on Monday. A heart on Wednesday. Two in one weekend. It looked lovely. It looked like somebody who really, really missed me.
+
+Then he counted the plans.
+
+Zero.
+
+Not "a few that fell through". Not "he's been busy". Zero.
+
+And then he showed me my side.
 
 "What day?"
+
 "What day?"
+
 "Okay, but WHAT DAY?"
 
-So she uploaded their chat to Ollie. To finally stop wondering.
+I'd asked him three times. I hadn't even noticed. I remembered every "I miss you", and I'd completely forgotten that he never once answered the question.
 
-Ollie is an AI that reads every message between two people. Then he writes what he really thinks.
+Oh.
 
-He found all the "I miss you"s.
-And he found what happened every time she asked a real question.
+He didn't miss me. He missed the question.
 
-Does he miss you? Or does he miss being answered?
+I laughed. Then I didn't. Then I laughed again, because honestly, how do you argue with a calendar?
 
-How it works:
-1. Export your chat.
-2. Upload it at whatolliethinks.com.
-3. Ollie reads every message. Even years of them.
-4. Read the start of your report for free.
+That's what's so strange about reading your own chat. You remember how it felt. Ollie looks at what it says.
 
-Exes. Almosts. Situationships.
-If it's in the chat, Ollie can read it.''','What did Ollie notice?','14 texts, 0 plans. ⭐ 4.7 stars',nota='Eerste zin en kop zijn van David. Brandon heeft een ad met bijna hetzelfde verhaal (ook 14 keer "I miss you"), daar komt de opbouw vandaan.')
-ad('01-Red-Card','Voetbal: rode kaart','V',None,'Ze wilde bewijzen dat ze gelijk had. Ollie bekeek de herhaling.','''She uploaded the chat to prove she was right. Then Ollie checked the replay. 🟥
+Try it with the one who's always "so busy right now".
 
-More reasonable? Her.
-Starting stuff? Him.
-Jumping to conclusions? …Ah.
+The one who'll "definitely" see you soon.
 
-Ollie is an AI that reads your whole chat, both sides, and tells you what he honestly thinks. He doesn't take sides. Not even yours.
+The ex who misses you mostly after eleven at night.
 
-Still think you're right? The start of your report is free.''','Who got the red card?','See both sides of the conversation. ⭐ 4.7 stars',nota='Helemaal van onszelf, geen Brandon-origineel. Eerste zin en kop zijn die van de maker; ik heb er uitleg over Ollie aan toegevoegd.')
-ad('02-No-Goal','Voetbal: afgekeurd doelpunt','V',None,'"I miss you" van de ex. Zij juicht al, tot de videoscheids meekijkt.','''"I miss you." She's already celebrating. Then the commentator calls for a replay. ⚽
+The friend who's been saying "we HAVE to catch up" since last summer.
 
-He's said it six times.
-Actual dates? Zero.
+Maybe there's a plan in there that you missed. Maybe there are fourteen hearts and an empty diary.
 
-Don't just read the last text. Ollie is an AI that reads the whole chat, first message to last, and tells you what he honestly thinks.
+The start of your report is free.
 
-What would he say about yours? The start of your report is free.''','Six texts. How many dates?','See what Ollie thinks of the full chat. ⭐ 4.7 stars',nota='Helemaal van onszelf, geen Brandon-origineel. Eerste zin en kop zijn die van de maker; ik heb er uitleg over Ollie aan toegevoegd.')
+So upload the chat. See what Ollie thinks.
+
+P.S. If somebody misses you, they'll know what day it is.''','14 "I miss you" texts. Zero plans','He put them all on a calendar. ⭐ 4.7 stars',us=[('an empty diary','an empty calendar')],nota='Volgt de video: de 14 hartjes op de kalender, de stempel ZERO, haar drie keer "What day?" en de slotzin "He missed the question".')
+ad('01-Red-Card','Voetbal: rode kaart','V','2440970442977382','Ze uploadt de chat om te bewijzen dat ze gelijk heeft, en krijgt zelf de rode kaart.','''I uploaded our chat to prove I was right.
+
+And for about eight seconds, I was. 🟥
+
+Let me take you through the match.
+
+Twelve arguments, one chat, him against me. I gave the whole thing to Ollie. He's an AI that reads every message, both sides, first to last, and says what he honestly thinks.
+
+First half.
+
+Who made the peace offers? Me 9, him 3.
+I did a little nod.
+
+Who was rage baiting? Me 1, him 17.
+Seventeen! I looked around for someone to high-five.
+
+Who started the arguments? Me 2, him 10.
+At this point I was basically doing a lap of honour. I was already working out what I'd send him, and in what order.
+
+Then Ollie went to the video review.
+
+"Jumping to conclusions?"
+
+Wait…
+
+8:01, him: "brb".
+8:04, me: "Who is she?"
+
+Three minutes. The man had been gone for three minutes. He was probably looking for a charger.
+
+Red card. Me. No appeal.
+
+Okay, so we're NOT sending him that last one.
+
+And that's the thing about Ollie. He doesn't take sides. Not his, and annoyingly, not mine either. He just shows you what your conversations actually say, with the messages next to it so you can't argue.
+
+I was right about almost everything. It's the "almost" I keep thinking about.
+
+Chats people upload when they're sure they've already won:
+
+The boyfriend who "starts everything".
+The sister who "can't take a joke".
+The flatmate and the bins.
+The mum who's "just asking".
+The group chat with one person in it who's the problem. (Everyone thinks it's someone else.)
+
+You might win. You might win 17 to 1.
+
+But somewhere in that chat there's a "brb" with your name on it.
+
+The start of your report is free. Still think you're right?
+
+P.S. It was a charger.''','I was right. Until the video review','Ollie doesn\'t take sides. Not even yours. ⭐ 4.7 stars',us=[('the match','the game'),('a lap of honour','a victory lap'),('The flatmate and the bins','The roommate and the dishes'),('The mum who','The mom who')],nota='Eigen ad; Brandon heeft hem niet. Als voorbeeld nam ik zijn ad "wie is hier toxic", want die heeft dezelfde wending. Alle standen (9-3, 17-1, 10-2) en "brb" om 8:01 staan in de video.')
+ad('02-No-Goal','Voetbal: afgekeurd doelpunt','V','1699043411681733','"I miss you" van de ex. Ze juicht al, tot de videoscheids meekijkt.','''My ex just texted me "I miss you".
+
+And I want to be honest about what happened next. I was on my knees, arms in the air, sliding across the grass. In my head there was a whole stadium singing.
+
+GOAL! We're SO back!
+
+I'd picked the outfit. I'd forgiven him for at least two things he never said sorry for. I was thinking about what to call the dog.
+
+Hold on.
+
+It's going to video review. ⚽
+
+Because somewhere between the goal and the celebration I did one sensible thing. I uploaded our chat to Ollie.
+
+Ollie is an AI. He doesn't just look at the last text. He reads the whole chat, from the very first message, and tells you what he honestly thinks. No excitement. No butterflies. He just watches the replay.
+
+And this is what was on the replay.
+
+"I miss you." He'd said it before.
+And before that.
+And before that.
+
+Six times.
+
+Six texts. Six chances to say "Friday, eight o'clock, I'll pick you up".
+
+Actual dates?
+
+ZERO.
+
+No goal.
+
+I stood there for a second. Then I asked the only question that mattered. "So what do I text him back?"
+
+A calendar.
+
+…Actually, that's fair.
+
+Because here's what one text does to you. It makes you forget the other five. You read those three words and suddenly it's a new season and anything can happen. Ollie hasn't forgotten the other five. He's got them lined up next to each other.
+
+So before you celebrate, get it checked:
+
+The ex who "just wanted to see how you are".
+The one who comes back every time you've got over him.
+The "I've changed" text.
+The one who misses you, but never on a day of the week.
+
+Maybe it's a goal. It does happen, and then you can take your shirt off and run at the crowd.
+
+But don't just read the last text. See what Ollie thinks of all of them.
+
+The start of your report is free.
+
+P.S. I sent him the calendar. I'll let you know.''','He misses you. How many dates?','Don\'t just read the last text. ⭐ 4.7 stars',nota='Eigen ad; Brandon heeft hem niet. Als voorbeeld nam ik zijn ad over de ex die steeds "I miss you" stuurt. Volgt de video: het doelpunt, de videocontrole, 6 berichten en 0 dates, en het antwoord "A calendar".')
 for a in A:
     t=a['uk']
     for x,y in a['us']:
