@@ -7,6 +7,7 @@ Voor keurders en agents zonder toegang tot het project of het geheugen. Bron: wa
 - Starten en budgetwijzigingen om 07:00 NL-tijd (VS 12:00). Publiceren alleen met object_ids. Nooit verwijderen, alleen pauzeren. Een set die nog niet gedraaid heeft niet uitzetten; lopende sets niet uit en weer aan.
 - Geen ASC/Advantage+ Sales, geen catalogus, geen cost/bid caps. Handmatige Sales-campagnes (ABO test), pixel Purchase, 7 dagen klik / 1 dag weergave.
 - Winnaars hergebruiken via de originele post, niet opnieuw uploaden.
+- Beoordelen op schaal (31-12-2026): sorteer op aantal aankopen en uitgave, niet op ROAS. Geen +30% voor een winnende testset. Kandidaat voor de winnaarscampagne vanaf 7 aankopen en ROAS 1,3 (voorlopige break-even). Volledige regel: projectdocument claude/ranglijst-op-schaal.md; gaat voor op oudere schaalregels.
 - Video en statics in aparte sets. 9:16-video alleen op Reels/Stories.
 - Elke nieuwe ad wil hij zien vóór hij live gaat. Nooit een ad met een fout klaarmelden; ook eerdere ads in de set controleren.
 - Een Nederlandse ad linkt nooit naar een Engelse pagina: link van elke ad per land controleren.

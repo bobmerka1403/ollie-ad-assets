@@ -2,6 +2,8 @@
 
 Kopie in de repo (regels/kringloop-regels.md) zodat agents zonder projecttoegang hem kunnen lezen; bron is het projectdocument claude/kringloop-regels.md. Andere regels in deze map: regels/ivar-voorkeuren.md (Ivars vaste afspraken), regels/report-selling-points.md (wat het rapport echt bevat), regels/ad-tekst-boven-en-onder.md (tekst rond de ad), regels/perdriau-onderzoek.md.
 
+**Gewijzigd 31-12-2026 (Ivar): bij elk oordeel over winnaars en elk voorstel over budget gaat claude/ranglijst-op-schaal.md vóór dit document. Lees het eerst.** Kort: rangschik op aantal aankopen en uitgave, niet op ROAS. Geen +30% meer voor een winnende testset. Een ad is pas kandidaat voor de winnaarscampagne vanaf 7 aankopen én ROAS 1,3. De regels voor uitzetten blijven. Openstaande +30%-vragen (FR 27-12, PT 27-12) zijn vervallen en worden niet meer gesteld.
+
 Dit document gaat vóór op oudere werkwijzen in claude/dagelijkse-run.md waar die elkaar tegenspreken. Achtergrond en cijfers: claude/statics-systeem-2026-12-19.md, claude/analyse-account-winnaars-2026-12-19.md, claude/ad-register-analyse-2026-12-19.md, claude/perdriau-onderzoek-2026-12-19.md, claude/agents-audit-2026-12-19.md.
 
 ## Altijd Ivars go (per set en per bedrag, in het gesprek zelf)
@@ -35,10 +37,11 @@ Concept = persoon x bevinding x vorm. Eén set = één concept, 4 tot 6 ads (sta
 3. Bewezen bevinding in een andere bewezen vorm (korte brief met achtergehouden vraag, vergelijkkaart, reddit-post, chat met Ollie-kaart).
 4. Bewezen vorm voor een andere persoon.
 5. Iets nieuws (nieuwe bevinding of vorm): hooguit 1 op de 5 tests.
-Niet meer bouwen: notitielijst, algemene lockscreen (UK), eerlijkheidskaart, emotiefoto's, de oude lange excuusbrief, ads zonder duidelijke persoon, schaalkopieën van een winnaar, tellingen die ze zelf al ziet (wie appt eerst, wie zegt sorry, verwijderde berichten).
+Niet meer bouwen: notitielijst, algemene lockscreen (UK), eerlijkheidskaart, emotiefoto's, de oude lange excuusbrief, ads zonder duidelijke persoon, nieuw geüploade kopieën van een winnaar (een winnaar gaat alleen met zijn bestaande post naar de winnaarscampagne, zie claude/ranglijst-op-schaal.md), tellingen die ze zelf al ziet (wie appt eerst, wie zegt sorry, verwijderde berichten).
 
 ## Statussen (bijhouden in claude/winnaars-en-opvolgers.md, één regel per ad met uitgave van €40 of meer)
-- **Winnaar:** set of ad met minstens €100 uitgave en ROAS eerste klik 1,3 of hoger (of minstens €60, 5 orders en 1,3+). Onder €60 heet het "kansrijk", nooit winnaar. Actie: dezelfde dag een variantenset bestellen uit de variantenkaart (één variabele per variant) en de vertaling voor landen waar hij nog niet draaide. Voorstel +30% per dag om 07:00 zolang 7-daagse ROAS 1,3+ en frequentie onder 1,8.
+- **Winnaar (bepaalt alleen wat we namaken en vertalen, niet het budget):** set of ad met minstens €100 uitgave en ROAS eerste klik 1,3 of hoger (of minstens €60, 5 orders en 1,3+). Onder €60 heet het "kansrijk", nooit winnaar. Actie: dezelfde dag een variantenset bestellen uit de variantenkaart (één variabele per variant) en de vertaling voor landen waar hij nog niet draaide. Geen budgetverhoging voor de testset (vervallen 31-12-2026).
+- **Kandidaat winnaarscampagne:** ad die de aankopen en uitgave draagt in een goede set, met 7 of meer aankopen én ROAS 1,3 of hoger. Actie: voorstel volgens claude/ranglijst-op-schaal.md. Niets bouwen of wijzigen zonder Ivars go.
 - **Slijt:** frequentie 30 dagen 1,8 of hoger. Actie: opvolger moet gebouwd en gekeurd klaarstaan.
 - **Versleten:** frequentie 2,0 of hoger en 7-daagse ROAS dalend of onder 1,0. Actie: vraag "opvolger X morgen 07:00 live en ad Y op pauze? ja/nee". Niet pauzeren voordat de opvolger klaarstaat.
 - **Verliezer:** bij €60 onder 0,8 = voorstel uit; bij €100 onder 1,0 = voorstel uit; 1,0 tot 1,3 nog 3 dagen. Niet op één slechte dag. Elke uitgezette set 7 dagen later nog één keer narekenen.

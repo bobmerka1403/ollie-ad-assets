@@ -5,10 +5,11 @@ Oorzaak, eerlijk opgeschreven: ik bedacht voorstellen op gevoel terwijl ik mijn 
 
 Elke beslissing of elk voorstel over ads (aan, uit, budget, nieuwe ad of look, set, tekst) doorloopt deze stappen. Ik sla er geen over, ook niet als het haast heeft.
 
+0. **Gaat het over budget, winnaars of opschalen: eerst claude/ranglijst-op-schaal.md lezen** (Ivar, 31-12-2026). Die regel gaat vóór alle oudere schaalregels en vóór de Perdriau-regel uit stap 2. Geen +30% voor een winnende testset; kandidaat pas vanaf 7 aankopen én ROAS 1,3; volgorde op aankopen en uitgave.
 1. **Foutenlog lezen** (regels/foutenlog.md). Lijkt dit voorstel op een eerdere fout? Zo ja: stoppen en opnieuw beginnen.
 2. **De Perdriau-regel opzoeken** in regels/perdriau-onderzoek.md, static-ads-regels-perdriau en ad-tekst-boven-en-onder.md. Ik schrijf de regel letterlijk op waar het voorstel op rust. Vind ik geen regel, dan zeg ik dat en reken ik niet door op een gok.
 3. **De tegenproef.** Wat zou Perdriau zeggen dat hier fout aan is? Vaste vragen:
-   - Beslis ik per concept of set, of ben ik per ad aan het sleutelen?
+   - Beslis ik per concept of set, of ben ik per ad aan het sleutelen? (Uitzondering: een kandidaat voor de winnaarscampagne is één ad uit een goede set.)
    - Is uitgave het signaal waarop ik beslis, of één ROAS-getal?
    - Is dit een echt andere look (sjabloon en fotovorm), of een variatie?
    - Is deze set een potentiële winnaar: een bewezen concept of een concept dat de productfit-toets haalt, met tractie-bewijs? (Een maximum aan sets is er niet meer, Ivar 21-12.)
